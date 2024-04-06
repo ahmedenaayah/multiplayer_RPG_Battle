@@ -1,0 +1,196 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using TMPro;
+using UnityEngine.UI;
+public class ShowItemsManager : MonoBehaviour
+{
+    [Header("Stat Enhancer Item Data")]
+    [SerializeField] private Image statItemImage;
+    [SerializeField] private GameObject statItemLock;
+    [SerializeField] private TextMeshProUGUI statItemAmount;
+    [SerializeField] private TextMeshProUGUI statItemNameText;
+
+    [SerializeField] private TextMeshProUGUI statItemPriceText;
+    public Button statItemPurchaseButton;
+    public Button statItemGetFreeButton;
+    [SerializeField] private int statItemID;
+    [SerializeField] private int statItemPrice;
+
+    [Space]
+    [Space]
+    [Header("Consumable Item Data")]
+    [SerializeField] private Image consumableItemImage;
+    [SerializeField] private GameObject conusmableItemLock;
+    [SerializeField] private TextMeshProUGUI consumableItemNameText;
+    [SerializeField] private TextMeshProUGUI consumableItemAmount;
+    [SerializeField] private TextMeshProUGUI consumableItemPriceText;
+    public Button consumableItemPurchaseButton;
+    public Button consumableItemGetFreeButton;
+    [SerializeField] private int consumbaleItemID;
+    [SerializeField] private int consumableItemPrice;
+
+    private MainMenu_UI_Manager mainMenuManager;
+
+    public void SetStatItem(int itemID,string itemName, Sprite itemImage, int price)
+    {
+        statItemID = itemID;
+        statItemImage.sprite = itemImage;
+        statItemPrice = price;
+        statItemPriceText.text = price.ToString();
+        statItemNameText.text = itemName;
+        statItemPurchaseButton.onClick.RemoveAllListeners();
+        statItemPurchaseButton.onClick.AddListener(PurchaseStatItemAmount);
+
+        statItemGetFreeButton.onClick.RemoveAllListeners();
+        statItemGetFreeButton.onClick.AddListener(IncreseStatItemAmount);
+
+        SetStatItemAmount();
+        SetStatItemStatus();
+        SetStatItemPurchaseStatus();
+
+        HomeSceneManager.Instance.showStatsItemsManagers.Add(this);
+    }
+    public void SetStatItemPurchaseStatus()
+    {
+        var gems = PlayerPrefsConfiguration.GetUserGems();
+        var balanceGems = gems - statItemPrice;
+
+        statItemPurchaseButton.interactable = balanceGems >= 0;
+    }
+    private void SetStatItemStatus()
+    {
+        var hasItemUnlocked = PlayerPrefsConfiguration.HasStatItemUnlocked(statItemID);
+
+        if (hasItemUnlocked == false)
+        {
+            statItemLock.SetActive(true);
+
+            statItemPurchaseButton.gameObject.SetActive(false);
+            statItemGetFreeButton.gameObject.SetActive(false);
+        }
+        else
+        {
+            statItemLock.SetActive(false);
+
+            statItemPurchaseButton.gameObject.SetActive(true);
+            statItemGetFreeButton.gameObject.SetActive(true);
+        }
+    }
+
+    public void SetStatItemAmount()
+    {
+        var amount = PlayerPrefsConfiguration.GetStatItemAmount(statItemID);
+
+
+        if (amount < 10 && amount != 0)
+        {
+            statItemAmount.text = "Available :  " + 0 + amount.ToString();
+        }
+        else
+        {
+            statItemAmount.text = "Available :  " + amount.ToString();
+        }
+    }
+
+    private void PurchaseStatItemAmount()
+    {
+        var gems = PlayerPrefsConfiguration.GetUserGems();
+        var balanceGems = gems - statItemPrice;
+
+        PlayerPrefsConfiguration.SetUserGems(balanceGems);
+        HomeSceneManager.Instance.SetGems();
+        HomeSceneManager.Instance.UpdateGemPurshase();
+        IncreseStatItemAmount();
+    }
+    private void IncreseStatItemAmount()
+    {
+        var itemAmount = PlayerPrefsConfiguration.GetStatItemAmount(statItemID);
+        itemAmount++;
+        PlayerPrefsConfiguration.SetStatItemAmount(statItemID, itemAmount);
+    }
+
+
+
+
+    public void SetConsumableItem(int itemID,string itemName ,Sprite itemImage,int price)
+    {
+        consumbaleItemID = itemID;
+        consumableItemImage.sprite = itemImage;
+        consumableItemPrice = price;
+        consumableItemPriceText.text = price.ToString();
+        consumableItemNameText.text = itemName;
+
+        consumableItemPurchaseButton.onClick.RemoveAllListeners();
+        consumableItemPurchaseButton.onClick.AddListener(PurchaseItemAmount);
+
+        consumableItemGetFreeButton.onClick.RemoveAllListeners();
+        consumableItemGetFreeButton.onClick.AddListener(IncreseItemAmount);
+
+        SetConsumbaleItemAmount();
+        SetItemStatus();
+        SetConsumableItemPurchaseStatus();
+
+        HomeSceneManager.Instance.showItemsManagers.Add(this);
+    }
+    public void SetConsumableItemPurchaseStatus()
+    {
+        var coins = PlayerPrefsConfiguration.GetUserCoins();
+        var balanceCoins = coins - consumableItemPrice;
+         
+        consumableItemPurchaseButton.interactable = balanceCoins >= 0;
+    
+
+    }
+    private void SetItemStatus()
+    {
+        var hasItemUnlocked = PlayerPrefsConfiguration.HasConsumableItemUnlocked(consumbaleItemID);
+
+        if (hasItemUnlocked == false)
+        {
+            conusmableItemLock.SetActive(true);
+
+            consumableItemPurchaseButton.gameObject.SetActive(false);
+            consumableItemGetFreeButton.gameObject.SetActive(false);
+        }
+        else
+        {
+            conusmableItemLock.SetActive(false);
+
+            consumableItemPurchaseButton.gameObject.SetActive(true);
+            consumableItemGetFreeButton.gameObject.SetActive(true);
+        }
+    }
+
+    public void SetConsumbaleItemAmount()
+    {
+        var amount = PlayerPrefsConfiguration.GetConsumableItemAmount(consumbaleItemID);
+
+
+        if (amount < 10 && amount != 0) 
+        { 
+            consumableItemAmount.text = "Available :  "+0 + amount.ToString();
+        }
+        else
+        { 
+            consumableItemAmount.text = "Available :  " + amount.ToString();
+        }
+    }
+
+    private void PurchaseItemAmount()
+    {
+        var coins = PlayerPrefsConfiguration.GetUserCoins();
+        var balanceCoins = coins - consumableItemPrice;
+
+        PlayerPrefsConfiguration.SetUserCoins(balanceCoins);
+        HomeSceneManager.Instance.SetCoins();
+        HomeSceneManager.Instance.UpdateCoinPurshase();
+        IncreseItemAmount();                
+    }
+    private void IncreseItemAmount()
+    {
+        var itemAmount = PlayerPrefsConfiguration.GetConsumableItemAmount(consumbaleItemID);
+        itemAmount++;
+        PlayerPrefsConfiguration.SetConsumableItemAmount(consumbaleItemID,itemAmount);
+    }
+}

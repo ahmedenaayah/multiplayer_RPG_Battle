@@ -1,0 +1,32 @@
+using UnityEngine;
+
+public class SpriteStretch : MonoBehaviour
+{
+    public bool KeepAspectRatio;
+
+    private void Start()
+    {
+        var topRightCorner = Camera.main.ScreenToWorldPoint(new Vector3(Screen.width, Screen.height, Camera.main.transform.position.z));
+        float worldSpaceWidth = topRightCorner.x * 9;
+        var worldSpaceHeight = topRightCorner.y * 7;
+
+        var spriteSize = gameObject.GetComponent<SpriteRenderer>().bounds.size;
+
+        var scaleFactorX = worldSpaceWidth / spriteSize.x;
+        var scaleFactorY = worldSpaceHeight / spriteSize.y;
+
+        if (KeepAspectRatio)
+        {
+            if (scaleFactorX > scaleFactorY)
+            {
+                scaleFactorY = scaleFactorX;
+            }
+            else
+            {
+                scaleFactorX = scaleFactorY;
+            }
+        }
+
+        gameObject.transform.localScale = new Vector3(scaleFactorX, scaleFactorY, 1);
+    }
+}

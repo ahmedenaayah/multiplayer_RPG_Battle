@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
+  m_Name: lightningBolt
+  m_EditorClassIdentifier: 
+  itemName: Lightning Bolt
+  price: 100
+  available: 0
+  itemData: {fileID: 11400000, guid: 9926aa70886444e61a77379b9529755f, type: 2}
+  itemClass: Aeromancer
+  itemType: Consumable
+  itemIcon: {fileID: 21300000, guid: 14c83dd9d8a182a4d90783072074b701, type: 3}
+  healthBoost: 0
+  strengthBoost: 0
+  dexterityBoost: 0
+  intelligenceBoost: 0
+  wisdomBoost: 0
+  charismaBoost: 0
+  defensePowerBoost: 0
+  speedBoost: 0
+  magicPowerBoost: 0
+  criticalHitChanceBoost: 0
+  criticalHitDamageBoost: 0
+  accuracyBoost: 0
+  uniqueItemID: 20
+  description: A bolt of lightning summoned from the sky, dealing 40 points of damage
+    to a single enemy and stunning them for 3 seconds.
+  specialPowers: 
+  areaOfEffectRadius: 0
+  freezeDuration: 0
+  poisonDuration: 0
+  healingAmount: 0
+  damage: 40
+  areaOfEffect: 0
+  stunDuration: 3
+  actionType: 0
+  consumableItemDescription: 
+  powerType: 0
+  power1: 0
+  power2: 0
+  powerFormula: 
+  hitChance: 0
+  itemActionTargetType: 0
+  afflictionType: 0
+  duration: 0
+  itemActions:
+  - heroAbilityActionId: 20
+    heroAbilityActionName: 40 points of damage to a single enemy
+    heroAbilitydescription: 
+    hitChance: 1
+    actionType: 0
+    powerType: 0
+    power1: 40
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 4
+    afflictionType: 5
+  AttackDuration: 0.5
+  itemEffectGameObject: {fileID: 1697121923431740, guid: 7009fc7a978700f44acd47fe796d9fbd, type: 3}

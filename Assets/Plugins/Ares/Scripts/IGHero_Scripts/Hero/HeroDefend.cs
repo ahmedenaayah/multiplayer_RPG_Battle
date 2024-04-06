@@ -1,0 +1,93 @@
+using UnityEngine;
+
+namespace Ares.Examples
+{
+    /// <summary>
+    /// Hero Defend Functionality
+    /// </summary>
+    public class HeroDefend : MonoBehaviour
+    {
+        [SerializeField] private GameObject defendShieldPrefab;
+        public AbilityData defendAbility;
+        public GameObject defend_Effect_Parent;
+        public Transform defend_Effect_Point;
+        private GameObject defendShield;
+        //private TextMesh defendText;
+        public Actor actor;
+
+        /// <summary>
+        /// link reference
+        /// </summary>       
+        public void InitReferences(Actor actorRef)
+        {
+           // actor = actorRef;
+           // defendAbility = actor.Abilities[1].Data;
+          //  actor.OnAbilityStart.AddListener(OnAbilityStart);
+        }
+
+        /// <summary>
+        /// on defend ability starts
+        /// </summary>
+        /// <param name="ability"></param>
+        /// <param name="targets"></param>
+        private void OnAbilityStart(Ability ability, Actor[] targets)
+        {
+            if (ability.Data == defendAbility)
+            {
+                actor.defendActive = true;
+                LaunchEffect();
+            }
+        }
+
+        /// <summary>
+        /// update defend shield value according to current hero defend value
+        /// </summary>
+        public void UpdateDefendShield()
+        {
+            //if (defendText)
+            //{
+            //    defendText.text = actor.currentDefend.ToString();
+            //}
+        }
+
+        /// <summary>
+        /// on hero defend < 0 destroy defend shield
+        /// </summary>
+        public void DestroyDefendShield()
+        {
+            actor.defendActive = false;
+            if (defendShield)
+            {
+                Destroy(defendShield);
+            }
+
+            GameManager.Instance.actorHighlighter.ActorHighlight(actor, ActorHighlighter.HighlightType.Default);
+        }
+
+        /// <summary>
+        /// launch defend shield on hero 
+        /// </summary>
+        public void LaunchEffect()
+        {
+            //defendShield = Instantiate(defendShieldPrefab.gameObject);
+
+            defendShield = Instantiate(defendShieldPrefab, defend_Effect_Point.position, defend_Effect_Point.rotation, defend_Effect_Parent.transform);
+
+            //defendShield.transform.position = transform.position;
+            //defendShield.transform.position = new Vector3(defendShield.transform.position.x - 1, defendShield.transform.position.y - 15, defendShield.transform.position.z);
+
+            //defendText = defendShield.transform.GetChild(0).GetComponent<TextMesh>();
+            actor.currentDefend = actor.Stats["defense"].baseValue;
+            //defendText.text = actor.currentDefend.ToString();
+
+            GameManager.Instance.actorHighlighter.ActorHighlight(actor, ActorHighlighter.HighlightType.Defend);
+        }
+
+        public void Invisible_Defense()
+        {
+            actor.currentDefend = actor.Stats["defense"].baseValue;
+            GameManager.Instance.actorHighlighter.ActorHighlight(actor, ActorHighlighter.HighlightType.Defend);
+        }
+    }
+
+}

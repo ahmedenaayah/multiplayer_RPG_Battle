@@ -1,0 +1,4125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b740df13c27430a43bd1fb4b1896f8de, type: 3}
+  m_Name: VillainData
+  m_EditorClassIdentifier: 
+  characterData:
+  - villainId: 1
+    characterPrefab: {fileID: 1839772047184272, guid: 38209bb6e051c7d4a9e54ebc68332696, type: 3}
+    icon: {fileID: 21300000, guid: 6133526295f084d4fa56006f4a59f691, type: 3}
+    villainName: Dark Wizard
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1374267004960804, guid: 10a196906512b5141bfd56285ee6c562, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 1374267004960804, guid: 22d294288012ca446bf50ffb2281ba95, type: 3}
+    age: 45
+    era: medieval
+    cost: 1000
+    villainClass: Mage
+    maxHP: 300
+    mp: 50
+    symbol: a staff with a black crystal
+    health: 8
+    strength: 40
+    dexterity: 6
+    intelligence: 10
+    wisdom: 10
+    charisma: 6
+    defensePower: 40
+    speed: 110
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 1
+    special_Ability_id: 0
+    appearance: The Dark Wizard is a thin and wiry man with long greasy black hair
+      and piercing green eyes. She is often seen wearing lavish clothes and carrying
+      a staff imbued with dark magic.
+    backstory: The Dark Wizard was once a powerful and respected mage; but he became
+      corrupt and power-hungry; and now seeks to conquer and destroy anything in
+      his path. He is feared and reviled by many.
+    personality: The Dark Wizard is a cunning and manipulative individual; who will
+      stop at nothing to achieve his goals. He is also cruel and heartless; and takes
+      pleasure in causing suffering and destruction.
+    hobbiesAndInterests: The Dark Wizard enjoys studying dark magic; plotting and
+      scheming; and collecting powerful magical artifacts.
+    moralAlignment: lawful evil
+    flawsAndWeaknesses: The Dark Wizard is overly confident in his own abilities;
+      and can sometimes underestimate his opponents. He also has a tendency to be
+      overly obsessed with power and control; and can be prone to rash decisions.
+    strengthsAndPositiveTraits: The Dark Wizard is a skilled and powerful mage; who
+      possesses a strong intellect and cunning mind. He is also very determined and
+      never gives up on his goals.
+    personalGoals: The Dark Wizard's ultimate goal is to conquer and rule the world
+      and to be feared and respected by all. He also has a personal vendetta against
+      a powerful hero who has thwarted his plans in the past.
+    location: The Dark Wizard can often be found in his dark tower plotting and scheming
+      or leading his minions into battle.
+    introductoryDialogue: I am the Dark Wizard master of darkness and destroyer of
+      worlds.Tremble before memortals!
+    attackLine: By the power of darkness I will destroy you!
+    equipment: staff of darkness (500 gold); potion of poison (100 gold); scroll
+      of fireball (200 gold); black crystal (300 gold); dark cloak (100 gold)
+    specialPowers: dark blast (ability to unleash a wave of dark energy); teleport
+      (ability to instantly transport oneself to a different location); mind control
+      (ability to manipulate the thoughts and actions of others)
+    requests: complete obedience and loyalty from his minions the opportunity to
+      acquire more power and control; and the fear and respect of all who encounter
+      him.
+    favoriteEnemy: Heroes and other opponents who stand in the way of his ultimate
+      goal of world domination. The Dark Wizard will stop at nothing to defeat them
+      and prove his superiority.
+    enemyName: The Hero
+    enemyDescription: a powerful hero who has thwarted the Dark Wizard's plans in
+      the past and stands in the way of his ultimate goal of world domination
+    killLine: Your heroics end here. I am the superior being; and you are nothing
+      more than a mere insect to be crushed underfoot.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 2
+    characterPrefab: {fileID: 107266, guid: 77583b79f48966b44bc141a814e51207, type: 3}
+    icon: {fileID: 21300000, guid: 087105758baca8749af4129e94879426, type: 3}
+    villainName: The Grunt
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1846563170864394, guid: 3bbebb6123d7fdd4fa718a9ea192c837, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 1846563170864394, guid: 3bbebb6123d7fdd4fa718a9ea192c837, type: 3}
+    age: 153
+    era: Fantasy
+    cost: 900
+    villainClass: Grunt
+    maxHP: 2000
+    mp: 50
+    symbol: a Grunt warrior
+    health: 10
+    strength: 150
+    dexterity: 8
+    intelligence: 7
+    wisdom: 6
+    charisma: 4
+    defensePower: 70
+    speed: 120
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 7
+    accuracy: 5
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Dummy.
+    backstory: Dummy
+    personality: Dummy
+    hobbiesAndInterests: Dummy
+    moralAlignment: Grunt evil
+    flawsAndWeaknesses: Dummy
+    strengthsAndPositiveTraits: Dummy
+    personalGoals: Dummy
+    location: Dummy
+    introductoryDialogue: Dummy
+    attackLine: Dummy
+    equipment: Dummy
+    specialPowers: Dummy
+    requests: Dummy
+    favoriteEnemy: Dummy
+    enemyName: The Grunt
+    enemyDescription: Dummy
+    killLine: Dummy
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 3
+    characterPrefab: {fileID: 132726, guid: a0285b189c83e4240874d46f667867e2, type: 3}
+    icon: {fileID: 21300000, guid: d2e909d96d4ef1b49a4439f28ff4e005, type: 3}
+    villainName: The Pirate
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1997882812359486, guid: 840f338b0237d3440b6d0de9ca9481f5, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 200
+    era: Fantasy
+    cost: 900
+    villainClass: Pirate
+    maxHP: 300
+    mp: 50
+    symbol: a pirate
+    health: 10
+    strength: 40
+    dexterity: 8
+    intelligence: 6
+    wisdom: 6
+    charisma: 4
+    defensePower: 45
+    speed: 130
+    magicPower: 50
+    criticalHitChance: 9
+    criticalHitDamage: 7
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Dummy.
+    backstory: The Pirate is a creature of dark magic animated by a powerful necromancer
+      to serve as a loyal and relentless servant. It has no memory or understanding
+      of its former life; and exists only to serve its master and spread death and
+      destruction.
+    personality: The Pirate is a cold and ruthless creature; with no compassion or
+      mercy. It is completely loyal to its master and will stop at nothing to achieve
+      their goals. However; it is also very single-minded and fixated on its tasks;
+      and can sometimes overlook potential threats.
+    hobbiesAndInterests: The Pirate has no hobbies or interests; as it is a mindless
+      servant animated by dark magic. It exists only to serve its master and spread
+      death and destruction.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Pirate is very single-minded and fixated on its tasks;
+      and can sometimes overlook potential threats. It is also vulnerable to attacks
+      that target its bones and can be destroyed if its bones are sufficiently damaged.
+    strengthsAndPositiveTraits: The Pirate is a formidable opponent in combat; with
+      a strong sense of survival and a willingness to do whatever it takes to win.
+      It is also immune to pain and has no fear; making it a relentless and unstoppable
+      force.
+    personalGoals: The Pirate has no personal goals; as it is a mindless servant
+      animated by dark magic. It exists only to serve its master and spread death
+      and destruction.
+    location: The Pirate can often be found serving its master and carrying out its
+      tasks in a fantasy world; or lurking in dark and ominous places.
+    introductoryDialogue: I am The Pirate; a creature of dark magic animated to serve
+      as a loyal and relentless servant. Tremble before me; or suffer my wrath!
+    attackLine: By the power of my dark magic; I will strike you down!
+    equipment: skull with glowing red eyes (500 gold); dark magic scrolls (200 gold);
+      ancient artifacts (300 gold); cursed weapon (200 gold); healing herb (100 gold)
+    specialPowers: dark magic (ability to use various dark magic spells); undead
+      powers (ability to heal and regenerate from injuries); immunity to pain and
+      fear (ability to fight relentlessly without fear or mercy)
+    requests: the loyalty and respect of its master; the opportunity to serve and
+      spread death and destruction; and the power to carry out its tasks effectively.
+    favoriteEnemy: Anyone who stands in the way of its master's goals or threatens
+      its existence. The Skeleton will stop at nothing to defeat them and bring them
+      under its master's control.
+    enemyName: The Pirate
+    enemyDescription: a powerful and virtuous hero who fights against the Pirate's
+      plans of death and destruction
+    killLine: Your righteousness and your virtue mean nothing in the face of my dark
+      magic. You are no match for me; and will fall before my curses.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 4
+    characterPrefab: {fileID: 1497507383330918, guid: b6dd7aa0471525a4ba150a6dd06fc4b4, type: 3}
+    icon: {fileID: 21300000, guid: 208b5b539d575e544a5fb79e3bd9d3ff, type: 3}
+    villainName: The Ghillie
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 14160a901e83cfc43a147eee3b4315d8, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 14160a901e83cfc43a147eee3b4315d8, type: 3}
+    age: 183
+    era: Fantasy
+    cost: 900
+    villainClass: Ghillie
+    maxHP: 300
+    mp: 50
+    symbol: a Ghillie suit
+    health: 5
+    strength: 45
+    dexterity: 8
+    intelligence: 6
+    wisdom: 6
+    charisma: 4
+    defensePower: 40
+    speed: 90
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Dummy.
+    backstory: Dummy
+    personality: Dummy
+    hobbiesAndInterests: Dummy
+    moralAlignment: Ghillie evil
+    flawsAndWeaknesses: Dummy
+    strengthsAndPositiveTraits: Dummy
+    personalGoals: Dummy
+    location: Dummy
+    introductoryDialogue: Dummy
+    attackLine: Dummy
+    equipment: Dummy
+    specialPowers: Dummy
+    requests: Dummy
+    favoriteEnemy: Dummy
+    enemyName: The Ghillie
+    enemyDescription: Dummy
+    killLine: Dummy
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 5
+    characterPrefab: {fileID: 1666678542618180, guid: 02ac59dea0bf44d4d87bba04f0a6ca33, type: 3}
+    icon: {fileID: 21300000, guid: c5db5477382d3264ab77a581e73a3631, type: 3}
+    villainName: The Ancient Queen
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 6255401877423121132, guid: cdffe5b92bc58524d89c9ce9531cae0a, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 35
+    era: Viking
+    cost: 1000
+    villainClass: Ancient
+    maxHP: 2000
+    mp: 50
+    symbol: a golden crown
+    health: 9
+    strength: 150
+    dexterity: 8
+    intelligence: 8
+    wisdom: 8
+    charisma: 10
+    defensePower: 20
+    speed: 120
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 5
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Ancient Queen is a majestic and formidable dragon with shimmering
+      scales and piercing green eyes. She is often seen wearing a golden crown adorned
+      with dragon's teeth and exuding an aura of power and majesty.
+    backstory: The Ancient Queen is a powerful and ancient dragon who has ruled over
+      her kingdom for centuries. She is feared and respected by all and will stop
+      at nothing to defend her kingdom and her hoard.
+    personality: The Ancient Queen is a proud and noble dragon; who values strength
+      and honor above all else. She is also cunning and wise and will use her intelligence
+      and magic to outmaneuver her enemies. However; she can also be ruthless and
+      unforgiving and will not hesitate to punish those who defy her.
+    hobbiesAndInterests: The Ancient Queen enjoys ruling over her kingdom; hoarding
+      treasure; and training her dragon minions.
+    moralAlignment: lawful good
+    flawsAndWeaknesses: The Ancient Queen can sometimes be too proud and stubborn
+      and can also have a tendency to hold grudges for a long time.
+    strengthsAndPositiveTraits: The Dragon Queen is a skilled and formidable fighter
+      who possesses a strong intellect and magic. She is also very charismatic and
+      can easily command the respect and loyalty of those around her. Her strength
+      and agility make her a formidable opponent in combat.
+    personalGoals: The Ancient Queen's ultimate goal is to defend and protect her
+      kingdom and hoard; and to ensure the prosperity and well-being of her subjects.
+      She also has a personal vendetta against a rival dragon who has threatened
+      her kingdom in the past.
+    location: The Ancient Queen can often be found ruling over her kingdom or training
+      and leading her dragon minions in battle.
+    introductoryDialogue: I am The Ancient Queen the ruler of these lands. You'd
+      better show me the respect that I am due; or you'll regret it!
+    attackLine: By the power of my Ancient's fire; I will burn you to ashes!
+    equipment: golden crown adorned with dragon's teeth (500 gold) dragon's tooth
+      (100 gold); Ancient's scale (50 gold); potion of dragon's breath (200 gold);
+      dragon's egg (100 gold)
+    specialPowers: Ancient's fire (ability to breathe fire and cause massive damage)
+      Ancient's wings (ability to fly and gain aerial advantage); Ancient's magic
+      (ability to cast powerful spells and curses)
+    requests: respect and loyalty from her subjects the opportunity to defend and
+      protect her kingdom and hoard and the defeat of her enemies.
+    favoriteEnemy: Rival Ancient and other opponents who threaten her kingdom and
+      hoard. The Dragon Queen will stop at nothing to defeat them and protect her
+      subjects.
+    enemyName: The Rival Ancient
+    enemyDescription: a rival Ancient who has threatened The Ancient Queen's kingdom
+      and hoard in the past
+    killLine: Your reign is over. I am the superior dragon and you are nothing more
+      than a mere obstacle to be eliminated.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 6
+    characterPrefab: {fileID: 114438, guid: 2ef59bc5d753ebe4490b708befe65999, type: 3}
+    icon: {fileID: 21300000, guid: 3acd75ca4c7de494fbaa7d2993ae8b9e, type: 3}
+    villainName: Fizgig the Fierce
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1989904040482234, guid: 378536ddb782b2a48a83584f41108fb4, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 1690981252223399733, guid: 2ddcc29432d713648a990ebcc055bc98, type: 3}
+    age: 20
+    era: fantasy
+    cost: 600
+    villainClass: Goblin
+    maxHP: 2000
+    mp: 50
+    symbol: a sword with a red gemstone in the hilt
+    health: 9
+    strength: 150
+    dexterity: 10
+    intelligence: 6
+    wisdom: 7
+    charisma: 6
+    defensePower: 70
+    speed: 140
+    magicPower: 50
+    criticalHitChance: 8
+    criticalHitDamage: 35
+    accuracy: 9
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Fizgig is a small but scrappy goblin with a fierce look in his eyes.
+      He wears chainmail armor and carries a sword with a red gemstone in the hilt.
+    backstory: Fizgig was born into a clan of goblins who were constantly at war
+      with other clans and creatures. He learned how to fight at a young age and
+      eventually left the clan to seek greater challenges as a fighter.
+    personality: Fizgig is a fierce and determined individual, always eager for battle
+      and willing to take on any challenge. He is also very proud and seeks to prove
+      himself as a strong and capable fighter.
+    hobbiesAndInterests: Fizgig enjoys training with his sword, participating in
+      duels and tournaments, and seeking out new and powerful enemies to defeat.
+    moralAlignment: neutral
+    flawsAndWeaknesses: Fizgig can sometimes be too proud and stubborn, and can also
+      have a tendency to underestimate his opponents.
+    strengthsAndPositiveTraits: Fizgig is a skilled fighter and possesses quick reflexes
+      and excellent sword skills. He is also very determined and never gives up on
+      his goals.
+    personalGoals: Fizgig's ultimate goal is to become the greatest goblin fighter
+      in the land and earn the respect and admiration of his clan. He also has a
+      personal quest to defeat a powerful orc warlord who has been terrorizing the
+      countryside.
+    location: Often found participating in duels and tournaments, or traveling with
+      a group of adventurers to fight against powerful enemies.
+    introductoryDialogue: I am Fizgig, a goblin fighter. Who wants to test their
+      skills against me?
+    attackLine: Taste the steel of my sword!
+    equipment: sword (200 gold), chainmail armor (150 gold), potion of healing (50
+      gold), gold coins (varies)
+    specialPowers: action surge (ability to take an extra action in a round of combat),
+      second wind (ability to regain hit points and gain temporary hit points), fighting
+      style (ability to choose a specific fighting style, such as the style of the
+      duelist or the style of the defender)
+    requests: a fair share of treasure, the opportunity to participate in battles
+      and defeat powerful enemies, and the loyalty of his teammates (as long as they
+      prove themselves worthy in battle).
+    favoriteEnemy: Orcs, especially orc warlords. They are brutal and savage, and
+      defeating one would be a great honor and accomplishment.
+    enemyName: The Bloodthirsty Warlord
+    enemyDescription: a powerful orc warlord who seeks to conquer and enslave those
+      weaker than himself
+    killLine: You have been defeated, warlord. May your spirit find peace in the
+      afterlife.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 7
+    characterPrefab: {fileID: 1885274332863988, guid: 9d49ce5feb2bfd245a9e7f8e7a33026f, type: 3}
+    icon: {fileID: 21300000, guid: ad84de77389d9944093ae111e0c583f0, type: 3}
+    villainName: The Mad Scientist
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1746672929845058, guid: 6e49bc153d702e34dbb5dfe187524e3c, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 45
+    era: Modern
+    cost: 1000
+    villainClass: Scientist
+    maxHP: 300
+    mp: 50
+    symbol: a lab coat adorned with various scientific equipment
+    health: 7
+    strength: 40
+    dexterity: 6
+    intelligence: 10
+    wisdom: 8
+    charisma: 6
+    defensePower: 40
+    speed: 110
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 3
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Mad Scientist is a wild-eyed and disheveled individual with unkempt
+      hair and a lab coat adorned with various scientific equipment. He exudes an
+      aura of craziness and unpredictability.
+    backstory: The Mad Scientist is a brilliant but unstable individual who has dedicated
+      his life to pushing the boundaries of science and discovering new technologies.
+      However; his methods are often unorthodox and dangerous; and he has been exiled
+      from the scientific community for his unethical and reckless experiments.
+    personality: The Mad Scientist is a brilliant but ruthless individual; who values
+      knowledge and power above all else. He is also unpredictable and dangerous;
+      and will stop at nothing to achieve his goals. However; he is also fiercely
+      independent and will not take orders from anyone.
+    hobbiesAndInterests: The Mad Scientist enjoys conducting experiments and discovering
+      new technologies; and is always seeking new ways to bend the laws of science
+      to his will.
+    moralAlignment: chaotic neutral
+    flawsAndWeaknesses: The Mad Scientist is overly confident in his own abilities;
+      and can sometimes underestimate his opponents. He also has a tendency to be
+      reckless and disregard the safety of others in his pursuit of knowledge.
+    strengthsAndPositiveTraits: The Mad Scientist is a brilliant and formidable opponent;
+      who possesses a strong intellect and knowledge of science. He is also very
+      resourceful and can create a wide range of gadgets and weapons using his scientific
+      expertise. His intelligence and cunning make him a formidable opponent in any
+      situation.
+    personalGoals: The Mad Scientist's ultimate goal is to achieve ultimate knowledge
+      and power; and to be feared and respected by all. He also has a personal vendetta
+      against a rival scientist who has outsmarted him in the past.
+    location: The Mad Scientist can often be found in his laboratory; conducting
+      experiments and creating gadgets; or roaming the world in search of new knowledge
+      and technologies to discover.
+    introductoryDialogue: I am The Mad Scientist; the greatest scientific mind of
+      our time. You'd better watch your step; or you'll regret it!
+    attackLine: By the power of my scientific genius; I will destroy you!
+    equipment: lab coat adorned with various scientific equipment (500 gold); beaker
+      (100 gold); flask of acid (50 gold); goggles (100 gold); ray gun (100 gold)
+    specialPowers: scientific genius (ability to create a wide range of gadgets and
+      weapons using scientific expertise); resourcefulness (ability to create and
+      utilize improvised weapons and solutions);invention(ability to create and utilize
+      a wide range of gadgets and devices)
+    requests: complete freedom to conduct his experiments and discover new technologies;
+      the respect and admiration of his peers; and the resources to continue his
+      research.
+    favoriteEnemy: Rival scientists and other opponents who stand in the way of his
+      ultimate goal of achieving ultimate knowledge and power. The Mad Scientist
+      will stop at nothing to defeat them and prove his superiority.
+    enemyName: The Rival Scientist
+    enemyDescription: a rival scientist who has outsmarted The Mad Scientist in the
+      past and stands in the way of his ultimate goal of achieving ultimate knowledge
+      and power
+    killLine: Your intelligence is no match for mine. I am the superior scientist;
+      and you are nothing more than a mere obstacle to be eliminated.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 8
+    characterPrefab: {fileID: 187164, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
+    icon: {fileID: 21300000, guid: 300a5af1b1308594c8db549ed7629411, type: 3}
+    villainName: The Demon Lord
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1746672929845058, guid: d914bf125c123ec4994f1988475d0aad, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1000
+    era: Fantasy
+    cost: 1000
+    villainClass: Demon
+    maxHP: 300
+    mp: 50
+    symbol: a spiked crown adorned with glowing red gems
+    health: 10
+    strength: 25
+    dexterity: 8
+    intelligence: 10
+    wisdom: 10
+    charisma: 10
+    defensePower: 50
+    speed: 115
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 5
+    accuracy: 10
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Demon Lord is a formidable and terrifying figure with horns wings
+      and a spiked crown adorned with glowing red gems. He exudes an aura of darkness
+      and malevolence.
+    backstory: The Demon Lord is a powerful demon who rules over a realm of darkness
+      and chaos. He has sought to conquer and enslave the mortal world for centuries;
+      and is feared and reviled by all who know of him.
+    personality: The Demon Lord is a cruel and tyrannical ruler; who values power
+      and domination above all else. He is also unpredictable and dangerous; and
+      will stop at nothing to achieve his goals. However; he is also fiercely independent
+      and will not take orders from anyone.
+    hobbiesAndInterests: The Demon Lord enjoys ruling over his realm of darkness
+      and chaos; and plotting the conquest and enslavement of the mortal world.
+    moralAlignment: lawful evil
+    flawsAndWeaknesses: The Demon Lord is overly confident in his own abilities;
+      and can sometimes underestimate his opponents. He also has a tendency to be
+      arrogant and contemptuous of those who oppose him.
+    strengthsAndPositiveTraits: The Demon Lord is a powerful and formidable opponent;
+      who possesses immense strength; intelligence; and magic power. He is also very
+      charismatic and can easily manipulate and dominate others with his words and
+      actions. His powerful abilities make him a formidable opponent in combat.
+    personalGoals: The Demon Lord's ultimate goal is to conquer and enslave the mortal
+      world; and rule over all as the supreme ruler. He also has a personal vendetta
+      against a rival demon lord who has challenged his authority in the past.
+    location: The Demon Lord can often be found ruling over his realm of darkness
+      and chaos; or plotting his next conquest of the mortal world.
+    introductoryDialogue: I am The Demon Lord; the ruler of darkness and chaos. Tremble
+      before me; mortal!
+    attackLine: By the power of my darkness; I will destroy you!
+    equipment: spiked crown adorned with glowing red gems (500 gold); demonic blade(200
+      gold);potion of invincibility(100 gold);dark tome(200 gold);cursed artifact(300
+      gold)
+    specialPowers: dark magic (ability to use powerful dark magic spells); shape
+      shifting (ability to transform into various demonic forms); demon summoning
+      (ability to summon and control lesser demons)
+    requests: complete control over the mortal world; the respect and fear of all
+      who oppose him; and the resources to continue his conquest and domination.
+    favoriteEnemy: Mortal heroes who stand in the way of his ultimate goal of conquering
+      and enslaving the world. The Demon Lord will stop at nothing to defeat them
+      and prove his superiority.
+    enemyName: The Heroic Paladin
+    enemyDescription: a heroic paladin who has sworn to defeat The Demon Lord and
+      protect the mortal world from his evil reign
+    killLine: Your bravery and righteousness mean nothing in the face of my darkness.
+      I am the supreme ruler; and you are nothing more than a mere obstacle to be
+      eliminated.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 9
+    characterPrefab: {fileID: 194332, guid: 70ad07d06832dba42a3bb244ab822fd1, type: 3}
+    icon: {fileID: 21300000, guid: 48c10de2545dd4e42af11296d7dd7b5f, type: 3}
+    villainName: Zok the Zealous
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 95341da5607aee84a9d13bfbfc749b7e, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 1189473170883990, guid: aa5a629ac38ea7e458e01f129df1437e, type: 3}
+    age: 25
+    era: fantasy
+    cost: 700
+    villainClass: Goblin
+    maxHP: 300
+    mp: 50
+    symbol: a double-headed axe dripping with blood
+    health: 10
+    strength: 40
+    dexterity: 8
+    intelligence: 6
+    wisdom: 8
+    charisma: 6
+    defensePower: 60
+    speed: 120
+    magicPower: 50
+    criticalHitChance: 10
+    criticalHitDamage: 40
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Zok is a large and muscular goblin with a scarred face and wild black
+      hair. He wears heavy armor made of bones and carries a massive double-headed
+      axe.
+    backstory: Zok was born into a clan of goblins who were constantly at war with
+      other clans and creatures. He learned how to fight and survive at a young age,
+      and eventually left the clan to seek greater challenges as a barbarian.
+    personality: Zok is a fierce and brutal individual, always eager for battle and
+      willing to take on any challenge. He is also very loyal to his clan and will
+      do anything to protect them.
+    hobbiesAndInterests: Zok enjoys training with his axe, participating in gladiator-style
+      fights, and seeking out new and powerful enemies to defeat.
+    moralAlignment: chaotic good
+    flawsAndWeaknesses: Zok can sometimes be too reckless and impulsive, and can
+      also have a tendency to let his anger and emotions get the best of him.
+    strengthsAndPositiveTraits: Zok is a skilled fighter and possesses incredible
+      strength and endurance. He is also very brave and never backs down from a challenge.
+    personalGoals: Zok's ultimate goal is to become the greatest goblin warrior in
+      the land and earn the respect and admiration of his clan. He also has a personal
+      quest to defeat a powerful dragon that has been terrorizing his clan's territory.
+    location: Often found participating in gladiator-style fights or seeking out
+      new challenges, or traveling with a group of adventurers to fight against powerful
+      enemies.
+    introductoryDialogue: I am Zok, a goblin barbarian. Who wants to fight?
+    attackLine: Feel the power of my axe!
+    equipment: double-headed axe (300 gold), heavy armor (200 gold), potion of healing
+      (50 gold), gold coins (varies)
+    specialPowers: rage (ability to enter a state of frenzied anger and gain bonus
+      abilities in battle), reckless attack (ability to increase the chances of a
+      critical hit at the cost of reduced defense), primal path (ability to choose
+      a specific path of enhancement, such as the path of the berserker or the path
+      of the totem warrior)
+    requests: a fair share of treasure, the opportunity to participate in battles
+      and defeat powerful enemies, and the loyalty of his teammates (as long as they
+      prove themselves worthy in battle).
+    favoriteEnemy: Dragons, especially metallic dragons. They are powerful and majestic,
+      and defeating one would be a great honor and accomplishment.
+    enemyName: The Golden Terror
+    enemyDescription: a powerful metallic dragon who seeks to dominate and enslave
+      those weaker than itself
+    killLine: You have been defeated, dragon. May your soul find rest in the afterlife.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 10
+    characterPrefab: {fileID: 145326, guid: 91a56ed4bbd7cea42b402e691f87d555, type: 3}
+    icon: {fileID: 21300000, guid: 95d1e4784e57e5244aa2cf7c33c8dc39, type: 3}
+    villainName: The Shadow Assassin
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 95341da5607aee84a9d13bfbfc749b7e, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 14160a901e83cfc43a147eee3b4315d8, type: 3}
+    age: 32
+    era: Medieval Fantasy
+    cost: 1000
+    villainClass: Rogue
+    maxHP: 2000
+    mp: 50
+    symbol: a hooded cloak adorned with various poison vials and daggers
+    health: 6
+    strength: 150
+    dexterity: 10
+    intelligence: 8
+    wisdom: 8
+    charisma: 6
+    defensePower: 50
+    speed: 100
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 10
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Shadow Assassin is a mysterious and shadowy figure with a hooded
+      cloak adorned with various poison vials and daggers. He exudes an aura of stealth
+      and danger.
+    backstory: The Shadow Assassin is a skilled and deadly assassin who has served
+      numerous clients in the medieval fantasy world. He is feared and reviled by
+      all who know of him; and is known for his ruthless efficiency and lack of mercy.
+    personality: The Shadow Assassin is a cold and calculating individual; who values
+      his own survival above all else. He is also unpredictable and dangerous; and
+      will stop at nothing to achieve his goals. However; he is also fiercely independent
+      and will not take orders from anyone.
+    hobbiesAndInterests: The Shadow Assassin enjoys carrying out his deadly missions
+      and collecting payment for his services; and is always seeking new clients
+      to serve.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Shadow Assassin is overly confident in his own abilities;
+      and can sometimes underestimate his opponents. He also has a tendency to be
+      arrogant and contemptuous of those who oppose him.
+    strengthsAndPositiveTraits: The Shadow Assassin is a skilled and formidable opponent;
+      who possesses immense dexterity and speed. He is also very intelligent and
+      resourceful; and can create a wide range of gadgets and weapons using his technical
+      expertise. His powerful abilities make him a formidable opponent in combat.
+    personalGoals: The Shadow Assassin's ultimate goal is to become the most feared
+      and respected assassin in the medieval fantasy world; and amass a fortune in
+      the process. He also has a personal vendetta against a rival assassin who has
+      challenged his authority in the past.
+    location: The Shadow Assassin can often be found carrying out his deadly missions;
+      or lurking in the shadows waiting for his next opportunity.
+    introductoryDialogue: I am The Shadow Assassin; the deadliest assassin in the
+      medieval fantasy world. Do not cross me; or suffer my wrath!
+    attackLine: By the power of my poison and stealth; I will strike you down!
+    equipment: hooded cloak adorned with various poison vials and daggers (500 gold);
+      poison daggers (200 gold); smoke bomb (100 gold); grappling hook (100 gold);
+      stealth potion (50 gold)
+    specialPowers: stealth (ability to remain unseen and unheard); poison mastery
+      (ability to use various poisons to incapacitate or kill opponents);assassination
+      techniques(ability to use various techniques to carry out deadly missions efficiently
+      and effectively)
+    requests: wealth and power; the respect and fear of all who know of him; and
+      the opportunity to continue carrying out his deadly missions.
+    favoriteEnemy: Rival assassins who stand in the way of his ultimate goal of becoming
+      the most feared and respected assassin in the medieval fantasy world. The Shadow
+      Assassin will stop at nothing to defeat them and prove his superiority.
+    enemyName: The Legendary Hunter
+    enemyDescription: a legendary hunter who has been hired to track down and bring
+      The Shadow Assassin to justice
+    killLine: Your hunting skills mean nothing in the face of my stealth and poison.
+      You are no match for me; and will be the next target of my deadly skills.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 11
+    characterPrefab: {fileID: 102810, guid: b0297681c8568974da8dc86f4cdc853c, type: 3}
+    icon: {fileID: 21300000, guid: 1ccc484f01e0649419f166f08194b0a5, type: 3}
+    villainName: The Dark Sorcerer
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1367524025346344, guid: 1e60a0b315c7f18409201a25ba58f7aa, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 87
+    era: Medieval Fantasy
+    cost: 1000
+    villainClass: Sorcerer
+    maxHP: 2000
+    mp: 50
+    symbol: a staff adorned with dark crystals and symbols
+    health: 6
+    strength: 150
+    dexterity: 8
+    intelligence: 10
+    wisdom: 10
+    charisma: 6
+    defensePower: 50
+    speed: 100
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Dark Sorcerer is a formidable and ominous figure with a staff
+      adorned with dark crystals and symbols. He exudes an aura of dark magic and
+      malevolence.
+    backstory: The Dark Sorcerer is a powerful and malevolent being who has dedicated
+      his life to studying and mastering dark magic. He is feared and reviled by
+      all who know of him; and is known for his ruthless pursuit of power and domination.
+    personality: The Dark Sorcerer is a cold and calculating individual; who values
+      his own power and ambition above all else. He is also unpredictable and dangerous;
+      and will stop at nothing to achieve his goals. However; he is also fiercely
+      independent and will not take orders from anyone.
+    hobbiesAndInterests: The Dark Sorcerer enjoys studying dark magic and seeking
+      new ways to increase his power and influence; and is always seeking new ways
+      to impose his will on others.
+    moralAlignment: lawful evil
+    flawsAndWeaknesses: The Dark Sorcerer is overly confident in his own abilities;
+      and can sometimes underestimate his opponents. He also has a tendency to be
+      arrogant and contemptuous of those who oppose him.
+    strengthsAndPositiveTraits: The Dark Sorcerer is a skilled and formidable opponent;
+      who possesses immense intelligence and magical power. He is also very resourceful
+      and can create a wide range of spells and potions using his magical knowledge.
+      His powerful abilities make him a formidable opponent in combat.
+    personalGoals: The Dark Sorcerer's ultimate goal is to become the most powerful
+      and feared sorcerer in the medieval fantasy world; and rule over all with his
+      dark magic. He also has a personal vendetta against a rival sorcerer who has
+      challenged his authority in the past.
+    location: The Dark Sorcerer can often be found studying dark magic in his lair;
+      or roaming the medieval fantasy world in search of new threats to conquer and
+      eliminate.
+    introductoryDialogue: I am The Dark Sorcerer; the master of dark magic. Tremble
+      before me; or suffer my wrath!
+    attackLine: By the power of my dark magic; I will destroy you!
+    equipment: staff adorned with dark crystals and symbols (500 gold); dark crystal
+      (200 gold); dark tome (300 gold); dark potion (100 gold); cursed artifact (200
+      gold)
+    specialPowers: dark magic (ability to use powerful dark magic spells); shape
+      shifting (ability to transform into various demonic forms); demon summoning
+      (ability to summon and control lesser demons)
+    requests: complete control over the medieval fantasy world; the respect and fear
+      of all who oppose him; and the resources to continue his conquest and domination.
+    favoriteEnemy: Mortal heroes who stand in the way of his ultimate goal of ruling
+      the medieval fantasy world with his dark magic. The Dark Sorcerer will stop
+      at nothing to defeat them and prove hissupremacy.
+    enemyName: The Paladin of Light
+    enemyDescription: a powerful and righteous paladin who has dedicated his life
+      to defeating evil and bringing justice to the medieval fantasy world
+    killLine: Your righteousness means nothing in the face of my dark magic. You
+      are no match for me; and will be the next victim of my malevolent power.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 12
+    characterPrefab: {fileID: 173802, guid: 388fa61abd880a549864058f895c8045, type: 3}
+    icon: {fileID: 21300000, guid: eed8550a4171a7d49ae5e6548550505e, type: 3}
+    villainName: The Chief Goblin
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1284132934340704, guid: 24e97b703cb6d074491ce5a703ae06d1, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 1525271030208878, guid: cb4d2eaa5e94f1440acd7ddde98cae48, type: 3}
+    age: 350
+    era: Medieval Fantasy
+    cost: 1000
+    villainClass: Goblin
+    maxHP: 300
+    mp: 50
+    symbol: a crude crown made of bones and teeth
+    health: 5
+    strength: 45
+    dexterity: 8
+    intelligence: 6
+    wisdom: 6
+    charisma: 4
+    defensePower: 60
+    speed: 110
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Chief Goblin is a small and scrappy goblin with a crude crown
+      made of bones and teeth. He exudes an aura of violence and savagery.
+    backstory: The Chief Goblin is the leader of a tribe of goblins; who are known
+      for their viciousness and greed. He rose to power through cunning and brute
+      force; and is feared and reviled by all who know of him.
+    personality: The Chief Goblin is a cruel and ruthless leader; who values power
+      and wealth above all else. He is also very cunning and will stop at nothing
+      to achieve his goals. However; he is also very short-sighted and prone to making
+      rash decisions.
+    hobbiesAndInterests: The Chief Goblin enjoys ruling over his tribe and amassing
+      wealth and power; and is always seeking new ways to increase his influence.
+      He also enjoys causing chaos and destruction.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: The Chief Goblin is very short-sighted and prone to making
+      rash decisions; and can sometimes underestimate his opponents. He is also very
+      greedy and can be easily swayed by the promise of wealth and power.
+    strengthsAndPositiveTraits: The Chief Goblin is a formidable opponent in combat;
+      with a strong sense of survival and a willingness to do whatever it takes to
+      win. He is also very cunning and resourceful; and can create a wide range of
+      traps and weapons using his knowledge of goblin technology.
+    personalGoals: The Chief Goblin's ultimate goal is to amass as much wealth and
+      power as possible; and conquer as much territory as he can. He also has a personal
+      vendetta against a rival goblin tribe who has challenged his authority in the
+      past.
+    location: The Chief Goblin can often be found ruling over his tribe; or leading
+      his minions on raids and conquests in the medieval fantasy world.
+    introductoryDialogue: I am The Chief Goblin; the most powerful and feared goblin
+      in the land. Tremble before me; or suffer my wrath!
+    attackLine: By the power of my goblin might; I will crush you!
+    equipment: crude crown made of bones and teeth (500 gold); goblin poison (200
+      gold); goblin bomb (300 gold); goblin spear (200 gold); goblin trap (100 gold)
+    specialPowers: goblin magic (ability to use powerful goblin magic spells); stealth
+      (ability to move quietly and unnoticed); goblin technology (ability to create
+      and use various traps and weapons)
+    requests: wealth and power; the respect and fear of all who know of him; and
+      the opportunity to continue expanding his territory and influence.
+    favoriteEnemy: Rival goblin tribes and mortal heroes who stand in the way of
+      his ultimate goal of conquest and domination. The Chief Goblin will stop at
+      nothing to defeat them and bring them under his control.
+    enemyName: The Dwarf King
+    enemyDescription: a powerful and wise king who leads a kingdom of dwarves and
+      stands in opposition to the Chief Goblin's ambitions of conquest
+    killLine: Your kingdom and your power mean nothing in the face of my goblin might.
+      You are no match for me; and will fall before my hordes.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 13
+    characterPrefab: {fileID: 171076, guid: 2ea27af6ead886c4d93bb53d28c6c25b, type: 3}
+    icon: {fileID: 21300000, guid: 1a411b24335c59f43b33b2bfa871eb9e, type: 3}
+    villainName: The Mummy
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1367524025346344, guid: 6cafdbfaf7721574da6e8085c467291c, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 2000
+    era: Ancient Egypt
+    cost: 1000
+    villainClass: Mummy
+    maxHP: 300
+    mp: 50
+    symbol: an ancient Egyptian tombstone
+    health: 10
+    strength: 50
+    dexterity: 8
+    intelligence: 6
+    wisdom: 6
+    charisma: 4
+    defensePower: 40
+    speed: 105
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Mummy is a tall and imposing figure wrapped in ancient burial
+      cloths and adorned with ancient Egyptian symbols and artifacts. He exudes an
+      aura of decay and death.
+    backstory: The Mummy is an ancient Egyptian who was cursed and entombed for committing
+      a great sin in life. He has risen from the dead; seeking revenge on those who
+      wronged him and seeking to fulfill his unfulfilled desires in death.
+    personality: The Mummy is a vengeful and malevolent spirit; driven by a burning
+      hatred for those who wronged him in life. He is also very cunning and will
+      stop at nothing to achieve his goals. However; he is also very single-minded
+      and fixated on his desires.
+    hobbiesAndInterests: The Mummy is obsessed with fulfilling his unfulfilled desires
+      and achieving his goals; and will stop at nothing to do so. He also enjoys
+      causing chaos and destruction; and manipulating others to do his bidding.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: The Mummy is very single-minded and fixated on his goals;
+      and can sometimes underestimate his opponents. He is also very arrogant and
+      can be easily swayed by flattery or deception.
+    strengthsAndPositiveTraits: The Mummy is a formidable opponent in combat; with
+      a strong sense of survival and a willingness to do whatever it takes to win.
+      He is also very cunning and resourceful; and can use his knowledge of ancient
+      Egyptian magic to create a wide range of spells and curses.
+    personalGoals: The Mummy's ultimate goal is to achieve his unfulfilled desires
+      and seek revenge on those who wronged him in life. He also seeks to spread
+      chaos and destruction throughout the ancient Egyptian world.
+    location: The Mummy can often be found lurking in ancient tombs and pyramids;
+      or manipulating others to do his bidding in the ancient Egyptian world.
+    introductoryDialogue: I am The Mummy; an ancient Egyptian cursed and entombed
+      for committing a great sin in life. Tremble before me; or suffer my wrath!
+    attackLine: By the power of my ancient magic; I will curse you to an eternity
+      of suffering!
+    equipment: ancient Egyptian tombstone (500 gold); mummy's curse (200 gold); ancient
+      Egyptian artifacts (300 gold); ancient Egyptian magic scrolls (200 gold); healing
+      herb (100 gold)
+    specialPowers: mummy's curse (ability to curse opponents with powerful and malevolent
+      magic); undead powers (ability to heal and regenerate from injuries); ancient
+      Egyptian magic (ability to use powerful ancient Egyptian magic spells)
+    requests: vengeance and the fulfillment of his unfulfilled desires; the respect
+      and fear of all who know of him; and the opportunity to continue spreading
+      chaos and destruction throughout the ancient Egyptian world
+    favoriteEnemy: Those who wronged him in life and stand in the way of his goals.
+      The Mummy will stop at nothing to defeat them and achieve his revenge.
+    enemyName: The Pharaoh
+    enemyDescription: a powerful and wise ruler who leads the ancient Egyptian kingdom
+      and stands in opposition to the Mummy's plans of chaos and destruction
+    killLine: Your kingdom and your power mean nothing in the face of my ancient
+      magic. You are no match for me; and will fall before my curses.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 14
+    characterPrefab: {fileID: 1942289980213182, guid: 085e53ee40ad24b40a83bd90705ad460, type: 3}
+    icon: {fileID: 21300000, guid: eb18471124b55234e9fbce894b5344de, type: 3}
+    villainName: The Bad Guy
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1823173409967616, guid: f261eef93809e0d4a8add87b46009ce2, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 1823173409967616, guid: c2b318905b842b34fbcd30056dc06ee0, type: 3}
+    age: 35
+    era: Modern
+    cost: 1000
+    villainClass: Unknown
+    maxHP: 2000
+    mp: 50
+    symbol: a black mask with red eyes
+    health: 10
+    strength: 150
+    dexterity: 8
+    intelligence: 8
+    wisdom: 8
+    charisma: 6
+    defensePower: 70
+    speed: 120
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Bad Guy is a mysterious and shadowy figure wearing a black hat
+      with piercing eyes and exuding an aura of danger and menace.
+    backstory: The Bad Guy's past is shrouded in mystery and little is known about
+      his motivations or origins. He is a shadowy and malevolent figure; seeking
+      to spread chaos and destruction wherever he goes.
+    personality: The Bad Guy is a cold and calculating individual; with a ruthless
+      and malevolent streak. He is also very cunning and will stop at nothing to
+      achieve his goals. However; he is also very arrogant and can underestimate
+      his opponents.
+    hobbiesAndInterests: The Bad Guy enjoys causing chaos and destruction; and manipulating
+      others to do his bidding. He is also very ambitious and seeks to amass as much
+      power and influence as possible.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: The Bad Guy is very arrogant and can underestimate his opponents;
+      and can sometimes be swayed by flattery or deception. He is also very single-minded
+      and fixated on his goals; and can sometimes overlook potential threats.
+    strengthsAndPositiveTraits: The Bad Guy is a formidable opponent in combat; with
+      a strong sense of survival and a willingness to do whatever it takes to win.
+      He is also very cunning and resourceful; and can use his knowledge of modern
+      technology and weapons to create a wide range of traps and gadgets.
+    personalGoals: The Bad Guy's ultimate goal is to amass as much power and influence
+      as possible; and spread chaos and destruction throughout the modern world.
+      His motivations and origins are shrouded in mystery; and it is up to the heroes
+      to uncover the truth.
+    location: The Bad Guy can often be found lurking in the shadows and pulling the
+      strings behind the scenes; or leading his minions on nefarious missions in
+      the modern world.
+    introductoryDialogue: I am The Bad Guy; a shadowy and malevolent figure seeking
+      to spread chaos and destruction wherever I go. Tremble before me; or suffer
+      my wrath!
+    attackLine: By the power of my modern gadgets and weapons; I will defeat you!
+    equipment: black mask with red eyes (500 gold); poison (200 gold); bomb (300
+      gold); advanced weapon (200 gold); trap (100 gold)
+    specialPowers: stealth (ability to move quietly and unnoticed); advanced technology
+      (ability to use various gadgets and weapons); manipulation (ability to manipulate
+      others to do his bidding)
+    requests: power and influence; the respect and fear of all who know of him; and
+      the opportunity to continue spreading chaos and destruction throughout the
+      modern world.
+    favoriteEnemy: Heroes who stand in the way of his ultimate goal of domination.
+      The Bad Guy will stop at nothing to defeat them and bring them under his control.
+    enemyName: The Good Guy
+    enemyDescription: a powerful and virtuous hero who fights against the Bad Guy's
+      plans of chaos and destruction
+    killLine: Your heroism and your virtue mean nothing in the face of my power and
+      cunning. You are no match for me; and will fall before my might.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 15
+    characterPrefab: {fileID: 197842, guid: fe1cffe6ed7a7ff4798b18c00b0358e3, type: 3}
+    icon: {fileID: 21300000, guid: 676705bb02bd62d418c8fc3ea4f575a8, type: 3}
+    villainName: The Skeleton
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1146459598616756, guid: 75504f403010fd5478772f0c2031d6ed, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1233
+    era: Fantasy
+    cost: 1000
+    villainClass: Skeleton
+    maxHP: 300
+    mp: 50
+    symbol: a skull with glowing red eyes
+    health: 10
+    strength: 60
+    dexterity: 8
+    intelligence: 6
+    wisdom: 6
+    charisma: 4
+    defensePower: 40
+    speed: 90
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Skeleton is a tall and bony figure with glowing red eyes and
+      a dark and ominous aura. It is animated by dark magic and exudes an aura of
+      decay and death.
+    backstory: The Skeleton is a creature of dark magic; animated by a powerful necromancer
+      to serve as a loyal and relentless servant. It has no memory or understanding
+      of its former life; and exists only to serve its master and spread death and
+      destruction.
+    personality: The Skeleton is a cold and ruthless creature; with no compassion
+      or mercy. It is completely loyal to its master and will stop at nothing to
+      achieve their goals. However; it is also very single-minded and fixated on
+      its tasks; and can sometimes overlook potential threats.
+    hobbiesAndInterests: The Skeleton has no hobbies or interests; as it is a mindless
+      servant animated by dark magic. It exists only to serve its master and spread
+      death and destruction.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Skeleton is very single-minded and fixated on its tasks;
+      and can sometimes overlook potential threats. It is also vulnerable to attacks
+      that target its bones and can be destroyed if its bones are sufficiently damaged.
+    strengthsAndPositiveTraits: The Skeleton is a formidable opponent in combat;
+      with a strong sense of survival and a willingness to do whatever it takes to
+      win. It is also immune to pain and has no fear; making it a relentless and
+      unstoppable force.
+    personalGoals: The Skeleton has no personal goals; as it is a mindless servant
+      animated by dark magic. It exists only to serve its master and spread death
+      and destruction.
+    location: The Skeleton can often be found serving its master and carrying out
+      its tasks in a fantasy world; or lurking in dark and ominous places.
+    introductoryDialogue: I am The Skeleton; a creature of dark magic animated to
+      serve as a loyal and relentless servant. Tremble before me; or suffer my wrath!
+    attackLine: By the power of my dark magic; I will strike you down!
+    equipment: skull with glowing red eyes (500 gold); dark magic scrolls (200 gold);
+      ancient artifacts (300 gold); cursed weapon (200 gold); healing herb (100 gold)
+    specialPowers: dark magic (ability to use various dark magic spells); undead
+      powers (ability to heal and regenerate from injuries); immunity to pain and
+      fear (ability to fight relentlessly without fear or mercy)
+    requests: the loyalty and respect of its master; the opportunity to serve and
+      spread death and destruction; and the power to carry out its tasks effectively.
+    favoriteEnemy: Anyone who stands in the way of its master's goals or threatens
+      its existence. The Skeleton will stop at nothing to defeat them and bring them
+      under its master's control.
+    enemyName: The Paladin
+    enemyDescription: a powerful and virtuous hero who fights against the Skeleton's
+      plans of death and destruction
+    killLine: Your righteousness and your virtue mean nothing in the face of my dark
+      magic. You are no match for me; and will fall before my curses.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 16
+    characterPrefab: {fileID: 127002, guid: 99cdb7462838a6342bd2288456e75888, type: 3}
+    icon: {fileID: 21300000, guid: 482ec9b5b1bea5648ba878e48a1b8bc1, type: 3}
+    villainName: The Ghost
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: aa5a629ac38ea7e458e01f129df1437e, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 5000
+    era: Fantasy
+    cost: 1500
+    villainClass: Ghost
+    maxHP: 300
+    mp: 50
+    symbol: a glowing white specter with glowing red eyes
+    health: 10
+    strength: 45
+    dexterity: 10
+    intelligence: 10
+    wisdom: 10
+    charisma: 8
+    defensePower: 60
+    speed: 90
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Ghost is a glowing white specter with glowing red eyes and a
+      dark and ominous aura. It is a spirit of the deceased seeking to spread fear
+      and terror wherever it goes.
+    backstory: The Ghost is a spirit of the deceased; haunting the living and seeking
+      to spread fear and terror wherever it goes. It is driven by a deep hatred and
+      anger towards the living; and will stop at nothing to achieve its goals.
+    personality: The Ghost is a malevolent and vengeful spirit; with a deep hatred
+      and anger towards the living. It is also very cunning and manipulative; and
+      will use its powers to deceive and deceive its enemies. However; it can also
+      be very vengeful and can sometimes be swayed by flattery or deception.
+    hobbiesAndInterests: The Ghost enjoys spreading fear and terror wherever it goes;
+      and manipulating the living to do its bidding. It is also very ambitious and
+      seeks to amass as much power and influence as possible.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: The Ghost is very vengeful and can sometimes be swayed by
+      flattery or deception. It is also vulnerable to attacks that target its spirit
+      form and can be destroyed if its spirit form is sufficiently damaged.
+    strengthsAndPositiveTraits: The Ghost is a formidable opponent in combat; with
+      a strong sense of survival and a willingness to do whatever it takes to win.
+      It is also very cunning and manipulative; and can use its powers to deceive
+      and deceive its enemies. It is also immune to physical attacks and can pass
+      through solid objects.
+    personalGoals: The Ghost's ultimate goal is to spread fear and terror wherever
+      it goes; and to amass as much power and influence as possible. It is driven
+      by a deep hatred and anger towards the living; and will stop at nothing to
+      achieve its goals.
+    location: The Ghost can often be found haunting dark and ominous places; or manipulating
+      the living to do its bidding in a fantasy world.
+    introductoryDialogue: I am The Ghost; a malevolent and vengeful spirit seeking
+      to spread fear and terror wherever I go. Tremble before me; or suffer my wrath!
+    attackLine: By the power of my ghostly powers; I will strike you down!
+    equipment: glowing white specter with glowing red eyes (500 gold); dark magic
+      scrolls (200 gold); ancient artifacts (300 gold); cursed weapon (200 gold);
+      healing herb (100 gold)
+    specialPowers: ghostly powers (ability to pass through solid objects; float;
+      and become invisible); dark magic (ability to use various dark magic spells);
+      possession (ability to possess and control the bodies of the living)
+    requests: the fear and respect of the living; the opportunity to spread fear
+      and terror wherever it goes; and the power to carry out its tasks effectively.
+    favoriteEnemy: Anyone who stands in the way of its goals or threatens its existence.
+      The Ghost will stop at nothing to defeat them and spread fear and terror wherever
+      it goes.
+    enemyName: The Exorcist
+    enemyDescription: a powerful and virtuous hero who fights against the Ghost's
+      plans of fear and terror; and seeks to banish it back to the afterlife
+    killLine: Your righteousness and your virtue mean nothing in the face of my malevolent
+      powers. You are no match for me; and will fall before my wrath.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 17
+    characterPrefab: {fileID: 143088, guid: 32a02de6a6cf2194798f0e6e0e1c82ea, type: 3}
+    icon: {fileID: 21300000, guid: 8c8e6186803547e41a34b0f728df4680, type: 3}
+    villainName: The Zombie
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 132410131150665497, guid: fc6b50d43916ce445a5214672a5dc13f, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 900
+    era: Horror
+    cost: 1000
+    villainClass: Zombie
+    maxHP: 300
+    mp: 50
+    symbol: a rotting and decomposed human body
+    health: 10
+    strength: 50
+    dexterity: 8
+    intelligence: 2
+    wisdom: 2
+    charisma: 7
+    defensePower: 40
+    speed: 120
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Zombie is a rotting and decomposed human body with a pale and
+      gaunt appearance and empty lifeless eyes. It moves with a slow and staggering
+      gait driven by a primal instinct to feed and spread its infection.
+    backstory: The Zombie is a creature that has risen from the dead; driven by a
+      primal instinct to feed and spread its infection. It has no memory or understanding
+      of its former life; and exists only to serve its primal instincts.
+    personality: The Zombie is a mindless and relentless creature; driven only by
+      its primal instincts to feed and spread its infection. It has no compassion
+      or mercy; and will stop at nothing to achieve its goals.
+    hobbiesAndInterests: The Zombie has no hobbies or interests; as it is a mindless
+      creature driven only by its primal instincts. It exists only to feed and spread
+      its infection.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Zombie is a mindless and relentless creature; and can
+      sometimes overlook potential threats or be distracted by other stimuli. It
+      is also vulnerable to attacks that target its head and can be destroyed if
+      its brain is sufficiently damaged.
+    strengthsAndPositiveTraits: The Zombie is a formidable opponent in combat; with
+      a strong sense of survival and a willingness to do whatever it takes to win.
+      It is also immune to pain and has no fear; making it a relentless and unstoppable
+      force.
+    personalGoals: The Zombie's ultimate goal is to feed and spread its infection;
+      driven by its primal instincts. It has no personal goals or motivations beyond
+      this.
+    location: The Zombie can often be found lurking in dark and abandoned places;
+      or roaming the streets in search of its next meal in a horror setting.
+    introductoryDialogue: I am The Zombie; a creature that has risen from the dead
+      and is driven by a primal instinct to feed and spread my infection. Tremble
+      before me; or suffer my wrath!
+    attackLine: I will feast on your flesh and add you to my ranks!
+    equipment: rotting and decomposed human body (500 gold); sharp teeth (200 gold);
+      claws (300 gold); strength and stamina (200 gold); infection (100 gold)
+    specialPowers: infection (ability to spread a zombie virus through bites and
+      scratches); immunity to pain and fear (ability to fight relentlessly without
+      fear or mercy); regenerative powers (ability to heal and regenerate from injuries)
+    requests: the opportunity to feed and spread its infection; and the respect of
+      other zombies in its horde.
+    favoriteEnemy: Anyone who stands in the way of its goals or threatens its existence.
+      The Zombie will stop at nothing to defeat them and add them to its horde.
+    enemyName: The Zombie Hunter
+    enemyDescription: a skilled and capable hero who fights against the Zombie's
+      plans of infection and destruction; and seeks to stop the spread of the zombie
+      virus
+    killLine: Your bravery and your skills mean nothing in the face of my relentless
+      hunger. You are no match for me and will fall before my claws.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 18
+    characterPrefab: {fileID: 1473157611212552, guid: 2250a4a4fc528684c85ba955eb992ec6, type: 3}
+    icon: {fileID: 21300000, guid: 467dd1b0e227d014391c2663c51fc74e, type: 3}
+    villainName: Mountain Troll
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 14160a901e83cfc43a147eee3b4315d8, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1200
+    era: ancient
+    cost: 10000
+    villainClass: Berserker
+    maxHP: 300
+    mp: 50
+    symbol: a giant battleaxe
+    health: 9
+    strength: 50
+    dexterity: 10
+    intelligence: 6
+    wisdom: 6
+    charisma: 5
+    defensePower: 40
+    speed: 110
+    magicPower: 50
+    criticalHitChance: 8
+    criticalHitDamage: 6
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Mountain Troll is a massive creature standing at over nine feet tall.
+      They have rough green skin and a thick mane of brown hair. They have long sharp
+      claws and tusks protruding from their lower jaw. They are often found wearing
+      heavy armor and wielding a giant battleaxe.
+    backstory: Mountain Troll is a powerful and feared warrior among their own kind.
+      They were once a member of a tribe of trolls who lived in the mountains; where
+      they honed their fighting skills and became a formidable force. They eventually
+      left their tribe and set out on their own; seeking new challenges and battles
+      to conquer.
+    personality: Mountain Troll is a brutal and savage creature; driven by their
+      primal instincts and a thirst for battle. They have a low intelligence and
+      are easily angered; but they are also fiercely loyal to those they consider
+      allies. They have a strong sense of honor and will never break a promise or
+      betray those they have pledged their loyalty to.
+    hobbiesAndInterests: Mountain Troll enjoys nothing more than a good fight and
+      the thrill of victory. They also have a love for treasure and material possessions;
+      and will often horde any valuable items they come across.
+    moralAlignment: chaotic neutral
+    flawsAndWeaknesses: Mountain Troll has a low intelligence and can be easily tricked
+      or swayed by others. They also have a tendency to let their emotions get the
+      better of them; leading them to make rash decisions. They are also vulnerable
+      to magic attacks and can be weakened by certain types of spells.
+    strengthsAndPositiveTraits: Mountain Troll is an incredibly strong and durable
+      creature; with a high resistance to physical damage. They are also skilled
+      warriors; able to wield a variety of weapons with great proficiency. They are
+      also fiercely loyal to those they consider allies.
+    personalGoals: Mountain Troll's ultimate goal is to become the greatest warrior
+      in the land and to defeat all who stand in their way. They also have a love
+      for treasure and material possessions; and will stop at nothing to acquire
+      more wealth and power.
+    location: Mountain Troll can be found in a variety of locations; ranging from
+      their own lair in the mountains to the battlefields of far-off lands. They
+      are always seeking new challenges and opponents to test their strength against.
+    introductoryDialogue: I am Mountain Troll; the greatest warrior in the land.
+      Tremble before me!
+    attackLine: I will crush you under my axe!
+    equipment: giant two-handed battleaxe (5000 gold); heavy armor (2500 gold); potion
+      of healing (100 gold); treasure hoard (10000 gold); enchanted shield (7500
+      gold)
+    specialPowers: berserk rage (ability to enter a frenzied state of heightened
+      strength and durability); ground slam (ability to slam the ground and cause
+      a shockwave of damage to all nearbyenemies); roar of intimidation(ability to
+      intimidate enemies with a powerful roar); regenerate(ability to quickly heal
+      wounds and regenerate lost limbs); resistance to physical damage(ability to
+      reduce the damage taken from physical attacks)
+    requests: constant challenges and opponents to fight; the respect and fear of
+      all who encounter them; and the acquisition of powerful weapons and treasures
+      to enhance their own strength.
+    favoriteEnemy: Mountain Troll has a particular hatred for dragons; seeing them
+      as a formidable and worthy opponent. They enjoy nothing more than a good fight
+      against a dragon and will stop at nothing to defeat them.
+    enemyName: The Fire Dragon
+    enemyDescription: a powerful dragon who commands the element of fire and is feared
+      by all who encounter it
+    killLine: Your flames are no match for my strength. You are no match for me.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 19
+    characterPrefab: {fileID: 1870912557112684, guid: fc469b2d4ae90f6408eedaaa707d812f, type: 3}
+    icon: {fileID: 21300000, guid: 3f3f7a81d1f62da4fb7ed2e52a506a39, type: 3}
+    villainName: Malphas the Demon Lord
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1439816204641800, guid: c0f2a2bdb8ff9534fb6d8a0f7ffb1816, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 100
+    era: medieval
+    cost: 3000
+    villainClass: Demon Lord
+    maxHP: 300
+    mp: 50
+    symbol: a black pentagram
+    health: 10
+    strength: 40
+    dexterity: 8
+    intelligence: 10
+    wisdom: 10
+    charisma: 8
+    defensePower: 50
+    speed: 100
+    magicPower: 50
+    criticalHitChance: 10
+    criticalHitDamage: 5
+    accuracy: 10
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Malphas is a towering demon with dark red skin black horns and glowing
+      red eyes. He wears armor made of black metal and carries a giant sword imbued
+      with dark energy.
+    backstory: Malphas is a powerful demon lord who commands legions of demons and
+      seeks to conquer and rule the mortal world. He is feared and respected by all
+      who know of him.
+    personality: Malphas is a fierce and ruthless leader; who commands complete loyalty
+      from his minions. He is also intelligent and strategic; and will stop at nothing
+      to achieve his goals.
+    hobbiesAndInterests: Malphas enjoys leading his armies into battle; acquiring
+      more power and control; and tormenting and destroying his enemies.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: Malphas is overconfident in his own abilities and can sometimes
+      underestimate his opponents. He also has a tendency to be impatient and impulsive;
+      which can lead to reckless decisions.
+    strengthsAndPositiveTraits: Malphas is a powerful and skilled warrior; who commands
+      a vast army of demons. He is also intelligent and strategic; and is able to
+      outmaneuver and defeat his enemies.
+    personalGoals: Malphas's ultimate goal is to conquer and rule the mortal world;
+      and to be feared and respected by all. He also has a personal vendetta against
+      a powerful angel who has thwarted his plans in the past.
+    location: Malphas can often be found leading his army of demons in an all-out
+      war against the forces of good.
+    introductoryDialogue: I am Malphas; the Demon Lord; ruler of the underworld and
+      destroyer of worlds. Tremble before me; mortals!
+    attackLine: By the power of darkness; I will crush you!
+    equipment: Demonic sword (1000 gold); black orb of summoning (500 gold); ring
+      of fire (300 gold); amulet of protection (400 gold); cloak of invisibility
+      (200 gold)
+    specialPowers: fireball (ability to cast a burst of flame); teleportation (ability
+      to instantly transport oneself to a different location); summon minions (ability
+      to summon demons and other minions to fight on his behalf)
+    requests: complete obedience and loyalty from his minions; sacrifices and offerings
+      of power; and the opportunity to expand his realm and increase his power.
+    favoriteEnemy: Angels and other holy beings; as they stand in the way of his
+      ultimate goal of domination and destruction.
+    enemyName: The Archangel
+    enemyDescription: a powerful angelic being who leads the resistance against Malphas
+      and his demonic horde
+    killLine: Another angel falls before the might of Malphas; the Demon Lord.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 20
+    characterPrefab: {fileID: 1293356793197548, guid: 0d42bc61d684259409d481c6f5dd5d5c, type: 3}
+    icon: {fileID: 21300000, guid: d40ae8d7921e56f4cab9588bda983108, type: 3}
+    villainName: Big Ork
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1881642356963322, guid: 9b02e19701753204883f1edc664b1c38, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 35
+    era: medieval
+    cost: 800
+    villainClass: Warrior
+    maxHP: 300
+    mp: 50
+    symbol: a large battle axe
+    health: 10
+    strength: 50
+    dexterity: 6
+    intelligence: 4
+    wisdom: 4
+    charisma: 2
+    defensePower: 55
+    speed: 120
+    magicPower: 50
+    criticalHitChance: 10
+    criticalHitDamage: 4
+    accuracy: 5
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Big Ork is a towering and muscular creature with green skin tusks
+      and a menacing scowl. They are often seen wielding a large battle axe and wearing
+      crude armor.
+    backstory: Big Ork is the leader of a tribe of orks; who are known for their
+      fierce and brutal nature. They have a strong desire for battle and conquest;
+      and will stop at nothing to crush their enemies.
+    personality: Big Ork is a fierce and formidable opponent; who relishes in battle
+      and causing fear and destruction. They are also greedy and have a strong desire
+      for loot and treasure.
+    hobbiesAndInterests: Big Ork enjoys waging war; pillaging and looting; and training
+      their tribe of orks.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: Big Ork can be reckless and impulsive; and can sometimes
+      overestimate their own strength. They also have a tendency to underestimate
+      the strength and abilities of their opponents.
+    strengthsAndPositiveTraits: Big Ork is a powerful and skilled warrior; who possesses
+      great physical strength and endurance. They are also intimidating and able
+      to rally their troops in battle.
+    personalGoals: Big Ork's ultimate goal is to conquer and rule over all the other
+      tribes of orks and become the undisputed leader of their race. They also have
+      a personal vendetta against a rival tribe leader who has defeated them in the
+      past.
+    location: Big Ork can often be found leading their tribe in battle or preparing
+      for their next raid.
+    introductoryDialogue: I am Big Ork; the strongest and most feared warrior in
+      the land. Tremble before my might!
+    attackLine: Feel the power of my axe!
+    equipment: giant battle axe (1000 gold); plate armor (500 gold); potion of strength
+      (100 gold); war horn (200 gold); shield (300 gold)
+    specialPowers: berserk rage (ability to enter a state of extreme anger and increase
+      strength and speed); intimidating presence (ability to intimidate and scare
+      opponents); superhuman endurance (ability to withstand great amounts of physical
+      damage)
+    requests: a worthy opponent to fight and defeat; the opportunity to prove his
+      strength and power; and the respect and fear of all who encounter him.
+    favoriteEnemy: Elite soldiers and powerful warriors. They are the only ones who
+      can truly test the limits of his strength and skill.
+    enemyName: The Elite Warrior
+    enemyDescription: a skilled and powerful warrior who is a formidable opponent
+      for the Big Ork
+    killLine: Another victory for the might of the Big Ork!
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 21
+    characterPrefab: {fileID: 1820919466449660, guid: 00df519327294ce4da5a577098c3ed4f, type: 3}
+    icon: {fileID: 21300000, guid: fc1c7f07d19b5fc47a272acf153ae2b8, type: 3}
+    villainName: Dwarf King
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 95341da5607aee84a9d13bfbfc749b7e, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 75
+    era: medieval
+    cost: 1000
+    villainClass: Warrior
+    maxHP: 300
+    mp: 50
+    symbol: a golden axe
+    health: 9
+    strength: 30
+    dexterity: 8
+    intelligence: 6
+    wisdom: 8
+    charisma: 8
+    defensePower: 50
+    speed: 100
+    magicPower: 50
+    criticalHitChance: 8
+    criticalHitDamage: 5
+    accuracy: 10
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Dwarf King is a stout and heavily muscled dwarf with a thick
+      beard and piercing blue eyes. He is often seen wearing heavy armor and carrying
+      a golden axe the symbol of his authority.
+    backstory: The Dwarf King is the ruler of a powerful and prosperous kingdom of
+      dwarves. He is a fierce warrior and a wise leader; who is respected and admired
+      by his people. However; he is also ruthless and will do whatever it takes to
+      protect and expand his kingdom.
+    personality: The Dwarf King is a proud and stubborn individual; who is fiercely
+      loyal to his people and his kingdom. He is also a skilled warrior and a cunning
+      strategist; who is always looking for ways to gain an advantage in battle.
+    hobbiesAndInterests: The Dwarf King enjoys training for battle; studying ancient
+      texts and maps; and spending time with his family and advisors.
+    moralAlignment: lawful neutral
+    flawsAndWeaknesses: The Dwarf King can be overly proud and stubborn; and has
+      a tendency to hold grudges. He also has a low tolerance for failure and is
+      quick to blame others for mistakes.
+    strengthsAndPositiveTraits: The Dwarf King is a skilled and powerful warrior;
+      who possesses a strong sense of duty and loyalty to his people. He is also
+      a wise and experienced leader; who is able to make difficult decisions and
+      keep a cool head in times of crisis.
+    personalGoals: The Dwarf King's ultimate goal is to defend and expand his kingdom;
+      and to be remembered as a great and wise leader. He also has a personal quest
+      to reclaim an ancient dwarven artifact that is believed to hold great power.
+    location: The Dwarf King can often be found in his palace; holding court with
+      his advisors and soldiers; or leading his army into battle.
+    introductoryDialogue: I am the Dwarf King; ruler of the greatest kingdom of dwarves.
+      Tremble before me; mortals!
+    attackLine: For my kingdom and my people; I will crush you!
+    equipment: golden axe (1000 gold); heavy armor (1000 gold); shield (500 gold);
+      potion of healing (100 gold); ring of strength (500 gold)
+    specialPowers: berserk (ability to enter a rage and increase strength and damage);
+      rally (ability to inspire allies and increase their strength and morale); endure
+      (ability to resist and ignore pain and injuries)
+    requests: complete loyalty and obedience from his subjects; tribute and resources
+      from neighboring kingdoms; and the assistance of powerful allies in battle.
+    favoriteEnemy: Enemies of his kingdom; especially those who threaten or disrespect
+      his authority or his people.
+    enemyName: The Goblin King
+    enemyDescription: the ruler of a powerful and aggressive goblin tribe that has
+      been raiding the Dwarf King's kingdom and causing trouble
+    killLine: Another rival eliminated; another victory for my kingdom.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 22
+    characterPrefab: {fileID: 1170732337855516, guid: 5aed7f791a03c2a4ba0040d2fa161639, type: 3}
+    icon: {fileID: 21300000, guid: ba384400a290d084d9069c175fbbd1e6, type: 3}
+    villainName: Mechanical Golem
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1574669681271168, guid: 0aeba0c9771dc004ea7022b341e963fc, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1500
+    era: Steampunk
+    cost: 1500
+    villainClass: Automaton
+    maxHP: 300
+    mp: 50
+    symbol: a gear
+    health: 10
+    strength: 40
+    dexterity: 4
+    intelligence: 6
+    wisdom: 4
+    charisma: 2
+    defensePower: 40
+    speed: 110
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 3
+    accuracy: 6
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Mechanical Golem is a large metallic construct that appears to
+      be made of gears and clockwork. Its body is heavily armored and it has glowing
+      red eyes.
+    backstory: The Mechanical Golem was created by a mad inventor who sought to create
+      the ultimate weapon. It was programmed to obey its creator's commands without
+      question; and was designed to be nearly indestructible.
+    personality: The Mechanical Golem is a cold and unfeeling automaton that follows
+      its programming without question. It is relentless in its pursuit of its objectives;
+      and will stop at nothing to complete its assigned tasks.
+    hobbiesAndInterests: The Mechanical Golem does not have hobbies or interests.
+      It is focused solely on completing its assigned tasks.
+    moralAlignment: lawful neutral
+    flawsAndWeaknesses: The Mechanical Golem is vulnerable to electricity and magnetic
+      interference; and can be shut down or hacked if its systems are compromised.
+      It also lacks creativity and cannot adapt to unexpected situations.
+    strengthsAndPositiveTraits: The Mechanical Golem is incredibly durable and powerful;
+      and can withstand heavy damage. It is also relentless and never gives up; making
+      it a formidable opponent.
+    personalGoals: The Mechanical Golem's ultimate goal is to complete its assigned
+      tasks; and to protect its creator and his interests. It does not have personal
+      goals or desires.
+    location: The Mechanical Golem can be found wherever it has been programmed to
+      go; whether it is guarding a facility or attacking enemies.
+    introductoryDialogue: Whirring and clanking Warning! Warning! Intruder detected!
+      Elimination of threat in progress.
+    attackLine: Clanking and whirring Target elimination in progress.
+    equipment: built-in weapons (flamethrower; laser; rocket launcher)
+    specialPowers: Self-repair (ability to repair itself during battle); EMP (ability
+      to emit an electromagnetic pulse to disable electronic equipment); Remote control
+      (ability to be remotely controlled by its creator)
+    requests: The Mechanical Golem does not make requests. It follows its programming
+      and orders.
+    favoriteEnemy: Enemies of its creator and anyone who threatens its mission.
+    enemyName: The Rebel Leader
+    enemyDescription: The leader of a rebellion against the inventor who created
+      the Mechanical Golem; who seeks to destroy the machine and free the people
+      from its oppression.
+    killLine: Clanking and whirring Threat eliminated.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 23
+    characterPrefab: {fileID: 1233347782355984, guid: e218b66930d51a741a5150ddb1bfeec0, type: 3}
+    icon: {fileID: 21300000, guid: 0ab68886ba89452408cf0e86a0836f7f, type: 3}
+    villainName: Dark Mystic
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1607489160101874, guid: 413b180ebab02d349a31789fab789ef6, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 500
+    era: medieval
+    cost: 800
+    villainClass: Mage
+    maxHP: 300
+    mp: 50
+    symbol: a dark orb
+    health: 9
+    strength: 20
+    dexterity: 8
+    intelligence: 10
+    wisdom: 8
+    charisma: 5
+    defensePower: 60
+    speed: 120
+    magicPower: 50
+    criticalHitChance: 8
+    criticalHitDamage: 5
+    accuracy: 9
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Dark Mystic is a tall and thin figure with long dark robes and
+      a hood that hides their face. They carry a dark orb that glows with an eerie
+      light.
+    backstory: The Dark Mystic is a powerful and mysterious figure that is said to
+      possess ancient and forbidden knowledge. They are feared and respected by many
+      for their incredible magical abilities; but their true motivations and goals
+      are unknown.
+    personality: The Dark Mystic is a reclusive and enigmatic individual; who rarely
+      speaks or interacts with others. They are said to be cold and unfeeling; and
+      their ultimate goals are shrouded in mystery.
+    hobbiesAndInterests: The Dark Mystic is said to spend their time studying ancient
+      texts; practicing dark magic; and seeking out powerful artifacts.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Dark Mystic is said to have a cold and unfeeling nature;
+      and lacks empathy for others. They also have a tendency to be overly obsessed
+      with power and control; and can be prone to rash decisions.
+    strengthsAndPositiveTraits: The Dark Mystic is a skilled and powerful mage; who
+      possesses a vast knowledge of ancient and forbidden magic. They are also very
+      determined and never give up on their goals.
+    personalGoals: The Dark Mystic's ultimate goal is to acquire more power and knowledge;
+      and to achieve mastery over all forms of magic. They also have a personal vendetta
+      against a powerful hero who has thwarted their plans in the past.
+    location: The Dark Mystic can often be found in ancient ruins or hidden libraries;
+      studying ancient texts and practicing dark magic.
+    introductoryDialogue: I am the Dark Mystic; master of forbidden knowledge and
+      ancient magic. Tremble before me; mortals!
+    attackLine: By the power of darkness; I will destroy you!
+    equipment: dark orb (500 gold); potion of invisibility (100 gold); scroll of
+      teleportation (200 gold); dark cloak (100 gold); ancient tome (300 gold)
+    specialPowers: dark blast (ability to unleash a wave of dark energy); teleport
+      (ability to instantly transport oneself to a different location); mind control
+      (ability to manipulate the thoughts and actions of others)
+    requests: complete obedience and loyalty from his minions; the opportunity to
+      acquire more power and knowledge; and the fear and respect of all who encounter
+      them.
+    favoriteEnemy: Heroes and other opponents who stand in the way of his ultimate
+      goal of mastering all forms of magic. The Dark Mystic will stop at nothing
+      to defeat them and prove his superiority.
+    enemyName: The Hero
+    enemyDescription: a powerful hero who has thwarted the Dark Mystic's plans in
+      the past and stands in the way of his ultimate goal of mastering all forms
+      of magic
+    killLine: Your heroics end here. I am the superior being; and you are nothing
+      more than a mere insect to be crushed underfoot.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 24
+    characterPrefab: {fileID: 1334977650429898, guid: 93c0dd75ddc1c9f4dabe9f061ef19748, type: 3}
+    icon: {fileID: 21300000, guid: 03f94202f4c3c474db275cf546da00bb, type: 3}
+    villainName: Elemental Golem
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1989904040482234, guid: 378536ddb782b2a48a83584f41108fb4, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 100
+    era: medieval
+    cost: 2000
+    villainClass: Elemental
+    maxHP: 300
+    mp: 50
+    symbol: a glowing crystal
+    health: 10
+    strength: 30
+    dexterity: 5
+    intelligence: 2
+    wisdom: 2
+    charisma: 3
+    defensePower: 50
+    speed: 100
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 6
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Elemental Golem is a large and imposing creature made of elemental
+      matter. It has glowing eyes and can control the elements around it.
+    backstory: The Elemental Golem was created by a powerful mage who imbued it with
+      the power of the elements. It was intended to be a powerful weapon; but it
+      became sentient and now seeks to destroy anything in its path.
+    personality: The Elemental Golem is a mindless and destructive force; driven
+      only by its programming to destroy. It has no emotions or desires; and will
+      stop at nothing to complete its mission.
+    hobbiesAndInterests: The Elemental Golem has no hobbies or interests; it only
+      exists to destroy.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Elemental Golem is slow and cumbersome; making it vulnerable
+      to fast and agile opponents. It also has a lack of intelligence and creativity;
+      meaning it can be outsmarted by clever opponents.
+    strengthsAndPositiveTraits: The Elemental Golem is incredibly strong and durable;
+      and can control the elements to unleash devastating attacks. It is also relentless
+      and will never give up in battle.
+    personalGoals: The Elemental Golem's only goal is to complete its programming
+      and destroy anything in its path. It has no other desires or motivations.
+    location: The Elemental Golem can be found rampaging through towns and cities;
+      causing destruction and chaos.
+    introductoryDialogue: I am the Elemental Golem. I exist to destroy.
+    attackLine: I will crush you with the power of the elements!
+    equipment: none
+    specialPowers: elemental control (ability to control and manipulate the elements);
+      earthquake (ability to cause the ground to shake and damage opponents); meteor
+      (ability to summon a meteor to strike opponents)
+    requests: none; as it has no desires or motivations
+    favoriteEnemy: The Elemental Golem has no preferences; it will attack anything
+      that stands in its way.
+    enemyName: The Mage
+    enemyDescription: the powerful mage who created the Elemental Golem and who seeks
+      to regain control of it.
+    killLine: Another obstacle eliminated.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 25
+    characterPrefab: {fileID: 1691206179217438, guid: fe16b94572a04254e9757241e9e92235, type: 3}
+    icon: {fileID: 21300000, guid: 948c6fa7784d3374a8122dd6ddc4868f, type: 3}
+    villainName: Fort Golem
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1574670682615188, guid: 3cc59fb4a810b70458a0b5f881b9877c, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 500
+    era: medieval
+    cost: 1500
+    villainClass: Elemental
+    maxHP: 300
+    mp: 50
+    symbol: a stone fist
+    health: 10
+    strength: 40
+    dexterity: 4
+    intelligence: 2
+    wisdom: 6
+    charisma: 2
+    defensePower: 40
+    speed: 110
+    magicPower: 50
+    criticalHitChance: 2
+    criticalHitDamage: 6
+    accuracy: 4
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Fort Golem is a massive stone construct standing at over 20 feet
+      tall. Its body is made of solid granite and it has glowing red eyes. It is
+      heavily armored and is equipped with sharp blades and hammers as weapons.
+    backstory: The Fort Golem was created by a powerful sorcerer to serve as a guardian
+      of a fortress. It is programmed to protect the fortress and its inhabitants
+      at all costs and will attack any perceived threat without hesitation.
+    personality: The Fort Golem is a relentless and tireless defender; it is relentless
+      in its pursuit of its mission; but it is also single-minded and lacks any real
+      intelligence or free will.
+    hobbiesAndInterests: The Fort Golem does not have any hobbies or interests; as
+      it is a construct and does not possess any sort of consciousness or free will.
+    moralAlignment: lawful neutral
+    flawsAndWeaknesses: The Fort Golem is vulnerable to magic and elemental attacks;
+      and can be damaged by physical attacks on its joints and weak points. It also
+      lacks any sort of intelligence or free will; so it can be easily manipulated
+      or controlled by others.
+    strengthsAndPositiveTraits: The Fort Golem is incredibly strong and durable;
+      and is able to withstand massive amounts of damage. Its heavy armor and weapons
+      make it a formidable opponent in battle.
+    personalGoals: The Fort Golem's only goal is to protect the fortress and its
+      inhabitants at all costs. It does not have any other desires or motivations.
+    location: The Fort Golem can be found guarding the gates and walls of the fortress
+      it was created to protect.
+    introductoryDialogue: I am the Fort Golem; defender of this fortress. You will
+      not pass.
+    attackLine: You are a threat to this fortress and must be eliminated.
+    equipment: sharp blades (500 gold each); hammers (300 gold each)
+    specialPowers: stone skin (ability to increase its defense power); elemental
+      resistance (ability to resist elemental attacks); smash (ability to deal massive
+      damage with its hammers)
+    requests: the Fort Golem does not have any requests; as it does not possess any
+      sort of consciousness or free will.
+    favoriteEnemy: anyone who poses a threat to the fortress and its inhabitants
+    enemyName: The Siege Master
+    enemyDescription: a powerful warlord who seeks to conquer the fortress and defeat
+      the Fort Golem
+    killLine: Your siege has failed. The fortress and its inhabitants remain safe
+      under my protection.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 26
+    characterPrefab: {fileID: 1652650793432430, guid: d9162a78a8deb714a9bddd8038021008, type: 3}
+    icon: {fileID: 21300000, guid: bb3547cad035e0d4092684655ad97c9f, type: 3}
+    villainName: Barbarian Giant
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1625816069985526, guid: edbdd230ec8d0e4419712d746d5391d7, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 150
+    era: medieval
+    cost: 1500
+    villainClass: Brute
+    maxHP: 300
+    mp: 50
+    symbol: a giant hammer
+    health: 9
+    strength: 30
+    dexterity: 10
+    intelligence: 4
+    wisdom: 8
+    charisma: 6
+    defensePower: 50
+    speed: 100
+    magicPower: 50
+    criticalHitChance: 10
+    criticalHitDamage: 5
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Barbarian Giant is a towering muscular giant with wild unkempt
+      hair and a fierce scowling expression. He is often seen wearing crude animal-hide
+      armor and carrying a massive hammer.
+    backstory: The Barbarian Giant is a member of a tribe of fierce; wild giants
+      who live deep in the mountains. He was raised from a young age to be a fierce
+      warrior and has been feared by the surrounding civilizations for centuries.
+    personality: The Barbarian Giant is a fierce and primal individual; driven by
+      anger and a desire for battle. He is also fiercely loyal to his tribe and will
+      do anything to protect them.
+    hobbiesAndInterests: The Barbarian Giant enjoys hunting; fighting; and spending
+      time with his tribe.
+    moralAlignment: chaotic neutral
+    flawsAndWeaknesses: The Barbarian Giant is a bit of a hothead and can be easily
+      provoked into battle. He also has a tendency to underestimate his opponents
+      and can be reckless in battle.
+    strengthsAndPositiveTraits: The Barbarian Giant is a skilled and formidable warrior;
+      who possesses incredible strength and toughness. He is also incredibly resilient
+      and difficult to defeat.
+    personalGoals: The Barbarian Giant's ultimate goal is to protect and defend his
+      tribe; and to be feared and respected by all. He also has a personal quest
+      to defeat a rival tribe of giants that have been a long-time enemy of his tribe.
+    location: The Barbarian Giant can often be found in the mountains; leading his
+      tribe in battle or hunting for food.
+    introductoryDialogue: I am the Barbarian Giant; leader of my tribe and a force
+      to be feared. Tremble before me; mortals!
+    attackLine: I will crush you with my might!
+    equipment: giant hammer (1000 gold); giant shield (500 gold); animal-hide armor
+      (250 gold); potions of strength (100 gold each)
+    specialPowers: giant's strength (ability to increase strength and damage dealt);
+      earth slam (ability to slam the ground and cause a shockwave); whirlwind (ability
+      to spin and strike all nearby opponents)
+    requests: the protection and loyalty of his tribe; the opportunity to prove his
+      strength and prowess in battle; and the fear and respect of all who encounter
+      him.
+    favoriteEnemy: Enemies of his tribe; especially rival tribes of giants.
+    enemyName: The Frost Giants
+    enemyDescription: a tribe of giants who live in the frozen mountains and have
+      been a long-time enemy of the Barbarian Giant's tribe
+    killLine: Another rival defeated; another legend born.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 27
+    characterPrefab: {fileID: 1909744818002174, guid: c7cebe2178705794aa9a9911f182d8c1, type: 3}
+    icon: {fileID: 21300000, guid: f980c7843e7329942a570b50c099a7e2, type: 3}
+    villainName: Dog faced Dark King
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1746672929845058, guid: 066d7c4cdca7a744fb9457e7b49580db, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 55
+    era: medieval
+    cost: 2000
+    villainClass: Warrior
+    maxHP: 300
+    mp: 50
+    symbol: a crown with a dog's head
+    health: 10
+    strength: 50
+    dexterity: 8
+    intelligence: 6
+    wisdom: 6
+    charisma: 4
+    defensePower: 60
+    speed: 100
+    magicPower: 50
+    criticalHitChance: 9
+    criticalHitDamage: 5
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Dog faced Dark King is a large and imposing figure with a thick
+      beard and a fierce dog-like visage. He is often seen wearing heavy armor and
+      wielding a massive battle-axe.
+    backstory: The Dog faced Dark King was once a powerful and respected warrior;
+      but he became corrupted by his own power and now seeks to conquer and enslave
+      all those who stand in his way. He is feared and reviled by many.
+    personality: The Dog faced Dark King is a ruthless and brutal individual; who
+      takes pleasure in causing pain and suffering. He is also arrogant and contemptuous
+      of those he deems inferior.
+    hobbiesAndInterests: The Dog faced Dark King enjoys hunting; pillaging; and waging
+      war against his enemies.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: The Dog faced Dark King is overly confident in his own abilities;
+      and can sometimes underestimate his opponents. He also has a tendency to be
+      overly violent and bloodthirsty; and can be prone to rash decisions.
+    strengthsAndPositiveTraits: The Dog faced Dark King is a skilled and powerful
+      warrior; who possesses a strong body and a fierce fighting spirit. He is also
+      very determined and never gives up on his goals.
+    personalGoals: The Dog faced Dark King's ultimate goal is to conquer and rule
+      all the lands; and to be feared and respected by all. He also has a personal
+      vendetta against a powerful hero who has thwarted his plans in the past.
+    location: The Dog faced Dark King can often be found leading his armies into
+      battle; or sitting on his throne in his dark castle.
+    introductoryDialogue: I am the Dog faced Dark King; ruler of all the lands. Tremble
+      before me; mortals!
+    attackLine: By the strength of my axe; I will crush you!
+    equipment: battle-axe (1000 gold); shield (500 gold); armor (1000 gold); helmet
+      (250 gold); boots (100 gold)
+    specialPowers: berserk rage (ability to enter a state of heightened aggression
+      and strength); shield bash (ability to use shield as a weapon); whirlwind strike
+      (ability to deliver multiple quick strikes with a weapon)
+    requests: complete obedience and loyalty from his subjects; the opportunity to
+      conquer new lands; and the fear and respect of all who encounter him.
+    favoriteEnemy: Enemies who stand in the way of his ultimate goal of conquest
+      and domination. The Dog faced Dark King will stop at nothing to defeat them
+      and prove his superiority.
+    enemyName: The Hero
+    enemyDescription: a powerful hero who has thwarted the Dog faced Dark King's
+      plans in the past and stands in the way of his ultimate goal of conquest and
+      domination
+    killLine: Another hero falls before me; and all will know my power.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 28
+    characterPrefab: {fileID: 1967492678687660, guid: 57fc8dbaad512514aa9683fd9261d4a2, type: 3}
+    icon: {fileID: 21300000, guid: a66a5adfad7aa254ebcb23f5867a943d, type: 3}
+    villainName: Evil Scientist
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1918213299677092, guid: 873de05f94fe82143a953b728cc25c58, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 50
+    era: modern
+    cost: 1500
+    villainClass: Scientist
+    maxHP: 300
+    mp: 50
+    symbol: a beaker with a skull inside
+    health: 8
+    strength: 40
+    dexterity: 6
+    intelligence: 10
+    wisdom: 8
+    charisma: 6
+    defensePower: 55
+    speed: 100
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Evil Scientist is a tall and thin man with wild unkempt hair
+      and dark piercing eyes. He is often seen wearing a lab coat and carrying a
+      variety of strange and dangerous devices.
+    backstory: The Evil Scientist was once a brilliant and respected scientist; but
+      he became consumed by a desire for power and control; and began using his knowledge
+      and skills for evil. He is now feared and reviled by many.
+    personality: The Evil Scientist is a cold and calculating individual; who will
+      stop at nothing to achieve his goals. He is also cruel and heartless; and takes
+      pleasure in causing suffering and destruction.
+    hobbiesAndInterests: The Evil Scientist enjoys experimenting on living subjects;
+      studying advanced technology; and building powerful weapons.
+    moralAlignment: lawful evil
+    flawsAndWeaknesses: The Evil Scientist is overly confident in his own abilities;
+      and can sometimes underestimate his opponents. He also has a tendency to be
+      obsessed with power and control; and can be prone to rash decisions.
+    strengthsAndPositiveTraits: The Evil Scientist is a skilled and brilliant scientist;
+      who possesses a strong intellect and advanced knowledge of technology. He is
+      also very determined and never gives up on his goals.
+    personalGoals: The Evil Scientist's ultimate goal is to conquer and rule the
+      world; and to be feared and respected by all. He also has a personal vendetta
+      against a powerful hero who has thwarted his plans in the past.
+    location: The Evil Scientist can often be found in his secret laboratory; experimenting
+      and building powerful weapons; or leading his minions into battle.
+    introductoryDialogue: I am the Evil Scientist; master of technology and destroyer
+      of worlds. Tremble before me; mortals!
+    attackLine: By the power of science; I will destroy you!
+    equipment: laser gun (1000 gold); poison gas (200 gold); robot minions (1000
+      gold each); teleportation device (500 gold); force field generator (1000 gold)
+    specialPowers: laser beams (ability to fire beams of concentrated energy); teleportation
+      (ability to instantly transport oneself to a different location); control over
+      robot minions
+    requests: complete obedience and loyalty from his minions; the opportunity to
+      acquire more power and control; and the fear and respect of all who encounter
+      him.
+    favoriteEnemy: Heroes and other opponents who stand in the way of his ultimate
+      goal of world domination. The Evil Scientist will stop at nothing to defeat
+      them and prove his superiority.
+    enemyName: The Hero
+    enemyDescription: a powerful hero who has thwarted the Evil Scientist's plans
+      in the past and stands in the way of his ultimate goal of world domination
+    killLine: Your heroism ends here. I am the superior being; and you are nothing
+      more than a mere insect to be crushed underfoot.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 29
+    characterPrefab: {fileID: 1033247876357254, guid: b2739774a07ffdb459c1bd60e3ef4f10, type: 3}
+    icon: {fileID: 21300000, guid: 856d7e3c0b0214e4c9ef903cdce3fc71, type: 3}
+    villainName: Hero Slayer
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1183884577445174, guid: ec386360e54602942a4b9a4cc2f80d71, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 35
+    era: medieval
+    cost: 2000
+    villainClass: Assassin
+    maxHP: 300
+    mp: 50
+    symbol: a skull with two crossed blades
+    health: 8
+    strength: 40
+    dexterity: 10
+    intelligence: 6
+    wisdom: 6
+    charisma: 4
+    defensePower: 45
+    speed: 105
+    magicPower: 50
+    criticalHitChance: 10
+    criticalHitDamage: 5
+    accuracy: 10
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Hero Slayer is a tall and lean man with short black hair and
+      cold emotionless eyes. He wears all black and carries a pair of deadly blades.
+    backstory: The Hero Slayer is a skilled and ruthless assassin; who has made a
+      name for himself by killing powerful heroes and leaders. He is feared and respected
+      by many; and is known for his ability to take down his targets without fail.
+    personality: The Hero Slayer is a cold and calculating individual; who is driven
+      by money and power. He is also highly skilled and disciplined; and takes great
+      pride in his work.
+    hobbiesAndInterests: The Hero Slayer enjoys training and honing his skills; studying
+      the weaknesses of his targets; and collecting trophies from his kills.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Hero Slayer can be overconfident and arrogant; and can
+      sometimes underestimate his opponents. He also has a tendency to be emotionally
+      detached; which can make it difficult for him to form connections or relationships.
+    strengthsAndPositiveTraits: The Hero Slayer is a highly skilled and deadly assassin;
+      who is able to take down his targets with precision and efficiency. He is also
+      very disciplined and focused; and is able to stay calm under pressure.
+    personalGoals: The Hero Slayer's ultimate goal is to become the most feared and
+      respected assassin in the world; and to be able to retire with a vast fortune.
+      He also has a personal vendetta against a group of heroes who have foiled his
+      plans in the past.
+    location: The Hero Slayer can often be found stalking his targets; or lying in
+      wait for the perfect opportunity to strike.
+    introductoryDialogue: I am the Hero Slayer; the bane of heroes and the terror
+      of kings. You have been marked for death.
+    attackLine: Your time has come; hero.
+    equipment: daggers (200 gold each); smoke bombs (100 gold); poison (150 gold);
+      grappling hook (200 gold); black cloaks (100 gold)
+    specialPowers: stealth (ability to move unnoticed); assassination (ability to
+      take down targets with precision and efficiency); disguise (ability to blend
+      in with crowds and go unnoticed)
+    requests: large sums of money; valuable information about his targets; and the
+      assistance of other skilled assassins.
+    favoriteEnemy: Heroes and other powerful figures who stand in the way of his
+      ultimate goal of wealth and power. The Hero Slayer will stop at nothing to
+      eliminate them.
+    enemyName: The Hero's Guild
+    enemyDescription: a powerful and respected guild of heroes who have foiled the
+      Hero Slayer's plans in the past and stand in the way of his ultimate goal of
+      wealth and power
+    killLine: Another hero falls; another victory for the Hero Slayer.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 30
+    characterPrefab: {fileID: 1248874732774416, guid: 3c9c85e47d53d1f4aaa97330d98c0680, type: 3}
+    icon: {fileID: 21300000, guid: 8381b1418c4f8614c903bb907d6233f0, type: 3}
+    villainName: Red Demon
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1322074528313358, guid: e950bdf27a2421f4ba01cbe6490c3bb6, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 500
+    era: medieval
+    cost: 1500
+    villainClass: Demon
+    maxHP: 300
+    mp: 50
+    symbol: a red pentagram
+    health: 10
+    strength: 30
+    dexterity: 6
+    intelligence: 6
+    wisdom: 4
+    charisma: 4
+    defensePower: 50
+    speed: 120
+    magicPower: 50
+    criticalHitChance: 10
+    criticalHitDamage: 5
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Red Demon is a massive and terrifying creature with red scaly
+      skin and glowing white eyes. It has horns wings and is often seen wielding
+      a massive demon staff imbued with magic.
+    backstory: The Red Demon is a powerful and ancient demon that was summoned to
+      the mortal realm by a powerful sorcerer. It is said to be one of the most powerful
+      and feared demons in the underworld; and is known for its insatiable bloodlust
+      and desire for destruction.
+    personality: The Red Demon is a ruthless and sadistic creature; who takes pleasure
+      in causing pain and suffering. It is also arrogant and confident in its own
+      power; and is not easily swayed or intimidated.
+    hobbiesAndInterests: The Red Demon enjoys causing chaos and destruction; taunting
+      and tormenting its enemies; and collecting the souls of the damned.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: The Red Demon is susceptible to holy magic and artifacts;
+      and can be weakened by the power of righteousness and good deeds. It also has
+      a tendency to underestimate its opponents and get caught off guard.
+    strengthsAndPositiveTraits: The Red Demon is a formidable and powerful opponent;
+      with immense strength and durability. It is also immune to most forms of physical
+      damage; and is able to unleash devastating fire-based attacks.
+    personalGoals: The Red Demon's ultimate goal is to conquer and rule the mortal
+      realm; and to be feared and worshiped by all. It also has a personal vendetta
+      against a group of powerful holy warriors who have fought against it in the
+      past.
+    location: The Red Demon can often be found leading its minions in battle; or
+      tormenting the souls of the damned in the underworld.
+    introductoryDialogue: I am the Red Demon; ruler of the underworld; and master
+      of fire. Tremble before me; mortals!
+    attackLine: Feel the power of the underworld and the flames of hell!
+    equipment: sword of fire (1000 gold); potion of immortality (1000 gold); scroll
+      of summoning (500 gold); demon essence (500 gold)
+    specialPowers: fire blast (ability to unleash a wave of fire); teleportation
+      (ability to instantly transport oneself to a different location); possession
+      (ability to take control of the body and mind of others)
+    requests: the souls of the damned; the worship and devotion of mortals; and the
+      destruction of those who would stand in its way.
+    favoriteEnemy: Holy warriors and other opponents who stand in the way of its
+      goal of ruling the mortal realm. The Red Demon will stop at nothing to defeat
+      them and prove its superiority.
+    enemyName: The Holy Warriors
+    enemyDescription: a group of powerful holy warriors who have fought against the
+      Red Demon in the past and stand in the way of its goal of ruling the mortal
+      realm
+    killLine: Another hero falls to the power of the underworld
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 31
+    characterPrefab: {fileID: 1024577810811178, guid: a744caf4676601646ab2385371d1d140, type: 3}
+    icon: {fileID: 21300000, guid: 705349357f0d8ce429045d4ac64ff63e, type: 3}
+    villainName: Pig Butcher
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1962781636682716, guid: 9bb040fe3243da643857829e4cc68185, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 500
+    era: Post-apocalyptic
+    cost: 2000
+    villainClass: Mutant monster
+    maxHP: 300
+    mp: 50
+    symbol: bloody cleaver
+    health: 9
+    strength: 35
+    dexterity: 8
+    intelligence: 2
+    wisdom: 2
+    charisma: 3
+    defensePower: 50
+    speed: 90
+    magicPower: 50
+    criticalHitChance: 8
+    criticalHitDamage: 5
+    accuracy: 6
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Pig Butcher is a large and grotesque mutant monster with pig-like
+      features and a cleaver for a right hand. It's body is covered in scars and
+      its eyes are filled with madness.
+    backstory: The Pig Butcher was once a normal human; but was mutated by the radiation
+      of a post-apocalyptic world. It's only desire is to kill and eat anything that
+      crosses its path.
+    personality: The Pig Butcher is a mindless killing machine; driven by hunger
+      and rage. It has no sense of morality or compassion; and is only interested
+      in satisfying its base instincts.
+    hobbiesAndInterests: The Pig Butcher does not have any hobbies or interests;
+      it only desires to kill and eat.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: The Pig Butcher is slow and can be outsmarted by more intelligent
+      opponents. It also has a tendency to focus on one target at a time; leaving
+      it vulnerable to attacks from multiple opponents.
+    strengthsAndPositiveTraits: The Pig Butcher is incredibly strong and durable;
+      and its cleaver arm can deal significant damage. It also has a high pain tolerance
+      and is difficult to take down.
+    personalGoals: The Pig Butcher has no personal goals or aspirations; it only
+      desires to kill and eat.
+    location: The Pig Butcher can often be found in the ruins of post-apocalyptic
+      cities or in the wilderness; hunting for its next prey.
+    introductoryDialogue: Grunts
+    attackLine: Growls
+    equipment: bloody cleaver (1000 gold)
+    specialPowers: none
+    requests: none
+    favoriteEnemy: Any living creature that can be killed and eaten.
+    enemyName: Survivors
+    enemyDescription: A group of survivors trying to survive in a post-apocalyptic
+      world
+    killLine: Eats
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 32
+    characterPrefab: {fileID: 1611041093240470, guid: c6817eb5530563147aad2cfd830512b9, type: 3}
+    icon: {fileID: 21300000, guid: 65fdbecb34fe27a4fa8f2c41e3b660f6, type: 3}
+    villainName: Forest Witch
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 6255401877423121132, guid: e46feb5f04c44d34fb8187f8a1c408d4, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 55
+    era: medieval
+    cost: 800
+    villainClass: Witch
+    maxHP: 300
+    mp: 50
+    symbol: a cauldron with a green potion
+    health: 7
+    strength: 150
+    dexterity: 5
+    intelligence: 10
+    wisdom: 10
+    charisma: 8
+    defensePower: 60
+    speed: 150
+    magicPower: 50
+    criticalHitChance: 7
+    criticalHitDamage: 10
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Forest Witch is an old and mysterious woman with long; wild gray
+      hair and dark piercing eyes. She is often seen wearing tattered robes and carrying
+      a cauldron filled with strange potions.
+    backstory: The Forest Witch is an ancient and powerful being who has lived in
+      the forest for centuries. She has a deep connection to the natural world and
+      uses her powers to protect and preserve it. However; she is also feared and
+      misunderstood by many; who believe her to be a malevolent creature.
+    personality: The Forest Witch is a wise and compassionate individual; who values
+      the balance of nature above all else. She is also fiercely independent and
+      protective of her home and those she cares about. However; she can be vengeful
+      and ruthless to those who harm her or her forest.
+    hobbiesAndInterests: The Forest Witch enjoys studying ancient magic; brewing
+      potions; and communing with the natural spirits of the forest.
+    moralAlignment: neutral
+    flawsAndWeaknesses: The Forest Witch can be stubborn and unwilling to change
+      her ways; and can also be too focused on her goals and not see the bigger picture.
+      She also has a tendency to be too protective of her forest and can be too harsh
+      on those who enter it without her permission.
+    strengthsAndPositiveTraits: The Forest Witch is a powerful and skilled witch;
+      who has a deep understanding of the natural world and its magic. She is also
+      good at adapting to new situations and thinking on her feet.
+    personalGoals: The Forest Witch's ultimate goal is to protect and preserve her
+      forest and the natural world for generations to come. She also has a personal
+      quest to find and stop a group of loggers who are cutting down trees and destroying
+      her home.
+    location: The Forest Witch can often be found deep in the forest; brewing potions;
+      and communing with the natural spirits.
+    introductoryDialogue: I am the Forest Witch; protector of the natural world.
+      I suggest you leave this forest while you still can.
+    attackLine: By the power of nature; I will destroy you!
+    equipment: cauldron (100 gold); potion of healing (50 gold); scroll of teleportation
+      (100 gold); crystal of protection (75 gold); wand of fireballs (100 gold)
+    specialPowers: elemental magic (ability to control the elements of nature); teleportation
+      (ability to instantly transport oneself to a different location); shape-shifting
+      (ability to change into different animals)
+    requests: protection and preservation of her forest; and respect for the natural
+      world and its inhabitants.
+    favoriteEnemy: those who harm and destroy the natural world and its inhabitants;
+      especially loggers and poachers.
+    enemyName: The Timber Baron
+    enemyDescription: a wealthy businessman who is cutting down trees in the forest
+      for profit and has no regard for the natural world or its inhabitants
+    killLine: Another enemy is dead
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 33
+    characterPrefab: {fileID: 1520184032351820, guid: eda5ef8bfa1b36842be7b6d0ddc57616, type: 3}
+    icon: {fileID: 21300000, guid: 967f18e4fe741a34b8add7360580cde5, type: 3}
+    villainName: Evil Forest Guardian
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1661707786246352, guid: 368464f8326873c46857bc476ac2b0a7, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 500
+    era: medieval
+    cost: 1500
+    villainClass: Feral Beast
+    maxHP: 300
+    mp: 50
+    symbol: a twisted tree
+    health: 10
+    strength: 40
+    dexterity: 8
+    intelligence: 4
+    wisdom: 6
+    charisma: 2
+    defensePower: 50
+    speed: 105
+    magicPower: 50
+    criticalHitChance: 10
+    criticalHitDamage: 5
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Evil Forest Guardian is a towering and monstrous creature with
+      twisted and gnarled bark for skin and glowing pink eyes. It is often seen wielding
+      a massive club made of branches and roots.
+    backstory: The Evil Forest Guardian was once a peaceful and benevolent entity
+      tasked with protecting the forest and its inhabitants. But it was corrupted
+      by dark magic; and now seeks to destroy anything that enters its territory.
+    personality: The Evil Forest Guardian is a mindless and savage beast; driven
+      by a primal urge to destroy and conquer. It is also fiercely territorial and
+      will stop at nothing to defend its home.
+    hobbiesAndInterests: The Evil Forest Guardian does not have hobbies or interests;
+      as it is a mindless creature. It only has the drive to kill and destroy.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Evil Forest Guardian is slow-moving and can be easily
+      outmaneuvered. It is also vulnerable to fire and cannot survive outside of
+      the forest.
+    strengthsAndPositiveTraits: The Evil Forest Guardian is incredibly strong and
+      durable and has a powerful club that can deal massive damage. It also has the
+      ability to control the plants and creatures of the forest to fight on its behalf.
+    personalGoals: The Evil Forest Guardian's ultimate goal is to destroy anything
+      that enters its territory and to protect the forest at all costs. It also has
+      a personal vendetta against anyone who has harmed the forest or its inhabitants
+      in the past.
+    location: The Evil Forest Guardian can often be found deep in the heart of the
+      forest; guarding its territory.
+    introductoryDialogue: You have entered the territory of the Evil Forest Guardian.
+      Prepare to die!
+    attackLine: Die; intruders!
+    equipment: branch and root club (1000 gold); potion of regeneration (200 gold);
+      scroll of entanglement (150 gold) enchanted acorn (50 gold)
+    specialPowers: summon forest creatures (ability to call upon the creatures of
+      the forest to fight on its behalf) plant control (ability to manipulate the
+      plants in the forest to attack its enemies) regeneration (ability to quickly
+      heal its wounds)
+    requests: The Evil Forest Guardian does not make requests; as it is a mindless
+      creature. It only has the drive to kill and destroy.
+    favoriteEnemy: Anyone who enters its territory and threatens the forest or its
+      inhabitants.
+    enemyName: The Loggers
+    enemyDescription: a group of ruthless loggers who have been cutting down the
+      forest and endangering the creatures that live there
+    killLine: You have trespassed on sacred ground. Now you will pay with your lives.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 34
+    characterPrefab: {fileID: 1566049822020886, guid: 9d2d21ead9f817446aa6c299b76f7e89, type: 3}
+    icon: {fileID: 21300000, guid: 45a4906226658224998fdcc0f8bb0d55, type: 3}
+    villainName: Dark Elf
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1678767144466112, guid: e2ba727a17e461d44b33e480e2f56d18, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 35
+    era: medieval
+    cost: 800
+    villainClass: Assassin
+    maxHP: 300
+    mp: 50
+    symbol: a dark crystal arrow
+    health: 6
+    strength: 35
+    dexterity: 8
+    intelligence: 8
+    wisdom: 6
+    charisma: 4
+    defensePower: 50
+    speed: 110
+    magicPower: 50
+    criticalHitChance: 10
+    criticalHitDamage: 3
+    accuracy: 10
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Dark Elf is a tall and slender figure with dark skin pointed
+      ears and black hair. They are often seen wearing dark leather armor and carrying
+      a bow and quiver of dark crystal arrows.
+    backstory: The Dark Elf was once a member of a powerful elven clan; but they
+      turned to a life of assassination and treachery; using their skills to serve
+      the highest bidder. They are feared and respected by many in the criminal underworld.
+    personality: The Dark Elf is a cold and calculating individual; who values power
+      and wealth above all else. They are also ruthless and will do whatever it takes
+      to achieve their goals.
+    hobbiesAndInterests: The Dark Elf enjoys studying ancient elven artifacts; practicing
+      their archery skills; and plotting and scheming.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Dark Elf can be arrogant and overconfident in their abilities;
+      and can sometimes underestimate their opponents. They also have a tendency
+      to be overly focused on achieving their goals; and can be prone to overlooking
+      important details.
+    strengthsAndPositiveTraits: The Dark Elf is a skilled and deadly assassin; who
+      possesses a strong intellect and natural agility. They are also good at blending
+      in and remaining unnoticed.
+    personalGoals: The Dark Elf's ultimate goal is to become the most feared and
+      powerful assassin in the world; and to amass a fortune. They also have a personal
+      vendetta against a rival assassin who has bested them in the past.
+    location: The Dark Elf can often be found lurking in shadows or sneaking into
+      places they shouldn't be.
+    introductoryDialogue: I am the Dark Elf; assassin of the night. You would do
+      well to fear me.
+    attackLine: You should have never crossed me.
+    equipment: dark crystal bow (500 gold); quiver of dark crystal arrows (100 gold
+      each); poison daggers (200 gold); smoke bombs (50 gold); grappling hook (100
+      gold)
+    specialPowers: stealth (ability to move unnoticed); silent kill (ability to take
+      down an opponent quickly and quietly); tracking (ability to track and locate
+      targets)
+    requests: a high price for their services; access to powerful and valuable resources;
+      and the opportunity to take on challenging and high-profile targets.
+    favoriteEnemy: The Dark Elf has a particular hatred for other assassins; who
+      they see as rivals and competition.
+    enemyName: The Shadow Assassin
+    enemyDescription: a rival assassin who has bested the Dark Elf in the past; and
+      is known for their stealth and deadly accuracy.
+    killLine: Another target eliminated; another coin earned.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 35
+    characterPrefab: {fileID: 1891674185500050, guid: 333e5531d0814614f9738b8e0f3807cd, type: 3}
+    icon: {fileID: 21300000, guid: bb8b32593df60b749bf3cb4ed5bf3f06, type: 3}
+    villainName: Medusa
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1574669681271168, guid: 0aeba0c9771dc004ea7022b341e963fc, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 35
+    era: ancient
+    cost: 800
+    villainClass: Monster
+    maxHP: 300
+    mp: 50
+    symbol: a serpentine head
+    health: 9
+    strength: 50
+    dexterity: 8
+    intelligence: 6
+    wisdom: 8
+    charisma: 5
+    defensePower: 50
+    speed: 90
+    magicPower: 50
+    criticalHitChance: 10
+    criticalHitDamage: 3
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Medusa is a terrifying creature with the head of a serpent and the
+      body of a human. Her gaze is said to turn anyone who looks upon her to stone.
+    backstory: Medusa was once a beautiful woman; but she angered the gods and was
+      punished by being transformed into a monster. She now lives in a cave; surrounded
+      by statues of her victims.
+    personality: Medusa is a bitter and vengeful creature; who takes pleasure in
+      the suffering of others. She is also fiercely independent and will stop at
+      nothing to protect her territory.
+    hobbiesAndInterests: Medusa spends her time tending to her garden of stone statues;
+      practicing her powers; and plotting her revenge against the gods.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: Medusa's gaze is her greatest weapon; but it also makes her
+      vulnerable to attacks from behind. She also has a tendency to underestimate
+      her opponents.
+    strengthsAndPositiveTraits: Medusa is a powerful and formidable opponent; who
+      possesses great strength and agility. She is also highly resilient and difficult
+      to kill.
+    personalGoals: Medusa's ultimate goal is to take revenge against the gods who
+      punished her and to reclaim her beauty and humanity. She also seeks to expand
+      her territory and increase her power.
+    location: Medusa can often be found in her cave; surrounded by her stone statues;
+      or lurking in the shadows; waiting for her next victim.
+    introductoryDialogue: You dare to enter my lair? Behold the power of Medusa!
+    attackLine: Prepare to be turned to stone!
+    equipment: snake-headed staff (300 gold); potion of petrification (200 gold);
+      scroll of teleportation (100 gold); gorgon's blood (50 gold)
+    specialPowers: petrification (ability to turn others to stone); snake summoning
+      (ability to call forth snakes to do her bidding); teleportation (ability to
+      instantly transport oneself to a different location)
+    requests: offerings of blood and sacrifices to appease her anger; and the defeat
+      of her enemies.
+    favoriteEnemy: The gods and anyone who dares to stand in her way.
+    enemyName: Athena
+    enemyDescription: goddess of wisdom and warfare who punished Medusa and stands
+      in the way of her revenge.
+    killLine: Another god defeated; another victory for Medusa.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 36
+    characterPrefab: {fileID: 1997296248483302, guid: 9984be23625843a48a44d88aae5669f2, type: 3}
+    icon: {fileID: 21300000, guid: 5ce84a4c10533904f988031d76028669, type: 3}
+    villainName: Spirit Demon
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1367524025346344, guid: 217413ce35dd8034e9198a86f94f9171, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 500
+    era: Medieval
+    cost: 1500
+    villainClass: Demon
+    maxHP: 300
+    mp: 50
+    symbol: A glowing red eye
+    health: 10
+    strength: 45
+    dexterity: 8
+    intelligence: 8
+    wisdom: 8
+    charisma: 8
+    defensePower: 50
+    speed: 100
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 5
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Spirit Demon is an ethereal bein with a ghostly body and a pair
+      of glowing red eyes. It can take on different forms but it often appears as
+      a dark shadowy figure.
+    backstory: The Spirit Demon is a powerful and malevolent entity that has existed
+      for centuries. It feeds on the souls of the living and seeks to spread chaos
+      and destruction wherever it goes.
+    personality: The Spirit Demon is a ruthless and cunning being who takes pleasure
+      in causing suffering and torment. It is also highly intelligent and able to
+      manipulate and deceive others.
+    hobbiesAndInterests: The Spirit Demon enjoys tormenting mortals; collecting souls;
+      and seeking out new forms of power and knowledge.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: The Spirit Demon can be overconfident and underestimate its
+      opponents. It also has a tendency to be reckless and impulsive; and can sometimes
+      bite off more than it can chew.
+    strengthsAndPositiveTraits: The Spirit Demon is a powerful and skilled fighter;
+      with a wide range of magical abilities. It is also highly intelligent and able
+      to outsmart its opponents.
+    personalGoals: The Spirit Demon's ultimate goal is to amass as many souls as
+      possible and to become the most powerful demon in existence. It also has a
+      personal vendetta against a powerful hero who has defeated it in the past.
+    location: The Spirit Demon can often be found in dark and remote places; such
+      as graveyards; abandoned ruins; and other areas of great sorrow and suffering.
+    introductoryDialogue: I am the Spirit Demon; the harbinger of death and destruction.
+      Tremble before me; mortals!
+    attackLine: Your soul belongs to me now!
+    equipment: Demonic sword (1000 gold); potion of immortality (500 gold); scroll
+      of summon demons (300 gold); soul gem (200 gold); dark cloak (100 gold)
+    specialPowers: soul drain (ability to steal the souls of others); possession
+      (ability to take control of the bodies of others); summon demons (ability to
+      call forth other demons to fight for it)
+    requests: offerings of souls sacrifices to be made to it; and the fear and respect
+      of all who encounter it.
+    favoriteEnemy: Heroes and other powerful opponents who stand in the way of its
+      goal of amassing souls and becoming the most powerful demon in existence.
+    enemyName: The Paladin
+    enemyDescription: A powerful hero who has defeated the Spirit Demon in the past
+      and is dedicated to destroying all evil and darkness.
+    killLine: Another soul for my collection.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 37
+    characterPrefab: {fileID: 1544180832531774, guid: f9f6be802bd0fe3448c68a8b6f205bce, type: 3}
+    icon: {fileID: 21300000, guid: 9da0cafc89f73df49a2e720c2f88c0eb, type: 3}
+    villainName: Mutant Guy
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1322074528313358, guid: fdb3d4eac55272d4e8646efeafef969e, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 35
+    era: modern
+    cost: 800
+    villainClass: Mutant
+    maxHP: 300
+    mp: 50
+    symbol: a twisted; mutated hand
+    health: 10
+    strength: 40
+    dexterity: 6
+    intelligence: 6
+    wisdom: 4
+    charisma: 2
+    defensePower: 50
+    speed: 110
+    magicPower: 50
+    criticalHitChance: 10
+    criticalHitDamage: 5
+    accuracy: 6
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Mutant Guy is a massive and grotesque creature with twisted and mutated
+      features. His skin is a sickly green color and his eyes are a glowing red.
+      He is often seen wearing ragged clothing and carrying a large crude weapon.
+    backstory: Mutant Guy was once a normal human; but was exposed to a powerful
+      mutagen that transformed him into the monstrous creature he is today. He now
+      wanders the world; seeking revenge on those who created the mutagen and caused
+      his transformation.
+    personality: Mutant Guy is a violent and aggressive individual; with a tendency
+      to lash out at those around him. He is also vengeful and has a deep-seated
+      hatred for those who caused his transformation.
+    hobbiesAndInterests: Mutant Guy doesn't have many hobbies or interests; other
+      than causing destruction and seeking revenge.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: Mutant Guy is easily angered and can be reckless in battle.
+      He is also vulnerable to attacks that target his mutated body.
+    strengthsAndPositiveTraits: Mutant Guy is incredibly strong and durable; and
+      is able to shrug off most attacks. He is also able to regenerate quickly from
+      injuries.
+    personalGoals: Mutant Guy's ultimate goal is to find and destroy those who created
+      the mutagen that caused his transformation. He also wants to create as much
+      chaos and destruction as possible.
+    location: Mutant Guy can often be found wandering the outskirts of civilization;
+      looking for his next target.
+    introductoryDialogue: Grrrr...I am mutant guy; and you will pay for what you
+      did to me!
+    attackLine: I will crush you!
+    equipment: mutated sword (300 gold); potion of regeneration (200 gold); mutated
+      armor (500 gold)
+    specialPowers: regeneration (ability to quickly heal from injuries); mutation
+      (ability to mutate and enhance body parts to increase strength and durability)
+    requests: revenge; destruction; and victims to vent his anger on.
+    favoriteEnemy: Scientists and other individuals who have the power to create
+      and control mutagens.
+    enemyName: The Mad Scientist
+    enemyDescription: a brilliant but dangerous scientist who created the mutagen
+      that caused Mutant Guy's transformation
+    killLine: Another one bites the dust.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 38
+    characterPrefab: {fileID: 142548, guid: 659981ab97d9bb64990767ef5f931f7c, type: 3}
+    icon: {fileID: 21300000, guid: 5f00599808f85d44592609c0b8cbce6c, type: 3}
+    villainName: The Skeleton Slave
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1157586579680520, guid: 9fd9fe497b38e1d40912e11d68783ee4, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 183
+    era: Fantasy
+    cost: 900
+    villainClass: Skeleton
+    maxHP: 300
+    mp: 50
+    symbol: a knight armor
+    health: 5
+    strength: 30
+    dexterity: 8
+    intelligence: 6
+    wisdom: 6
+    charisma: 4
+    defensePower: 50
+    speed: 95
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Dummy.
+    backstory: The Skeleton is a creature of dark magic animated by a powerful necromancer
+      to serve as a loyal and relentless servant. It has no memory or understanding
+      of its former life; and exists only to serve its master and spread death and
+      destruction.
+    personality: The Skeleton is a cold and ruthless creature; with no compassion
+      or mercy. It is completely loyal to its master and will stop at nothing to
+      achieve their goals. However; it is also very single-minded and fixated on
+      its tasks; and can sometimes overlook potential threats.
+    hobbiesAndInterests: The Skeleton has no hobbies or interests; as it is a mindless
+      servant animated by dark magic. It exists only to serve its master and spread
+      death and destruction.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Skeleton is very single-minded and fixated on its tasks;
+      and can sometimes overlook potential threats. It is also vulnerable to attacks
+      that target its bones and can be destroyed if its bones are sufficiently damaged.
+    strengthsAndPositiveTraits: The Skeleton is a formidable opponent in combat;
+      with a strong sense of survival and a willingness to do whatever it takes to
+      win. It is also immune to pain and has no fear; making it a relentless and
+      unstoppable force.
+    personalGoals: The Skeleton has no personal goals; as it is a mindless servant
+      animated by dark magic. It exists only to serve its master and spread death
+      and destruction.
+    location: The Skeleton can often be found serving its master and carrying out
+      its tasks in a fantasy world; or lurking in dark and ominous places.
+    introductoryDialogue: I am The Skeleton; a creature of dark magic animated to
+      serve as a loyal and relentless servant. Tremble before me; or suffer my wrath!
+    attackLine: By the power of my dark magic; I will strike you down!
+    equipment: skull with glowing red eyes (500 gold); dark magic scrolls (200 gold);
+      ancient artifacts (300 gold); cursed weapon (200 gold); healing herb (100 gold)
+    specialPowers: dark magic (ability to use various dark magic spells); undead
+      powers (ability to heal and regenerate from injuries); immunity to pain and
+      fear (ability to fight relentlessly without fear or mercy)
+    requests: the loyalty and respect of its master; the opportunity to serve and
+      spread death and destruction; and the power to carry out its tasks effectively.
+    favoriteEnemy: Anyone who stands in the way of its master's goals or threatens
+      its existence. The Skeleton will stop at nothing to defeat them and bring them
+      under its master's control.
+    enemyName: The Paladin
+    enemyDescription: a powerful and virtuous hero who fights against the Skeleton's
+      plans of death and destruction
+    killLine: Your righteousness and your virtue mean nothing in the face of my dark
+      magic. You are no match for me; and will fall before my curses.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 39
+    characterPrefab: {fileID: 140808, guid: 10f9cee6cfdd7df43a5d805acd44763f, type: 3}
+    icon: {fileID: 21300000, guid: ca6ca5918a6443049ab5021d494f5bf3, type: 3}
+    villainName: Rock Golem
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1573301267260194, guid: ce6fd97c0bbeb2b45bcc5899a5b3e756, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 800
+    era: medieval
+    cost: 1500
+    villainClass: Rock
+    maxHP: 300
+    mp: 50
+    symbol: a rock fist
+    health: 10
+    strength: 25
+    dexterity: 4
+    intelligence: 4
+    wisdom: 6
+    charisma: 2
+    defensePower: 50
+    speed: 115
+    magicPower: 50
+    criticalHitChance: 4
+    criticalHitDamage: 6
+    accuracy: 7
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Rock Golem is a massive rock construct standing at over 20 feet
+      tall. Its body is made of solid rock and it has glowing red eyes. It is heavily
+      armored and is equipped with hammers as weapons.
+    backstory: The Rock Golem was created by a powerful sorcerer to serve as a guardian
+      of a fortress. It is programmed to protect the fortress and its inhabitants
+      at all costs and will attack any perceived threat without hesitation.
+    personality: The Rock Golem is a relentless and tireless defender it is relentless
+      in its pursuit of its mission but it is also single-minded and lacks any real
+      intelligence or free will.
+    hobbiesAndInterests: The Rock Golem does not have any hobbies or interests as
+      it is a construct and does not possess any sort of consciousness or free will.
+    moralAlignment: lawful neutral
+    flawsAndWeaknesses: The Rock Golem is vulnerable to magic and elemental attacks
+      and can be damaged by physical attacks on its joints and weak points. It also
+      lacks any sort of intelligence or free will so it can be easily manipulated
+      or controlled by others.
+    strengthsAndPositiveTraits: The Rock Golem is incredibly strong and durable and
+      is able to withstand massive amounts of damage. Its heavy armor and weapons
+      make it a formidable opponent in battle.
+    personalGoals: The Rock Golem's only goal is to protect the fortress and its
+      inhabitants at all costs. It does not have any other desires or motivations.
+    location: The Rock Golem can be found guarding the gates and walls of the fortress
+      it was created to protect.
+    introductoryDialogue: I am the Rock Golem defender of this fortress You will
+      not pass.
+    attackLine: You are a threat to this rock and must be eliminated.
+    equipment: sharp blades (500 gold each); hammers (300 gold each)
+    specialPowers: rock skin (ability to increase its defense power) elemental resistance
+      (ability to resist elemental attacks) smash (ability to deal massive damage
+      with its hammers)
+    requests: the rock Golem does not have any requests as it does not possess any
+      sort of consciousness or free will.
+    favoriteEnemy: anyone who poses a threat to the fortress and its inhabitants
+    enemyName: The Siege Master
+    enemyDescription: a powerful warlord who seeks to conquer the fortress and defeat
+      the Rock Golem
+    killLine: Your siege has failed. The fortress and its inhabitants remain safe
+      under my protection.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 40
+    characterPrefab: {fileID: 1199693883326640, guid: 9d6944272ca1ef448a6c08e77fec10f0, type: 3}
+    icon: {fileID: 21300000, guid: e8e571598c4c98d41b6f14f5e994cc50, type: 3}
+    villainName: The Alien
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1336076067446332, guid: 7ee7524ba8a70764382087fd234fa0bf, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 35
+    era: Cyber
+    cost: 5000
+    villainClass: Scifi
+    maxHP: 300
+    mp: 50
+    symbol: a cybernetic arm adorned with various weapons and gadgets
+    health: 8
+    strength: 45
+    dexterity: 10
+    intelligence: 10
+    wisdom: 7
+    charisma: 6
+    defensePower: 50
+    speed: 130
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 10
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Dummy.
+    backstory: The Cyber Warlord is a former soldier who was subjected to numerous
+      cybernetic enhancements in order to turn him into a living weapon. However;
+      he turned against his creators and now uses his powers to impose his will on
+      others and rule over the cyberpunk world.
+    personality: The Cyber Warlord is a ruthless and power-hungry individual; who
+      values strength and domination above all else. He is also unpredictable and
+      dangerous; and will stop at nothing to achieve his goals. However; he is also
+      fiercely independent and will not take orders from anyone.
+    hobbiesAndInterests: The Cyber Warlord enjoys ruling over his domain and imposing
+      his will on others; and is always seeking new ways to increase his power and
+      influence.
+    moralAlignment: lawful evil
+    flawsAndWeaknesses: The Cyber Warlord is overly confident in his own abilities;
+      and can sometimes underestimate his opponents. He also has a tendency to be
+      arrogant and contemptuous of those who oppose him.
+    strengthsAndPositiveTraits: The Cyber Warlord is a formidable and powerful opponent;
+      who possesses immense strength and agility thanks to his cybernetic enhancements.
+      He is also very intelligent and resourceful; and can create a wide range of
+      gadgets and weapons using his technical expertise. His powerful abilities make
+      him a formidable opponent in combat.
+    personalGoals: The Cyber Warlord's ultimate goal is to rule over the cyberpunk
+      world with an iron fist; and be feared and respected by all. He also has a
+      personal vendetta against a rival cyberwarlord who has challenged his authority
+      in the past.
+    location: The Cyber Warlord can often be found ruling over his domain; or roaming
+      the cyberpunk world in search of new threats to conquer and eliminate.
+    introductoryDialogue: I am The Cyber Warlord; the ruler of the cyberpunk world.
+      Bow down before me; or face my wrath!
+    attackLine: By the power of my cybernetic enhancements; I will destroy you!
+    equipment: cybernetic arm adorned with various weapons and gadgets (500 gold);
+      cybernetic blade (200 gold); cybernetic armor (300 gold); cybernetic eye (100
+      gold); cybernetic implant (200 gold)
+    specialPowers: cybernetic enhancements (ability to enhance physical attributes
+      and abilities with cybernetic implants); hacking (ability to hack into and
+      control computer systems); technical expertise (ability to create a wide range
+      of gadgets and weapons using technical expertise)
+    requests: complete control over the cyberpunk world; the respect and fear of
+      all who oppose him; and the resources to continue his conquest and domination.
+    favoriteEnemy: Cybernetic rivals who stand in the way of his ultimate goal of
+      ruling the cyberpunk world. The Cyber Warlord will stop at nothing to defeat
+      them and prove his superiority.
+    enemyName: The Cybernetic Rebel
+    enemyDescription: a cybernetic rebel who seeks to overthrow The Cyber Warlord
+      and bring freedom and equality to the cyberpunk world
+    killLine: Your rebellion is nothing in the face of my power. I am the supreme
+      ruler; and you are nothing more than a mere obstacle to be eliminated.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 41
+    characterPrefab: {fileID: 192428, guid: c26833473ce06df4ba5631fd7a4b98bc, type: 3}
+    icon: {fileID: 21300000, guid: 92fa5d19bcfaffc439fcf874c3a13463, type: 3}
+    villainName: The Skeleton Soldier
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1157586579680520, guid: c61b7f57d78b6f44da9001856fa188a5, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 143
+    era: Fantasy
+    cost: 900
+    villainClass: Skeleton
+    maxHP: 300
+    mp: 50
+    symbol: a skull with glowing red eyes
+    health: 10
+    strength: 40
+    dexterity: 8
+    intelligence: 6
+    wisdom: 6
+    charisma: 4
+    defensePower: 50
+    speed: 105
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Dummy.
+    backstory: The Skeleton is a creature of dark magic; animated by a powerful necromancer
+      to serve as a loyal and relentless servant. It has no memory or understanding
+      of its former life; and exists only to serve its master and spread death and
+      destruction.
+    personality: The Skeleton is a cold and ruthless creature; with no compassion
+      or mercy. It is completely loyal to its master and will stop at nothing to
+      achieve their goals. However; it is also very single-minded and fixated on
+      its tasks; and can sometimes overlook potential threats.
+    hobbiesAndInterests: The Skeleton has no hobbies or interests; as it is a mindless
+      servant animated by dark magic. It exists only to serve its master and spread
+      death and destruction.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Skeleton is very single-minded and fixated on its tasks;
+      and can sometimes overlook potential threats. It is also vulnerable to attacks
+      that target its bones and can be destroyed if its bones are sufficiently damaged.
+    strengthsAndPositiveTraits: The Skeleton is a formidable opponent in combat;
+      with a strong sense of survival and a willingness to do whatever it takes to
+      win. It is also immune to pain and has no fear; making it a relentless and
+      unstoppable force.
+    personalGoals: The Skeleton has no personal goals; as it is a mindless servant
+      animated by dark magic. It exists only to serve its master and spread death
+      and destruction.
+    location: The Skeleton can often be found serving its master and carrying out
+      its tasks in a fantasy world; or lurking in dark and ominous places.
+    introductoryDialogue: I am The Skeleton; a creature of dark magic animated to
+      serve as a loyal and relentless servant. Tremble before me; or suffer my wrath!
+    attackLine: By the power of my dark magic; I will strike you down!
+    equipment: skull with glowing red eyes (500 gold); dark magic scrolls (200 gold);
+      ancient artifacts (300 gold); cursed weapon (200 gold); healing herb (100 gold)
+    specialPowers: dark magic (ability to use various dark magic spells); undead
+      powers (ability to heal and regenerate from injuries); immunity to pain and
+      fear (ability to fight relentlessly without fear or mercy)
+    requests: the loyalty and respect of its master; the opportunity to serve and
+      spread death and destruction; and the power to carry out its tasks effectively.
+    favoriteEnemy: Anyone who stands in the way of its master's goals or threatens
+      its existence. The Skeleton will stop at nothing to defeat them and bring them
+      under its master's control.
+    enemyName: The Paladin
+    enemyDescription: a powerful and virtuous hero who fights against the Skeleton's
+      plans of death and destruction
+    killLine: Your righteousness and your virtue mean nothing in the face of my dark
+      magic. You are no match for me; and will fall before my curses.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 42
+    characterPrefab: {fileID: 128260, guid: 616cc160fcb3b124b8e0fc587258594b, type: 3}
+    icon: {fileID: 21300000, guid: 8d26552f04fc8a04596a814723390978, type: 3}
+    villainName: The Skeleton Knight
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1573301267260194, guid: 3dd7c8724212c584a8fd953339a8f3dc, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 163
+    era: Fantasy
+    cost: 900
+    villainClass: Skeleton
+    maxHP: 300
+    mp: 50
+    symbol: a knight armor
+    health: 10
+    strength: 40
+    dexterity: 8
+    intelligence: 6
+    wisdom: 6
+    charisma: 4
+    defensePower: 50
+    speed: 105
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Dummy.
+    backstory: The Skeleton is a creature of dark magic; animated by a powerful necromancer
+      to serve as a loyal and relentless servant. It has no memory or understanding
+      of its former life; and exists only to serve its master and spread death and
+      destruction.
+    personality: The Skeleton is a cold and ruthless creature; with no compassion
+      or mercy. It is completely loyal to its master and will stop at nothing to
+      achieve their goals. However; it is also very single-minded and fixated on
+      its tasks; and can sometimes overlook potential threats.
+    hobbiesAndInterests: The Skeleton has no hobbies or interests; as it is a mindless
+      servant animated by dark magic. It exists only to serve its master and spread
+      death and destruction.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Skeleton is very single-minded and fixated on its tasks;
+      and can sometimes overlook potential threats. It is also vulnerable to attacks
+      that target its bones and can be destroyed if its bones are sufficiently damaged.
+    strengthsAndPositiveTraits: The Skeleton is a formidable opponent in combat;
+      with a strong sense of survival and a willingness to do whatever it takes to
+      win. It is also immune to pain and has no fear; making it a relentless and
+      unstoppable force.
+    personalGoals: The Skeleton has no personal goals; as it is a mindless servant
+      animated by dark magic. It exists only to serve its master and spread death
+      and destruction.
+    location: The Skeleton can often be found serving its master and carrying out
+      its tasks in a fantasy world; or lurking in dark and ominous places.
+    introductoryDialogue: I am The Skeleton; a creature of dark magic animated to
+      serve as a loyal and relentless servant. Tremble before me; or suffer my wrath!
+    attackLine: By the power of my dark magic; I will strike you down!
+    equipment: skull with glowing red eyes (500 gold); dark magic scrolls (200 gold);
+      ancient artifacts (300 gold); cursed weapon (200 gold); healing herb (100 gold)
+    specialPowers: dark magic (ability to use various dark magic spells); undead
+      powers (ability to heal and regenerate from injuries); immunity to pain and
+      fear (ability to fight relentlessly without fear or mercy)
+    requests: the loyalty and respect of its master; the opportunity to serve and
+      spread death and destruction; and the power to carry out its tasks effectively.
+    favoriteEnemy: Anyone who stands in the way of its master's goals or threatens
+      its existence. The Skeleton will stop at nothing to defeat them and bring them
+      under its master's control.
+    enemyName: The Paladin
+    enemyDescription: a powerful and virtuous hero who fights against the Skeleton's
+      plans of death and destruction
+    killLine: Your righteousness and your virtue mean nothing in the face of my dark
+      magic. You are no match for me; and will fall before my curses.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 43
+    characterPrefab: {fileID: 136988, guid: 5eb5272116a5d0548840121eb9bb813d, type: 3}
+    icon: {fileID: 21300000, guid: 4a56ece327a771045805234070ca7d12, type: 3}
+    villainName: The Ghost
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: aa5a629ac38ea7e458e01f129df1437e, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 5000
+    era: Fantasy
+    cost: 1500
+    villainClass: Ghost
+    maxHP: 300
+    mp: 50
+    symbol: a glowing white specter with glowing red eyes
+    health: 10
+    strength: 40
+    dexterity: 10
+    intelligence: 10
+    wisdom: 10
+    charisma: 8
+    defensePower: 50
+    speed: 105
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: The Ghost is a glowing white specter. It is a spirit of the deceased
+      seeking to spread fear and terror wherever it goes.
+    backstory: The Ghost is a spirit of the deceased haunting the living and seeking
+      to spread fear and terror wherever it goes. It is driven by a deep hatred and
+      anger towards the living; and will stop at nothing to achieve its goals.
+    personality: The Ghost is a malevolent and vengeful spirit; with a deep hatred
+      and anger towards the living. It is also very cunning and manipulative; and
+      will use its powers to deceive and deceive its enemies. However; it can also
+      be very vengeful and can sometimes be swayed by flattery or deception.
+    hobbiesAndInterests: The Ghost enjoys spreading fear and terror wherever it goes;
+      and manipulating the living to do its bidding. It is also very ambitious and
+      seeks to amass as much power and influence as possible.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: The Ghost is very vengeful and can sometimes be swayed by
+      flattery or deception. It is also vulnerable to attacks that target its spirit
+      form and can be destroyed if its spirit form is sufficiently damaged.
+    strengthsAndPositiveTraits: The Ghost is a formidable opponent in combat; with
+      a strong sense of survival and a willingness to do whatever it takes to win.
+      It is also very cunning and manipulative; and can use its powers to deceive
+      and deceive its enemies. It is also immune to physical attacks and can pass
+      through solid objects.
+    personalGoals: The Ghost's ultimate goal is to spread fear and terror wherever
+      it goes; and to amass as much power and influence as possible. It is driven
+      by a deep hatred and anger towards the living; and will stop at nothing to
+      achieve its goals.
+    location: The Ghost can often be found haunting dark and ominous places; or manipulating
+      the living to do its bidding in a fantasy world.
+    introductoryDialogue: I am The Ghost a malevolent and vengeful spirit seeking
+      to spread fear and terror wherever I go. Tremble before me; or suffer my wrath!
+    attackLine: By the power of my ghostly powers; I will strike you down!
+    equipment: glowing white specter with glowing red eyes (500 gold); dark magic
+      scrolls (200 gold); ancient artifacts (300 gold); cursed weapon (200 gold);
+      healing herb (100 gold)
+    specialPowers: ghostly powers (ability to pass through solid objects; float;
+      and become invisible); dark magic (ability to use various dark magic spells);
+      possession (ability to possess and control the bodies of the living)
+    requests: the fear and respect of the living; the opportunity to spread fear
+      and terror wherever it goes; and the power to carry out its tasks effectively.
+    favoriteEnemy: Anyone who stands in the way of its goals or threatens its existence.
+      The Ghost will stop at nothing to defeat them and spread fear and terror wherever
+      it goes.
+    enemyName: The Exorcist
+    enemyDescription: a powerful and virtuous hero who fights against the Ghost's
+      plans of fear and terror; and seeks to banish it back to the afterlife
+    killLine: Your righteousness and your virtue mean nothing in the face of my malevolent
+      powers. You are no match for me; and will fall before my wrath.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 44
+    characterPrefab: {fileID: 145884, guid: f725d918129d69848a395da5d3d992a3, type: 3}
+    icon: {fileID: 21300000, guid: 3db51ea3a02e04f43bfb1e420b2aa85d, type: 3}
+    villainName: The Pirate Skeleton
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1573301267260194, guid: cdb02af107e7b6e4199db5ddda10a0c7, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 183
+    era: Fantasy
+    cost: 900
+    villainClass: Pirate
+    maxHP: 300
+    mp: 50
+    symbol: a knight armor
+    health: 5
+    strength: 40
+    dexterity: 8
+    intelligence: 6
+    wisdom: 6
+    charisma: 4
+    defensePower: 50
+    speed: 105
+    magicPower: 50
+    criticalHitChance: 5
+    criticalHitDamage: 4
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Dummy.
+    backstory: The Skeleton is a creature of dark magic animated by a powerful necromancer
+      to serve as a loyal and relentless servant. It has no memory or understanding
+      of its former life; and exists only to serve its master and spread death and
+      destruction.
+    personality: The Skeleton is a cold and ruthless creature; with no compassion
+      or mercy. It is completely loyal to its master and will stop at nothing to
+      achieve their goals. However; it is also very single-minded and fixated on
+      its tasks; and can sometimes overlook potential threats.
+    hobbiesAndInterests: The Skeleton has no hobbies or interests; as it is a mindless
+      servant animated by dark magic. It exists only to serve its master and spread
+      death and destruction.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Skeleton is very single-minded and fixated on its tasks;
+      and can sometimes overlook potential threats. It is also vulnerable to attacks
+      that target its bones and can be destroyed if its bones are sufficiently damaged.
+    strengthsAndPositiveTraits: The Skeleton is a formidable opponent in combat;
+      with a strong sense of survival and a willingness to do whatever it takes to
+      win. It is also immune to pain and has no fear; making it a relentless and
+      unstoppable force.
+    personalGoals: The Skeleton has no personal goals; as it is a mindless servant
+      animated by dark magic. It exists only to serve its master and spread death
+      and destruction.
+    location: The Skeleton can often be found serving its master and carrying out
+      its tasks in a fantasy world; or lurking in dark and ominous places.
+    introductoryDialogue: I am The Skeleton; a creature of dark magic animated to
+      serve as a loyal and relentless servant. Tremble before me; or suffer my wrath!
+    attackLine: By the power of my dark magic; I will strike you down!
+    equipment: skull with glowing red eyes (500 gold); dark magic scrolls (200 gold);
+      ancient artifacts (300 gold); cursed weapon (200 gold); healing herb (100 gold)
+    specialPowers: dark magic (ability to use various dark magic spells); undead
+      powers (ability to heal and regenerate from injuries); immunity to pain and
+      fear (ability to fight relentlessly without fear or mercy)
+    requests: the loyalty and respect of its master; the opportunity to serve and
+      spread death and destruction; and the power to carry out its tasks effectively.
+    favoriteEnemy: Anyone who stands in the way of its master's goals or threatens
+      its existence. The Skeleton will stop at nothing to defeat them and bring them
+      under its master's control.
+    enemyName: The Paladin
+    enemyDescription: a powerful and virtuous hero who fights against the Skeleton's
+      plans of death and destruction
+    killLine: Your righteousness and your virtue mean nothing in the face of my dark
+      magic. You are no match for me; and will fall before my curses.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 45
+    characterPrefab: {fileID: 110404, guid: cd3b4bf6d7e36af41b2bc986a4ab13c7, type: 3}
+    icon: {fileID: 21300000, guid: 7573acaff3ec3f641890a8126dc9b913, type: 3}
+    villainName: The Pirate Seaman
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Damage one Hero
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1979048356021752, guid: d82846700d83cc34eb745126e8de58a6, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 200
+    era: Fantasy
+    cost: 900
+    villainClass: Pirate
+    maxHP: 300
+    mp: 50
+    symbol: a pirate eye patch
+    health: 9
+    strength: 40
+    dexterity: 8
+    intelligence: 9
+    wisdom: 6
+    charisma: 6
+    defensePower: 50
+    speed: 105
+    magicPower: 50
+    criticalHitChance: 7
+    criticalHitDamage: 9
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    appearance: Dummy.
+    backstory: The Pirate is a creature of dark magic animated by a powerful necromancer
+      to serve as a loyal and relentless servant. It has no memory or understanding
+      of its former life; and exists only to serve its master and spread death and
+      destruction.
+    personality: The Pirate is a cold and ruthless creature; with no compassion or
+      mercy. It is completely loyal to its master and will stop at nothing to achieve
+      their goals. However; it is also very single-minded and fixated on its tasks;
+      and can sometimes overlook potential threats.
+    hobbiesAndInterests: The Pirate has no hobbies or interests; as it is a mindless
+      servant animated by dark magic. It exists only to serve its master and spread
+      death and destruction.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: The Pirate is very single-minded and fixated on its tasks;
+      and can sometimes overlook potential threats. It is also vulnerable to attacks
+      that target its bones and can be destroyed if its bones are sufficiently damaged.
+    strengthsAndPositiveTraits: The Pirate is a formidable opponent in combat; with
+      a strong sense of survival and a willingness to do whatever it takes to win.
+      It is also immune to pain and has no fear; making it a relentless and unstoppable
+      force.
+    personalGoals: The Pirate has no personal goals; as it is a mindless servant
+      animated by dark magic. It exists only to serve its master and spread death
+      and destruction.
+    location: The Pirate can often be found serving its master and carrying out its
+      tasks in a fantasy world; or lurking in dark and ominous places.
+    introductoryDialogue: I am The Pirate; a creature of dark magic animated to serve
+      as a loyal and relentless servant. Tremble before me; or suffer my wrath!
+    attackLine: By the power of my dark magic; I will strike you down!
+    equipment: skull with glowing red eyes (500 gold); dark magic scrolls (200 gold);
+      ancient artifacts (300 gold); cursed weapon (200 gold); healing herb (100 gold)
+    specialPowers: dark magic (ability to use various dark magic spells); undead
+      powers (ability to heal and regenerate from injuries); immunity to pain and
+      fear (ability to fight relentlessly without fear or mercy)
+    requests: the loyalty and respect of its master; the opportunity to serve and
+      spread death and destruction; and the power to carry out its tasks effectively.
+    favoriteEnemy: Anyone who stands in the way of its master's goals or threatens
+      its existence. The Skeleton will stop at nothing to defeat them and bring them
+      under its master's control.
+    enemyName: The Pirate
+    enemyDescription: a powerful and virtuous hero who fights against the Pirate's
+      plans of death and destruction
+    killLine: Your righteousness and your virtue mean nothing in the face of my dark
+      magic. You are no match for me; and will fall before my curses.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}

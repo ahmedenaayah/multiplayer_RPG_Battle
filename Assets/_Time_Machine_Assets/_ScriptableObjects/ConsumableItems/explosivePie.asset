@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
+  m_Name: explosivePie
+  m_EditorClassIdentifier: 
+  itemName: Explosive Pie
+  price: 100
+  available: 2
+  itemData: {fileID: 11400000, guid: fffb7dc48dd5049c2ac108702a7395fe, type: 2}
+  itemClass: Chef
+  itemType: Destructive Consumable
+  itemIcon: {fileID: 21300000, guid: 36101e3559216bf4eb995740b0ccb846, type: 3}
+  healthBoost: 0
+  strengthBoost: 0
+  dexterityBoost: 0
+  intelligenceBoost: 0
+  wisdomBoost: 0
+  charismaBoost: 0
+  defensePowerBoost: 0
+  speedBoost: 0
+  magicPowerBoost: 0
+  criticalHitChanceBoost: 0
+  criticalHitDamageBoost: 0
+  accuracyBoost: 0
+  uniqueItemID: 5
+  description: A pie packed with explosive filling, capable of dealing 40 points
+    of damage to enemies within a 10-unit radius.
+  specialPowers: 
+  areaOfEffectRadius: 10
+  freezeDuration: 0
+  poisonDuration: 0
+  healingAmount: 0
+  damage: 40
+  areaOfEffect: 0
+  stunDuration: 0
+  actionType: 0
+  consumableItemDescription: 
+  powerType: 0
+  power1: 0
+  power2: 0
+  powerFormula: 
+  hitChance: 0
+  itemActionTargetType: 0
+  afflictionType: 0
+  duration: 0
+  itemActions:
+  - heroAbilityActionId: 5
+    heroAbilityActionName: 40 points of damage to enemies
+    heroAbilitydescription: 
+    hitChance: 1
+    actionType: 0
+    powerType: 0
+    power1: 40
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 4
+    afflictionType: 5
+  AttackDuration: 0.5
+  itemEffectGameObject: {fileID: 1525271030208878, guid: cb4d2eaa5e94f1440acd7ddde98cae48, type: 3}

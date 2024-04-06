@@ -1,0 +1,17 @@
+using UnityEngine;
+using UnityEngine.UI;
+
+/// <summary>
+/// holds speed bar information
+/// </summary>
+public class Speed : MonoBehaviour
+{
+    public int actorId;
+    public int speed;
+    public Image actorIcon;
+    public Image actorImage;
+    public GameObject highlightObject;
+    public bool actorExit;
+    public bool actorTurn;
+    public Ares.Actor actor;
+}

@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6845302664040931832
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5376498898919736088}
+  - component: {fileID: 1769177275610856851}
+  m_Layer: 0
+  m_Name: Gestures
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5376498898919736088
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6845302664040931832}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1769177275610856851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6845302664040931832}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87756de8b29804ac484e82220f7b259b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gesturesHandler: {fileID: 0}
+  regularAttackGestureAsset:
+    gesturePrefab: {fileID: 6527389762101700218, guid: cba86fc48a5b343a3a9342c4610bb2a6, type: 3}
+    gestureLineRenderer: {fileID: 2107974079421262323, guid: bdbfda3e3afd44c5a8e05ff9942e2973, type: 3}
+    activeTargetsHighLight: 3
+    selectTargetsHighLight: 1
+    gestureInitialColor: {r: 1, g: 0.9812064, b: 0, a: 1}
+    gestureEndColor: {r: 1, g: 0.14656208, b: 0, a: 1}
+  healGestureAsset:
+    gesturePrefab: {fileID: 6527389762101700218, guid: 1324930a9963647efb1005aa7034480f, type: 3}
+    gestureLineRenderer: {fileID: 2107974079421262323, guid: 399116723463f4905be66668b9b39f87, type: 3}
+    activeTargetsHighLight: 4
+    selectTargetsHighLight: 5
+    gestureInitialColor: {r: 1, g: 0.8768307, b: 0, a: 0}
+    gestureEndColor: {r: 0.037613273, g: 1, b: 0, a: 0}
+  defendGestureAsset:
+    gesturePrefab: {fileID: 6527389762101700218, guid: 5527fa507dded4b2ab30467f1fafe6fb, type: 3}
+    gestureLineRenderer: {fileID: 2107974079421262323, guid: d6d102c1d8e9f423faf474c8e1454ab2, type: 3}
+    activeTargetsHighLight: 8
+    selectTargetsHighLight: 8
+    gestureInitialColor: {r: 1, g: 0.98039216, b: 0, a: 1}
+    gestureEndColor: {r: 0, g: 0.30588236, b: 1, a: 1}
+  energyShieldGestureAsset:
+    gesturePrefab: {fileID: 6527389762101700218, guid: 0ddf98713c73b4b8cbb8b4e3ae50fdc4, type: 3}
+    gestureLineRenderer: {fileID: 2107974079421262323, guid: dcca8ba7428234f8586a9e363aba57b0, type: 3}
+    activeTargetsHighLight: 6
+    selectTargetsHighLight: 7
+    gestureInitialColor: {r: 0, g: 0.3073907, b: 1, a: 1}
+    gestureEndColor: {r: 0, g: 1, b: 0.88881755, a: 1}
+  specialAttackGestureAsset:
+    gesturePrefab: {fileID: 6527389762101700218, guid: 32c6f9f43696645ed9f229b2aba0363b, type: 3}
+    gestureLineRenderer: {fileID: 2107974079421262323, guid: 369635ed3906a4264a1358314b6410b8, type: 3}
+    activeTargetsHighLight: 3
+    selectTargetsHighLight: 1
+    gestureInitialColor: {r: 0, g: 0.8183851, b: 1, a: 1}
+    gestureEndColor: {r: 1, g: 0, b: 0, a: 1}

@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
+  m_Name: divineIntervention
+  m_EditorClassIdentifier: 
+  itemName: Divine Intervention
+  price: 100
+  available: 0
+  itemData: {fileID: 11400000, guid: cb8d40f672e1b446884947f527248567, type: 2}
+  itemClass: Paladin
+  itemType: Destructive Consumable
+  itemIcon: {fileID: 21300000, guid: e6094935b16dafd46840af7cb757c906, type: 3}
+  healthBoost: 0
+  strengthBoost: 0
+  dexterityBoost: 0
+  intelligenceBoost: 0
+  wisdomBoost: 0
+  charismaBoost: 0
+  defensePowerBoost: 0
+  speedBoost: 0
+  magicPowerBoost: 0
+  criticalHitChanceBoost: 0
+  criticalHitDamageBoost: 0
+  accuracyBoost: 0
+  uniqueItemID: 2
+  description: A massive burst of divine energy, dealing 100 points of damage to
+    enemies within a 10-unit radius and potentially stunning them for a long duration.
+  specialPowers: 
+  areaOfEffectRadius: 10
+  freezeDuration: 0
+  poisonDuration: 0
+  healingAmount: 0
+  damage: 100
+  areaOfEffect: 0
+  stunDuration: 0
+  actionType: 0
+  consumableItemDescription: 
+  powerType: 0
+  power1: 0
+  power2: 0
+  powerFormula: 
+  hitChance: 0
+  itemActionTargetType: 0
+  afflictionType: 0
+  duration: 0
+  itemActions:
+  - heroAbilityActionId: 2
+    heroAbilityActionName: '100 points of damage to enemies '
+    heroAbilitydescription: 
+    hitChance: 1
+    actionType: 0
+    powerType: 0
+    power1: 100
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 2
+    afflictionType: 5
+  AttackDuration: 0.5
+  itemEffectGameObject: {fileID: 1183884577445174, guid: 20808be4addbd9c4e9cc9d468a0e9a48, type: 3}
