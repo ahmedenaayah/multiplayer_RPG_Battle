@@ -264,7 +264,7 @@ namespace Ares.Examples
                 hpBar.gameObject.SetActive(true);
 
                 characterOutline = characterMeshRenderer.gameObject.AddComponent<OutlineActor>();
-                characterOutline.OutlineWidth = 5;
+               // characterOutline.OutlineWidth = 5;
             }
            
         }

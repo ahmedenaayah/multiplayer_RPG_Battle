@@ -68,7 +68,7 @@ namespace Ares.Examples
 
                 for (var i = 0; i < actorTarget.Length; i++)
                 {
-                    Debug.LogError("ATTACKING  " + actorTarget[i].DisplayName);
+                    Debug.Log("ATTACKING  " + actorTarget[i].DisplayName);
                     SpawnAttackHitEffectProjectile.Instance.firePoint = effectLaunchPosition ? effectLaunchPosition.gameObject : gameObject;
 
                     var hitPoint = actorTarget[i].GetComponent<ThrowAttack>().effectHitPosition.gameObject;

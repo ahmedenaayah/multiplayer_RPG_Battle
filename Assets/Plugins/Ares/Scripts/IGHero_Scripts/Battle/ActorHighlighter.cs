@@ -65,10 +65,11 @@ public class ActorHighlighter : ScriptableObject
 
             targetActorRef = null;
 
-
-            actor.actorComponentHolder.characterOutline.enabled = true;
-            actor.actorComponentHolder.characterOutline.OutlineColor = currentActorOutlineColor;
-            
+            if (actor.actorComponentHolder.characterOutline)
+            {
+                actor.actorComponentHolder.characterOutline.enabled = true;
+                actor.actorComponentHolder.characterOutline.OutlineColor = currentActorOutlineColor;
+            }
 
             attackActorRef = actor;
             actor.actorTurn = true;
@@ -85,10 +86,12 @@ public class ActorHighlighter : ScriptableObject
             }
             targetActorRef.Add(actor);
 
-
-            actor.actorComponentHolder.characterOutline.enabled = true;
-            actor.actorComponentHolder.characterOutline.OutlineColor = targetActorOutlineColor;
-                actor.hasMaterial = true;
+            if (actor.actorComponentHolder.characterOutline)
+            {
+                actor.actorComponentHolder.characterOutline.enabled = true;
+                actor.actorComponentHolder.characterOutline.OutlineColor = targetActorOutlineColor;
+            }
+            actor.hasMaterial = true;
             
         }
         else if (highlight == HighlightType.Defend)
@@ -103,10 +106,12 @@ public class ActorHighlighter : ScriptableObject
                 {
                     return;
                 }
-                actor.actorComponentHolder.characterOutline.enabled = false;
+                if (actor.actorComponentHolder.characterOutline)
+                    actor.actorComponentHolder.characterOutline.enabled = false;
             }
             else
             {
+                if(actor.actorComponentHolder.characterOutline)
                 actor.actorComponentHolder.characterOutline.enabled = false;
             }
             actor.hasMaterial = false;

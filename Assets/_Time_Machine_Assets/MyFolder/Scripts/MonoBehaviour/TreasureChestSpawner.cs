@@ -212,7 +212,8 @@ public class TreasureChestSpawner : MonoBehaviour
                 {
                     questItem.questItemID = questItemID++;
                     questItemHandler.questItems.Add(questItem);
-                }
+                    questItem.rewardType = Currentworld.Battles[i].rewardItem;
+                } 
             }
             else
             {
@@ -229,7 +230,7 @@ public class TreasureChestSpawner : MonoBehaviour
                 questItemHandler.questItems.Add(questItem);
                 questItem.isBossBattleItem = true;
             }
-          if(questItem)  questItem.rewardType = Currentworld.Battles[i].rewardItem;
+         // if(questItem)  questItem.rewardType = Currentworld.Battles[i].rewardItem;
         }
 
 
