@@ -543,7 +543,8 @@ public class PlayerPrefsConfiguration : MonoBehaviour
         PlayerPrefs.SetInt( consumableItemID + PlayerPrefsConfiguration.consumable_item_id, consumableItemAmount);
     }
     public static int GetConsumableItemAmount( int consumableItemID)
-    {
+    {//todelete
+        return 3;
         if (isTutorialEnabled())
         {
             return 3;
@@ -558,7 +559,9 @@ public class PlayerPrefsConfiguration : MonoBehaviour
 
     public static bool HasConsumableItemUnlocked(int consumableItemID)                             //Hero Armour
     {
-       var status =  PlayerPrefs.GetInt("availabity" + consumableItemID + PlayerPrefsConfiguration.consumable_item_id,0);
+       //todelete
+       return true;
+        var status =  PlayerPrefs.GetInt("availabity" + consumableItemID + PlayerPrefsConfiguration.consumable_item_id,0);
 
         return status == 1 ? true : false;
     }
