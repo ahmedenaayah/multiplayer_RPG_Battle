@@ -20,9 +20,9 @@ namespace Ares.Examples
         /// </summary>       
         public void InitReferences(Actor actorRef)
         {
-           // actor = actorRef;
-           // defendAbility = actor.Abilities[1].Data;
-          //  actor.OnAbilityStart.AddListener(OnAbilityStart);
+            actor = actorRef;
+          defendAbility = actor.Abilities[1].Data;
+            actor.OnAbilityStart.AddListener(OnAbilityStart);
         }
 
         /// <summary>
