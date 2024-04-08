@@ -86,15 +86,15 @@ MonoBehaviour:
       to its final rest.
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
-      heroAbilityActionName: Heal one Hero
-      heroAbilitydescription: Heal one Hero
+      heroAbilityActionName: Damage one enemy
+      heroAbilitydescription: Damages one enemy
       hitChance: 1
-      actionType: 1
+      actionType: 0
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: TARGET_MAX_HP
-      heroAbilityActionTargetType: 5
+      powerFormula: CASTER_ATTACK
+      heroAbilityActionTargetType: 4
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}

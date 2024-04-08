@@ -90,12 +90,12 @@ public class LoadBattleScene : MonoBehaviour
                     questItemHandler.helpPopupScreen.SetActive(true);
                     // Array of text variants
                     string[] textVariants = new string[]
-          {
-            "Prepare for the Boss Battle!\nFirst, clear all quest items.\nEnhance your hero's stats and expand your inventory by defeating the formidable boss!",
-            "Boss Battle awaits!\nBegin by clearing all quest items.\nImprove your hero's stats and inventory by conquering the powerful boss!",
-            "The Boss Battle is here!\nTo participate, start by clearing all quest items.\nStrengthen your hero and collect more items by facing the mighty boss!",
-            "Boss Battle time!\nClear all quest items first.\nBoost your hero's stats and gather items by challenging the formidable boss!",
-          };
+                    {
+                    "Prepare for the Boss Battle!\nFirst, clear all quest items.\nEnhance your hero's stats and expand your inventory by defeating the formidable boss!",
+                    "Boss Battle awaits!\nBegin by clearing all quest items.\nImprove your hero's stats and inventory by conquering the powerful boss!",
+                    "The Boss Battle is here!\nTo participate, start by clearing all quest items.\nStrengthen your hero and collect more items by facing the mighty boss!",
+                    "Boss Battle time!\nClear all quest items first.\nBoost your hero's stats and gather items by challenging the formidable boss!",
+                    };
                     // Randomly select one variant from the array
                     int randomVariantIndex = UnityEngine.Random.Range(0, textVariants.Length);
 

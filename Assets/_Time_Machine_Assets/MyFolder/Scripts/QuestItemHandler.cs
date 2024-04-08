@@ -13,11 +13,12 @@ public class QuestItemHandler : MonoBehaviour
     public StatEnhancerItem[] statEnhancer_Items;
 
     public GameObject questItemAccomplishedScreen;
+    public Image iconImage;
     public TextMeshProUGUI questItemPopUpText;
     public TextMeshProUGUI questItemNameText;
 
-    public Image iconImage;
     public GameObject bossQuestItemAccomplishedScreen;
+    public Image bossIconImage;
     public TextMeshProUGUI bossPopUpText;
 
     public GameObject helpPopupScreen;
@@ -51,17 +52,17 @@ public class QuestItemHandler : MonoBehaviour
                 var questItem = questItems[i];
                 if (questItem.questItemID == battleQuestItemID)
                 {
-                    PlayerPrefsConfiguration.SetCurrentWorldItemStatus(questItem.questItemID,true);
+                    PlayerPrefsConfiguration.SetCurrentWorldItemStatus(questItem.questItemID, true);
 
-                    if(questItem.rewardType == Battle.RewardItem.consumable)
+                    if (questItem.rewardType == Battle.RewardItem.consumable)
                     {
                         int randomVariant = UnityEngine.Random.Range(1, 4); // Generate a random number between 1 and 3
 
-                        var item =  RewardConsumableItem();
+                        var item = RewardConsumableItem();
                         iconImage.sprite = consumable_Items[item].itemIcon;
-                        questItemNameText.text = "You got < size = 35 >< color = yellow >" + consumable_Items[item].itemName;
-                        if (randomVariant==1)
-                        questItemPopUpText.text = "Congratulations!\n" + consumable_Items[item].itemName + " Consumable Item Unlocked\nVisit the Inventory Panel to access it\nEnhance your Battle Experience!";
+                        questItemNameText.text = "You got <size=35 ><color=yellow>" + consumable_Items[item].itemName;
+                        if (randomVariant == 1)
+                            questItemPopUpText.text = "Congratulations!\n" + consumable_Items[item].itemName + " Consumable Item Unlocked\nVisit the Inventory Panel to access it\nEnhance your Battle Experience!";
 
                         else if (randomVariant == 2)
                             questItemPopUpText.text = "New Consumable Item Unlocked!\n" + consumable_Items[item].itemName + "\nHead to the Inventory Panel to use it\nPrepare for an Improved Battle Experience!";
@@ -69,39 +70,40 @@ public class QuestItemHandler : MonoBehaviour
                         else if (randomVariant == 3)
                             questItemPopUpText.text = "Unlocked: " + consumable_Items[item].itemName + " Consumable Item\nVisit the Inventory Panel to equip\nEnhance Your Battle Skills!";
 
-                       
+
                     }
                     else if (questItem.rewardType == Battle.RewardItem.StatEnhancer)
                     {
                         var item = RewardStatEnhancerItem();
                         iconImage.sprite = statEnhancer_Items[item].itemIcon;
-                        questItemNameText.text = "You got < size = 35 >< color = yellow >"+ statEnhancer_Items[item].itemName;
+                        questItemNameText.text = "You got <size=35><color=yellow>" + statEnhancer_Items[item].itemName;
 
                         string[] textVariants = new string[]
-      {
-            $"{statEnhancer_Items[item].itemName} StatEnhancer Item\nUnlocked\nCheck out the Hero Codex\nEnhance your heroes' stats for an immersive battle experience!",
-            $"Unleash the power of {statEnhancer_Items[item].itemName} StatEnhancer!\nUnlock now and explore the Hero Codex.\nElevate your heroes' stats for epic battles!",
-            $"{statEnhancer_Items[item].itemName} StatEnhancer is now at your disposal!\nVisit the Hero Codex and supercharge your heroes' stats for intense battles!",
-      };
+                        {
+                            $"{statEnhancer_Items[item].itemName} StatEnhancer Item\nUnlocked\nCheck out the Hero Codex\nEnhance your heroes' stats for an immersive battle experience!",
+                            $"Unleash the power of {statEnhancer_Items[item].itemName} StatEnhancer!\nUnlock now and explore the Hero Codex.\nElevate your heroes' stats for epic battles!",
+                            $"{statEnhancer_Items[item].itemName} StatEnhancer is now at your disposal!\nVisit the Hero Codex and supercharge your heroes' stats for intense battles!",
+                        };
 
                         // Randomly select one variant from the array
                         int randomVariantIndex = UnityEngine.Random.Range(0, textVariants.Length);
 
                         // Display the randomly selected text variant
                         questItemPopUpText.text = textVariants[randomVariantIndex];
-                        
+
                     }
                     else if (questItem.rewardType == Battle.RewardItem.Coins)
                     {
                         iconImage.sprite = coinsIcon;
 
                         var rewardedCoins = RewardCoins();
+                        questItemNameText.text = "You got <size=35><color=yellow>" + rewardedCoins + "</color></size> coins";
                         string[] textVariants = new string[]
-       {
-            $"{rewardedCoins} Coins\nRewarded\nYou can now increase the availability of consumable items in the Shop Panel.\nHead to the shop and enhance your inventory!",
-            $"Congratulations!\nYou've earned {rewardedCoins} Coins.\nVisit the Shop Panel to expand your consumable item selection.\nPrepare for new adventures!",
-            $"You've been rewarded with {rewardedCoins} Coins!\nUnlock more consumable items in the Shop Panel.\nExplore the shop for exciting new choices!",
-       };
+                        {
+                            $"nYou can now increase the availability of consumable items in the Shop Panel.\nHead to the shop and enhance your inventory!",
+                            $"Congratulations!\nYou've earned {rewardedCoins} Coins.\nVisit the Shop Panel to expand your consumable item selection.\nPrepare for new adventures!",
+                            $"You've been rewarded with {rewardedCoins} Coins!\nUnlock more consumable items in the Shop Panel.\nExplore the shop for exciting new choices!",
+                        };
 
                         // Randomly select one variant from the array
                         int randomVariantIndex = UnityEngine.Random.Range(0, textVariants.Length);
@@ -114,18 +116,41 @@ public class QuestItemHandler : MonoBehaviour
                         iconImage.sprite = gemsIcon;
 
                         var rewardedGems = RewardGems();
+                        questItemNameText.text = "You got <size=35><color=yellow>" + rewardedGems + "</color></size> gems";
                         string[] textVariants = new string[]
-       {
-            $"{rewardedGems} Gems\nRewarded\nYou can now increase the availability of Stat Enhancer items in the Shop Panel.\nExplore the shop and empower your heroes!",
-            $"Great job!\nYou've earned {rewardedGems} Gems.\nVisit the Shop Panel to expand your Stat Enhancer item collection.\nPrepare for epic battles!",
-            $"You've been rewarded with {rewardedGems} Gems!\nUnlock more Stat Enhancer items in the Shop Panel.\nEmbark on a shopping spree for your heroes!",
-       };
+                        {
+                            $"You can now increase the availability of Stat Enhancer items in the Shop Panel.\nExplore the shop and empower your heroes!",
+                            $"Great job!\nYou've earned {rewardedGems} Gems.\nVisit the Shop Panel to expand your Stat Enhancer item collection.\nPrepare for epic battles!",
+                            $"You've been rewarded with {rewardedGems} Gems!\nUnlock more Stat Enhancer items in the Shop Panel.\nEmbark on a shopping spree for your heroes!",
+                        };
 
                         // Randomly select one variant from the array
                         int randomVariantIndex = UnityEngine.Random.Range(0, textVariants.Length);
 
                         // Display the randomly selected text variant
                         questItemPopUpText.text = textVariants[randomVariantIndex];
+                    }
+                    else if (questItem.rewardType == Battle.RewardItem.Hero)
+                    {
+                        bossIconImage.sprite = managerScript.Currentworld.windowImage;
+                        var heroName = managerScript.Currentworld.HeroName;
+                        var heroNameWithEffect = "<size=35><color=yellow> " + heroName + " </color></size>";
+                        string[] textVariants = new string[]
+                        {
+                            $"Congratulations on completing the Boss Quest Item!\n{heroNameWithEffect} is now Unlocked.\nYou have a new team member!\nAdditionally, a new map is now unlocked!\nExplore the new world.",
+                            $"Boss Quest Item accomplished!\n{heroNameWithEffect} has been Unlocked.\nYou've gained a new team member!\nPlus, a new map is now accessible!\nDiscover the new world.",
+                            $"Great job on the Boss Quest Item!\nYou've unlocked {heroNameWithEffect}.\nA new team member is now yours!\nAnd guess what? A new map is open for exploration!\nEmbark on a journey into the unknown!",
+                            $"You've successfully completed the Boss Quest Item!\n{heroNameWithEffect} is now yours.\nWelcome your new team member!\nIn addition, a new map has been revealed!\nGet ready to explore the uncharted territories!",
+                        };
+
+                        // Randomly select one variant from the array
+                        int randomVariantIndex = UnityEngine.Random.Range(0, textVariants.Length);
+
+                        // Display the randomly selected text variant
+                        bossPopUpText.text = textVariants[randomVariantIndex];
+
+                        bossQuestItemAccomplishedContinueButton.onClick.RemoveAllListeners();
+                        bossQuestItemAccomplishedContinueButton.onClick.AddListener(ContinueToMapSelection);
                     }
                 }
             }
@@ -173,25 +198,6 @@ public class QuestItemHandler : MonoBehaviour
         if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
             bossQuestItemAccomplishedScreen.SetActive(true);
-
-            var currentWorld = PlayerPrefsConfiguration.GetCurrentWorldID();
-            var heroName = managerScript.worldData.worlds[currentWorld].HeroName;
-            string[] textVariants = new string[]
-      {
-            $"Congratulations on completing the Boss Quest Item!\n{heroName} is now Unlocked.\nYou have a new team member!\nAdditionally, a new map is now unlocked!\nExplore the new world.",
-            $"Boss Quest Item accomplished!\n{heroName} has been Unlocked.\nYou've gained a new team member!\nPlus, a new map is now accessible!\nDiscover the new world.",
-            $"Great job on the Boss Quest Item!\nYou've unlocked {heroName}.\nA new team member is now yours!\nAnd guess what? A new map is open for exploration!\nEmbark on a journey into the unknown!",
-            $"You've successfully completed the Boss Quest Item!\n{heroName} is now yours.\nWelcome your new team member!\nIn addition, a new map has been revealed!\nGet ready to explore the uncharted territories!",
-      };
-
-            // Randomly select one variant from the array
-            int randomVariantIndex = UnityEngine.Random.Range(0, textVariants.Length);
-
-            // Display the randomly selected text variant
-            bossPopUpText.text = textVariants[randomVariantIndex];
-
-            bossQuestItemAccomplishedContinueButton.onClick.RemoveAllListeners();
-            bossQuestItemAccomplishedContinueButton.onClick.AddListener(ContinueToMapSelection);
         }
         else
         {
@@ -279,5 +285,17 @@ public class QuestItemHandler : MonoBehaviour
         gems += rewardGems;
         PlayerPrefsConfiguration.SetUserGems(gems);
         return rewardGems;
+    }
+
+    public void Testing_1()
+    {
+        for (int i = 0; i < 6; i++) 
+        {
+            PlayerPrefsConfiguration.SetCurrentWorldItemStatus(i, true);
+        }
+    }
+    public void Testing()
+    {
+        PlayerPrefsConfiguration.SetCurrentWorldItemStatus(6, false);
     }
 }

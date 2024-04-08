@@ -45,7 +45,13 @@ public class UI_Manager : MonoBehaviour
         continueButtonBattleWonUI.onClick.RemoveAllListeners();
      
         mapButtonWon.onClick.AddListener(()=> {
+            
+            if(PlayerPrefsConfiguration.isBossBattleEnabled())
+            {
+                PlayerPrefsConfiguration.NewMapUnlockStatus(true);
+            }
             PlayerPrefsConfiguration.SetBattleWonStatus(true);
+
             ContinueToMap();
             RemoveButtonListeners();
 

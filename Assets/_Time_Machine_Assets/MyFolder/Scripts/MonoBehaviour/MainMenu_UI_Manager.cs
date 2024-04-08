@@ -820,7 +820,6 @@ public class MainMenu_UI_Manager : MonoBehaviour
         mapMaintainer.mapReferences = new MapMaintainer.MapReference[worldData.worlds.Count];
 
         levelWindowPrefabsArray = new GameObject[worldData.worlds.Count];
-        var currentWorldIndex = PlayerPrefsConfiguration.GetCurrentWorldID();
         for (int i = 0; i < worldData.worlds.Count; i++)
         {
             levelWindowPrefabsArray[i] = Instantiate(levelWindowPrefab, UI_Fields.LevelWindowsParentObject);

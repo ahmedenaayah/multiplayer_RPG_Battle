@@ -68,7 +68,19 @@ public class TreasureChestSpawner : MonoBehaviour
     public Transform RespawningTransfromAfterBattleLoss;
     private void Awake()
     {
-        Currentworld = worldData.worlds[PlayerPrefsConfiguration.GetCurrentWorldID()-1];
+        //Currentworld = worldData.worlds[PlayerPrefsConfiguration.GetCurrentWorldID() - 1];
+
+        //ADDING THE CONDITION FOR TEMPORARY PURPOSE, LATER REMOVE THE CONDITION AND UNCOMMENT THE ABOVE LINE
+
+        if(PlayerPrefsConfiguration.HasNewMapUnlocked())
+        {
+            Currentworld = worldData.worlds[PlayerPrefsConfiguration.GetCurrentWorldID() - 2];
+        }
+        else
+        {
+            Currentworld = worldData.worlds[PlayerPrefsConfiguration.GetCurrentWorldID() - 1];
+        }
+
 
         PlayerSpawningManager();
         SpawnPlayerAndItems_();
@@ -228,6 +240,7 @@ public class TreasureChestSpawner : MonoBehaviour
                 questItem = BossBattle.GetComponent<LoadBattleScene>();
                 questItem.questItemID = questItemID;
                 questItemHandler.questItems.Add(questItem);
+                questItem.rewardType = Currentworld.BossBattle.rewardItem;
                 questItem.isBossBattleItem = true;
             }
          // if(questItem)  questItem.rewardType = Currentworld.Battles[i].rewardItem;
