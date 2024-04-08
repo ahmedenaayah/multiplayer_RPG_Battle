@@ -64,8 +64,6 @@ public class TreasureChestSpawner : MonoBehaviour
     private Quaternion cameraRotation;
 
     public QuestItemHandler questItemHandler;
-
-    public Transform RespawningTransfromAfterBattleLoss;
     private void Awake()
     {
         //Currentworld = worldData.worlds[PlayerPrefsConfiguration.GetCurrentWorldID() - 1];

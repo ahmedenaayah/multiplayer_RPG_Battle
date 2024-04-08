@@ -6,6 +6,7 @@ using UnityEngine.UI;
 using TMPro;
 using Ares.Examples;
 using UnityEditor;
+using UnityEngine.Device;
 
 public class MainMenu_UI_Manager : MonoBehaviour
 {
@@ -31,7 +32,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
     [Space]
     
-    [SerializeField] private MainMenu_UI_Fields UI_Fields;
+    public MainMenu_UI_Fields UI_Fields;
 
     private GameObject[] HerosArray;
     private GameObject[] heroItems;
@@ -966,6 +967,20 @@ public class MainMenu_UI_Manager : MonoBehaviour
         var amount = PlayerPrefsConfiguration.GetConsumableItemAmount(heroesData.consumable_Items[itemIndex].uniqueItemID);
         InventoryItems_Con[itemIndex].GetComponentInChildren<TMP_Text>().text = (amount < 10 && amount != 0) ? "0" + amount : amount.ToString();
         itemWindows_Con[itemIndex].GetComponent<ShowItemsManager>().SetConsumbaleItemAmount();
+    }
+
+    private void AutoScroll(int levelIndex)
+    {
+        ScrollRect scrollRect = UI_Fields.worldSelectionScrollView;
+
+        var HLG = scrollRect.content.GetComponent<HorizontalLayoutGroup>();
+        float cellWidth = scrollRect.content.GetComponentInChildren<RectTransform>().rect.width + HLG.spacing;
+
+        float totalWidth = levelWindowPrefabsArray.Length * cellWidth;
+
+        float scrollToX = Mathf.Clamp(levelIndex * cellWidth, 0, totalWidth - scrollRect.viewport.rect.width);
+
+        scrollRect.content.anchoredPosition = new Vector2(-scrollToX, scrollRect.content.anchoredPosition.y);
     }
 }
 

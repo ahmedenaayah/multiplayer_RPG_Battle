@@ -4,7 +4,6 @@ using System.Collections.Generic;
 
 public class HomeSceneManager : MonoBehaviour
 {
-    [SerializeField] private MainMenu_UI_Fields menuReferences;
     public static HomeSceneManager Instance { get; private set; }
     [SerializeField] private TextMeshProUGUI[] coinsText;
     [SerializeField] private TextMeshProUGUI[] gemsText;
@@ -65,12 +64,4 @@ public class HomeSceneManager : MonoBehaviour
     {
        
     }
-    public void SwitchToWorldScreen()
-    {
-        menuReferences.WorldSelectionPanel.SetActive(true);
-        menuReferences.homeScreenPanel.SetActive(false);
-
-    }
-
-
 }

@@ -5,6 +5,7 @@ using UnityEngine;
 public class LevelManager : MonoBehaviour
 {
     [SerializeField] private World world;
+    [SerializeField] private MainMenu_UI_Manager uiManager;
 
     private void Awake()
     {
@@ -82,9 +83,8 @@ public class LevelManager : MonoBehaviour
 
 
             PlayerPrefsConfiguration.SetFirstTimeOnNewMapStaus(true);
-            HomeSceneManager.Instance.SwitchToWorldScreen();
-
-
+            uiManager.ShowScreen(uiManager.UI_Fields.WorldSelectionPanel);
+            uiManager.HideScreen(uiManager.UI_Fields.homeScreenPanel);
         }
     }
 

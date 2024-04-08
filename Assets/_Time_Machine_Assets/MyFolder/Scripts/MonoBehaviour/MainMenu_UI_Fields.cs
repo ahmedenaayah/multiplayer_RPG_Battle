@@ -208,6 +208,8 @@ public class MainMenu_UI_Fields : MonoBehaviour
     public TMP_Text LevelInfo_Text;
     public TMP_Text LevelsCompleted;
 
+    //WORLD SELECTION PANEL
+    public ScrollRect worldSelectionScrollView;
 
     [HideInInspector]
     public bool setSlider = false;
