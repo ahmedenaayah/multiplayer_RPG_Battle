@@ -10,7 +10,7 @@ using UnityEngine.UIElements;
 public class LoadBattleScene : MonoBehaviour
 {
     public Battle.RewardItem rewardType;
-    private QuestItemHandler questItemHandler;
+    [HideInInspector] public QuestItemHandler questItemHandler;
     private GameObject player;
 
     public int questItemID;
@@ -26,7 +26,6 @@ public class LoadBattleScene : MonoBehaviour
 
     private void Start()
     {
-        questItemHandler = GameObject.FindGameObjectWithTag("ItemsSpawningManager").GetComponent<QuestItemHandler>();
         player = Camera.main.GetComponent<CameraFollow>().target.gameObject.transform.parent.gameObject;
 
         questItemUnlock = PlayerPrefsConfiguration.HasCurrentWorldQuestItemAccomplished(questItemID);

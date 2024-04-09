@@ -82,6 +82,7 @@ public class TreasureChestSpawner : MonoBehaviour
 
         PlayerSpawningManager();
         SpawnPlayerAndItems_();
+        questItemHandler.GetReferenceToManagerScript(this);
     }
     private void PlayerSpawningManager()
     {
@@ -221,8 +222,8 @@ public class TreasureChestSpawner : MonoBehaviour
                 if (questItem)
                 {
                     questItem.questItemID = questItemID++;
-                    questItemHandler.questItems.Add(questItem);
                     questItem.rewardType = Currentworld.Battles[i].rewardItem;
+                    questItemHandler.questItems.Add(questItem);
                 } 
             }
             else
@@ -241,7 +242,7 @@ public class TreasureChestSpawner : MonoBehaviour
                 questItem.rewardType = Currentworld.BossBattle.rewardItem;
                 questItem.isBossBattleItem = true;
             }
-         // if(questItem)  questItem.rewardType = Currentworld.Battles[i].rewardItem;
+            questItem.questItemHandler = questItemHandler;
         }
 
 

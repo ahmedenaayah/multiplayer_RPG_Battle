@@ -11,10 +11,10 @@ public class LevelManager : MonoBehaviour
     {
         if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
-            Debug.Log("********* New Level is unlocked ***********");
-
             var currentWorldIndex = PlayerPrefsConfiguration.GetCurrentWorldID()-1;
             World_Data curentWorld = null;
+
+            var firstTimeGameLaunchCondition = currentWorldIndex <= 0;
 
             if (currentWorldIndex <= 0)
             {
@@ -26,11 +26,10 @@ public class LevelManager : MonoBehaviour
 
                 for (int i = 1; i <= 27; i++)
                 {
-                    //PlayerPrefsConfiguration.SetConsumableItemAmount(i, 3);
-
                     if (i <= 3)
                     {
                         PlayerPrefsConfiguration.SetConsumableItemAvailablity(i, true);
+                        PlayerPrefsConfiguration.SetConsumableItemAmount(i, 1);
                     }
                     else
                     {
@@ -39,11 +38,10 @@ public class LevelManager : MonoBehaviour
                 }
                 for (int i = 1; i <= 148; i++)
                 {
-                    //PlayerPrefsConfiguration.SetStatItemAmount(i, 3);
-
                     if (i <= 3)
                     {
                         PlayerPrefsConfiguration.SetStatItemAvailablity(i, true);
+                        PlayerPrefsConfiguration.SetStatItemAmount(i, 1);
                     }
                     else
                     {
@@ -58,6 +56,7 @@ public class LevelManager : MonoBehaviour
                 var unlockHeroID = curentWorld.HeroToUnlock.GetComponent<Ares.Examples.ThrowAttack>().actorID;
                 PlayerPrefsConfiguration.UnlockHero(unlockHeroID);
             }
+
             //Reset Item Player Pref
             PlayerPrefsConfiguration.ResetWorldQuestItemPlayerPref();
             for (int i = 1; i <= curentWorld.Battles.Count + 1; i++)  /// reset quest item status NOTE : +1 for boss quest item count
@@ -83,8 +82,12 @@ public class LevelManager : MonoBehaviour
 
 
             PlayerPrefsConfiguration.SetFirstTimeOnNewMapStaus(true);
-            uiManager.ShowScreen(uiManager.UI_Fields.WorldSelectionPanel);
-            uiManager.HideScreen(uiManager.UI_Fields.homeScreenPanel);
+
+            if (!firstTimeGameLaunchCondition)
+            {
+                uiManager.ShowScreen(uiManager.UI_Fields.WorldSelectionPanel);
+                uiManager.HideScreen(uiManager.UI_Fields.homeScreenPanel);
+            }
         }
     }
 

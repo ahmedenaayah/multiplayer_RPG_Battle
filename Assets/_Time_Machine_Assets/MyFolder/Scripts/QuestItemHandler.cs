@@ -39,8 +39,6 @@ public class QuestItemHandler : MonoBehaviour
     public Slider sliderForSixBattle;
     void Awake()   
     {
-        managerScript = gameObject.GetComponent<TreasureChestSpawner>();
-
         var slider = questItems.Count == 5 ? sliderForFiveBattle : sliderForSixBattle;
         slider.transform.parent.gameObject.SetActive(true);
 
@@ -216,9 +214,12 @@ public class QuestItemHandler : MonoBehaviour
     }
     public void StopPlayerControls()
     {
+
     }
     public void ResumePlayerControls()
-    { }
+    { 
+    
+    }
 
     public int RewardConsumableItem()
     {
@@ -229,8 +230,9 @@ public class QuestItemHandler : MonoBehaviour
             if (PlayerPrefsConfiguration.HasConsumableItemUnlocked(itemID) == false)
             {
                 PlayerPrefsConfiguration.SetConsumableItemAvailablity(itemID,true);
+                PlayerPrefsConfiguration.SetConsumableItemAmount(itemID, PlayerPrefsConfiguration.GetConsumableItemAmount(itemID) + 1);
                 hasRewarded = true;
-                return itemID;
+                return i;
                 
             }
         }
@@ -254,8 +256,9 @@ public class QuestItemHandler : MonoBehaviour
             if (PlayerPrefsConfiguration.HasStatItemUnlocked(itemID) == false)
             {
                 PlayerPrefsConfiguration.SetStatItemAvailablity(itemID, true);
+                PlayerPrefsConfiguration.SetStatItemAmount(itemID,PlayerPrefsConfiguration.GetStatItemAmount(itemID) + 1);
                 hasRewarded = true;
-                return itemID;
+                return i;
 
             }
         }
@@ -285,6 +288,11 @@ public class QuestItemHandler : MonoBehaviour
         gems += rewardGems;
         PlayerPrefsConfiguration.SetUserGems(gems);
         return rewardGems;
+    }
+
+    public void GetReferenceToManagerScript(TreasureChestSpawner managerScript)
+    {
+        this.managerScript = managerScript;
     }
 
     public void Testing_1()
