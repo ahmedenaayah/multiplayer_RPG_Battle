@@ -16,7 +16,13 @@ public class swipe : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-
+        pos = new float[transform.childCount];
+        float distance = 1f / (pos.Length - 1f);
+        for (int i = 0; i < pos.Length; i++)
+        {
+            pos[i] = distance * i;
+        }
+        StartCoroutine(AutoScroll());
     }
 
     // Update is called once per frame
@@ -66,7 +72,7 @@ public class swipe : MonoBehaviour
                 imageContent.transform.GetChild(i).localScale = Vector2.Lerp(imageContent.transform.GetChild(i).localScale, new Vector2(2f, 2f), 0.1f);
 
 
-//                imageContent.transform.GetChild(i).GetComponent<Image>().color = colors[1];
+                //                imageContent.transform.GetChild(i).GetComponent<Image>().color = colors[1];
                 for (int j = 0; j < pos.Length; j++)
                 {
                     if (j != i)
@@ -96,8 +102,18 @@ public class swipe : MonoBehaviour
                 }
             }
         }
+    }
 
-
+    // UI_Fields.LevelWindowsParentObject.GetComponent<swipe>().ScrollToItem(PlayerPrefsConfiguration.GetCurrentWorldID());
+    IEnumerator AutoScroll()
+    {
+        int index = 0;
+        while (true) // Infinite loop
+        {
+            ScrollToItem(PlayerPrefsConfiguration.GetCurrentWorldID()-1);
+            index = (index + 1) % pos.Length; // Cycle through the indices
+            yield return new WaitForSeconds(10); // Wait for 5 seconds
+        }
     }
 
     private void GecisiDuzenle(float distance, float[] pos, Button btn)
@@ -134,6 +150,17 @@ public class swipe : MonoBehaviour
             }
         }
 
-       
+    
+
+    }
+
+    public void ScrollToItem(int itemIndex)
+    {
+        if (itemIndex >= 0 && itemIndex < pos.Length)
+        {
+            float targetPos = pos[itemIndex];
+            scrollbar.GetComponent<Scrollbar>().value = Mathf.Lerp(scrollbar.GetComponent<Scrollbar>().value, targetPos, 0.00000000001f);
+            scroll_pos = targetPos; // Update scroll_pos to ensure smooth transition in Update
+        }
     }
 }
