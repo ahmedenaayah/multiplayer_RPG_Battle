@@ -297,7 +297,7 @@ public class QuestItemHandler : MonoBehaviour
 
     public void Testing_1()
     {
-        for (int i = 0; i < 6; i++) 
+        for (int i = 0; i < questItems.Count; i++) 
         {
             PlayerPrefsConfiguration.SetCurrentWorldItemStatus(i, true);
         }
