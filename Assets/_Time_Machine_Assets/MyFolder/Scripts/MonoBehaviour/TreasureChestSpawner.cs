@@ -109,10 +109,11 @@ public class TreasureChestSpawner : MonoBehaviour
         {
             if (Currentworld.WorldUse == 1)
             {
+                UnityEngine.Debug.Log(currentQuestItemId);
                 playerPosition = playerRespawningTransforms_1[currentQuestItemId].position; // -1 is because array starts
                 playerRotation = playerRespawningTransforms_1[currentQuestItemId].rotation; // from 0 and quest is from 1
             }
-            else
+            else if (Currentworld.WorldUse == 2)
             {
                 playerPosition = playerRespawningTransforms_2[currentQuestItemId].position;
                 playerRotation = playerRespawningTransforms_2[currentQuestItemId].rotation;
