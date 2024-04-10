@@ -256,23 +256,6 @@ public class TreasureChestSpawner : MonoBehaviour
         }
     }
 
-    private void Update()
-    {
-        if (UnityEngine.Input.GetKeyDown(KeyCode.KeypadEnter))
-        {
-            PlayerPrefsConfiguration.SetPlayerPosition(PlayerGameObject.transform.position);
-            PlayerPrefsConfiguration.SetCameraPosition(gameCamera.transform.position);
-            print(gameCamera.transform.position);
-        }
-
-        if(UnityEngine.Input.GetKeyDown(KeyCode.Space))
-        {
-            PlayerGameObject.transform.position = PlayerPrefsConfiguration.GetPlayerPosition();
-            gameCamera.transform.position = PlayerPrefsConfiguration.GetCameraPosition();
-            print(gameCamera.transform.position);
-        }
-    }
-
     //private GameObject spawnPoints;
     //private void Start()
     //{
