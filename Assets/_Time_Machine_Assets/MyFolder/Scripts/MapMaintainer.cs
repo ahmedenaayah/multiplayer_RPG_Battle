@@ -32,8 +32,7 @@ public class MapMaintainer
                 else
                 {
                     // Lock Remaining Maps
-                    //map.LockMap();
-                    map.UnlockMap();
+                    map.LockMap();
                 }
             }
         }
