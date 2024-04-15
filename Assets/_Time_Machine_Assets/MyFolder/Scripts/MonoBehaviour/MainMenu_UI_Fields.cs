@@ -20,6 +20,7 @@ public class MainMenu_UI_Fields : MonoBehaviour
 
     //HEROS PANEL FIELDS
 
+    public Image Hero_Image;
     public TMP_Text Hero_Name;
     public TMP_Text Hero_Description;
     public TMP_Text Hero_Class;

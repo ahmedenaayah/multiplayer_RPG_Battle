@@ -279,6 +279,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
     {
         Character heroData = heroesData.data[heroIndex];
 
+        UI_Fields.Hero_Image.sprite = heroData.icon;
         UI_Fields.Hero_Name.text = heroData.characterName;
         UI_Fields.Hero_Class.text = heroData.characterClass.ToString();
         UI_Fields.Hero_Description.text = heroData.appearance;
