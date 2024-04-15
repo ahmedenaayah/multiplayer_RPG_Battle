@@ -839,11 +839,16 @@ public class MainMenu_UI_Manager : MonoBehaviour
             var windowImage = levelWindowPrefabsArray[i].GetComponentInChildren<Image>();
             windowImage.sprite = worldData.worlds[i].windowImage;
 
-            var worldTitleText = levelWindowPrefabsArray[i].GetComponentInChildren<TMP_Text>();
+            var levelText = levelWindowPrefabsArray[i].GetComponentInChildren<TMP_Text>();
+            levelText.text = "Level " + worldData.worlds[i].level.ToString();
+
+            var detailsParent = levelWindowPrefabsArray[i].GetComponentInChildren<ReferenceHolder>().gameObject;
+
+            var worldTitleText = detailsParent.transform.GetChild(1).GetComponent<TMP_Text>();
             worldTitleText.text = worldData.worlds[i].worldTitle;
 
-            var levelText = levelWindowPrefabsArray[i].GetComponentInChildren<ReferenceHolder>().gameObject.GetComponent<TMP_Text>();
-            levelText.text = "Level " + worldData.worlds[i].level.ToString();
+            var heroNameText = detailsParent.transform.GetChild(2).GetComponent<TMP_Text>();
+            heroNameText.text = heroesData.data[i].characterName;
 
             var lockImageObject = levelWindowPrefabsArray[i].transform.Find("Lock").gameObject;
             var frame = levelWindowPrefabsArray[i].transform.Find("CharacterBgFrame").gameObject.GetComponent<Image>();
