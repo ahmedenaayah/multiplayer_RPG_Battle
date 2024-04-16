@@ -284,23 +284,14 @@ public class MainMenu_UI_Manager : MonoBehaviour
         UI_Fields.Hero_Class.text = heroData.characterClass.ToString();
         UI_Fields.Hero_Description.text = heroData.appearance;
 
+        //var currentHp = PlayerPrefsConfiguration.GetCurrentHpOfHero(0, heroData.heroId);
+        //var maxHp = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(0, heroData.heroId);
+
         UI_Fields.Hero_healthText.text = ((int)heroData.health).ToString();
         UI_Fields.Hero_healthSlider.value = (int)heroData.health / 100;
 
         UI_Fields.Hero_strengthText.text = ((int)heroData.strength).ToString();
         UI_Fields.Hero_strengthSlider.value = heroData.strength / 10;
-
-        UI_Fields.Hero_dexterityText.text = ((int)heroData.dexterity).ToString();
-        UI_Fields.Hero_dexteritySlider.value = (int)heroData.dexterity / 10;
-
-        UI_Fields.Hero_intelligenceText.text = ((int)heroData.intelligence).ToString();
-        UI_Fields.Hero_intelligenceSlider.value = (int)heroData.intelligence / 10;
-
-        UI_Fields.Hero_wisdomText.text = ((int)heroData.wisdom).ToString();
-        UI_Fields.Hero_wisdomSlider.value = (int)heroData.wisdom / 10;
-
-        UI_Fields.Hero_charismaText.text = ((int)heroData.charisma).ToString();
-        UI_Fields.Hero_charismaSlider.value = (int)heroData.charisma / 10;
 
         UI_Fields.Hero_defensePowerText.text = ((int)heroData.defensePower).ToString();
         UI_Fields.Hero_defensePowerSlider.value = (int)heroData.defensePower / 10;
@@ -308,17 +299,29 @@ public class MainMenu_UI_Manager : MonoBehaviour
         UI_Fields.Hero_speedText.text = ((int)heroData.speed).ToString();
         UI_Fields.Hero_speedSlider.value = (int)heroData.speed / 10;
 
-        UI_Fields.Hero_magicPowerText.text = ((int)heroData.magicPower).ToString();
-        UI_Fields.Hero_magicPowerSlider.value = (int)heroData.magicPower / 10;
+        //UI_Fields.Hero_dexterityText.text = ((int)heroData.dexterity).ToString();
+        //UI_Fields.Hero_dexteritySlider.value = (int)heroData.dexterity / 10;
 
-        UI_Fields.Hero_criticalHitChanceText.text = ((int)heroData.criticalHitChance).ToString();
-        UI_Fields.Hero_criticalHitChanceSlider.value = (int)heroData.criticalHitChance / 10;
+        //UI_Fields.Hero_intelligenceText.text = ((int)heroData.intelligence).ToString();
+        //UI_Fields.Hero_intelligenceSlider.value = (int)heroData.intelligence / 10;
 
-        UI_Fields.Hero_criticalHitDamageText.text = ((int)heroData.criticalHitDamage).ToString();
-        UI_Fields.Hero_criticalHitDamageSlider.value = (int)heroData.criticalHitDamage / 10;
+        //UI_Fields.Hero_wisdomText.text = ((int)heroData.wisdom).ToString();
+        //UI_Fields.Hero_wisdomSlider.value = (int)heroData.wisdom / 10;
 
-        UI_Fields.Hero_accuracyText.text = ((int)heroData.accuracy).ToString();
-        UI_Fields.Hero_accuracySlider.value = (int)heroData.accuracy / 10;
+        //UI_Fields.Hero_charismaText.text = ((int)heroData.charisma).ToString();
+        //UI_Fields.Hero_charismaSlider.value = (int)heroData.charisma / 10;
+
+        //UI_Fields.Hero_magicPowerText.text = ((int)heroData.magicPower).ToString();
+        //UI_Fields.Hero_magicPowerSlider.value = (int)heroData.magicPower / 10;
+
+        //UI_Fields.Hero_criticalHitChanceText.text = ((int)heroData.criticalHitChance).ToString();
+        //UI_Fields.Hero_criticalHitChanceSlider.value = (int)heroData.criticalHitChance / 10;
+
+        //UI_Fields.Hero_criticalHitDamageText.text = ((int)heroData.criticalHitDamage).ToString();
+        //UI_Fields.Hero_criticalHitDamageSlider.value = (int)heroData.criticalHitDamage / 10;
+
+        //UI_Fields.Hero_accuracyText.text = ((int)heroData.accuracy).ToString();
+        //UI_Fields.Hero_accuracySlider.value = (int)heroData.accuracy / 10;
     }
 
     public void PrevButton()
@@ -777,6 +780,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
     private void setVillainData()
     {
         VillainCharacter villainData = bossVillains[villainIndex];
+        UI_Fields.villainImage.sprite = villainData.icon;
         UI_Fields.villainName.text = villainData.villainName;
         UI_Fields.villainDescription.text = villainData.appearance;
 
@@ -786,35 +790,35 @@ public class MainMenu_UI_Manager : MonoBehaviour
         UI_Fields.Villan_strengthText.text = villainData.strength.ToString();
         UI_Fields.Villan_strengthSlider.value = villainData.strength / 10;
         
-        UI_Fields.Villan_dexterityText.text = villainData.dexterity.ToString();
-        UI_Fields.Villan_dexteritySlider.value = villainData.dexterity / 10;
-        
-        UI_Fields.Villan_intelligenceText.text = villainData.intelligence.ToString();
-        UI_Fields.Villan_intelligenceSlider.value = villainData.intelligence / 10;
-        
-        UI_Fields.Villan_wisdomText.text = villainData.wisdom.ToString();
-        UI_Fields.Villan_wisdomSlider.value = villainData.wisdom / 10;
-        
-        UI_Fields.Villan_charismaText.text = villainData.charisma.ToString();
-        UI_Fields.Villan_charismaSlider.value = villainData.charisma / 10;
-        
         UI_Fields.Villan_defensePowerText.text = villainData.defensePower.ToString();
         UI_Fields.Villan_defensePowerSlider.value = villainData.defensePower / 10;
-        
+
         UI_Fields.Villan_speedText.text = villainData.speed.ToString();
         UI_Fields.Villan_speedSlider.value = villainData.speed / 10;
+
+        //UI_Fields.Villan_dexterityText.text = villainData.dexterity.ToString();
+        //UI_Fields.Villan_dexteritySlider.value = villainData.dexterity / 10;
         
-        UI_Fields.Villan_magicPowerText.text = villainData.magicPower.ToString();
-        UI_Fields.Villan_magicPowerSlider.value = villainData.magicPower / 10;
+        //UI_Fields.Villan_intelligenceText.text = villainData.intelligence.ToString();
+        //UI_Fields.Villan_intelligenceSlider.value = villainData.intelligence / 10;
         
-        UI_Fields.Villan_criticalHitChanceText.text = villainData.criticalHitChance.ToString();
-        UI_Fields.Villan_criticalHitChanceSlider.value = villainData.criticalHitChance / 10;
+        //UI_Fields.Villan_wisdomText.text = villainData.wisdom.ToString();
+        //UI_Fields.Villan_wisdomSlider.value = villainData.wisdom / 10;
         
-        UI_Fields.Villan_criticalHitDamageText.text = villainData.criticalHitDamage.ToString();
-        UI_Fields.Villan_criticalHitDamageSlider.value = villainData.criticalHitDamage / 10;
+        //UI_Fields.Villan_charismaText.text = villainData.charisma.ToString();
+        //UI_Fields.Villan_charismaSlider.value = villainData.charisma / 10;
         
-        UI_Fields.Villan_accuracyText.text = villainData.accuracy.ToString();
-        UI_Fields.Villan_accuracySlider.value = villainData.accuracy / 10;
+        //UI_Fields.Villan_magicPowerText.text = villainData.magicPower.ToString();
+        //UI_Fields.Villan_magicPowerSlider.value = villainData.magicPower / 10;
+        
+        //UI_Fields.Villan_criticalHitChanceText.text = villainData.criticalHitChance.ToString();
+        //UI_Fields.Villan_criticalHitChanceSlider.value = villainData.criticalHitChance / 10;
+        
+        //UI_Fields.Villan_criticalHitDamageText.text = villainData.criticalHitDamage.ToString();
+        //UI_Fields.Villan_criticalHitDamageSlider.value = villainData.criticalHitDamage / 10;
+        
+        //UI_Fields.Villan_accuracyText.text = villainData.accuracy.ToString();
+        //UI_Fields.Villan_accuracySlider.value = villainData.accuracy / 10;
     }
 
     private void InstantiatelevelWindowPrefabs()

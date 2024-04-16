@@ -5,6 +5,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
+using TMPro;
 
 namespace Ares.Examples
 {
@@ -18,6 +19,7 @@ namespace Ares.Examples
         [SerializeField] private Gradient colors;
         [SerializeField] private TweenMode tweenMode;
         [SerializeField] private float tweenSpeed = 50f;
+        [SerializeField] private TMP_Text healthText;
         private Slider fill;
 
         /// <summary>Initializes the health of an actor.</summary>
@@ -81,6 +83,7 @@ namespace Ares.Examples
 
             float t = (float)actor.HP / actor.MaxHP;
             fill.value = t;
+            healthText.text = actor.HP + "/" + actor.MaxHP;
             //fill.color = colors.Evaluate(t);
         }
 
@@ -140,8 +143,7 @@ namespace Ares.Examples
                 }
             }
             //fill.color = colors.Evaluate(to);
-
-
+            healthText.text = actor.HP + "/" + actor.MaxHP;
         }
     }
 }

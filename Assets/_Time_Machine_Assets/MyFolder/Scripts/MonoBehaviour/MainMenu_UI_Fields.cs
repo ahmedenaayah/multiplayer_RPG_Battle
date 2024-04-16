@@ -80,6 +80,7 @@ public class MainMenu_UI_Fields : MonoBehaviour
 
     //VILLAINS PANEL FIELDS
 
+    public Image villainImage;
     public TMP_Text villainName;
     public TMP_Text villainDescription;
 
