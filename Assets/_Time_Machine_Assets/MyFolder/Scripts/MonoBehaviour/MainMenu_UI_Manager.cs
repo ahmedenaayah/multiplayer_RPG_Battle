@@ -284,11 +284,13 @@ public class MainMenu_UI_Manager : MonoBehaviour
         UI_Fields.Hero_Class.text = heroData.characterClass.ToString();
         UI_Fields.Hero_Description.text = heroData.appearance;
 
-        //var currentHp = PlayerPrefsConfiguration.GetCurrentHpOfHero(0, heroData.heroId);
-        //var maxHp = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(0, heroData.heroId);
+        var currentHp = PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
+        var maxHp = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
 
-        UI_Fields.Hero_healthText.text = ((int)heroData.health).ToString();
-        UI_Fields.Hero_healthSlider.value = (int)heroData.health / 100;
+        //UI_Fields.Hero_healthText.text = ((int)heroData.health).ToString();
+        //UI_Fields.Hero_healthSlider.value = (int)heroData.health / 100;
+        UI_Fields.Hero_healthText.text = currentHp + "/" + maxHp;
+        UI_Fields.Hero_healthSlider.value = currentHp / maxHp;
 
         UI_Fields.Hero_strengthText.text = ((int)heroData.strength).ToString();
         UI_Fields.Hero_strengthSlider.value = heroData.strength / 10;

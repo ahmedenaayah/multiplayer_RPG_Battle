@@ -14,14 +14,12 @@ public class PlayerCollisions : MonoBehaviour
     [HideInInspector]
     public GameObject RedPipe;
 
-    private BattlePopupButtons UIManager;
     private MalbersAnimations.MalbersInput input;
     private TreasureChestSpawner managerScript;
 
     private bool isExecuted = false;
     private void Awake()
     {
-        UIManager = GameObject.FindGameObjectWithTag("MobileCanvas").gameObject.GetComponentInChildren<BattlePopupButtons>();
         input = gameObject.GetComponent<MalbersAnimations.MalbersInput>();
         managerScript = GameObject.FindGameObjectWithTag("ItemsSpawningManager").GetComponent<TreasureChestSpawner>();
     }
@@ -31,12 +29,7 @@ public class PlayerCollisions : MonoBehaviour
         {
             StartCoroutine(Prison(target.gameObject.transform));
         }
-        //if (target.gameObject.tag == "BossBattle") 
-        //{
-        //    input.enabled = false;
-        //    UIManager.BattlePopupPanel.SetActive(true);
-        //    RedPipe = target.gameObject;
-        //}
+        
         if (target.gameObject.tag == "Hero")
         {
             if (isExecuted == false)
