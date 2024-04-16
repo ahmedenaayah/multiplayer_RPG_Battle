@@ -119,6 +119,8 @@ namespace Ares.Examples
         private GameObject entryEffectRef;
         private GameObject exitEffectRef;
 
+        public GameObject sheildIcon;
+        public TMP_Text defendText;
         public enum InputType
         {
             Gesture, Button, SwipeButton, None

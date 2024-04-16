@@ -382,6 +382,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 0}
+  defendText: {fileID: 0}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!23 &1060442
@@ -872,9 +874,25 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -46.078
+      objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 7.3
+      objectReference: {fileID: 0}
     - target: {fileID: 4361268504667711385, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Value
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -259.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5802213689376309786, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Sprite
@@ -1002,7 +1020,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 138.1
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.y
@@ -1039,6 +1057,22 @@ MonoBehaviour:
 --- !u!224 &13960577 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+  m_PrefabInstance: {fileID: 13960574}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &13960578 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3782215738343478416, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+  m_PrefabInstance: {fileID: 13960574}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1 &13960579 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3236759440379402915, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
   m_PrefabInstance: {fileID: 13960574}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &16592222
@@ -1248,6 +1282,7 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 175
+  healthText: {fileID: 0}
 --- !u!1 &19172275
 GameObject:
   m_ObjectHideFlags: 0
@@ -10125,6 +10160,22 @@ PrefabInstance:
       propertyPath: m_RootOrder
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -46.078
+      objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 7.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -259.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5802213689376309786, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -10255,7 +10306,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 138.1
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.y
@@ -10289,6 +10340,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 340717dce9f994f4b97cedb0d5a5dad3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &117322085 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3782215738343478416, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+  m_PrefabInstance: {fileID: 117322082}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1 &117322086 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3236759440379402915, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+  m_PrefabInstance: {fileID: 117322082}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &118542071
 GameObject:
   m_ObjectHideFlags: 0
@@ -10973,6 +11040,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 0}
+  defendText: {fileID: 0}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!114 &131523915
@@ -21758,6 +21827,14 @@ PrefabInstance:
       propertyPath: m_RootOrder
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -46.078
+      objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 7.3
+      objectReference: {fileID: 0}
     - target: {fileID: 4361268504667711385, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Value
       value: 1
@@ -21765,6 +21842,14 @@ PrefabInstance:
     - target: {fileID: 4361268504667711385, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Direction
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -259.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5802213689376309786, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Sprite
@@ -21892,7 +21977,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 138.1
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.y
@@ -25959,6 +26044,14 @@ PrefabInstance:
       propertyPath: m_RootOrder
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -46.078
+      objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 7.3
+      objectReference: {fileID: 0}
     - target: {fileID: 4361268504667711385, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Value
       value: 1
@@ -25966,6 +26059,14 @@ PrefabInstance:
     - target: {fileID: 4361268504667711385, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Direction
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -259.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5802213689376309786, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Sprite
@@ -26097,7 +26198,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 138.1
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.y
@@ -26994,6 +27095,14 @@ PrefabInstance:
       propertyPath: m_RootOrder
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -46.078
+      objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 7.3
+      objectReference: {fileID: 0}
     - target: {fileID: 4361268504667711385, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Value
       value: 1
@@ -27001,6 +27110,14 @@ PrefabInstance:
     - target: {fileID: 4361268504667711385, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Direction
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -259.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5802213689376309786, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Sprite
@@ -27128,7 +27245,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 138.1
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.y
@@ -28846,6 +28963,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 0}
+  defendText: {fileID: 0}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!114 &515691796
@@ -30611,6 +30730,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 0}
+  defendText: {fileID: 0}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!61 &560229389
@@ -34957,6 +35078,7 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 175
+  healthText: {fileID: 0}
 --- !u!1 &665556017
 GameObject:
   m_ObjectHideFlags: 0
@@ -41663,6 +41785,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 13960579}
+  defendText: {fileID: 13960578}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!23 &700701594
@@ -43414,6 +43538,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 5417946047036349837}
+  defendText: {fileID: 5417946047036349836}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!23 &760639075
@@ -45401,6 +45527,7 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 175
+  healthText: {fileID: 0}
 --- !u!114 &814859265
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -46343,6 +46470,14 @@ PrefabInstance:
       propertyPath: m_RootOrder
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -46.078
+      objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 7.3
+      objectReference: {fileID: 0}
     - target: {fileID: 4361268504667711385, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Value
       value: 1
@@ -46354,6 +46489,14 @@ PrefabInstance:
     - target: {fileID: 4361268504667711385, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_TargetGraphic
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -259.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5802213689376309786, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Sprite
@@ -46485,7 +46628,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 138.1
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.y
@@ -47130,6 +47273,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 0}
+  defendText: {fileID: 0}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!23 &848556567
@@ -49643,6 +49788,14 @@ PrefabInstance:
       propertyPath: m_RootOrder
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -46.078
+      objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 7.3
+      objectReference: {fileID: 0}
     - target: {fileID: 4361268504667711385, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Value
       value: 1
@@ -49654,6 +49807,14 @@ PrefabInstance:
     - target: {fileID: 4361268504667711385, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_TargetGraphic
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -259.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5802213689376309786, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_Sprite
@@ -49781,7 +49942,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 138.1
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.y
@@ -50825,6 +50986,7 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 175
+  healthText: {fileID: 0}
 --- !u!114 &989189823
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -57116,6 +57278,7 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 175
+  healthText: {fileID: 0}
 --- !u!1 &1033034210
 GameObject:
   m_ObjectHideFlags: 0
@@ -58834,6 +58997,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 0}
+  defendText: {fileID: 0}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!23 &1082514765
@@ -66262,6 +66427,7 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 175
+  healthText: {fileID: 0}
 --- !u!1 &1148907897
 GameObject:
   m_ObjectHideFlags: 0
@@ -70340,6 +70506,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4187275625748395952, guid: e26806961890e9b45a9d41a7d861f823, type: 3}
+      propertyPath: sheildIcon
+      value: 
+      objectReference: {fileID: 13960579}
+    - target: {fileID: 4187275625748395952, guid: e26806961890e9b45a9d41a7d861f823, type: 3}
       propertyPath: defendShieldPrefab
       value: 
       objectReference: {fileID: 1523257918361162, guid: 7c1ff086b5a3f544e95e27d7cb0721ac, type: 3}
@@ -73554,6 +73724,7 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 175
+  healthText: {fileID: 0}
 --- !u!1 &1371407199
 GameObject:
   m_ObjectHideFlags: 0
@@ -75159,6 +75330,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 0}
+  defendText: {fileID: 0}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!23 &1396752622
@@ -78576,6 +78749,7 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 175
+  healthText: {fileID: 0}
 --- !u!1 &1483422848
 GameObject:
   m_ObjectHideFlags: 0
@@ -79412,6 +79586,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 117322086}
+  defendText: {fileID: 117322085}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!23 &1498629427
@@ -81059,6 +81235,7 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 50
+  healthText: {fileID: 0}
 --- !u!1 &1526763750
 GameObject:
   m_ObjectHideFlags: 0
@@ -94883,6 +95060,7 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 175
+  healthText: {fileID: 0}
 --- !u!1 &1764881414
 GameObject:
   m_ObjectHideFlags: 0
@@ -95405,6 +95583,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4187275625748395952, guid: e26806961890e9b45a9d41a7d861f823, type: 3}
+      propertyPath: sheildIcon
+      value: 
+      objectReference: {fileID: 117322086}
     - target: {fileID: 4187275625748395952, guid: e26806961890e9b45a9d41a7d861f823, type: 3}
       propertyPath: defendShieldPrefab
       value: 
@@ -98597,6 +98779,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 0}
+  defendText: {fileID: 0}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!61 &1842727314
@@ -98783,6 +98967,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4187275625748395952, guid: e26806961890e9b45a9d41a7d861f823, type: 3}
+      propertyPath: sheildIcon
+      value: 
+      objectReference: {fileID: 5417946047036349837}
     - target: {fileID: 4187275625748395952, guid: e26806961890e9b45a9d41a7d861f823, type: 3}
       propertyPath: defendShieldPrefab
       value: 
@@ -110001,6 +110189,8 @@ MonoBehaviour:
   isboss: 0
   hero: 0
   villain: 0
+  sheildIcon: {fileID: 0}
+  defendText: {fileID: 0}
   actorSpriteRenderer: {fileID: 0}
   characterOutline: {fileID: 0}
 --- !u!23 &2112641197
@@ -110471,6 +110661,7 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 175
+  healthText: {fileID: 0}
 --- !u!114 &2122263032
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -113733,6 +113924,22 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -46.078
+      objectReference: {fileID: 0}
+    - target: {fileID: 3887189230535589161, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 7.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -259.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5654985881678050937, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5910440502477114402, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -113831,7 +114038,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 138.1
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: 7282445750414355932, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
       propertyPath: m_SizeDelta.y
@@ -113857,6 +114064,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 340717dce9f994f4b97cedb0d5a5dad3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &5417946047036349836 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3782215738343478416, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+  m_PrefabInstance: {fileID: 5417946047036349834}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1 &5417946047036349837 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3236759440379402915, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
+  m_PrefabInstance: {fileID: 5417946047036349834}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &7713566945206441451
 PrefabInstance:
   m_ObjectHideFlags: 0

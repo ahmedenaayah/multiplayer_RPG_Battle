@@ -1,3 +1,4 @@
+using TMPro;
 using UnityEngine;
 
 namespace Ares.Examples
@@ -12,8 +13,11 @@ namespace Ares.Examples
         public GameObject defend_Effect_Parent;
         public Transform defend_Effect_Point;
         private GameObject defendShield;
-        //private TextMesh defendText;
+        
         public Actor actor;
+
+        private GameObject sheildIcon;
+        private TMP_Text defendText;
 
         /// <summary>
         /// link reference
@@ -21,8 +25,12 @@ namespace Ares.Examples
         public void InitReferences(Actor actorRef)
         {
             actor = actorRef;
-          defendAbility = actor.Abilities[1].Data;
+            defendAbility = actor.Abilities[1].Data;
             actor.OnAbilityStart.AddListener(OnAbilityStart);
+
+            var actorComponentHolder = gameObject.GetComponentInParent<ActorComponentHolder>();
+            sheildIcon = actorComponentHolder.sheildIcon;
+            defendText = actorComponentHolder.defendText;
         }
 
         /// <summary>
@@ -44,10 +52,10 @@ namespace Ares.Examples
         /// </summary>
         public void UpdateDefendShield()
         {
-            //if (defendText)
-            //{
-            //    defendText.text = actor.currentDefend.ToString();
-            //}
+            if (defendText)
+            {
+                defendText.text = actor.currentDefend.ToString();
+            }
         }
 
         /// <summary>
@@ -59,6 +67,7 @@ namespace Ares.Examples
             if (defendShield)
             {
                 Destroy(defendShield);
+                sheildIcon.SetActive(false);
             }
 
             GameManager.Instance.actorHighlighter.ActorHighlight(actor, ActorHighlighter.HighlightType.Default);
@@ -76,11 +85,12 @@ namespace Ares.Examples
             //defendShield.transform.position = transform.position;
             //defendShield.transform.position = new Vector3(defendShield.transform.position.x - 1, defendShield.transform.position.y - 15, defendShield.transform.position.z);
 
-            //defendText = defendShield.transform.GetChild(0).GetComponent<TextMesh>();
             actor.currentDefend = actor.Stats["defense"].baseValue;
-            //defendText.text = actor.currentDefend.ToString();
 
             GameManager.Instance.actorHighlighter.ActorHighlight(actor, ActorHighlighter.HighlightType.Defend);
+
+            defendText.text = actor.currentDefend.ToString();
+            sheildIcon.SetActive(true);
         }
 
         public void Invisible_Defense()
