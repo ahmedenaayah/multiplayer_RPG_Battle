@@ -47,7 +47,7 @@ public class LoadBattleScene : MonoBehaviour
         // green check mark icon in radar , tesure unlock 
 
         var slider = questItemHandler.questItems.Count == 5 ? questItemHandler.sliderForFiveBattle : questItemHandler.sliderForSixBattle;
-        var value = questItemHandler.questItems.Count == 5 ? 0.5f : 0.1666667f;
+        var value = questItemHandler.questItems.Count == 5 ? 0.2f : 0.1666667f;
 
         slider.value += value;
 
