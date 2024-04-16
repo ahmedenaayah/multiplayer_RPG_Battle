@@ -119,6 +119,81 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &53393763
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 53393764}
+  - component: {fileID: 53393766}
+  - component: {fileID: 53393765}
+  m_Layer: 5
+  m_Name: Image (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &53393764
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 53393763}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 980083562}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -0.000017642975, y: 0}
+  m_SizeDelta: {x: 703.1561, y: 176.3648}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &53393765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 53393763}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.015841924, g: 0.025136508, b: 0.03773582, a: 0.72156864}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &53393766
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 53393763}
+  m_CullTransparentMesh: 1
 --- !u!1 &135811813
 GameObject:
   m_ObjectHideFlags: 0
@@ -812,7 +887,7 @@ GameObject:
   - component: {fileID: 980083564}
   - component: {fileID: 980083563}
   m_Layer: 5
-  m_Name: Image (1)
+  m_Name: StoryText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -829,7 +904,9 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 53393764}
+  - {fileID: 2120543889}
   m_Father: {fileID: 1884130636}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -857,7 +934,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: d8cd2769116994f98b34965609bd6be6, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1096,7 +1173,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: -2.3}
+  m_SizeDelta: {x: 0, y: 13}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1627297973
 MonoBehaviour:
@@ -1149,142 +1226,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1627297971}
   m_CullTransparentMesh: 1
---- !u!1 &1696412299
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1696412300}
-  - component: {fileID: 1696412301}
-  - component: {fileID: 1696412302}
-  m_Layer: 5
-  m_Name: Text (TMP)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1696412300
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1696412299}
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1884130636}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -5.036707, y: -114.531006}
-  m_SizeDelta: {x: 703.16, y: 176.36}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &1696412301
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1696412299}
-  m_CullTransparentMesh: 1
---- !u!114 &1696412302
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1696412299}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: New Text
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 31.8
-  m_fontSizeBase: 36
-  m_fontWeight: 400
-  m_enableAutoSizing: 1
-  m_fontSizeMin: 9.28
-  m_fontSizeMax: 31.8
-  m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 512
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &1729500598
 GameObject:
   m_ObjectHideFlags: 0
@@ -1317,21 +1258,68 @@ MonoBehaviour:
   tabPrefab: {fileID: 4069458998483801199, guid: 97d99f3689b3e4d398962462798b6e1f, type: 3}
   tabParent: {fileID: 731830087}
   displayImage: {fileID: 1837558330}
-  displayText: {fileID: 1696412302}
+  displayText: {fileID: 2120543891}
   tabs:
-  - tabName: dfgdhf
+  - tabName: The Story
     images:
     - {fileID: 21300000, guid: 11bb79f131c636346b1a9a9747658fce, type: 3}
     - {fileID: 21300000, guid: 1d27ed57f8ed180438fd0e1f9eba647c, type: 3}
     - {fileID: 21300000, guid: b097e820f87905f48af7a432efd9399d, type: 3}
     - {fileID: 21300000, guid: 4dbdc44f253dbf240a04dab91997fb80, type: 3}
     texts:
-    - 1
-    - 2
-    - 3
-    - 4
+    - 'As the boy maneuvers his drone through the air, a sense of longing fills his
+      heart. He gazes at the posters adorning his room, each depicting heroes of
+      legend from different realms. With a wistful sigh, he expresses his deepest
+      desire to embark on grand adventures, to be a hero like those he idolizes.
+
+'
+    - 'Suddenly, a deafening boom shatters the tranquility of the boy''s room, causing
+      his drone to plummet to the ground. Startled, he rushes to the window, curiosity
+      mingling with apprehension as he searches for the source of the disturbance.
+
+'
+    - "Venturing into the city, the boy is met with a scene of chaos and destruction.
+      A colossal creature rampages through the streets, its roars echoing off the
+      buildings. Determination flickers in the boy's eyes as he realizes that this
+      is the adventure he's been yearning for\u2014a chance to face real danger and
+      prove himself as a hero.\n"
+    - 'With courage coursing through his veins, the boy steps forward, ready to confront
+      the monstrous threat head-on. Armed with nothing but his determination and
+      a makeshift weapon, he prepares to engage the creature in battle, determined
+      to protect '
+    - "Before he can take another step, a figure emerges from the shadows\u2014a
+      wise old martial artist master with eyes that seem to hold the wisdom of centuries.
+      With a gentle yet firm hand, he halts the boy's advance, cautioning him against
+      recklessly facing the beast alone.\n"
+    - "Recognizing the boy's bravery and potential, the master imparts upon him a
+      sacred duty. He reveals the existence of a powerful artifact\u2014the Chrono-Porter\u2014that
+      can bend the fabric of time itself. He entrusts the boy with a mission: to
+      travel through time and gather heroes from across the ages to stand against
+      the encroaching darkness.\n"
+    - "With a solemn nod, the master presents the boy with the Chrono-porter\u2014a
+      mystical time travel watch adorned with ancient symbols. This device will serve
+      as the key to unlocking the secrets of the past and uniting heroes from distant
+      lands and eras.\n"
+    - 'Armed with the Chrono-Porter and fueled by a newfound sense of purpose, the
+      boy sets out on a journey through time and space. From the battlefields of
+      ancient civilizations to the realms of myth and legend, he seeks out legendary
+      heroes whose valor and strength will aid him in his quest to save his world.
+
+'
+    - After countless trials and tribulations, the boy succeeds in gathering a formidable
+      league of heroes from across time and space. With their combined strength and
+      unwavering resolve, they return to the present day, ready to face the monstrous
+      creature that threatens their world.
+    - 'As the battle rages on, the boy calls upon the power of the Chrono-Port, summoning
+      heroes from the past to aid in the fight. Together, they stand united against
+      the darkness, their courage and heroism shining brightly as they emerge victorious,
+      saving their city and fulfilling the boy''s dream of becoming a true hero.
+
+'
     tabButton: {fileID: 0}
     progressBar: {fileID: 0}
+    focusImage: {fileID: 0}
+    tabText: {fileID: 0}
   - tabName: dfgdhf
     images:
     - {fileID: 21300000, guid: 11bb79f131c636346b1a9a9747658fce, type: 3}
@@ -1341,14 +1329,39 @@ MonoBehaviour:
     - {fileID: 21300000, guid: db4979891b656b34988bfcaf05be3834, type: 3}
     - {fileID: 21300000, guid: 218110db7c91b294d933707ba761461f, type: 3}
     texts:
-    - a
-    - b
-    - c
-    - d
-    - e
-    - f
+    - "Before he can take another step, a figure emerges from the shadows\u2014a
+      wise old martial artist master with eyes that seem to hold the wisdom of centuries.
+      With a gentle yet firm hand, he halts the boy's advance, cautioning him against
+      recklessly facing the beast alone.\n"
+    - "Recognizing the boy's bravery and potential, the master imparts upon him a
+      sacred duty. He reveals the existence of a powerful artifact\u2014the Chrono-Porter\u2014that
+      can bend the fabric of time itself. He entrusts the boy with a mission: to
+      travel through time and gather heroes from across the ages to stand against
+      the encroaching darkness.\n"
+    - "With a solemn nod, the master presents the boy with the Chrono-porter\u2014a
+      mystical time travel watch adorned with ancient symbols. This device will serve
+      as the key to unlocking the secrets of the past and uniting heroes from distant
+      lands and eras.\n"
+    - 'Armed with the Chrono-Porter and fueled by a newfound sense of purpose, the
+      boy sets out on a journey through time and space. From the battlefields of
+      ancient civilizations to the realms of myth and legend, he seeks out legendary
+      heroes whose valor and strength will aid him in his quest to save his world.
+
+'
+    - After countless trials and tribulations, the boy succeeds in gathering a formidable
+      league of heroes from across time and space. With their combined strength and
+      unwavering resolve, they return to the present day, ready to face the monstrous
+      creature that threatens their world.
+    - 'As the battle rages on, the boy calls upon the power of the Chrono-Port, summoning
+      heroes from the past to aid in the fight. Together, they stand united against
+      the darkness, their courage and heroism shining brightly as they emerge victorious,
+      saving their city and fulfilling the boy''s dream of becoming a true hero.
+
+'
     tabButton: {fileID: 789214356}
     progressBar: {fileID: 0}
+    focusImage: {fileID: 0}
+    tabText: {fileID: 0}
   - tabName: dfgdhf
     images:
     - {fileID: 21300000, guid: 11bb79f131c636346b1a9a9747658fce, type: 3}
@@ -1366,6 +1379,8 @@ MonoBehaviour:
     - y
     tabButton: {fileID: 789214356}
     progressBar: {fileID: 0}
+    focusImage: {fileID: 0}
+    tabText: {fileID: 0}
 --- !u!4 &1729500600
 Transform:
   m_ObjectHideFlags: 0
@@ -1565,7 +1580,6 @@ RectTransform:
   - {fileID: 1339688360}
   - {fileID: 1837558328}
   - {fileID: 980083562}
-  - {fileID: 1696412300}
   - {fileID: 789214359}
   - {fileID: 1325349498}
   m_Father: {fileID: 0}
@@ -1901,6 +1915,142 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2082008610}
   m_CullTransparentMesh: 1
+--- !u!1 &2120543888
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2120543889}
+  - component: {fileID: 2120543890}
+  - component: {fileID: 2120543891}
+  m_Layer: 5
+  m_Name: Story_Text
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2120543889
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2120543888}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 980083562}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -0.000024795532, y: 0.00079345703}
+  m_SizeDelta: {x: 703.16, y: 176.36}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &2120543890
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2120543888}
+  m_CullTransparentMesh: 0
+--- !u!114 &2120543891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2120543888}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Gold Packs
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: d70f485aa27dc43f79a8fd168f58435c, type: 2}
+  m_sharedMaterial: {fileID: -4171563015097924827, guid: d70f485aa27dc43f79a8fd168f58435c, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4290164158
+  m_fontColor: {r: 0.74509805, g: 0.70980394, b: 0.7137255, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 24.2
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 18
+  m_fontSizeMax: 24.2
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 1
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
