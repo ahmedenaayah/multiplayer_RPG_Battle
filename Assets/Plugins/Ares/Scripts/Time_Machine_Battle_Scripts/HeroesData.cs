@@ -262,7 +262,8 @@ public class Character
     Alchemist,
     WarriorMage,
     Scout,
-    Technomancer
+    Technomancer,
+    Corsair
 }
     public enum CharacterType
     {
