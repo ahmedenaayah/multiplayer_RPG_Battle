@@ -129,6 +129,11 @@ public class Character
     [SerializeField]
     public string killLine;
 
+    public string worldTitle ;
+
+      public string worldActualName ;
+
+    public string worldStory;
    // public Ares.Examples.Hero.HeroAbilityAction[] heroAbilityAction_SpecialAttack;
    public Ares.Examples.Hero.HeroAbilityAction[] heroAbilityAction_RegularAttack;
 
@@ -245,8 +250,20 @@ public class Character
     }
     public enum CharacterClass
     {
-        Blacksmith,Tanner, Pyromancer, Druid,Berserker, Shooter,Scifi,Archer,Knight, Pirate,Paladin, Healer, Warrior, Wizard, Priest, Rogue, Thief ,Chef,Warlock,None
-    }
+        Blacksmith,Tanner, Pyromancer, Druid,Berserker, Shooter,Scifi,Archer,Knight, Pirate,Paladin, Healer, Warrior, Wizard, Priest, Rogue, Thief ,Chef,Warlock,None,
+    Guardian,
+    Sheriff,
+    Gunslinger,
+    Investigator,
+    Ranger,
+    Craftswoman,
+    Explorer,
+    Envoy,
+    Alchemist,
+    WarriorMage,
+    Scout,
+    Technomancer
+}
     public enum CharacterType
     {
         Antibody, Toxin, Granule
