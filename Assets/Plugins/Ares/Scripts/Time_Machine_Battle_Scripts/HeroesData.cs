@@ -21,6 +21,7 @@ public class HeroesData : ScriptableObject
 [Serializable]
 public class Character
 {
+
     [SerializeField]
     public int heroId;
     [SerializeField]
@@ -28,6 +29,8 @@ public class Character
 
     [SerializeField]
     public List<StatEnhancerItem> enchancerItems;
+
+    public World_Data world;
 
     [SerializeField]
     public Sprite icon;

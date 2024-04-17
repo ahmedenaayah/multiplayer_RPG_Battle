@@ -17,28 +17,30 @@ public class World : ScriptableObject
 [Serializable]
 public class World_Data
 {
-    public int bossID;
-    public int level;
+    [HideInInspector] public int bossID;
+    [HideInInspector] public int level;
+
     public string worldTitle;
     public string worldActualName;
-    public Sprite windowImage;
-    public Sprite Background;
     public int WorldUse;
+
+    [HideInInspector] public Sprite windowImage;
+    [HideInInspector] public Sprite Background;
    
+    [TextArea]
+    public string worldStory;
 
     public List<Battle> Battles;
     public Battle BossBattle;
 
     //public Transform PlayerTransform;
     //public Transform CameraTransform;
-    public GameObject HeroToUnlock;
-    public string HeroName;
+    [HideInInspector] public GameObject HeroToUnlock;
+    [HideInInspector] public string HeroName;
 
     [TextArea]
-    public string worldDescription;
+    [HideInInspector] public string worldDescription;
 
-    [TextArea]
-    public string worldStory;
 }
 
 [System.Serializable]

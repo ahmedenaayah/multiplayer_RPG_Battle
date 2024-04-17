@@ -13,8 +13,10 @@ public class CreateCharacter : MonoBehaviour
 
     void Start()
     {
-        createCharacters();
+        //createCharacters();
         //EnhancerItems();
+
+        Temp();
 
 #if UNITY_EDITOR
 
@@ -1144,56 +1146,99 @@ character16.worldTitle = "The Shattered Battleground";
 
 
 
+        //Character character18 = heroData.data[18];
+
+        //heroIdCount = heroIdCount + 1;
+        //character18.heroId = heroIdCount;
+        //character18.characterName = "Oliver 'The Crafty' Thorne";
+        //character18.age = 48; // His eyes twinkle with wisdom and a hint of mischief.
+        //character18.era = "The Age of Prosperity";
+        //character18.cost = 1500; // For magical trinkets and a warm conversation.
+        //character18.characterClass = CharacterClass.Alchemist;
+        //character18.symbol = "A bubbling potion vial over an open flame";
+        //character18.health = 70; // He’s no warrior, but years of handling volatile concoctions have made him resilient.
+        //character18.strength = 8; // His strength lies in his mind and mastery over alchemical mysteries.
+        //character18.dexterity = 14; // Nimble hands that work with delicate ingredients and precise measurements.
+        //character18.intelligence = 17; // A brilliant mind for formulas and the alchemical arts.
+        //character18.wisdom = 15; // Old tales and recipes are tucked away in his impressive memory.
+        //character18.charisma = 16; // His warm demeanor and wise words draw customers from far and wide.
+        //character18.defensePower = 6; // His defense is his cunning and an array of protective potions.
+        //character18.speed = 10; // Quick when he needs to be, especially when a reaction goes awry.
+        //character18.magicPower = 13; // His potions can mimic the effects of powerful spells.
+        //character18.criticalHitChance = 5; // Combat isn’t his forte, but he can hold his own if pressed.
+        //character18.criticalHitDamage = 10; // Prefers to avoid fights, but his potions pack a punch.
+        //character18.accuracy = 12; // Precision is key in his craft, less so in combat.
+        //character18.appearance = "Oliver's clean-shaven head is a striking contrast to his elaborate mustache, both well-groomed and as much a signature as his handcrafted wares.";
+
+        //character18.backstory = "From humble beginnings, Oliver turned his natural curiosity into a thriving shop, serving adventurers and scholars alike.";
+        //character18.personality = "Cheerful and gregarious, Oliver loves a good puzzle or tale as much as he does creating his famed potions.";
+        //character18.hobbiesAndInterests = "Collecting rare ingredients and oddities, he's always tinkering with new recipes or reading up on ancient alchemical lore.";
+        //character18.moralAlignment = "neutral good"; // He serves the common good, with a slight penchant for bending the rules if it means helping others.
+        //character18.flawsAndWeaknesses = "His curiosity can sometimes lead to explosive results, quite literally.";
+        //character18.strengthsAndPositiveTraits = "Inventive, knowledgeable, with a hearty dose of optimism.";
+        //character18.personalGoals = "To create a potion that grants true happiness, not just the illusion of it.";
+        //character18.location = "Behind the counter of his cluttered yet cozy shop, filled with the scents of spices and the gentle bubbling of potions.";
+        //character18.introductoryDialogue = "Welcome to Thorne's Elixirs and Enchantments! Oliver's the name, and magic's my game.";
+        //character18.attackLine = "Let’s mix things up a bit!";
+        //character18.equipment = "Alchemist’s Apron (200 gold), Assortment of Vials (300 gold), Enchanted Pestle and Mortar (250 gold);";
+        //character18.specialPowers = "Potion of Clarity (enhances vision and insight), Elixir of Mending (heals wounds), Smoke Screen (creates a quick escape);";
+        //character18.requests = "Rare herbs, unique artifacts, and whispers of forgotten alchemical rites.";
+        //character18.favoriteEnemy = "Unscrupulous potion peddlers and charlatans.";
+        //character18.enemyName = "Morgar the Maleficent";
+        //character18.enemyDescription = "A devious alchemist who turned his talents to dark purposes, threatening the balance of the local commerce and safety.";
+        //character18.killLine = "May your spirit find the solace your actions never did.";
+        //character18.worldTitle = "The Enchanted Market";
+        //character18.worldActualName = "City 1";
+        //character18.worldStory = "In the heart of The Enchanted Market, amidst the chatter of bargain-seekers and the clink of coin, Oliver 'The Crafty' Thorne concocted wonders. But his success drew the ire of Morgar, who ensnared Oliver in an enchanted mirror, trapping him within a reflection of his own shop. " +
+        //"Five Elements of the Prime Elixir, each tucked away in secret corners of the market, hold the key to his release. They are coveted by rival alchemists who'd rather Oliver remain on the other side of the glass. " +
+        //"Your quest is clear, apprentice. Procure the elements, brew the Prime Elixir, and shatter the mirrored prison. We need Oliver's talents for a challenge that brews on the horizon, and time is of the essence.";
+
+
         Character character18 = heroData.data[18];
 
         heroIdCount = heroIdCount + 1;
-        character18.heroId = heroIdCount;
-        character18.characterName = "Oliver 'The Crafty' Thorne";
-        character18.age = 48; // His eyes twinkle with wisdom and a hint of mischief.
-        character18.era = "The Age of Prosperity";
-        character18.cost = 1500; // For magical trinkets and a warm conversation.
-        character18.characterClass = CharacterClass.Alchemist;
-        character18.symbol = "A bubbling potion vial over an open flame";
-        character18.health = 70; // He’s no warrior, but years of handling volatile concoctions have made him resilient.
-        character18.strength = 8; // His strength lies in his mind and mastery over alchemical mysteries.
-        character18.dexterity = 14; // Nimble hands that work with delicate ingredients and precise measurements.
-        character18.intelligence = 17; // A brilliant mind for formulas and the alchemical arts.
-        character18.wisdom = 15; // Old tales and recipes are tucked away in his impressive memory.
-        character18.charisma = 16; // His warm demeanor and wise words draw customers from far and wide.
-        character18.defensePower = 6; // His defense is his cunning and an array of protective potions.
-        character18.speed = 10; // Quick when he needs to be, especially when a reaction goes awry.
-        character18.magicPower = 13; // His potions can mimic the effects of powerful spells.
-        character18.criticalHitChance = 5; // Combat isn’t his forte, but he can hold his own if pressed.
-        character18.criticalHitDamage = 10; // Prefers to avoid fights, but his potions pack a punch.
-        character18.accuracy = 12; // Precision is key in his craft, less so in combat.
-        character18.appearance = "Oliver's clean-shaven head is a striking contrast to his elaborate mustache, both well-groomed and as much a signature as his handcrafted wares.";
-
-        character18.backstory = "From humble beginnings, Oliver turned his natural curiosity into a thriving shop, serving adventurers and scholars alike.";
-        character18.personality = "Cheerful and gregarious, Oliver loves a good puzzle or tale as much as he does creating his famed potions.";
-        character18.hobbiesAndInterests = "Collecting rare ingredients and oddities, he's always tinkering with new recipes or reading up on ancient alchemical lore.";
-        character18.moralAlignment = "neutral good"; // He serves the common good, with a slight penchant for bending the rules if it means helping others.
-        character18.flawsAndWeaknesses = "His curiosity can sometimes lead to explosive results, quite literally.";
-        character18.strengthsAndPositiveTraits = "Inventive, knowledgeable, with a hearty dose of optimism.";
-        character18.personalGoals = "To create a potion that grants true happiness, not just the illusion of it.";
-        character18.location = "Behind the counter of his cluttered yet cozy shop, filled with the scents of spices and the gentle bubbling of potions.";
-        character18.introductoryDialogue = "Welcome to Thorne's Elixirs and Enchantments! Oliver's the name, and magic's my game.";
-        character18.attackLine = "Let’s mix things up a bit!";
-        character18.equipment = "Alchemist’s Apron (200 gold), Assortment of Vials (300 gold), Enchanted Pestle and Mortar (250 gold);";
-        character18.specialPowers = "Potion of Clarity (enhances vision and insight), Elixir of Mending (heals wounds), Smoke Screen (creates a quick escape);";
-        character18.requests = "Rare herbs, unique artifacts, and whispers of forgotten alchemical rites.";
-        character18.favoriteEnemy = "Unscrupulous potion peddlers and charlatans.";
-        character18.enemyName = "Morgar the Maleficent";
-        character18.enemyDescription = "A devious alchemist who turned his talents to dark purposes, threatening the balance of the local commerce and safety.";
-        character18.killLine = "May your spirit find the solace your actions never did.";
-        character18.worldTitle = "The Enchanted Market";
-        character18.worldActualName = "City 1";
-        character18.worldStory = "In the heart of The Enchanted Market, amidst the chatter of bargain-seekers and the clink of coin, Oliver 'The Crafty' Thorne concocted wonders. But his success drew the ire of Morgar, who ensnared Oliver in an enchanted mirror, trapping him within a reflection of his own shop. " +
-        "Five Elements of the Prime Elixir, each tucked away in secret corners of the market, hold the key to his release. They are coveted by rival alchemists who'd rather Oliver remain on the other side of the glass. " +
-        "Your quest is clear, apprentice. Procure the elements, brew the Prime Elixir, and shatter the mirrored prison. We need Oliver's talents for a challenge that brews on the horizon, and time is of the essence.";
-
-
-
-
+        character18.characterName = "Lia 'Nimbleleaf' Greenwillow";
+        character18.age = 24;
+        character18.era = "Era of Discovery";
+        character18.cost = 8000;
+        character18.characterClass = CharacterClass.Scout;
+        character18.symbol = "A swift arrow over a field of green";
+        character18.health = 90; // Light on her feet, she avoids harm's way.
+        character18.strength = 14; // Her strength lies in agility, not brute force.
+        character18.dexterity = 26; // Quick and precise, she moves like the wind.
+        character18.intelligence = 22; // Street-smart and shrewd, a survivalist.
+        character18.wisdom = 18; // Her experiences have taught her well.
+        character18.charisma = 20; // Her youthful vigor and charm are infectious.
+        character18.defensePower = 10; // Prefers evasion over armor.
+        character18.speed = 28; // Among the fastest of her kind.
+        character18.magicPower = 7; // Has a touch of the mystic arts for stealth and healing.
+        character18.criticalHitChance = 20;
+        character18.criticalHitDamage = 30;
+        character18.accuracy = 25; // Rarely misses her target.
+        character18.appearance = "Lia's deep, piercing eyes hold the secret paths of the forests she roams.";
+                 
+        character18.backstory = "Raised in the outskirts, Lia learned the secrets of the woodlands from her ranger father.";
+        character18.personality = "Cheerful and resourceful, with an insatiable curiosity for the unknown.";
+        character18.hobbiesAndInterests = "Mapping uncharted territories, collecting rare herbs.";
+        character18.moralAlignment = "Neutral good";
+        character18.flawsAndWeaknesses = "Sometimes too trusting of strangers, overly fond of rare trinkets.";
+        character18.strengthsAndPositiveTraits = "Exceptional pathfinder, unparalleled marksman, empathic to nature.";
+        character18.personalGoals = "To chart the most secretive paths and make the unknown known.";
+        character18.location = "The untamed wilderness or perched high in a treetop lookout.";
+        character18.introductoryDialogue = "The wilds hold secrets you couldn’t imagine. Shall we explore?";
+        character18.attackLine = "Let my aim be true.";
+        character18.equipment = "Recurve bow (3500 gold), leather armor (1500 gold), herbalist's pouch (500 gold)";
+        character18.specialPowers = "Camouflage (melds with nature), Eagle Eye (sees great distances), Whisperwind (moves silently)";
+        character18.requests = "Seeking rare seeds, maps to lost cities.";
+        character18.favoriteEnemy = "Destroyers of nature, such as poachers and defilers.";
+        character18.enemyName = "Gorak 'The Defiler' Stonecut";
+        character18.enemyDescription = "A notorious land baron known for ravaging forests for profit";
+        character18.killLine = "For the trees, for the breeze, for the wild!";
+        character18.worldTitle = "The Uncharted Wilds";
+        character18.worldActualName = "Nature";
+        character18.worldStory = "Venture into the heart of Nature, where Lia 'Nimbleleaf' Greenwillow thrives. " +
+        "Boundless forests and ancient ruins beckon, with mysteries shrouded in foliaged canopies. " +
+        "Here, allies are found among the treetops and creatures of the glade. With Lia as a guide, the wilderness becomes an ally against encroaching darkness.";
 
 
         Character character19 = heroData.data[19];
@@ -3287,7 +3332,6 @@ character16.worldTitle = "The Shattered Battleground";
         //"Against a backdrop of strife, her quest for unity is the kingdom's last stand against division. " +
         //"Join her crusade, restore the fractured lands, and become part of a legend that will shine for the ages.";
 
-        
     }
     private void EnhancerItems()
     {
@@ -3319,5 +3363,15 @@ character16.worldTitle = "The Shattered Battleground";
 
         //    //c.enchancerItems = heroData.itemsData.Where(s => s.itemClass == System.Enum.Parse<StatEnhancerItem.ItemClass>(c.characterClass.ToString())).OrderBy(arg => Guid.NewGuid()).Take(5).ToList();
         //}
+    }
+
+    private void Temp()
+    {
+        foreach(var a in heroData.data)
+        {
+            //a.world.worldTitle = a.worldTitle;
+            //a.world.worldActualName = a.worldActualName;
+            a.world.worldStory = a.worldStory;
+        }
     }
 }
