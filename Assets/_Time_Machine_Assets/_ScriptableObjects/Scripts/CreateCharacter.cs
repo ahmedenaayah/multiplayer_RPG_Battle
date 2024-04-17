@@ -1097,49 +1097,49 @@ character16.worldTitle = "The Shattered Battleground";
     Character character17 = heroData.data[17];
 
         heroIdCount = heroIdCount + 1;
-        character17.heroId = heroIdCount;
-        character17.characterName = "Evelyn 'Trailblazer' Hawke";
-        character17.age = 29; // Prime of her life, brimming with curiosity and courage.
-        character17.era = "The Era of Mysteries";
-        character17.cost = 2200; // Her expertise in recovering lost artifacts is priceless.
-        character17.characterClass = CharacterClass.Explorer;
-        character17.symbol = "A golden compass overlaid on an ancient scroll"; // Representing her quest for knowledge and navigation through the unknown.
-        character17.health = 90; // Toughened by her many expeditions.
-        character17.strength = 12; // More reliant on skill than brute strength.
-        character17.dexterity = 17; // Agile and precise, crucial for avoiding traps and dangers in ancient ruins.
-        character17.intelligence = 18; // Exceptionally clever, with an academic's mind and a field agent's savvy.
-        character17.wisdom = 15; // Prudent and reflective, aware of the weight of history.
-        character17.charisma = 14; // Engaging and capable, she can rally a team or charm a local guide.
-        character17.defensePower = 11; // Wears gear that balances protection with mobility.
-        character17.speed = 15; // Quick and light on her feet, essential for navigating treacherous terrains.
-        character17.magicPower = 0; // Finds her magic in the secrets of the past, not in spells.
-        character17.criticalHitChance = 9; // Opportunistic, taking chances when they arise.
-        character17.criticalHitDamage = 25; // Strikes vital points with precision when necessary.
-        character17.accuracy = 16; // Her findings are meticulous, and so is her aim with a throwing knife.
-        character17.appearance = "Evelyn stands ready for whatever the untamed wilds may throw her way, her eyes alight with the thrill of discovery.";
+         character17.characterName = "Lia 'Nimbleleaf' Greenwillow";
+        character17.age = 24;
+        character17.era = "Era of Discovery";
+        character17.cost = 8000;
+        character17.characterClass = CharacterClass.Scout;
+        character17.symbol = "A swift arrow over a field of green";
+        character17.health = 90; // Light on her feet, she avoids harm's way.
+        character17.strength = 14; // Her strength lies in agility, not brute force.
+        character17.dexterity = 26; // Quick and precise, she moves like the wind.
+        character17.intelligence = 22; // Street-smart and shrewd, a survivalist.
+        character17.wisdom = 18; // Her experiences have taught her well.
+        character17.charisma = 20; // Her youthful vigor and charm are infectious.
+        character17.defensePower = 10; // Prefers evasion over armor.
+        character17.speed = 28; // Among the fastest of her kind.
+        character17.magicPower = 7; // Has a touch of the mystic arts for stealth and healing.
+        character17.criticalHitChance = 20;
+        character17.criticalHitDamage = 30;
+        character17.accuracy = 25; // Rarely misses her target.
+        character17.appearance = "Lia's deep, piercing eyes hold the secret paths of the forests she roams.";
 
-        character17.backstory = "Born to a family of scholars, Evelyn 'Trailblazer' Hawke found her calling in the field, deciphering riddles of the old world and bringing their treasures back to light.";
-        character17.personality = "Evelyn is fearless, driven by an insatiable thirst for adventure and understanding, tempered with a quick wit and sharper intellect.";
-        character17.hobbiesAndInterests = "She spends her downtime poring over ancient texts or honing her survival skills in the wilds.";
-        character17.moralAlignment = "chaotic good"; // She operates on instinct, driven by a desire to do good, even if it means bending the rules.
-        character17.flawsAndWeaknesses = "Her curiosity can lead her into danger, and she sometimes acts before fully considering the consequences.";
-        character17.strengthsAndPositiveTraits = "Resourceful, knowledgeable in ancient cultures, and an adept problem solver.";
-        character17.personalGoals = "To discover an artifact that will redefine history and shed light on a forgotten era.";
-        character17.location = "Typically found at the brink of a new discovery, her boots muddy from her latest venture into the unknown.";
-        character17.introductoryDialogue = "Evelyn Hawke, at your service. There's no relic too hidden, no mystery too deep.";
-        character17.attackLine = "Here's a little trick I picked up in the tombs!";
-        character17.equipment = "Reinforced Explorer's Outfit (350 gold), Well-Worn Whip (250 gold), Satchel of Exploration (300 gold);";
-        character17.specialPowers = "Glyph Reading (deciphers ancient scripts), Trap Sense (detects and disarms traps), Survivalist's Endurance (sustains less damage and recovers quickly);";
-        character17.requests = "Evelyn seeks forgotten maps, rare manuscripts, and the promise of adventure in uncharted territories.";
-        character17.favoriteEnemy = "Tomb raiders and artifact smugglers.";
-        character17.enemyName = "Dominic 'Gravewalker' Graves";
-        character17.enemyDescription = "A notorious plunderer of sacred sites, his greed only matched by his ruthlessness.";
-        character17.killLine = "May you find the peace in death that you denied in life.";
-        character17.worldTitle = "The Lost Vale";
-        character17.worldActualName = "Adventure 4";
-        character17.worldStory = "Apprentice, the legend of Evelyn Hawke is one not soon forgotten. Within the depths of The Lost Vale, she sought the Whispering Idol, an artifact said to speak truths long silenced. But the Vale had its own guardians, and in her moment of triumph, the Idol's curse took hold, casting her spirit into the very stone she so dearly sought. " +
-        "Five Echo Crystals, resonating with the whispers of the past, are scattered across the Vale, guarded by creatures twisted by the Idol's magic. " +
-        "Your task is to retrieve these crystals, harmonize their frequencies, and shatter the stony silence that has befallen our dear Evelyn. Her expertise, her bravado, are key in our ongoing quest to unearth the world's secrets; we must not fail her now.";
+        character17.backstory = "Raised in the outskirts, Lia learned the secrets of the woodlands from her ranger father.";
+        character17.personality = "Cheerful and resourceful, with an insatiable curiosity for the unknown.";
+        character17.hobbiesAndInterests = "Mapping uncharted territories, collecting rare herbs.";
+        character17.moralAlignment = "Neutral good";
+        character17.flawsAndWeaknesses = "Sometimes too trusting of strangers, overly fond of rare trinkets.";
+        character17.strengthsAndPositiveTraits = "Exceptional pathfinder, unparalleled marksman, empathic to nature.";
+        character17.personalGoals = "To chart the most secretive paths and make the unknown known.";
+        character17.location = "The untamed wilderness or perched high in a treetop lookout.";
+        character17.introductoryDialogue = "The wilds hold secrets you couldn’t imagine. Shall we explore?";
+        character17.attackLine = "Let my aim be true.";
+        character17.equipment = "Recurve bow (3500 gold), leather armor (1500 gold), herbalist's pouch (500 gold)";
+        character17.specialPowers = "Camouflage (melds with nature), Eagle Eye (sees great distances), Whisperwind (moves silently)";
+        character17.requests = "Seeking rare seeds, maps to lost cities.";
+        character17.favoriteEnemy = "Destroyers of nature, such as poachers and defilers.";
+        character17.enemyName = "Gorak 'The Defiler' Stonecut";
+        character17.enemyDescription = "A notorious land baron known for ravaging forests for profit";
+        character17.killLine = "For the trees, for the breeze, for the wild!";
+        character17.worldTitle = "The Uncharted Wilds";
+        character17.worldActualName = "Nature";
+        character17.worldStory = "Venture into the heart of Nature, where Lia 'Nimbleleaf' Greenwillow thrives. " +
+        "Boundless forests and ancient ruins beckon, with mysteries shrouded in foliaged canopies. " +
+        "Here, allies are found among the treetops and creatures of the glade. With Lia as a guide, the wilderness becomes an ally against encroaching darkness.";
+
 
 
 
@@ -2606,49 +2606,50 @@ character16.worldTitle = "The Shattered Battleground";
 
         heroIdCount = heroIdCount + 1;
         character48.heroId = heroIdCount;
-        character48.characterName = "Cassius 'The Calm' Reed";
-        character48.age = 34;
-        character48.era = "Era of Innovation";
-        character48.cost = 15000;
-        character48.characterClass = CharacterClass.Warrior;
-        character48.symbol = "An open palm enveloped in soft light";
-        character48.health = 100;
-        character48.strength = 14;
-        character48.dexterity = 22;
-        character48.intelligence = 25;
-        character48.wisdom = 23;
-        character48.charisma = 26;
-        character48.defensePower = 12;
-        character48.speed = 18; // Moves with purpose and efficiency.
-        character48.magicPower = 10; // Skilled in practical, everyday magic.
-        character48.criticalHitChance = 10;
-        character48.criticalHitDamage = 20;
-        character48.accuracy = 23;
-        character48.appearance = "Cassius's calm demeanor and observant eyes are a beacon of tranquility in the bustling city.";
+       heroIdCount = heroIdCount + 1;
+character48.characterName = "Edmund 'The Lionheart' Redmaine";
+character48.age = 52;
+character48.era = "The Golden Age";
+character48.cost = 25000;
+character48.characterClass = CharacterClass.Warrior;
+character48.symbol = "A regal lion crowned in gold";
+character48.health = 170; // A seasoned warrior king, robust and battle-hardened.
+character48.strength = 22; // His might is as much political as it is physical.
+character48.dexterity = 15; // Dignified with his movements, each step calculated.
+character48.intelligence = 25; // A brilliant strategist and a wise ruler.
+character48.wisdom = 27; // Decades of rule have sharpened his insights.
+character48.charisma = 30; // His presence commands awe and inspires loyalty.
+character48.defensePower = 20; // The king's guard is never far, his armor forged by master smiths.
+character48.speed = 10; // Not the swiftest, his gait is steady and sure.
+character48.magicPower = 18; // Versed in the arcane arts, a protector of ancient secrets.
+character48.criticalHitChance = 15;
+character48.criticalHitDamage = 25;
+character48.accuracy = 20; // A lifetime of training makes his aim true.
+character48.appearance = "Edmund stands tall, his majestic beard a symbol of his storied reign.";
 
-        character48.backstory = "Raised by a guild of master crafters, Cassius honed his skills in the heart of the city's grand bazaar.";
-        character48.personality = "Patient, meticulous, with an affinity for detail";
-        character48.hobbiesAndInterests = "Designing intricate mechanisms, brewing rare teas";
-        character48.moralAlignment = "Lawful good";
-        character48.flawsAndWeaknesses = "Tends to lose himself in his work, neglecting other duties";
-        character48.strengthsAndPositiveTraits = "Expert craftsmanship, unparalleled patience, keen problem solver";
-        character48.personalGoals = "To craft a masterpiece that will be remembered for ages";
-        character48.location = "In the vibrant heart of the city's market, amongst his creations";
-        character48.introductoryDialogue = "Craftsmanship is more than a skill, it's a way of life. What can I create for you today?";
-        character48.attackLine = "Precision over power";
-        character48.equipment = "Artisan's tools (each 2000 gold), masterwork apron (1500 gold), enchanted goggles (1000 gold)";
-        character48.specialPowers = "Craftsman's Insight (enhances object's quality), Steady Hand (increases precision), Materialize (conjures crafting materials)";
-        character48.requests = "Exotic materials, rare blueprints, new techniques";
-        character48.favoriteEnemy = "Those who value quantity over quality";
-        character48.enemyName = "Baron 'Ironclad' Grindstone";
-        character48.enemyDescription = "A notorious industrialist whose cheap wares flood the market";
-        character48.killLine = "Let's dismantle this quickly and cleanly";
-        character48.worldTitle = "The Artisan's Challenge";
-        character48.worldActualName = "City1";
-        character48.worldStory = "Listen closely, apprentice, to the tale of Cassius 'The Calm' Reed, a master craftsman ensnared in City1's ever-turning gears. " +
-        "In this city of progress and precision, the Enigma Engine, a creation of unfathomable complexity, remains hidden. " +
-        "Rescue Cassius, and he may grant us the skills needed to unearth this marvel. " +
-        "Through alleyways and craftsmen's guilds, our journey is one of discovery and creation, each step bringing us closer to the Engine, our key to unfurling the artisan's full potential.";
+character48.backstory = "Ascending to the throne at a young age, Edmund solidified his rule with benevolence and might.";
+character48.personality = "Just and noble, but not without a temper when roused.";
+character48.hobbiesAndInterests = "Royal hunts, overseeing tourneys, patron of the arts.";
+character48.moralAlignment = "Lawful good";
+character48.flawsAndWeaknesses = "His trust in his advisors is sometimes misplaced, his sense of duty can blind him.";
+character48.strengthsAndPositiveTraits = "Unmatched leadership, a unifying figure, a strategic mind.";
+character48.personalGoals = "To leave a legacy that will endure the ages, ensure the prosperity of his kingdom.";
+character48.location = "In the grand halls of his ancestors or on the battlefield leading his knights.";
+character48.introductoryDialogue = "A king is only as noble as the causes he serves.";
+character48.attackLine = "For the glory of the realm!";
+character48.equipment = "Royal greatsword (5000 gold), ceremonial armor (7000 gold), king's scepter (3000 gold)";
+character48.specialPowers = "Royal Decree (boosts ally morale), King's Shield (protective barrier), Ancestral Wisdom (enhances strategic decisions)";
+character48.requests = "Allegiances for his cause, rare artifacts for the crown's collection.";
+character48.favoriteEnemy = "Usurpers to the throne and invaders";
+character48.enemyName = "Morgath 'The Usurper' Blackhand";
+character48.enemyDescription = "A formidable rival who seeks to claim the throne through blood and shadow";
+character48.killLine = "For every son and daughter of this kingdom!";
+character48.worldTitle = "The Reign of Majesty";
+character48.worldActualName = "Empire";
+character48.worldStory = "In the world of Empire, the towering spires and grand castles speak of age-old legacies. " +
+"In this realm, Edmund 'The Lionheart' Redmaine, a king as wise as the ancients, navigates the intricate tapestry of royal duty and destiny. " +
+"Embarking on a quest within these lands, we encounter loyal vassals and treacherous plots, all under the watchful gaze of the king. " +
+"The crown's weight is heavy, the throne's reach far; join in the king’s noble quest for peace and prosperity.";
 
 
 
@@ -2708,49 +2709,48 @@ character16.worldTitle = "The Shattered Battleground";
 
         heroIdCount = heroIdCount + 1;
         character50.heroId = heroIdCount;
-        character50.characterName = "Sylvan 'Slick' Marlowe";
-        character50.age = 32;
-        character50.era = "Era of Discovery";
-        character50.cost = 7500;
-        character50.characterClass = CharacterClass.Warrior;
-        character50.symbol = "An intricate gear with a glowing crystal at its center";
-        character50.health = 100;
-        character50.strength = 14;
-        character50.dexterity = 20;
-        character50.intelligence = 26;
-        character50.wisdom = 22;
-        character50.charisma = 24;
-        character50.defensePower = 10;
-        character50.speed = 18; // Agile, particularly in his own inventions.
-        character50.magicPower = 0; // Relies on his gadgets, not magic.
-        character50.criticalHitChance = 10;
-        character50.criticalHitDamage = 15;
-        character50.accuracy = 23;
-        character50.appearance = "A dapper gentleman with a penchant for the eccentric, Sylvan's sharp eyes miss no detail.";
+       character50.characterName = "Elara 'Dawnbringer' Sunshield";
+character50.age = 27;
+character50.era = "Era of Enlightenment";
+character50.cost = 15000;
+character50.characterClass = CharacterClass.Paladin;
+character50.symbol = "A radiant sunburst with a sword";
+character50.health = 135; // A resilient warrior of light.
+character50.strength = 23; // Formidable in battle.
+character50.dexterity = 16; // Solid, but prefers power over speed.
+character50.intelligence = 19; // Wise in the ways of her order.
+character50.wisdom = 21; // Enlightened by her faith.
+character50.charisma = 24; // Inspires those around her.
+character50.defensePower = 20; // Cloaked in holy armor.
+character50.speed = 15; // Deliberate and purposeful.
+character50.magicPower = 18; // Wields divine magic.
+character50.criticalHitChance = 15;
+character50.criticalHitDamage = 30;
+character50.accuracy = 22; // Strikes with divine precision.
+character50.appearance = "Elara's presence is commanding, with a gaze as piercing as the dawn.";
 
-        character50.backstory = "Sylvan 'Slick' Marlowe, born into a family of watchmakers, was always more interested in creating than timekeeping.";
-        character50.personality = "Curious, articulate, and endlessly inventive, Sylvan is a whirlwind of creative energy.";
-        character50.hobbiesAndInterests = "Tinkering with gadgets, exploring new theories of engineering, attending science exhibitions.";
-        character50.moralAlignment = "Chaotic good";
-        character50.flawsAndWeaknesses = "Sometimes too absorbed in his work, can be oblivious to danger, his inventions can backfire.";
-        character50.strengthsAndPositiveTraits = "Genius intellect, excellent problem-solver, a true visionary in mechanics.";
-        character50.personalGoals = "To craft an invention that will change the world and put his name among the greats.";
-        character50.location = "His workshop-lab, cluttered with blueprints and prototypes, in the bustling metropolis of SciFiCity1.";
-        character50.introductoryDialogue = "Ah, a fellow connoisseur of the mechanical arts! What brings you to my humble abode?";
-        character50.attackLine = "Wait till you see what I've cooked up!";
-        character50.equipment = "Mechanized grappling hook (2500 gold), utility belt with various tools (2000 gold), portable analyzer (1500 gold).";
-        character50.specialPowers = "Analytic Eye (deduce weaknesses), Improvise (craft on-the-spot gadgets), Overclock (boosts his devices' capabilities temporarily).";
-        character50.requests = "Exotic materials, rare metals, ancient tech schematics.";
-        character50.favoriteEnemy = "Luddites and technophobes.";
-        character50.enemyName = "Baron Von Ludd";
-        character50.enemyDescription = "A noble who fervently opposes technological progress, fearing it undermines traditional values.";
-        character50.killLine = "For progress!";
-        character50.worldTitle = "The City of Tomorrow";
-        character50.worldActualName = "SciFiCity1";
-        character50.worldStory = "Listen well, traveler, to the tale of Sylvan 'Slick' Marlowe, a mind like no other in the chrome-laden streets of SciFiCity1. " +
-        "Here, airships dot the skyline and automatons walk the streets. " +
-        "In his quest to build the Aether Converter, Sylvan must outsmart Baron Von Ludd's regressive crusade. " +
-        "Join forces with the inventor to usher in a new dawn of innovation and enlightenment.";
+character50.backstory = "Born into nobility, Elara chose the path of the divine warrior to lead her people.";
+character50.personality = "Benevolent and just, with an unshakeable moral compass.";
+character50.hobbiesAndInterests = "Studying ancient texts, engaging in diplomatic missions.";
+character50.moralAlignment = "Lawful good";
+character50.flawsAndWeaknesses = "Bears the weight of leadership, sometimes to a fault.";
+character50.strengthsAndPositiveTraits = "Charismatic leader, skilled in combat and diplomacy, a beacon of hope.";
+character50.personalGoals = "To unite the fractured kingdoms under a banner of peace and prosperity.";
+character50.location = "The grand halls of the Sunshield Keep or on the frontlines of battle.";
+character50.introductoryDialogue = "The light shall guide us through darkest times. Will you follow?";
+character50.attackLine = "By the dawn, be vanquished!";
+character50.equipment = "Sunforged longsword (5000 gold), crest shield (3000 gold), sanctified armor (5000 gold)";
+character50.specialPowers = "Radiant Strike (blinding light and damage), Shield of Faith (protective barrier), Healing Aura (restores health to allies)";
+character50.requests = "Relics of the Light, sacred tomes.";
+character50.favoriteEnemy = "Forces of darkness, those who sow chaos and despair.";
+character50.enemyName = "Maldrax 'The Shadowveil'";
+character50.enemyDescription = "A warlock draped in darkness, seeking to extinguish the light.";
+character50.killLine = "May the light reclaim you.";
+character50.worldTitle = "The Crusade of the Sunshield";
+character50.worldActualName = "Knights1";
+character50.worldStory = "Elara 'Dawnbringer' Sunshield stands as the bastion of hope. " +
+    "Against a backdrop of strife, her quest for unity is the kingdom's last stand against division. " +
+    "Join her crusade, restore the fractured lands, and become part of a legend that will shine for the ages.";
 
 
 
@@ -3242,53 +3242,7 @@ character16.worldTitle = "The Shattered Battleground";
 
 
 
-        Character character61 = heroData.data[61];
-
-
-        heroIdCount = heroIdCount + 1;
-        character61.characterName = "Lia 'Nimbleleaf' Greenwillow";
-        character61.age = 24;
-        character61.era = "Era of Discovery";
-        character61.cost = 8000;
-        character61.characterClass = CharacterClass.Scout;
-        character61.symbol = "A swift arrow over a field of green";
-        character61.health = 90; // Light on her feet, she avoids harm's way.
-        character61.strength = 14; // Her strength lies in agility, not brute force.
-        character61.dexterity = 26; // Quick and precise, she moves like the wind.
-        character61.intelligence = 22; // Street-smart and shrewd, a survivalist.
-        character61.wisdom = 18; // Her experiences have taught her well.
-        character61.charisma = 20; // Her youthful vigor and charm are infectious.
-        character61.defensePower = 10; // Prefers evasion over armor.
-        character61.speed = 28; // Among the fastest of her kind.
-        character61.magicPower = 7; // Has a touch of the mystic arts for stealth and healing.
-        character61.criticalHitChance = 20;
-        character61.criticalHitDamage = 30;
-        character61.accuracy = 25; // Rarely misses her target.
-        character61.appearance = "Lia's deep, piercing eyes hold the secret paths of the forests she roams.";
-
-        character61.backstory = "Raised in the outskirts, Lia learned the secrets of the woodlands from her ranger father.";
-        character61.personality = "Cheerful and resourceful, with an insatiable curiosity for the unknown.";
-        character61.hobbiesAndInterests = "Mapping uncharted territories, collecting rare herbs.";
-        character61.moralAlignment = "Neutral good";
-        character61.flawsAndWeaknesses = "Sometimes too trusting of strangers, overly fond of rare trinkets.";
-        character61.strengthsAndPositiveTraits = "Exceptional pathfinder, unparalleled marksman, empathic to nature.";
-        character61.personalGoals = "To chart the most secretive paths and make the unknown known.";
-        character61.location = "The untamed wilderness or perched high in a treetop lookout.";
-        character61.introductoryDialogue = "The wilds hold secrets you couldn’t imagine. Shall we explore?";
-        character61.attackLine = "Let my aim be true.";
-        character61.equipment = "Recurve bow (3500 gold), leather armor (1500 gold), herbalist's pouch (500 gold)";
-        character61.specialPowers = "Camouflage (melds with nature), Eagle Eye (sees great distances), Whisperwind (moves silently)";
-        character61.requests = "Seeking rare seeds, maps to lost cities.";
-        character61.favoriteEnemy = "Destroyers of nature, such as poachers and defilers.";
-        character61.enemyName = "Gorak 'The Defiler' Stonecut";
-        character61.enemyDescription = "A notorious land baron known for ravaging forests for profit";
-        character61.killLine = "For the trees, for the breeze, for the wild!";
-        character61.worldTitle = "The Uncharted Wilds";
-        character61.worldActualName = "Nature";
-        character61.worldStory = "Venture into the heart of Nature, where Lia 'Nimbleleaf' Greenwillow thrives. " +
-        "Boundless forests and ancient ruins beckon, with mysteries shrouded in foliaged canopies. " +
-        "Here, allies are found among the treetops and creatures of the glade. With Lia as a guide, the wilderness becomes an ally against encroaching darkness.";
-
+       
 
 
         Character character62 = heroData.data[62];
