@@ -13,7 +13,7 @@ public class CreateCharacter : MonoBehaviour
 
     void Start()
     {
-        //createCharacters();
+        createCharacters();
         //EnhancerItems();
 
 #if UNITY_EDITOR
@@ -2606,52 +2606,49 @@ character16.worldTitle = "The Shattered Battleground";
 
         heroIdCount = heroIdCount + 1;
         character48.heroId = heroIdCount;
-       heroIdCount = heroIdCount + 1;
-character48.characterName = "Edmund 'The Lionheart' Redmaine";
-character48.age = 52;
-character48.era = "The Golden Age";
-character48.cost = 25000;
-character48.characterClass = CharacterClass.Warrior;
-character48.symbol = "A regal lion crowned in gold";
-character48.health = 170; // A seasoned warrior king, robust and battle-hardened.
-character48.strength = 22; // His might is as much political as it is physical.
-character48.dexterity = 15; // Dignified with his movements, each step calculated.
-character48.intelligence = 25; // A brilliant strategist and a wise ruler.
-character48.wisdom = 27; // Decades of rule have sharpened his insights.
-character48.charisma = 30; // His presence commands awe and inspires loyalty.
-character48.defensePower = 20; // The king's guard is never far, his armor forged by master smiths.
-character48.speed = 10; // Not the swiftest, his gait is steady and sure.
-character48.magicPower = 18; // Versed in the arcane arts, a protector of ancient secrets.
-character48.criticalHitChance = 15;
-character48.criticalHitDamage = 25;
-character48.accuracy = 20; // A lifetime of training makes his aim true.
-character48.appearance = "Edmund stands tall, his majestic beard a symbol of his storied reign.";
+        character48.characterName = "Edmund 'The Lionheart' Redmaine";
+        character48.age = 52;
+        character48.era = "The Golden Age";
+        character48.cost = 25000;
+        character48.characterClass = CharacterClass.Warrior;
+        character48.symbol = "A regal lion crowned in gold";
+        character48.health = 170; // A seasoned warrior king, robust and battle-hardened.
+        character48.strength = 22; // His might is as much political as it is physical.
+        character48.dexterity = 15; // Dignified with his movements, each step calculated.
+        character48.intelligence = 25; // A brilliant strategist and a wise ruler.
+        character48.wisdom = 27; // Decades of rule have sharpened his insights.
+        character48.charisma = 30; // His presence commands awe and inspires loyalty.
+        character48.defensePower = 20; // The king's guard is never far, his armor forged by master smiths.
+        character48.speed = 10; // Not the swiftest, his gait is steady and sure.
+        character48.magicPower = 18; // Versed in the arcane arts, a protector of ancient secrets.
+        character48.criticalHitChance = 15;
+        character48.criticalHitDamage = 25;
+        character48.accuracy = 20; // A lifetime of training makes his aim true.
+        character48.appearance = "Edmund stands tall, his majestic beard a symbol of his storied reign.";
 
-character48.backstory = "Ascending to the throne at a young age, Edmund solidified his rule with benevolence and might.";
-character48.personality = "Just and noble, but not without a temper when roused.";
-character48.hobbiesAndInterests = "Royal hunts, overseeing tourneys, patron of the arts.";
-character48.moralAlignment = "Lawful good";
-character48.flawsAndWeaknesses = "His trust in his advisors is sometimes misplaced, his sense of duty can blind him.";
-character48.strengthsAndPositiveTraits = "Unmatched leadership, a unifying figure, a strategic mind.";
-character48.personalGoals = "To leave a legacy that will endure the ages, ensure the prosperity of his kingdom.";
-character48.location = "In the grand halls of his ancestors or on the battlefield leading his knights.";
-character48.introductoryDialogue = "A king is only as noble as the causes he serves.";
-character48.attackLine = "For the glory of the realm!";
-character48.equipment = "Royal greatsword (5000 gold), ceremonial armor (7000 gold), king's scepter (3000 gold)";
-character48.specialPowers = "Royal Decree (boosts ally morale), King's Shield (protective barrier), Ancestral Wisdom (enhances strategic decisions)";
-character48.requests = "Allegiances for his cause, rare artifacts for the crown's collection.";
-character48.favoriteEnemy = "Usurpers to the throne and invaders";
-character48.enemyName = "Morgath 'The Usurper' Blackhand";
-character48.enemyDescription = "A formidable rival who seeks to claim the throne through blood and shadow";
-character48.killLine = "For every son and daughter of this kingdom!";
-character48.worldTitle = "The Reign of Majesty";
-character48.worldActualName = "Empire";
-character48.worldStory = "In the world of Empire, the towering spires and grand castles speak of age-old legacies. " +
-"In this realm, Edmund 'The Lionheart' Redmaine, a king as wise as the ancients, navigates the intricate tapestry of royal duty and destiny. " +
-"Embarking on a quest within these lands, we encounter loyal vassals and treacherous plots, all under the watchful gaze of the king. " +
-"The crown's weight is heavy, the throne's reach far; join in the king’s noble quest for peace and prosperity.";
-
-
+        character48.backstory = "Ascending to the throne at a young age, Edmund solidified his rule with benevolence and might.";
+        character48.personality = "Just and noble, but not without a temper when roused.";
+        character48.hobbiesAndInterests = "Royal hunts, overseeing tourneys, patron of the arts.";
+        character48.moralAlignment = "Lawful good";
+        character48.flawsAndWeaknesses = "His trust in his advisors is sometimes misplaced, his sense of duty can blind him.";
+        character48.strengthsAndPositiveTraits = "Unmatched leadership, a unifying figure, a strategic mind.";
+        character48.personalGoals = "To leave a legacy that will endure the ages, ensure the prosperity of his kingdom.";
+        character48.location = "In the grand halls of his ancestors or on the battlefield leading his knights.";
+        character48.introductoryDialogue = "A king is only as noble as the causes he serves.";
+        character48.attackLine = "For the glory of the realm!";
+        character48.equipment = "Royal greatsword (5000 gold), ceremonial armor (7000 gold), king's scepter (3000 gold)";
+        character48.specialPowers = "Royal Decree (boosts ally morale), King's Shield (protective barrier), Ancestral Wisdom (enhances strategic decisions)";
+        character48.requests = "Allegiances for his cause, rare artifacts for the crown's collection.";
+        character48.favoriteEnemy = "Usurpers to the throne and invaders";
+        character48.enemyName = "Morgath 'The Usurper' Blackhand";
+        character48.enemyDescription = "A formidable rival who seeks to claim the throne through blood and shadow";
+        character48.killLine = "For every son and daughter of this kingdom!";
+        character48.worldTitle = "The Reign of Majesty";
+        character48.worldActualName = "Empire";
+        character48.worldStory = "In the world of Empire, the towering spires and grand castles speak of age-old legacies. " +
+        "In this realm, Edmund 'The Lionheart' Redmaine, a king as wise as the ancients, navigates the intricate tapestry of royal duty and destiny. " +
+        "Embarking on a quest within these lands, we encounter loyal vassals and treacherous plots, all under the watchful gaze of the king. " +
+        "The crown's weight is heavy, the throne's reach far; join in the king’s noble quest for peace and prosperity.";
 
 
         Character character49 = heroData.data[49];
@@ -2703,54 +2700,52 @@ character48.worldStory = "In the world of Empire, the towering spires and grand 
         "With every step, the Life Seed pulses with vitality, a beacon of hope in our quest to release the druid and harness his mastery over nature.";
 
 
-
-
         Character character50 = heroData.data[50];
 
         heroIdCount = heroIdCount + 1;
         character50.heroId = heroIdCount;
        character50.characterName = "Elara 'Dawnbringer' Sunshield";
-character50.age = 27;
-character50.era = "Era of Enlightenment";
-character50.cost = 15000;
-character50.characterClass = CharacterClass.Paladin;
-character50.symbol = "A radiant sunburst with a sword";
-character50.health = 135; // A resilient warrior of light.
-character50.strength = 23; // Formidable in battle.
-character50.dexterity = 16; // Solid, but prefers power over speed.
-character50.intelligence = 19; // Wise in the ways of her order.
-character50.wisdom = 21; // Enlightened by her faith.
-character50.charisma = 24; // Inspires those around her.
-character50.defensePower = 20; // Cloaked in holy armor.
-character50.speed = 15; // Deliberate and purposeful.
-character50.magicPower = 18; // Wields divine magic.
-character50.criticalHitChance = 15;
-character50.criticalHitDamage = 30;
-character50.accuracy = 22; // Strikes with divine precision.
-character50.appearance = "Elara's presence is commanding, with a gaze as piercing as the dawn.";
+        character50.age = 27;
+        character50.era = "Era of Enlightenment";
+        character50.cost = 15000;
+        character50.characterClass = CharacterClass.Paladin;
+        character50.symbol = "A radiant sunburst with a sword";
+        character50.health = 135; // A resilient warrior of light.
+        character50.strength = 23; // Formidable in battle.
+        character50.dexterity = 16; // Solid, but prefers power over speed.
+        character50.intelligence = 19; // Wise in the ways of her order.
+        character50.wisdom = 21; // Enlightened by her faith.
+        character50.charisma = 24; // Inspires those around her.
+        character50.defensePower = 20; // Cloaked in holy armor.
+        character50.speed = 15; // Deliberate and purposeful.
+        character50.magicPower = 18; // Wields divine magic.
+        character50.criticalHitChance = 15;
+        character50.criticalHitDamage = 30;
+        character50.accuracy = 22; // Strikes with divine precision.
+        character50.appearance = "Elara's presence is commanding, with a gaze as piercing as the dawn.";
 
-character50.backstory = "Born into nobility, Elara chose the path of the divine warrior to lead her people.";
-character50.personality = "Benevolent and just, with an unshakeable moral compass.";
-character50.hobbiesAndInterests = "Studying ancient texts, engaging in diplomatic missions.";
-character50.moralAlignment = "Lawful good";
-character50.flawsAndWeaknesses = "Bears the weight of leadership, sometimes to a fault.";
-character50.strengthsAndPositiveTraits = "Charismatic leader, skilled in combat and diplomacy, a beacon of hope.";
-character50.personalGoals = "To unite the fractured kingdoms under a banner of peace and prosperity.";
-character50.location = "The grand halls of the Sunshield Keep or on the frontlines of battle.";
-character50.introductoryDialogue = "The light shall guide us through darkest times. Will you follow?";
-character50.attackLine = "By the dawn, be vanquished!";
-character50.equipment = "Sunforged longsword (5000 gold), crest shield (3000 gold), sanctified armor (5000 gold)";
-character50.specialPowers = "Radiant Strike (blinding light and damage), Shield of Faith (protective barrier), Healing Aura (restores health to allies)";
-character50.requests = "Relics of the Light, sacred tomes.";
-character50.favoriteEnemy = "Forces of darkness, those who sow chaos and despair.";
-character50.enemyName = "Maldrax 'The Shadowveil'";
-character50.enemyDescription = "A warlock draped in darkness, seeking to extinguish the light.";
-character50.killLine = "May the light reclaim you.";
-character50.worldTitle = "The Crusade of the Sunshield";
-character50.worldActualName = "Knights1";
-character50.worldStory = "Elara 'Dawnbringer' Sunshield stands as the bastion of hope. " +
-    "Against a backdrop of strife, her quest for unity is the kingdom's last stand against division. " +
-    "Join her crusade, restore the fractured lands, and become part of a legend that will shine for the ages.";
+        character50.backstory = "Born into nobility, Elara chose the path of the divine warrior to lead her people.";
+        character50.personality = "Benevolent and just, with an unshakeable moral compass.";
+        character50.hobbiesAndInterests = "Studying ancient texts, engaging in diplomatic missions.";
+        character50.moralAlignment = "Lawful good";
+        character50.flawsAndWeaknesses = "Bears the weight of leadership, sometimes to a fault.";
+        character50.strengthsAndPositiveTraits = "Charismatic leader, skilled in combat and diplomacy, a beacon of hope.";
+        character50.personalGoals = "To unite the fractured kingdoms under a banner of peace and prosperity.";
+        character50.location = "The grand halls of the Sunshield Keep or on the frontlines of battle.";
+        character50.introductoryDialogue = "The light shall guide us through darkest times. Will you follow?";
+        character50.attackLine = "By the dawn, be vanquished!";
+        character50.equipment = "Sunforged longsword (5000 gold), crest shield (3000 gold), sanctified armor (5000 gold)";
+        character50.specialPowers = "Radiant Strike (blinding light and damage), Shield of Faith (protective barrier), Healing Aura (restores health to allies)";
+        character50.requests = "Relics of the Light, sacred tomes.";
+        character50.favoriteEnemy = "Forces of darkness, those who sow chaos and despair.";
+        character50.enemyName = "Maldrax 'The Shadowveil'";
+        character50.enemyDescription = "A warlock draped in darkness, seeking to extinguish the light.";
+        character50.killLine = "May the light reclaim you.";
+        character50.worldTitle = "The Crusade of the Sunshield";
+        character50.worldActualName = "Knights1";
+        character50.worldStory = "Elara 'Dawnbringer' Sunshield stands as the bastion of hope. " +
+        "Against a backdrop of strife, her quest for unity is the kingdom's last stand against division. " +
+        "Join her crusade, restore the fractured lands, and become part of a legend that will shine for the ages.";
 
 
 
@@ -3192,106 +3187,107 @@ character50.worldStory = "Elara 'Dawnbringer' Sunshield stands as the bastion of
         "To right the wrongs done to him, we must wade through conflicts of steel and subterfuge, facing knights and knaves alike. " +
         "Our quest? To restore a hero to his rightful place and bring about a new era of justice.";
 
-        Character character60 = heroData.data[60];
+        //Character character60 = heroData.data[60];
 
 
-        heroIdCount = heroIdCount + 1;
-        character60.characterName = "Edmund 'The Lionheart' Redmaine";
-        character60.age = 52;
-        character60.era = "The Golden Age";
-        character60.cost = 25000;
-        character60.characterClass = CharacterClass.Warrior;
-        character60.symbol = "A regal lion crowned in gold";
-        character60.health = 170; // A seasoned warrior king, robust and battle-hardened.
-        character60.strength = 22; // His might is as much political as it is physical.
-        character60.dexterity = 15; // Dignified with his movements, each step calculated.
-        character60.intelligence = 25; // A brilliant strategist and a wise ruler.
-        character60.wisdom = 27; // Decades of rule have sharpened his insights.
-        character60.charisma = 30; // His presence commands awe and inspires loyalty.
-        character60.defensePower = 20; // The king's guard is never far, his armor forged by master smiths.
-        character60.speed = 10; // Not the swiftest, his gait is steady and sure.
-        character60.magicPower = 18; // Versed in the arcane arts, a protector of ancient secrets.
-        character60.criticalHitChance = 15;
-        character60.criticalHitDamage = 25;
-        character60.accuracy = 20; // A lifetime of training makes his aim true.
-        character60.appearance = "Edmund stands tall, his majestic beard a symbol of his storied reign.";
+        //heroIdCount = heroIdCount + 1;
+        //character60.characterName = "Edmund 'The Lionheart' Redmaine";
+        //character60.age = 52;
+        //character60.era = "The Golden Age";
+        //character60.cost = 25000;
+        //character60.characterClass = CharacterClass.Warrior;
+        //character60.symbol = "A regal lion crowned in gold";
+        //character60.health = 170; // A seasoned warrior king, robust and battle-hardened.
+        //character60.strength = 22; // His might is as much political as it is physical.
+        //character60.dexterity = 15; // Dignified with his movements, each step calculated.
+        //character60.intelligence = 25; // A brilliant strategist and a wise ruler.
+        //character60.wisdom = 27; // Decades of rule have sharpened his insights.
+        //character60.charisma = 30; // His presence commands awe and inspires loyalty.
+        //character60.defensePower = 20; // The king's guard is never far, his armor forged by master smiths.
+        //character60.speed = 10; // Not the swiftest, his gait is steady and sure.
+        //character60.magicPower = 18; // Versed in the arcane arts, a protector of ancient secrets.
+        //character60.criticalHitChance = 15;
+        //character60.criticalHitDamage = 25;
+        //character60.accuracy = 20; // A lifetime of training makes his aim true.
+        //character60.appearance = "Edmund stands tall, his majestic beard a symbol of his storied reign.";
 
-        character60.backstory = "Ascending to the throne at a young age, Edmund solidified his rule with benevolence and might.";
-        character60.personality = "Just and noble, but not without a temper when roused.";
-        character60.hobbiesAndInterests = "Royal hunts, overseeing tourneys, patron of the arts.";
-        character60.moralAlignment = "Lawful good";
-        character60.flawsAndWeaknesses = "His trust in his advisors is sometimes misplaced, his sense of duty can blind him.";
-        character60.strengthsAndPositiveTraits = "Unmatched leadership, a unifying figure, a strategic mind.";
-        character60.personalGoals = "To leave a legacy that will endure the ages, ensure the prosperity of his kingdom.";
-        character60.location = "In the grand halls of his ancestors or on the battlefield leading his knights.";
-        character60.introductoryDialogue = "A king is only as noble as the causes he serves.";
-        character60.attackLine = "For the glory of the realm!";
-        character60.equipment = "Royal greatsword (5000 gold), ceremonial armor (7000 gold), king's scepter (3000 gold)";
-        character60.specialPowers = "Royal Decree (boosts ally morale), King's Shield (protective barrier), Ancestral Wisdom (enhances strategic decisions)";
-        character60.requests = "Allegiances for his cause, rare artifacts for the crown's collection.";
-        character60.favoriteEnemy = "Usurpers to the throne and invaders";
-        character60.enemyName = "Morgath 'The Usurper' Blackhand";
-        character60.enemyDescription = "A formidable rival who seeks to claim the throne through blood and shadow";
-        character60.killLine = "For every son and daughter of this kingdom!";
-        character60.worldTitle = "The Reign of Majesty";
-        character60.worldActualName = "Empire";
-        character60.worldStory = "In the world of Empire, the towering spires and grand castles speak of age-old legacies. " +
-        "Here, Edmund 'The Lionheart' Redmaine, a king as wise as the ancients, navigates the intricate tapestry of royal duty and destiny. " +
-        "Embarking on a quest within these lands, we encounter loyal vassals and treacherous plots, all under the watchful gaze of the king. " +
-        "The crown's weight is heavy, the throne's reach far; join in the king’s noble quest for peace and prosperity.";
-
-
-
-       
+        //character60.backstory = "Ascending to the throne at a young age, Edmund solidified his rule with benevolence and might.";
+        //character60.personality = "Just and noble, but not without a temper when roused.";
+        //character60.hobbiesAndInterests = "Royal hunts, overseeing tourneys, patron of the arts.";
+        //character60.moralAlignment = "Lawful good";
+        //character60.flawsAndWeaknesses = "His trust in his advisors is sometimes misplaced, his sense of duty can blind him.";
+        //character60.strengthsAndPositiveTraits = "Unmatched leadership, a unifying figure, a strategic mind.";
+        //character60.personalGoals = "To leave a legacy that will endure the ages, ensure the prosperity of his kingdom.";
+        //character60.location = "In the grand halls of his ancestors or on the battlefield leading his knights.";
+        //character60.introductoryDialogue = "A king is only as noble as the causes he serves.";
+        //character60.attackLine = "For the glory of the realm!";
+        //character60.equipment = "Royal greatsword (5000 gold), ceremonial armor (7000 gold), king's scepter (3000 gold)";
+        //character60.specialPowers = "Royal Decree (boosts ally morale), King's Shield (protective barrier), Ancestral Wisdom (enhances strategic decisions)";
+        //character60.requests = "Allegiances for his cause, rare artifacts for the crown's collection.";
+        //character60.favoriteEnemy = "Usurpers to the throne and invaders";
+        //character60.enemyName = "Morgath 'The Usurper' Blackhand";
+        //character60.enemyDescription = "A formidable rival who seeks to claim the throne through blood and shadow";
+        //character60.killLine = "For every son and daughter of this kingdom!";
+        //character60.worldTitle = "The Reign of Majesty";
+        //character60.worldActualName = "Empire";
+        //character60.worldStory = "In the world of Empire, the towering spires and grand castles speak of age-old legacies. " +
+        //"Here, Edmund 'The Lionheart' Redmaine, a king as wise as the ancients, navigates the intricate tapestry of royal duty and destiny. " +
+        //"Embarking on a quest within these lands, we encounter loyal vassals and treacherous plots, all under the watchful gaze of the king. " +
+        //"The crown's weight is heavy, the throne's reach far; join in the king’s noble quest for peace and prosperity.";
 
 
-        Character character62 = heroData.data[62];
 
 
-        heroIdCount = heroIdCount + 1;
-        character62.characterName = "Elara 'Dawnbringer' Sunshield";
-        character62.age = 27;
-        character62.era = "Era of Enlightenment";
-        character62.cost = 15000;
-        character62.characterClass = CharacterClass.Paladin;
-        character62.symbol = "A radiant sunburst with a sword";
-        character62.health = 135; // A resilient warrior of light.
-        character62.strength = 23; // Formidable in battle.
-        character62.dexterity = 16; // Solid, but prefers power over speed.
-        character62.intelligence = 19; // Wise in the ways of her order.
-        character62.wisdom = 21; // Enlightened by her faith.
-        character62.charisma = 24; // Inspires those around her.
-        character62.defensePower = 20; // Cloaked in holy armor.
-        character62.speed = 15; // Deliberate and purposeful.
-        character62.magicPower = 18; // Wields divine magic.
-        character62.criticalHitChance = 15;
-        character62.criticalHitDamage = 30;
-        character62.accuracy = 22; // Strikes with divine precision.
-        character62.appearance = "Elara's presence is commanding, with a gaze as piercing as the dawn.";
 
-        character62.backstory = "Born into nobility, Elara chose the path of the divine warrior to lead her people.";
-        character62.personality = "Benevolent and just, with an unshakeable moral compass.";
-        character62.hobbiesAndInterests = "Studying ancient texts, engaging in diplomatic missions.";
-        character62.moralAlignment = "Lawful good";
-        character62.flawsAndWeaknesses = "Bears the weight of leadership, sometimes to a fault.";
-        character62.strengthsAndPositiveTraits = "Charismatic leader, skilled in combat and diplomacy, a beacon of hope.";
-        character62.personalGoals = "To unite the fractured kingdoms under a banner of peace and prosperity.";
-        character62.location = "The grand halls of the Sunshield Keep or on the frontlines of battle.";
-        character62.introductoryDialogue = "The light shall guide us through darkest times. Will you follow?";
-        character62.attackLine = "By the dawn, be vanquished!";
-        character62.equipment = "Sunforged longsword (5000 gold), crest shield (3000 gold), sanctified armor (5000 gold)";
-        character62.specialPowers = "Radiant Strike (blinding light and damage), Shield of Faith (protective barrier), Healing Aura (restores health to allies)";
-        character62.requests = "Relics of the Light, sacred tomes.";
-        character62.favoriteEnemy = "Forces of darkness, those who sow chaos and despair.";
-        character62.enemyName = "Maldrax 'The Shadowveil'";
-        character62.enemyDescription = "A warlock draped in darkness, seeking to extinguish the light.";
-        character62.killLine = "May the light reclaim you.";
-        character62.worldTitle = "The Crusade of the Sunshield";
-        character62.worldActualName = "Knights1";
-        character62.worldStory = "Elara 'Dawnbringer' Sunshield stands as the bastion of hope. " +
-        "Against a backdrop of strife, her quest for unity is the kingdom's last stand against division. " +
-        "Join her crusade, restore the fractured lands, and become part of a legend that will shine for the ages.";
 
+        //Character character62 = heroData.data[62];
+
+
+        //heroIdCount = heroIdCount + 1;
+        //character62.characterName = "Elara 'Dawnbringer' Sunshield";
+        //character62.age = 27;
+        //character62.era = "Era of Enlightenment";
+        //character62.cost = 15000;
+        //character62.characterClass = CharacterClass.Paladin;
+        //character62.symbol = "A radiant sunburst with a sword";
+        //character62.health = 135; // A resilient warrior of light.
+        //character62.strength = 23; // Formidable in battle.
+        //character62.dexterity = 16; // Solid, but prefers power over speed.
+        //character62.intelligence = 19; // Wise in the ways of her order.
+        //character62.wisdom = 21; // Enlightened by her faith.
+        //character62.charisma = 24; // Inspires those around her.
+        //character62.defensePower = 20; // Cloaked in holy armor.
+        //character62.speed = 15; // Deliberate and purposeful.
+        //character62.magicPower = 18; // Wields divine magic.
+        //character62.criticalHitChance = 15;
+        //character62.criticalHitDamage = 30;
+        //character62.accuracy = 22; // Strikes with divine precision.
+        //character62.appearance = "Elara's presence is commanding, with a gaze as piercing as the dawn.";
+
+        //character62.backstory = "Born into nobility, Elara chose the path of the divine warrior to lead her people.";
+        //character62.personality = "Benevolent and just, with an unshakeable moral compass.";
+        //character62.hobbiesAndInterests = "Studying ancient texts, engaging in diplomatic missions.";
+        //character62.moralAlignment = "Lawful good";
+        //character62.flawsAndWeaknesses = "Bears the weight of leadership, sometimes to a fault.";
+        //character62.strengthsAndPositiveTraits = "Charismatic leader, skilled in combat and diplomacy, a beacon of hope.";
+        //character62.personalGoals = "To unite the fractured kingdoms under a banner of peace and prosperity.";
+        //character62.location = "The grand halls of the Sunshield Keep or on the frontlines of battle.";
+        //character62.introductoryDialogue = "The light shall guide us through darkest times. Will you follow?";
+        //character62.attackLine = "By the dawn, be vanquished!";
+        //character62.equipment = "Sunforged longsword (5000 gold), crest shield (3000 gold), sanctified armor (5000 gold)";
+        //character62.specialPowers = "Radiant Strike (blinding light and damage), Shield of Faith (protective barrier), Healing Aura (restores health to allies)";
+        //character62.requests = "Relics of the Light, sacred tomes.";
+        //character62.favoriteEnemy = "Forces of darkness, those who sow chaos and despair.";
+        //character62.enemyName = "Maldrax 'The Shadowveil'";
+        //character62.enemyDescription = "A warlock draped in darkness, seeking to extinguish the light.";
+        //character62.killLine = "May the light reclaim you.";
+        //character62.worldTitle = "The Crusade of the Sunshield";
+        //character62.worldActualName = "Knights1";
+        //character62.worldStory = "Elara 'Dawnbringer' Sunshield stands as the bastion of hope. " +
+        //"Against a backdrop of strife, her quest for unity is the kingdom's last stand against division. " +
+        //"Join her crusade, restore the fractured lands, and become part of a legend that will shine for the ages.";
+
+        
     }
     private void EnhancerItems()
     {
