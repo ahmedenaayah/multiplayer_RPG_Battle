@@ -2,6 +2,7 @@
 using UnityEngine;
 using System; 
 using Ares.Examples;
+using UnityEditor;
 /// <summary>
 /// 
 /// </summary>
@@ -62,5 +63,6 @@ public class Battle
         Coins, Gems, StatEnhancer, consumable, Hero,
     }
 }
+
 
 

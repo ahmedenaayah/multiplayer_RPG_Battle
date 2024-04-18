@@ -3371,7 +3371,7 @@ character16.worldTitle = "The Shattered Battleground";
         {
             //a.world.worldTitle = a.worldTitle;
             //a.world.worldActualName = a.worldActualName;
-            a.world.worldStory = a.worldStory;
+            //a.world.worldStory = a.worldStory;
         }
     }
 }

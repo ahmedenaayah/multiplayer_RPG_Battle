@@ -12,7 +12,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
 {
     [SerializeField] private HeroesData heroesData;
     [SerializeField] private VillainsData villainsData;
-    [SerializeField] private World worldData;
+    //[SerializeField] private World worldData;
     [SerializeField] private PlayerData playerData;
 
     [Space]
@@ -225,11 +225,11 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
     public void SpawnHerosToUnlock()
     {
-        HerosToUnlockArray = new GameObject[worldData.worlds.Count];
+        HerosToUnlockArray = new GameObject[heroesData.data.Count];
 
-        for (int i = 0; i < worldData.worlds.Count; i++)
+        for (int i = 0; i < heroesData.data.Count; i++)
         {
-            HerosToUnlockArray[i] = Instantiate(worldData.worlds[i].HeroToUnlock,UI_Fields.WorldHeros_SpawningPoint.position,UI_Fields.WorldHeros_SpawningPoint.rotation,UI_Fields.WorldHeroes_Parent);
+            HerosToUnlockArray[i] = Instantiate(heroesData.data[i].charaterPrefab,UI_Fields.WorldHeros_SpawningPoint.position,UI_Fields.WorldHeros_SpawningPoint.rotation,UI_Fields.WorldHeroes_Parent);
             HerosToUnlockArray[i].transform.localScale = new Vector3(7, 7, 7);
 
             if (HerosToUnlockArray[i].GetComponentInChildren<EffectPosition>() != null)
@@ -825,34 +825,36 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
     private void InstantiatelevelWindowPrefabs()
     {
-        mapMaintainer.mapReferences = new MapMaintainer.MapReference[worldData.worlds.Count];
+        mapMaintainer.mapReferences = new MapMaintainer.MapReference[heroesData.data.Count];
 
-        levelWindowPrefabsArray = new GameObject[worldData.worlds.Count];
-        for (int i = 0; i < worldData.worlds.Count; i++)
+        levelWindowPrefabsArray = new GameObject[heroesData.data.Count];
+        for (int i = 0; i < heroesData.data.Count; i++)
         {
             levelWindowPrefabsArray[i] = Instantiate(levelWindowPrefab, UI_Fields.LevelWindowsParentObject);
 
             var button = levelWindowPrefabsArray[i].GetComponentInChildren<Image>().gameObject.GetComponent<Button>();
             button.onClick.AddListener(delegate { ShowScreen(UI_Fields.WorldDescriptionPanel); });
             button.onClick.AddListener(delegate { HideScreen(UI_Fields.WorldSelectionPanel); });
-            var WorldObject = worldData.worlds[i];
+
+            var world = heroesData.data[i].world;
+
             var hr = HerosToUnlockArray[i];
             button.onClick.AddListener(delegate
             {
-                ShowDescription(WorldObject, hr);
-                PlayerPrefsConfiguration.SetCurrentWorldID(WorldObject.level);
+                ShowDescription(world, hr);
+                PlayerPrefsConfiguration.SetCurrentWorldID(world.level);
             });
 
             var windowImage = levelWindowPrefabsArray[i].GetComponentInChildren<Image>();
-            windowImage.sprite = worldData.worlds[i].windowImage;
+            windowImage.sprite = heroesData.data[i].icon;
 
             var levelText = levelWindowPrefabsArray[i].GetComponentInChildren<TMP_Text>();
-            levelText.text = "Level " + worldData.worlds[i].level.ToString();
+            levelText.text = "Level " + (i + 1).ToString();//worldData.worlds[i].level.ToString();
 
             var detailsParent = levelWindowPrefabsArray[i].GetComponentInChildren<ReferenceHolder>().gameObject;
 
             var worldTitleText = detailsParent.transform.GetChild(1).GetComponent<TMP_Text>();
-            worldTitleText.text = worldData.worlds[i].worldTitle;
+            worldTitleText.text = heroesData.data[i].worldTitle;
 
             var heroNameText = detailsParent.transform.GetChild(2).GetComponent<TMP_Text>();
             heroNameText.text = heroesData.data[i].characterName;
@@ -861,7 +863,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             var frame = levelWindowPrefabsArray[i].transform.Find("CharacterBgFrame").gameObject.GetComponent<Image>();
             var particleEffect = levelWindowPrefabsArray[i].GetComponentInChildren<ParticleSystem>();
             var accomplishedObject = levelWindowPrefabsArray[i].transform.Find("Tik").gameObject;
-            MapMaintainer.MapReference mapReference = new MapMaintainer.MapReference(worldData.worlds[i].level,button, lockImageObject, windowImage, frame,
+            MapMaintainer.MapReference mapReference = new MapMaintainer.MapReference(i + 1/*worldData.worlds[i].level*/, button, lockImageObject, windowImage, frame,
                 UnlockedLevelWindowFrame, particleEffect.gameObject, GrayScaledMaterial, accomplishedObject);
 
             mapMaintainer.mapReferences[i] = mapReference;
