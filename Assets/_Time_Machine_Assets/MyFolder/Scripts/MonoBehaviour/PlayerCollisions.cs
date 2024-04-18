@@ -38,8 +38,8 @@ public class PlayerCollisions : MonoBehaviour
                 var collider = target.gameObject.GetComponent<SphereCollider>();
                 collider.enabled = false;
 
-                managerScript.Currentworld.BossBattle.isBattleCompleted = true;
-                int nextLevel = managerScript.worldData.worlds.IndexOf(managerScript.Currentworld) + 1;
+                //managerScript.Currentworld.BossBattle.isBattleCompleted = true;
+                //int nextLevel = managerScript.worldData.worlds.IndexOf(managerScript.Currentworld) + 1;
                  //StartCoroutine(ShowLevelCompletedPanel());
                 Invoke("ShowLevelCompletedPanel_", 2f);
             }

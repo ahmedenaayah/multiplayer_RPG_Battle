@@ -11,14 +11,12 @@ public class CreateCharacter : MonoBehaviour
 
     private int heroIdCount = 1;
 
-    [SerializeField] private Sprite[] images;
-
     void Start()
     {
         //createCharacters();
         //EnhancerItems();
 
-        AssignImages();
+        SetData();
 
 #if UNITY_EDITOR
 
@@ -3367,11 +3365,15 @@ character16.worldTitle = "The Shattered Battleground";
         //}
     }
 
-    private void AssignImages()
+    private void SetData()
     {
-        for (int i = 0; i < 60; i++)
-        {
-            heroData.data[i].icon = images[i];
-        }
+        //var list = "";
+
+        //foreach(var data in heroData.data)
+        //{
+        //    list = list + "\n" + data.heroId + ". " + data.characterName + " -- " + data.characterClass;
+        //}
+
+        //print(list);
     }
 }

@@ -44,15 +44,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3a430776e589f644397a56afcb01684d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  worldData: {fileID: 11400000, guid: 78eb756bb85bf214fac3f9878b1dc22d, type: 2}
+  heroesData: {fileID: 11400000, guid: 3c903a0af134c0e4ca95c5c55c6ee3e9, type: 2}
   Currentworld:
     bossID: 0
     level: 0
     worldTitle: 
+    scene: 0
+    use: 0
+    worldBackgroundImage: {fileID: 0}
     worldActualName: 
+    WorldUse: 0
     windowImage: {fileID: 0}
     Background: {fileID: 0}
-    WorldUse: 0
+    worldStory: 
     Battles: []
     BossBattle:
       rewardItem: 0
@@ -65,7 +69,6 @@ MonoBehaviour:
     HeroToUnlock: {fileID: 0}
     HeroName: 
     worldDescription: 
-    worldStory: 
   QuestionMarkCollectable: {fileID: 3871016803687841342, guid: 99b99df813ec44e44b9b514187bdc5d9, type: 3}
   CoinsChestCollectable: {fileID: 5708910253671791500, guid: 45cb2f84498a7c0458854d81205f72cc, type: 3}
   GemsChestCollectable: {fileID: 1873182184033628705, guid: 5326d888f1015734e974d12b93930e4c, type: 3}

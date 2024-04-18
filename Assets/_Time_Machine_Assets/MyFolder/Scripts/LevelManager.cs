@@ -4,7 +4,9 @@ using UnityEngine;
 
 public class LevelManager : MonoBehaviour
 {
-    [SerializeField] private World world;
+    //[SerializeField] private World world;
+    [SerializeField] private HeroesData heroesData;
+
     [SerializeField] private MainMenu_UI_Manager uiManager;
 
     private void Awake()
@@ -19,7 +21,7 @@ public class LevelManager : MonoBehaviour
             if (currentWorldIndex <= 0)
             {
                 currentWorldIndex = 0;
-                curentWorld = world.worlds[currentWorldIndex];
+                curentWorld = heroesData.data[currentWorldIndex].world;
                 PlayerPrefsConfiguration.SetCurrentWorldID(1);
                 PlayerPrefsConfiguration.SetUserCoins(300);
                 PlayerPrefsConfiguration.SetUserGems(300);
@@ -51,7 +53,7 @@ public class LevelManager : MonoBehaviour
             }
             else
             {
-                curentWorld = world.worlds[currentWorldIndex];
+                curentWorld = heroesData.data[currentWorldIndex].world;
 
                 var unlockHeroID = curentWorld.HeroToUnlock.GetComponent<Ares.Examples.ThrowAttack>().actorID;
                 PlayerPrefsConfiguration.UnlockHero(unlockHeroID);
@@ -66,19 +68,19 @@ public class LevelManager : MonoBehaviour
 
             PlayerPrefsConfiguration.SetCurrentActiveTeamBossID(curentWorld.bossID);
 
-            for (int i = 0; i < world.worlds.Count; i++)
+            for (int i = 0; i < heroesData.data.Count; i++) 
             {
                 if (i < (currentWorldIndex))//Unlock
                 {
-                    PlayerPrefsConfiguration.SetWorldAccomplishStatus(world.worlds[i].level, true);
+                    PlayerPrefsConfiguration.SetWorldAccomplishStatus(heroesData.data[i].heroId, true);
                 }
                 else
                 {
-                    PlayerPrefsConfiguration.SetWorldAccomplishStatus(world.worlds[i].level, false); 
+                    PlayerPrefsConfiguration.SetWorldAccomplishStatus(heroesData.data[i].heroId, false); 
                 } 
             }
 
-            PlayerPrefsConfiguration.SetWorldAccomplishStatus(world.worlds[currentWorldIndex].level, false);
+            PlayerPrefsConfiguration.SetWorldAccomplishStatus(heroesData.data[currentWorldIndex].heroId, false);
 
 
             PlayerPrefsConfiguration.SetFirstTimeOnNewMapStaus(true);

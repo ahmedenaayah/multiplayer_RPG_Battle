@@ -287,10 +287,10 @@ public class MainMenu_UI_Manager : MonoBehaviour
         var currentHp = PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
         var maxHp = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
 
-        //UI_Fields.Hero_healthText.text = ((int)heroData.health).ToString();
-        //UI_Fields.Hero_healthSlider.value = (int)heroData.health / 100;
-        UI_Fields.Hero_healthText.text = currentHp + "/" + maxHp;
-        UI_Fields.Hero_healthSlider.value = currentHp / maxHp;
+        UI_Fields.Hero_healthText.text = ((int)heroData.health).ToString();
+        UI_Fields.Hero_healthSlider.value = (int)heroData.health / 100;
+        //UI_Fields.Hero_healthText.text = currentHp + "/" + maxHp;
+        //UI_Fields.Hero_healthSlider.value = currentHp / maxHp;
 
         UI_Fields.Hero_strengthText.text = ((int)heroData.strength).ToString();
         UI_Fields.Hero_strengthSlider.value = heroData.strength / 10;
@@ -878,9 +878,9 @@ public class MainMenu_UI_Manager : MonoBehaviour
         heroChar = heroON;
         UI_Fields.WorldTitleText.text = world.worldTitle;
         UI_Fields.WorldDescriptionText.text = world.worldDescription + "\n" + "\n" + world.worldStory;
-        UI_Fields.WorldBackground.sprite = world.Background;
+        UI_Fields.WorldBackground.sprite = world.worldBackgroundImage;
 
-        var sceneName = world.worldActualName;
+        var sceneName = world.scene.ToString();
         UI_Fields.playButton.onClick.RemoveAllListeners();
         UI_Fields.playButton.onClick.AddListener(delegate { LoadScene(sceneName); });
 

@@ -1,5 +1,7 @@
 using Ares.Examples;
-  
+using DTT.Utils.Extensions;
+using MalbersAnimations.Conditions;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Diagnostics;
@@ -11,7 +13,8 @@ using UnityEngine.Windows;
 
 public class TreasureChestSpawner : MonoBehaviour
 {
-    public World worldData;
+    //public World worldData;
+    public HeroesData heroesData;
     public World_Data Currentworld;
 
     [Space]
@@ -66,17 +69,17 @@ public class TreasureChestSpawner : MonoBehaviour
     public QuestItemHandler questItemHandler;
     private void Awake()
     {
-        //Currentworld = worldData.worlds[PlayerPrefsConfiguration.GetCurrentWorldID() - 1];
+        //Currentworld = heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 1].world;
 
         //ADDING THE CONDITION FOR TEMPORARY PURPOSE, LATER REMOVE THE CONDITION AND UNCOMMENT THE ABOVE LINE
 
-        if(PlayerPrefsConfiguration.HasNewMapUnlocked())
+        if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
-            Currentworld = worldData.worlds[PlayerPrefsConfiguration.GetCurrentWorldID() - 2];
+            Currentworld = heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 2].world;
         }
         else
         {
-            Currentworld = worldData.worlds[PlayerPrefsConfiguration.GetCurrentWorldID() - 1];
+            Currentworld = heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 1].world;
         }
 
 
@@ -90,13 +93,13 @@ public class TreasureChestSpawner : MonoBehaviour
 
         if (currentQuestItemId < 0 || PlayerPrefsConfiguration.HasWorldAccomplished(PlayerPrefsConfiguration.GetCurrentWorldID()))
         {
-            if (Currentworld.WorldUse == 1)
+            if (Currentworld.use == World_Data.UseCount._1) 
             {
                 playerPosition = playerSpawningTransform_1.position;
                 playerRotation = playerSpawningTransform_1.rotation;
                 cameraPosition = CameraTransform_1.position;
             }
-            else if (Currentworld.WorldUse == 2)
+            else if (Currentworld.use == World_Data.UseCount._1)
             {
                 playerPosition = playerSpawningTransform_2.position;
                 playerRotation = playerSpawningTransform_2.rotation;
@@ -121,63 +124,63 @@ public class TreasureChestSpawner : MonoBehaviour
             print("********* Player spawned near quest item ************");
         }
     }
-    private void GetRewardItems_()
-    {
-        int NumberOfScriptableObjects = Random.Range(3, 5);
+//    private void GetRewardItems_()
+//    {
+//        int NumberOfScriptableObjects = Random.Range(3, 5);
 
-        for (int i = 0; i < Currentworld.Battles.Count; i++)
-        {
-            if (Currentworld.Battles[i].isBattleCompleted == false)
-            {
-                if (i < NumberOfScriptableObjects)
-                {
-                    int randomItemIndex = Random.Range(0, worldData.AllItems.Count);
-                    var randomItem = worldData.AllItems[randomItemIndex];
+//        for (int i = 0; i < Currentworld.Battles.Count; i++)
+//        {
+//            if (Currentworld.Battles[i].isBattleCompleted == false)
+//            {
+//                if (i < NumberOfScriptableObjects)
+//                {
+//                    int randomItemIndex = Random.Range(0, worldData.AllItems.Count);
+//                    var randomItem = worldData.AllItems[randomItemIndex];
 
-                    StatEnhancerItem statEnhancer = new StatEnhancerItem();
-                    Consumable_Item consumable = new Consumable_Item();
+//                    StatEnhancerItem statEnhancer = new StatEnhancerItem();
+//                    Consumable_Item consumable = new Consumable_Item();
 
-                    if (randomItem.GetType() == statEnhancer.GetType())
-                    {
-                        Currentworld.Battles[i].rewardItem = Battle.RewardItem.StatEnhancer;
-                        Currentworld.Battles[i].statEnhancerItem = (StatEnhancerItem)randomItem;
-                        worldData.AllItems.Remove(randomItem);
-                    }
-                    else if (randomItem.GetType() == consumable.GetType())
-                    {
-                        Currentworld.Battles[i].rewardItem = Battle.RewardItem.consumable;
-                        Currentworld.Battles[i].consumable_Item = (Consumable_Item)randomItem;
-                    }
-                }
-                else
-                {
-                    int CoinsOrGems = Random.Range(1, 3);
+//                    if (randomItem.GetType() == statEnhancer.GetType())
+//                    {
+//                        Currentworld.Battles[i].rewardItem = Battle.RewardItem.StatEnhancer;
+//                        Currentworld.Battles[i].statEnhancerItem = (StatEnhancerItem)randomItem;
+//                        worldData.AllItems.Remove(randomItem);
+//                    }
+//                    else if (randomItem.GetType() == consumable.GetType())
+//                    {
+//                        Currentworld.Battles[i].rewardItem = Battle.RewardItem.consumable;
+//                        Currentworld.Battles[i].consumable_Item = (Consumable_Item)randomItem;
+//                    }
+//                }
+//                else
+//                {
+//                    int CoinsOrGems = Random.Range(1, 3);
 
-                    if (CoinsOrGems == 1)
-                    {
-                        Currentworld.Battles[i].rewardItem = Battle.RewardItem.Coins;
-                        int[] coinValues = { 200, 250, 300, 350, 400, 450, 500, 550, 600 };
-                        Currentworld.Battles[i].coins = coinValues[UnityEngine.Random.Range(0, coinValues.Length)];
-                    }
-                    else if (CoinsOrGems == 2)
-                    {
-                        Currentworld.Battles[i].rewardItem = Battle.RewardItem.Gems;
-                        int[] gemsValues = { 30, 40, 50, 60, 70, 80, 90, 100 };
-                        Currentworld.Battles[i].gems = gemsValues[UnityEngine.Random.Range(0, gemsValues.Length)];
-                    }
-                }
-            }
-        }
+//                    if (CoinsOrGems == 1)
+//                    {
+//                        Currentworld.Battles[i].rewardItem = Battle.RewardItem.Coins;
+//                        int[] coinValues = { 200, 250, 300, 350, 400, 450, 500, 550, 600 };
+//                        Currentworld.Battles[i].coins = coinValues[UnityEngine.Random.Range(0, coinValues.Length)];
+//                    }
+//                    else if (CoinsOrGems == 2)
+//                    {
+//                        Currentworld.Battles[i].rewardItem = Battle.RewardItem.Gems;
+//                        int[] gemsValues = { 30, 40, 50, 60, 70, 80, 90, 100 };
+//                        Currentworld.Battles[i].gems = gemsValues[UnityEngine.Random.Range(0, gemsValues.Length)];
+//                    }
+//                }
+//            }
+//        }
 
-        Currentworld.BossBattle.rewardItem = Battle.RewardItem.Hero;
-        Currentworld.BossBattle.worldHero = Currentworld.HeroToUnlock;
+//        Currentworld.BossBattle.rewardItem = Battle.RewardItem.Hero;
+//        Currentworld.BossBattle.worldHero = Currentworld.HeroToUnlock;
 
-#if UNITY_EDITOR
-        EditorUtility.SetDirty(worldData);
+//#if UNITY_EDITOR
+//        EditorUtility.SetDirty(worldData);
 
-#endif
+//#endif
 
-    }
+//    }
     private void SpawnPlayerAndItems_()
     {
         gameCamera.transform.position = cameraPosition;
@@ -187,11 +190,11 @@ public class TreasureChestSpawner : MonoBehaviour
         var target = PlayerGameObject.GetComponentInChildren<MeshFilter>().gameObject;
         gameCamera.GetComponent<CameraFollow>().target = target.transform;
 
-        if (Currentworld.WorldUse == 1)
+        if (Currentworld.use == World_Data.UseCount._1)
         {
             SpawnItems(spawnPoints_1, BossBattleSpawningTransform_1);
         }
-        else if(Currentworld.WorldUse == 2)
+        else if (Currentworld.use == World_Data.UseCount._2)
         {
             SpawnItems(spawnPoints_2, BossBattleSpawningTransform_2);
         }
@@ -234,13 +237,13 @@ public class TreasureChestSpawner : MonoBehaviour
                 foreach (ReferenceHolder r in heroSpawningTransforms)
                 {
                     var parent = r.transform.parent;
-                    var hero = Instantiate(Currentworld.HeroToUnlock, r.gameObject.transform.position, r.transform.rotation, parent);
+                    var hero = Instantiate(heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 1].charaterPrefab, r.gameObject.transform.position, r.transform.rotation, parent);
                 }
 
                 questItem = BossBattle.GetComponent<LoadBattleScene>();
                 questItem.questItemID = questItemID;
                 questItemHandler.questItems.Add(questItem);
-                questItem.rewardType = Currentworld.BossBattle.rewardItem;
+                questItem.rewardType = Battle.RewardItem.Hero;
                 questItem.isBossBattleItem = true;
             }
             questItem.questItemHandler = questItemHandler;
