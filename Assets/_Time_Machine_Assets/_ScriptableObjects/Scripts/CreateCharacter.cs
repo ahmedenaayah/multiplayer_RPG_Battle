@@ -9,8 +9,6 @@ public class CreateCharacter : MonoBehaviour
 {
     [SerializeField] private HeroesData heroData;
 
-    [SerializeField] private World worldData;
-
     private int heroIdCount = 1;
 
     void Start()
@@ -3975,23 +3973,8 @@ character16.worldTitle = "The Shattered Battleground";
         //}
     }
 
-    [SerializeField] private List<World_Data> worldsWithFiveBattles = new List<World_Data>();
-    [SerializeField] private List<World_Data> worldsWithFourBattles = new List<World_Data>();
-
     private void SetData()
     {
-        foreach (var data in heroData.data)
-        {
-            if (data.world.Battles.Count == 5)
-            {
-                data.world.Battles = worldsWithFiveBattles[0].Battles;
-                worldsWithFiveBattles.Remove(worldsWithFiveBattles[0]);
-            }
-            else if (data.world.Battles.Count == 4)
-            {
-                data.world.Battles = worldsWithFourBattles[0].Battles;
-                worldsWithFourBattles.Remove(worldsWithFourBattles[0]);
-            }
-        }
+        
     }
 }
