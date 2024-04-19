@@ -99,7 +99,7 @@ public class TreasureChestSpawner : MonoBehaviour
                 playerRotation = playerSpawningTransform_1.rotation;
                 cameraPosition = CameraTransform_1.position;
             }
-            else if (Currentworld.use == World_Data.UseCount._1)
+            else if (Currentworld.use == World_Data.UseCount._2)
             {
                 playerPosition = playerSpawningTransform_2.position;
                 playerRotation = playerSpawningTransform_2.rotation;
@@ -110,13 +110,13 @@ public class TreasureChestSpawner : MonoBehaviour
         }
         else
         {
-            if (Currentworld.WorldUse == 1)
+            if (Currentworld.use == World_Data.UseCount._1)
             {
                 UnityEngine.Debug.Log(currentQuestItemId);
                 playerPosition = playerRespawningTransforms_1[currentQuestItemId].position; // -1 is because array starts
                 playerRotation = playerRespawningTransforms_1[currentQuestItemId].rotation; // from 0 and quest is from 1
             }
-            else if (Currentworld.WorldUse == 2)
+            else if (Currentworld.use == World_Data.UseCount._2)
             {
                 playerPosition = playerRespawningTransforms_2[currentQuestItemId].position;
                 playerRotation = playerRespawningTransforms_2[currentQuestItemId].rotation;
