@@ -194,7 +194,7 @@ namespace Ares.Examples
                 heroesData.data[i].speed = int.Parse(column[currentColumn++]);
 
                 var regularAbilityActionIdString = column[currentColumn];
-
+                regularAbilityActionIdString = regularAbilityActionIdString.Replace('"', string.Empty[0]);
                 if (regularAbilityActionIdString.Length > 0)
                 { 
                     int[] regularAttackIds = Array.ConvertAll(regularAbilityActionIdString.Split('|'), int.Parse);
