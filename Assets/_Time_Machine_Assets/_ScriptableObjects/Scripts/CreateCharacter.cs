@@ -3975,13 +3975,6 @@ character16.worldTitle = "The Shattered Battleground";
 
     private void SetData()
     {
-        //var list = "";
-
-        //foreach(var data in heroData.data)
-        //{
-        //    list = list + "\n" + data.heroId + ". " + data.characterName + " -- " + data.characterClass;
-        //}
-
-        //print(list);
+        
     }
 }
