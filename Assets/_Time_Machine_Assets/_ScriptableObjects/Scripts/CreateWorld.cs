@@ -28,7 +28,7 @@ public class CreateWorld : MonoBehaviour
         world_0.level = 1;
         world_0.windowImage = heroesData.data[0].icon;
         world_0.HeroToUnlock = heroesData.data[0].charaterPrefab;
-        world_0.Background = heroesData.data[0].heroImageBackground;
+        world_0.Background = heroesData.data[0].world.worldBackgroundImage;
         world_0.worldTitle = "Mystical Jungle";
         world_0.worldActualName = "Adventure 1";
         world_0.WorldUse = 1;
@@ -41,7 +41,7 @@ public class CreateWorld : MonoBehaviour
         world_1.level = 2;
         world_1.windowImage = heroesData.data[1].icon;
         world_1.HeroToUnlock = heroesData.data[1].charaterPrefab;
-        world_1.Background = heroesData.data[1].heroImageBackground;
+        world_1.Background = heroesData.data[1].world.worldBackgroundImage;
         world_1.worldTitle = "The Forest of Serenity";
         world_1.worldActualName = "Adventure 1";
         world_1.WorldUse = 2;
@@ -55,7 +55,7 @@ public class CreateWorld : MonoBehaviour
         world_2.level = 3;
         world_2.windowImage = heroesData.data[2].icon;
         world_2.HeroToUnlock = heroesData.data[2].charaterPrefab;
-        world_2.Background = heroesData.data[2].heroImageBackground;
+        world_2.Background = heroesData.data[2].world.worldBackgroundImage;
         world_2.worldTitle = "The Abandoned Island";
         world_2.worldActualName = "BattleRoyale 1";
         world_2.WorldUse = 1;
@@ -68,7 +68,7 @@ public class CreateWorld : MonoBehaviour
         world_3.level = 4;
         world_3.windowImage = heroesData.data[3].icon;
         world_3.HeroToUnlock = heroesData.data[3].charaterPrefab;
-        world_3.Background = heroesData.data[3].heroImageBackground;
+        world_3.Background = heroesData.data[3].world.worldBackgroundImage;
         world_3.worldTitle = "The Royale Island";
         world_3.worldActualName = "BattleRoyale 1";
         world_3.WorldUse = 2;
@@ -81,7 +81,7 @@ public class CreateWorld : MonoBehaviour
         world_4.level = 5;
         world_4.windowImage = heroesData.data[4].icon;
         world_4.HeroToUnlock = heroesData.data[4].charaterPrefab;
-        world_4.Background = heroesData.data[4].heroImageBackground;
+        world_4.Background = heroesData.data[4].world.worldBackgroundImage;
         world_4.worldTitle = "The Town of Millville";
         world_4.worldActualName = "City 1";
         world_4.WorldUse = 1;
@@ -98,7 +98,7 @@ public class CreateWorld : MonoBehaviour
         world_5.level = 6;
         world_5.windowImage = heroesData.data[5].icon;
         world_5.HeroToUnlock = heroesData.data[5].charaterPrefab;
-        world_5.Background = heroesData.data[5].heroImageBackground;
+        world_5.Background = heroesData.data[5].world.worldBackgroundImage;
         world_5.worldTitle = "New City";
         world_5.worldActualName = "City 1";
         world_5.WorldUse = 2;
@@ -112,7 +112,7 @@ public class CreateWorld : MonoBehaviour
         world_6.level = 7;
         world_6.windowImage = heroesData.data[6].icon;
         world_6.HeroToUnlock = heroesData.data[6].charaterPrefab;
-        world_6.Background = heroesData.data[6].heroImageBackground;
+        world_6.Background = heroesData.data[6].world.worldBackgroundImage;
         world_6.worldTitle = "The Underground Kingdom";
         world_6.worldActualName = "Dungeon 1";
         world_6.WorldUse = 1;
@@ -124,7 +124,7 @@ public class CreateWorld : MonoBehaviour
         world_7.level = 8;
         world_7.windowImage = heroesData.data[7].icon;
         world_7.HeroToUnlock = heroesData.data[7].charaterPrefab;
-        world_7.Background = heroesData.data[7].heroImageBackground;
+        world_7.Background = heroesData.data[7].world.worldBackgroundImage;
         world_7.worldTitle = "The Dungeon";
         world_7.worldActualName = "Dungeon 1";
         world_7.WorldUse = 2;
@@ -137,7 +137,7 @@ public class CreateWorld : MonoBehaviour
         world_8.level = 9;
         world_8.windowImage = heroesData.data[8].icon;
         world_8.HeroToUnlock = heroesData.data[8].charaterPrefab;
-        world_8.Background = heroesData.data[8].heroImageBackground;
+        world_8.Background = heroesData.data[8].world.worldBackgroundImage;
         world_8.worldTitle = "The Medieval Kingdom";
         world_8.worldActualName = "Knights 1";
         world_8.WorldUse = 1;
@@ -150,7 +150,7 @@ public class CreateWorld : MonoBehaviour
         world_9.level = 10;
         world_9.windowImage = heroesData.data[9].icon;
         world_9.HeroToUnlock = heroesData.data[9].charaterPrefab;
-        world_9.Background = heroesData.data[9].heroImageBackground;
+        world_9.Background = heroesData.data[9].world.worldBackgroundImage;
         world_9.worldTitle = "The Realm of Knights";
         world_9.worldActualName = "Knights 1";
         world_9.WorldUse = 2;
@@ -163,7 +163,7 @@ public class CreateWorld : MonoBehaviour
         world_10.level = 11;
         world_10.windowImage = heroesData.data[10].icon;
         world_10.HeroToUnlock = heroesData.data[10].charaterPrefab;
-        world_10.Background = heroesData.data[10].heroImageBackground;
+        world_10.Background = heroesData.data[10].world.worldBackgroundImage;
         world_10.worldTitle = "Ancient Pirate World";
         world_10.worldActualName = "Pirates 1";
         world_10.WorldUse = 1;
@@ -176,7 +176,7 @@ public class CreateWorld : MonoBehaviour
         world_11.level = 12;
         world_11.windowImage = heroesData.data[11].icon;
         world_11.HeroToUnlock = heroesData.data[11].charaterPrefab;
-        world_11.Background = heroesData.data[11].heroImageBackground;
+        world_11.Background = heroesData.data[11].world.worldBackgroundImage;
         world_11.worldTitle = "Caribbean Sea";;
         world_11.worldActualName = "Pirates 1";
         world_11.WorldUse = 2;
@@ -189,7 +189,7 @@ public class CreateWorld : MonoBehaviour
         world_12.level = 13;
         world_12.windowImage = heroesData.data[12].icon;
         world_12.HeroToUnlock = heroesData.data[12].charaterPrefab;
-        world_12.Background = heroesData.data[12].heroImageBackground;
+        world_12.Background = heroesData.data[12].world.worldBackgroundImage;
         world_12.worldTitle = "Feudal Japan";
         world_12.worldActualName = "Samurai 1";
         world_12.WorldUse = 1;
@@ -202,7 +202,7 @@ public class CreateWorld : MonoBehaviour
         world_13.level = 14;
         world_13.windowImage = heroesData.data[13].icon;
         world_13.HeroToUnlock = heroesData.data[13].charaterPrefab;
-        world_13.Background = heroesData.data[13].heroImageBackground;
+        world_13.Background = heroesData.data[13].world.worldBackgroundImage;
         world_13.worldTitle = "Land of Honour";
         world_13.worldActualName = "Samurai 1";
         world_13.WorldUse = 2;
@@ -215,7 +215,7 @@ public class CreateWorld : MonoBehaviour
         world_14.level = 15;
         world_14.windowImage = heroesData.data[14].icon;
         world_14.HeroToUnlock = heroesData.data[14].charaterPrefab;
-        world_14.Background = heroesData.data[14].heroImageBackground;
+        world_14.Background = heroesData.data[14].world.worldBackgroundImage;
         world_14.worldTitle = "Neo-Tokyo";
         world_14.worldActualName = "SciFiCity 1";
         world_14.WorldUse = 1;
@@ -228,7 +228,7 @@ public class CreateWorld : MonoBehaviour
         world_15.level = 16;
         world_15.windowImage = heroesData.data[15].icon;
         world_15.HeroToUnlock = heroesData.data[15].charaterPrefab;
-        world_15.Background = heroesData.data[15].heroImageBackground;
+        world_15.Background = heroesData.data[15].world.worldBackgroundImage;
         world_15.worldTitle = "Neon City";
         world_15.worldActualName = "ScifiCity 1";
         world_15.WorldUse = 2;
@@ -241,7 +241,7 @@ public class CreateWorld : MonoBehaviour
         world_16.level = 17;
         world_16.windowImage = heroesData.data[16].icon;
         world_16.HeroToUnlock = heroesData.data[16].charaterPrefab;
-        world_16.Background = heroesData.data[16].heroImageBackground;
+        world_16.Background = heroesData.data[16].world.worldBackgroundImage;
         world_16.worldTitle = "Viking's Kingdom";
         world_16.worldActualName = "Vikings 1";
         world_16.WorldUse = 1;
@@ -253,7 +253,7 @@ public class CreateWorld : MonoBehaviour
     world_17.level = 18;
         world_17.windowImage = heroesData.data[17].icon;
         world_17.HeroToUnlock = heroesData.data[17].charaterPrefab;
-        world_17.Background = heroesData.data[17].heroImageBackground;
+        world_17.Background = heroesData.data[17].world.worldBackgroundImage;
         world_17.worldTitle = "Viking Land";
         world_17.worldActualName = "Vikings 1";
         world_17.WorldUse = 2;
@@ -266,7 +266,7 @@ public class CreateWorld : MonoBehaviour
     world_18.level = 19;
         world_18.windowImage = heroesData.data[18].icon;
         world_18.HeroToUnlock = heroesData.data[18].charaterPrefab;
-        world_18.Background = heroesData.data[18].heroImageBackground;
+        world_18.Background = heroesData.data[18].world.worldBackgroundImage;
         world_18.worldTitle = "The Level 19";
         world_18.worldActualName = "Western 1";
         world_18.WorldUse = 1;
@@ -280,7 +280,7 @@ public class CreateWorld : MonoBehaviour
         world_19.level = 20;
         world_19.windowImage = heroesData.data[19].icon;
         world_19.HeroToUnlock = heroesData.data[19].charaterPrefab;
-        world_19.Background = heroesData.data[19].heroImageBackground;
+        world_19.Background = heroesData.data[19].world.worldBackgroundImage;
         world_19.worldTitle = "The Level 20";
         world_19.worldActualName = "Western 1";
         world_19.WorldUse = 2;
@@ -293,7 +293,7 @@ public class CreateWorld : MonoBehaviour
         world_20.level = 21;
         world_20.windowImage = heroesData.data[20].icon;
         world_20.HeroToUnlock = heroesData.data[20].charaterPrefab;
-        world_20.Background = heroesData.data[20].heroImageBackground;
+        world_20.Background = heroesData.data[20].world.worldBackgroundImage;
         world_20.worldTitle = "The Nature";
         world_20.worldActualName = "Nature";
         world_20.WorldUse = 1;
@@ -306,7 +306,7 @@ public class CreateWorld : MonoBehaviour
         world_21.level = 22;
         world_21.windowImage = heroesData.data[21].icon;
         world_21.HeroToUnlock = heroesData.data[21].charaterPrefab;
-        world_21.Background = heroesData.data[21].heroImageBackground;
+        world_21.Background = heroesData.data[21].world.worldBackgroundImage;
         world_21.worldTitle = "The Level 22";
         world_21.worldActualName = "Nature";
         world_21.WorldUse = 2;
@@ -319,7 +319,7 @@ public class CreateWorld : MonoBehaviour
         world_22.level = 23;
         world_22.windowImage = heroesData.data[22].icon;
         world_22.HeroToUnlock = heroesData.data[22].charaterPrefab;
-        world_22.Background = heroesData.data[22].heroImageBackground;
+        world_22.Background = heroesData.data[22].world.worldBackgroundImage;
         world_22.worldTitle = "The Lost City";
         world_22.worldActualName = "Adventure 2";
         world_22.WorldUse = 1;
@@ -334,7 +334,7 @@ public class CreateWorld : MonoBehaviour
         world_23.level = 24;
         world_23.windowImage = heroesData.data[23].icon;
         world_23.HeroToUnlock = heroesData.data[23].charaterPrefab;
-        world_23.Background = heroesData.data[23].heroImageBackground;
+        world_23.Background = heroesData.data[23].world.worldBackgroundImage;
         world_23.worldTitle = "The Wild Frontier";
         world_23.worldActualName = "Adventure 2";
         world_23.WorldUse = 2;
@@ -346,7 +346,7 @@ public class CreateWorld : MonoBehaviour
         world_24.level = 25;
         world_24.windowImage = heroesData.data[24].icon;
         world_24.HeroToUnlock = heroesData.data[24].charaterPrefab;
-        world_24.Background = heroesData.data[24].heroImageBackground;
+        world_24.Background = heroesData.data[24].world.worldBackgroundImage;
         world_24.worldTitle = "The Battle Royale";
         world_24.worldActualName = "BattleRoyale 2";
         world_24.WorldUse = 1;
@@ -358,7 +358,7 @@ public class CreateWorld : MonoBehaviour
         world_25.level = 26;
         world_25.windowImage = heroesData.data[25].icon;
         world_25.HeroToUnlock = heroesData.data[25].charaterPrefab;
-        world_25.Background = heroesData.data[25].heroImageBackground;
+        world_25.Background = heroesData.data[25].world.worldBackgroundImage;
         world_25.worldTitle = "The Level 26";
         world_25.worldActualName = "BattleRoyale 2";
         world_25.WorldUse = 2;
@@ -372,7 +372,7 @@ public class CreateWorld : MonoBehaviour
         world_26.level = 27;
         world_26.windowImage = heroesData.data[26].icon;
         world_26.HeroToUnlock = heroesData.data[26].charaterPrefab;
-        world_26.Background = heroesData.data[26].heroImageBackground;
+        world_26.Background = heroesData.data[26].world.worldBackgroundImage;
         world_26.worldTitle = "The Level 27";
         world_26.worldActualName = "City 2";
         world_26.WorldUse = 1;
@@ -385,7 +385,7 @@ public class CreateWorld : MonoBehaviour
         world_27.level = 28;
         world_27.windowImage = heroesData.data[27].icon;
         world_27.HeroToUnlock = heroesData.data[27].charaterPrefab;
-        world_27.Background = heroesData.data[27].heroImageBackground;
+        world_27.Background = heroesData.data[27].world.worldBackgroundImage;
         world_27.worldTitle = "The Level 28";
         world_27.worldActualName = "City 2";
         world_27.WorldUse = 2;
@@ -397,7 +397,7 @@ public class CreateWorld : MonoBehaviour
         world_28.level = 29;
         world_28.windowImage = heroesData.data[28].icon;
         world_28.HeroToUnlock = heroesData.data[28].charaterPrefab;
-        world_28.Background = heroesData.data[28].heroImageBackground;
+        world_28.Background = heroesData.data[28].world.worldBackgroundImage;
         world_28.worldTitle = "Eldrida Ruins";
         world_28.worldActualName = "Dungeon 2";
         world_28.WorldUse = 1;
@@ -409,7 +409,7 @@ public class CreateWorld : MonoBehaviour
         world_29.level = 30;
         world_29.windowImage = heroesData.data[29].icon;
         world_29.HeroToUnlock = heroesData.data[29].charaterPrefab;
-        world_29.Background = heroesData.data[29].heroImageBackground;
+        world_29.Background = heroesData.data[29].world.worldBackgroundImage;
         world_29.worldTitle = "The Home Of Darkness";
         world_29.worldActualName = "Dungeon 2";
         world_29.WorldUse = 2;
@@ -421,7 +421,7 @@ public class CreateWorld : MonoBehaviour
         world_30.level = 31;
         world_30.windowImage = heroesData.data[30].icon;
         world_30.HeroToUnlock = heroesData.data[30].charaterPrefab;
-        world_30.Background = heroesData.data[30].heroImageBackground;
+        world_30.Background = heroesData.data[30].world.worldBackgroundImage;
         world_30.worldTitle = "The High Sea";
         world_30.worldActualName = "Pirates 2";
         world_30.WorldUse = 1;
@@ -433,7 +433,7 @@ public class CreateWorld : MonoBehaviour
         world_31.level = 32;
         world_31.windowImage = heroesData.data[31].icon;
         world_31.HeroToUnlock = heroesData.data[31].charaterPrefab;
-        world_31.Background = heroesData.data[31].heroImageBackground;
+        world_31.Background = heroesData.data[31].world.worldBackgroundImage;
         world_31.worldTitle = "Treasure Island";
         world_31.worldActualName = "Pirates 2";
         world_31.WorldUse = 2;
@@ -445,7 +445,7 @@ public class CreateWorld : MonoBehaviour
         world_32.level = 33;
         world_32.windowImage = heroesData.data[32].icon;
         world_32.HeroToUnlock = heroesData.data[32].charaterPrefab;
-        world_32.Background = heroesData.data[32].heroImageBackground;
+        world_32.Background = heroesData.data[32].world.worldBackgroundImage;
         world_32.worldTitle = "Land of Samurai";
         world_32.worldActualName = "Samurai 2";
         world_32.WorldUse = 1;
@@ -457,7 +457,7 @@ public class CreateWorld : MonoBehaviour
         world_33.level = 34;
         world_33.windowImage = heroesData.data[33].icon;
         world_33.HeroToUnlock = heroesData.data[33].charaterPrefab;
-        world_33.Background = heroesData.data[33].heroImageBackground;
+        world_33.Background = heroesData.data[33].world.worldBackgroundImage;
         world_33.worldTitle = "The Level 34";
         world_33.worldActualName = "Samurai 2";
         world_33.WorldUse = 2;
@@ -469,7 +469,7 @@ public class CreateWorld : MonoBehaviour
         world_34.level = 35;
         world_34.windowImage = heroesData.data[34].icon;
         world_34.HeroToUnlock = heroesData.data[34].charaterPrefab;
-        world_34.Background = heroesData.data[34].heroImageBackground;
+        world_34.Background = heroesData.data[34].world.worldBackgroundImage;
         world_34.worldTitle = "The Level 35";
         world_34.worldActualName = "Dungeon 4";
         world_34.WorldUse = 1;
@@ -481,7 +481,7 @@ public class CreateWorld : MonoBehaviour
         world_35.level = 36;
         world_35.windowImage = heroesData.data[35].icon;
         world_35.HeroToUnlock = heroesData.data[35].charaterPrefab;
-        world_35.Background = heroesData.data[35].heroImageBackground;
+        world_35.Background = heroesData.data[35].world.worldBackgroundImage;
         world_35.worldTitle = "The Level 36";
         world_35.worldActualName = "Dungeon 4";
         world_35.WorldUse = 2;
@@ -493,7 +493,7 @@ public class CreateWorld : MonoBehaviour
         world_36.level = 37;
         world_36.windowImage = heroesData.data[36].icon;
         world_36.HeroToUnlock = heroesData.data[36].charaterPrefab;
-        world_36.Background = heroesData.data[36].heroImageBackground;
+        world_36.Background = heroesData.data[36].world.worldBackgroundImage;
         world_36.worldTitle = "The Bank Heist";
         world_36.worldActualName = "Heist";
         world_36.WorldUse = 1;
@@ -505,7 +505,7 @@ public class CreateWorld : MonoBehaviour
         world_37.level = 38;
         world_37.windowImage = heroesData.data[37].icon;
         world_37.HeroToUnlock = heroesData.data[37].charaterPrefab;
-        world_37.Background = heroesData.data[37].heroImageBackground;
+        world_37.Background = heroesData.data[37].world.worldBackgroundImage;
         world_37.worldTitle = "The Level 38";
         world_37.worldActualName = "Heist";
         world_37.WorldUse = 2;
@@ -517,7 +517,7 @@ public class CreateWorld : MonoBehaviour
         world_38.level = 39;
         world_38.windowImage = heroesData.data[38].icon;
         world_38.HeroToUnlock = heroesData.data[38].charaterPrefab;
-        world_38.Background = heroesData.data[38].heroImageBackground;
+        world_38.Background = heroesData.data[38].world.worldBackgroundImage;
         world_38.worldTitle = "Lost Jungle";
         world_38.worldActualName = "Adventure 3";
         world_38.WorldUse = 1;
@@ -529,7 +529,7 @@ public class CreateWorld : MonoBehaviour
         world_39.level = 40;
         world_39.windowImage = heroesData.data[39].icon;
         world_39.HeroToUnlock = heroesData.data[39].charaterPrefab;
-        world_39.Background = heroesData.data[39].heroImageBackground;
+        world_39.Background = heroesData.data[39].world.worldBackgroundImage;
         world_39.worldTitle = "The Misty Mountains";
         world_39.worldActualName = "Adventure 3";
         world_39.WorldUse = 2;
@@ -541,7 +541,7 @@ public class CreateWorld : MonoBehaviour
         world_40.level = 41;
         world_40.windowImage = heroesData.data[40].icon;
         world_40.HeroToUnlock = heroesData.data[40].charaterPrefab;
-        world_40.Background = heroesData.data[40].heroImageBackground;
+        world_40.Background = heroesData.data[40].world.worldBackgroundImage;
         world_40.worldTitle = "The Level 41";
         world_40.worldActualName = "BattleRoyale 3";
         world_40.WorldUse = 1;
@@ -553,7 +553,7 @@ public class CreateWorld : MonoBehaviour
         world_41.level = 42;
         world_41.windowImage = heroesData.data[41].icon;
         world_41.HeroToUnlock = heroesData.data[41].charaterPrefab;
-        world_41.Background = heroesData.data[41].heroImageBackground;
+        world_41.Background = heroesData.data[41].world.worldBackgroundImage;
         world_41.worldTitle = "The Level 42";
         world_41.worldActualName = "BattleRoyale 3";
         world_41.WorldUse = 2;
@@ -565,7 +565,7 @@ public class CreateWorld : MonoBehaviour
         world_42.level = 43;
         world_42.windowImage = heroesData.data[42].icon;
         world_42.HeroToUnlock = heroesData.data[42].charaterPrefab;
-        world_42.Background = heroesData.data[42].heroImageBackground;
+        world_42.Background = heroesData.data[42].world.worldBackgroundImage;
         world_42.worldTitle = "The Level 43";
         world_42.worldActualName = "City 3";
         world_42.WorldUse = 1;
@@ -577,7 +577,7 @@ public class CreateWorld : MonoBehaviour
         world_43.level = 44;
         world_43.windowImage = heroesData.data[43].icon;
         world_43.HeroToUnlock = heroesData.data[43].charaterPrefab;
-        world_43.Background = heroesData.data[43].heroImageBackground;
+        world_43.Background = heroesData.data[43].world.worldBackgroundImage;
         world_43.worldTitle = "The Level 44";
         world_43.worldActualName = "City 3";
         world_43.WorldUse = 2;
@@ -589,7 +589,7 @@ public class CreateWorld : MonoBehaviour
         world_44.level = 45;
         world_44.windowImage = heroesData.data[44].icon;
         world_44.HeroToUnlock = heroesData.data[44].charaterPrefab;
-        world_44.Background = heroesData.data[44].heroImageBackground;
+        world_44.Background = heroesData.data[44].world.worldBackgroundImage;
         world_44.worldTitle = "Ancient Dungeon";
         world_44.worldActualName = "Dungeon 3";
         world_44.WorldUse = 1;
@@ -601,7 +601,7 @@ public class CreateWorld : MonoBehaviour
         world_45.level = 46;
         world_45.windowImage = heroesData.data[45].icon;
         world_45.HeroToUnlock = heroesData.data[45].charaterPrefab;
-        world_45.Background = heroesData.data[45].heroImageBackground;
+        world_45.Background = heroesData.data[45].world.worldBackgroundImage;
         world_45.worldTitle = "The Level 46";
         world_45.worldActualName = "Dungeon 3";
         world_45.WorldUse = 2;
@@ -613,7 +613,7 @@ public class CreateWorld : MonoBehaviour
         world_46.level = 47;
         world_46.windowImage = heroesData.data[46].icon;
         world_46.HeroToUnlock = heroesData.data[46].charaterPrefab;
-        world_46.Background = heroesData.data[46].heroImageBackground;
+        world_46.Background = heroesData.data[46].world.worldBackgroundImage;
         world_46.worldTitle = "The Level 47";
         world_46.worldActualName = "Knights 2";
         world_46.WorldUse = 1;
@@ -625,7 +625,7 @@ public class CreateWorld : MonoBehaviour
         world_47.level = 48;
         world_47.windowImage = heroesData.data[47].icon;
         world_47.HeroToUnlock = heroesData.data[47].charaterPrefab;
-        world_47.Background = heroesData.data[47].heroImageBackground;
+        world_47.Background = heroesData.data[47].world.worldBackgroundImage;
         world_47.worldTitle = "The Level 48";
         world_47.worldActualName = "Knights 2";
         world_47.WorldUse = 2;
@@ -637,7 +637,7 @@ public class CreateWorld : MonoBehaviour
         world_48.level = 49;
         world_48.windowImage = heroesData.data[48].icon;
         world_48.HeroToUnlock = heroesData.data[48].charaterPrefab;
-        world_48.Background = heroesData.data[48].heroImageBackground;
+        world_48.Background = heroesData.data[48].world.worldBackgroundImage;
         world_48.worldTitle = "The Level 49";
         world_48.worldActualName = "Pirates 3";
         world_48.WorldUse = 1;
@@ -649,7 +649,7 @@ public class CreateWorld : MonoBehaviour
         world_49.level = 50;
         world_49.windowImage = heroesData.data[49].icon;
         world_49.HeroToUnlock = heroesData.data[49].charaterPrefab;
-        world_49.Background = heroesData.data[49].heroImageBackground;
+        world_49.Background = heroesData.data[49].world.worldBackgroundImage;
         world_49.worldTitle = "The Level 50";
         world_49.worldActualName = "Pirates 3";
         world_49.WorldUse = 2;
@@ -661,7 +661,7 @@ public class CreateWorld : MonoBehaviour
         world_50.level = 51;
         world_50.windowImage = heroesData.data[50].icon;
         world_50.HeroToUnlock = heroesData.data[50].charaterPrefab;
-        world_50.Background = heroesData.data[50].heroImageBackground;
+        world_50.Background = heroesData.data[50].world.worldBackgroundImage;
         world_50.worldTitle = "The Level 51";
         world_50.worldActualName = "Samurai 3";
         world_50.WorldUse = 1;
@@ -673,7 +673,7 @@ public class CreateWorld : MonoBehaviour
         world_51.level = 52;
         world_51.windowImage = heroesData.data[51].icon;
         world_51.HeroToUnlock = heroesData.data[51].charaterPrefab;
-        world_51.Background = heroesData.data[51].heroImageBackground;
+        world_51.Background = heroesData.data[51].world.worldBackgroundImage;
         world_51.worldTitle = "The Level 52";
         world_51.worldActualName = "Samurai 3";
         world_51.WorldUse = 2;
@@ -685,7 +685,7 @@ public class CreateWorld : MonoBehaviour
         world_52.level = 53;
         world_52.windowImage = heroesData.data[52].icon;
         world_52.HeroToUnlock = heroesData.data[52].charaterPrefab;
-        world_52.Background = heroesData.data[52].heroImageBackground;
+        world_52.Background = heroesData.data[52].world.worldBackgroundImage;
         world_52.worldTitle = "The Level 53";
         world_52.worldActualName = "SciFiCity 2";
         world_52.WorldUse = 1;
@@ -697,7 +697,7 @@ public class CreateWorld : MonoBehaviour
         world_53.level = 54;
         world_53.windowImage = heroesData.data[53].icon;
         world_53.HeroToUnlock = heroesData.data[53].charaterPrefab;
-        world_53.Background = heroesData.data[53].heroImageBackground;
+        world_53.Background = heroesData.data[53].world.worldBackgroundImage;
         world_53.worldTitle = "The Level 54";
         world_53.worldActualName = "SciFiCity 2";
         world_53.WorldUse = 2;
@@ -709,7 +709,7 @@ public class CreateWorld : MonoBehaviour
         world_54.level = 55;
         world_54.windowImage = heroesData.data[54].icon;
         world_54.HeroToUnlock = heroesData.data[54].charaterPrefab;
-        world_54.Background = heroesData.data[54].heroImageBackground;
+        world_54.Background = heroesData.data[54].world.worldBackgroundImage;
         world_54.worldTitle = "Viking's Fjord";
         world_54.worldActualName = "Vikings 2";
         world_54.WorldUse = 1;
@@ -722,7 +722,7 @@ public class CreateWorld : MonoBehaviour
         world_55.level = 56;
         world_55.windowImage = heroesData.data[55].icon;
         world_55.HeroToUnlock = heroesData.data[55].charaterPrefab;
-        world_55.Background = heroesData.data[55].heroImageBackground;
+        world_55.Background = heroesData.data[55].world.worldBackgroundImage;
         world_55.worldTitle = "The Level 56";
         world_55.worldActualName = "Vikings 2";
         world_55.WorldUse = 2;
@@ -734,7 +734,7 @@ public class CreateWorld : MonoBehaviour
         world_56.level = 57;
         world_56.windowImage = heroesData.data[56].icon;
         world_56.HeroToUnlock = heroesData.data[56].charaterPrefab;
-        world_56.Background = heroesData.data[56].heroImageBackground;
+        world_56.Background = heroesData.data[56].world.worldBackgroundImage;
         world_56.worldTitle = "The Level 57";
         world_56.worldActualName = "Western 2";
         world_56.WorldUse = 1;
@@ -746,7 +746,7 @@ public class CreateWorld : MonoBehaviour
         world_57.level = 58;
         world_57.windowImage = heroesData.data[57].icon;
         world_57.HeroToUnlock = heroesData.data[57].charaterPrefab;
-        world_57.Background = heroesData.data[57].heroImageBackground;
+        world_57.Background = heroesData.data[57].world.worldBackgroundImage;
         world_57.worldTitle = "The Level 58";
         world_57.worldActualName = "Western 2";
         world_57.WorldUse = 2;
@@ -758,7 +758,7 @@ public class CreateWorld : MonoBehaviour
         world_58.level = 59;
         world_58.windowImage = heroesData.data[58].icon;
         world_58.HeroToUnlock = heroesData.data[58].charaterPrefab;
-        world_58.Background = heroesData.data[58].heroImageBackground;
+        world_58.Background = heroesData.data[58].world.worldBackgroundImage;
         world_58.worldTitle = "The Level 59";
         world_58.worldActualName = "Pirates 4";
         world_58.WorldUse = 1;
@@ -770,7 +770,7 @@ public class CreateWorld : MonoBehaviour
         world_59.level = 60;
         world_59.windowImage = heroesData.data[59].icon;
         world_59.HeroToUnlock = heroesData.data[59].charaterPrefab;
-        world_59.Background = heroesData.data[59].heroImageBackground;
+        world_59.Background = heroesData.data[59].world.worldBackgroundImage;
         world_59.worldTitle = "The Level 60";
         world_59.worldActualName = "Pirates 4";
         world_59.WorldUse = 2;

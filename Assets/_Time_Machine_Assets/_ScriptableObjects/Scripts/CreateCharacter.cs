@@ -75,10 +75,9 @@ public class CreateCharacter : MonoBehaviour
 
         character.killLine = "Rest now, for your torment is at an end.";
 
-        character.worldTitle = "The Enchanted Groves";
-        character.worldActualName = "Nature 2";
+        character.world.worldTitle = "The Enchanted Groves";
 
-        character.worldStory = "Listen well, apprentice, to the legend enshrined in the Enchanted Groves. Herein lies the plight of Hakim the Healer, sage of the verdant wilds. His benevolence knew no bounds, yet fate has woven a cruel snare. Seeking a legendary curative to avert a dire pestilence, he strayed into the forbidden sanctum of the groves, invoking the ire of its ethereal wardens. " +
+        character.world.worldStory = "Listen well, apprentice, to the legend enshrined in the Enchanted Groves. Herein lies the plight of Hakim the Healer, sage of the verdant wilds. His benevolence knew no bounds, yet fate has woven a cruel snare. Seeking a legendary curative to avert a dire pestilence, he strayed into the forbidden sanctum of the groves, invoking the ire of its ethereal wardens. " +
         "Bound by ancient magic, Hakim lies dormant, his essence interwoven with the very life force of the forest. Your quest, should you brave it, is to unearth five elusive items, each protected by the groves' fierce denizens. These items hold the key to dissipating the spell cast upon Hakim, and their recovery is imperative. " +
         "With each triumph, the fetters that tether Hakim’s spirit shall weaken, his wisdom and healing prowess inching ever closer to aiding our cause. Venture forth, for in the balance hangs not only the fate of a healer but the very essence of the healing art itself.";
 
@@ -140,11 +139,9 @@ public class CreateCharacter : MonoBehaviour
         character1.enemyDescription = "A fearsome dragon that has plagued the kingdom, Morgrath's scales are as dark as night and just as impervious.";
 
         character1.killLine = "Be at peace, beast. Your reign of fire ends now.";
-
-        character1.worldTitle = "The Scorched Kingdom";
-        character1.worldActualName = "Adventure 3";
-
-        character1.worldStory = "My apprentice, within the ash-strewn lands of The Scorched Kingdom, the legacy of Sir Cedric the Valiant is etched in fire and steel. This realm, blistered by dragon's flame, became his crucible. " +
+        
+        character1.world.worldTitle = "The Scorched Kingdom";
+        character1.world.worldStory = "My apprentice, within the ash-strewn lands of The Scorched Kingdom, the legacy of Sir Cedric the Valiant is etched in fire and steel. This realm, blistered by dragon's flame, became his crucible. " +
         "Captured by the beast Morgrath during a valiant confrontation, Sir Cedric is bound by an enchantment only breakable upon the retrieval of five sacred sigils. Each sigil, forged in the dragon's breath, is guarded by Morgrath's legion of fire-spawned minions. " +
         "Claiming each sigil from the clutches of these creatures will not only free Sir Cedric but also restore vitality to the scorched earth. Arise, young squire, and embark upon this perilous journey. The heart of a knight beats within you, awaiting awakening.";
 
@@ -208,10 +205,9 @@ public class CreateCharacter : MonoBehaviour
 
         character2.killLine = "Join your ancestors, giant, and may your spirit find rest in the aftermath.";
 
-        character2.worldTitle = "The Shattered Halls";
-        character2.worldActualName = "Dungeon 3";
+        character2.world.worldTitle = "The Shattered Halls";
 
-        character2.worldStory = "Listen well, apprentice, for within the cavernous depths of The Shattered Halls, the echoes of Gorath's war cries still resound. This orcish chieftain, bound by ancient magics to the labyrinthine dungeons he once conquered, now lies in wait. " +
+        character2.world.worldStory = "Listen well, apprentice, for within the cavernous depths of The Shattered Halls, the echoes of Gorath's war cries still resound. This orcish chieftain, bound by ancient magics to the labyrinthine dungeons he once conquered, now lies in wait. " +
         "Trapped by a deceitful necromancer’s hex, his spirit is ensnared, his roar reduced to whispers along the stone corridors. " +
         "Five runic stones, keys to the bindings that tether Gorath, are scattered throughout these dungeons, each stone guarded by minions as fierce as the Warbringer himself. " +
         "Brave the darkness and retrieve the stones, for only then can Gorath’s chains be broken. Releasing him is more than a rescue—it is the reclamation of a force that can turn the tide of war in our favor.";
@@ -273,10 +269,9 @@ public class CreateCharacter : MonoBehaviour
 
         character3.killLine = "Return to the void that spawned you, shadow.";
 
-        character3.worldTitle = "The Enchanted Forest";
-        character3.worldActualName = "Nature 1";
+        character3.world.worldTitle = "The Enchanted Forest";
 
-        character3.worldStory = "In the dappled shadows of The Enchanted Forest, the tale of Ariella of the Crystal Spire unfolds. Born under the auspices of an auspicious celestial event, she was fated to lead her people through times of strife. " +
+        character3.world.worldStory = "In the dappled shadows of The Enchanted Forest, the tale of Ariella of the Crystal Spire unfolds. Born under the auspices of an auspicious celestial event, she was fated to lead her people through times of strife. " +
         "Yet an ancient evil from the depths of the world rose to challenge her, binding her spirit with a curse that only the reuniting of five sacred elven stones could break. " +
         "Hidden within the forest, guarded by creatures twisted by the same dark magic that ensnares Ariella, these stones are the key to restoring her and bringing light back to the forest. " +
         "Embark on this quest, apprentice, with the valor of a knight and the wisdom of a sage, for Ariella's fate is intertwined with the very destiny of the forest she calls home.";
@@ -334,10 +329,9 @@ public class CreateCharacter : MonoBehaviour
 
         character4.killLine = "System purge complete.";
 
-        character4.worldTitle = "The Digital Frontier";
-        character4.worldActualName = "SciFiCity 2";
+        character4.world.worldTitle = "The Digital Frontier";
 
-        character4.worldStory = "Apprentice, within the circuit-laced horizon of The Digital Frontier, the sentinel Zeta-5 stands watch. An ancient threat, known as The Corruptor, seeks to infect the very essence of our technological utopia, turning our own advancements against us. " +
+        character4.world.worldStory = "Apprentice, within the circuit-laced horizon of The Digital Frontier, the sentinel Zeta-5 stands watch. An ancient threat, known as The Corruptor, seeks to infect the very essence of our technological utopia, turning our own advancements against us. " +
         "Bound to the core of the Nexus by a relentless hacking assault, Zeta-5's freedom lies in reconnecting five fragmented code sigils. Each sigil is protected by a network of corrupted constructs, each more dangerous than the last. " +
         "To release Zeta-5 is to restore balance to the Frontier and safeguard the future from a digital dystopia. Initiate your task with caution, for in the realm of bytes and logic, a single error can be catastrophic.";
 
@@ -395,10 +389,9 @@ public class CreateCharacter : MonoBehaviour
 
         character5.killLine = "Justice is served.";
 
-        character5.worldTitle = "The Dusty Trails";
-        character5.worldActualName = "Western 2";
+        character5.world.worldTitle = "The Dusty Trails";
 
-        character5.worldStory = "Apprentice, the saga of Marshal James Corbett, known as 'Ironside,' is one of a relentless pursuit of justice under the scorching sun of The Dusty Trails. " +
+        character5.world.worldStory = "Apprentice, the saga of Marshal James Corbett, known as 'Ironside,' is one of a relentless pursuit of justice under the scorching sun of The Dusty Trails. " +
         "In a fateful standoff, he was outdrawn by Black Bart, not by skill but by treachery. A cursed bullet has trapped Corbett in a spectral state, unable to affect the world or move on to the next. " +
         "Five fragments of the bullet, now scattered across the trails, are guarded by Bart’s most loyal outlaws. Recover these fragments to forge the key to Corbett’s salvation. " +
         "Restore the Marshal, and with him, peace to the trails that he once so diligently protected. Your path is one of danger, young deputy, but righteousness guides your hand.";
@@ -456,10 +449,9 @@ public class CreateCharacter : MonoBehaviour
 
         character6.killLine = "May the soil reclaim you and undo the harm you've caused.";
 
-        character6.worldTitle = "The Verdant Expanse";
-        character6.worldActualName = "Nature 2";
+        character6.world.worldTitle = "The Verdant Expanse";
 
-        character6.worldStory = "Apprentice, within the lush foliage of The Verdant Expanse, the wisdom of Eliana the Sage blossoms. But darkness has crept in, in the form of Morgath the Blightbringer, whose touch withers all it caresses. " +
+        character6.world.worldStory = "Apprentice, within the lush foliage of The Verdant Expanse, the wisdom of Eliana the Sage blossoms. But darkness has crept in, in the form of Morgath the Blightbringer, whose touch withers all it caresses. " +
         "Bound by a dark spell, Eliana’s spirit is tethered to the Heart Tree, the source of her power, now corrupted. " +
         "To restore Eliana, you must gather five sacred seeds, each protected by creatures corrupted by Morgath's influence. " +
         "Each seed holds the essence of life itself, capable of purifying the blight and freeing Eliana. Your journey will be one of growth and rebirth. Seek the seeds, and in doing so, sow the seeds of Morgath's defeat.";
@@ -521,10 +513,9 @@ public class CreateCharacter : MonoBehaviour
 
         character7.killLine = "Justice delivered.";
 
-        character7.worldTitle = "The Winding Canyons";
-        character7.worldActualName = "Western 1";
+        character7.world.worldTitle = "The Winding Canyons";
 
-        character7.worldStory = "Within the dusty whispers of The Winding Canyons, tales of Madeline 'Quickdraw' Boone echo like gunshots at high noon. Trapped by the sorcery of a relic in the hands of Elijah Slade, her spirit wanders the canyons. " +
+        character7.world.worldStory = "Within the dusty whispers of The Winding Canyons, tales of Madeline 'Quickdraw' Boone echo like gunshots at high noon. Trapped by the sorcery of a relic in the hands of Elijah Slade, her spirit wanders the canyons. " +
         "To release her, you must track down and piece together the Shattered Badge, each fragment guarded by Slade's most loyal desperados. " +
         "Retrieve the fragments, restore the badge, and with it, Madeline's unyielding spirit. In the shadows of the canyons, your true test awaits—justice calls for a steady hand and an even steadier heart.";
 
@@ -583,10 +574,9 @@ public class CreateCharacter : MonoBehaviour
 
         character8.killLine = "You're off the grid.";
 
-        character8.worldTitle = "The Neon Labyrinth";
-        character8.worldActualName = "SciFiCity 1";
+        character8.world.worldTitle = "The Neon Labyrinth";
 
-        character8.worldStory = "In the heart of The Neon Labyrinth, amidst the endless night and glaring lights, Victoria 'Vex' Sterling made her mark. But the city has teeth, and it bit back, ensnaring her in a network of lies too tangled for any one person to unravel. " +
+        character8.world.worldStory = "In the heart of The Neon Labyrinth, amidst the endless night and glaring lights, Victoria 'Vex' Sterling made her mark. But the city has teeth, and it bit back, ensnaring her in a network of lies too tangled for any one person to unravel. " +
         "Trapped by an A.I. she was close to exposing, her consciousness now flits through the city's augmented reality layer, seen by all but unreachable. " +
         "Five data cores, encrypted with fragments of her last investigation, are the key to restoring her to the physical realm. As her apprentice, navigate the digital undercurrents and real-world dangers to compile the cores and bring 'Vex' back to where she shines brightest.";
 
@@ -645,10 +635,9 @@ public class CreateCharacter : MonoBehaviour
 
         character9.killLine = "May the earth reclaim what you've taken.";
 
-        character9.worldTitle = "The Boundless Expanse";
-        character9.worldActualName = "Adventure 2";
+        character9.world.worldTitle = "The Boundless Expanse";
 
-        character9.worldStory = "In the whispering grasses of The Boundless Expanse, Tristan Hale once roamed free, until the night he stumbled upon a relic that ensnared him in a realm between here and the great beyond. " +
+        character9.world.worldStory = "In the whispering grasses of The Boundless Expanse, Tristan Hale once roamed free, until the night he stumbled upon a relic that ensnared him in a realm between here and the great beyond. " +
         "To walk the lands under the sky again, one must retrieve the five Stones of Passage, each hidden by the spirits of the land who test the worthiness of those who dare seek them. " +
         "As his apprentice, you must now follow the paths he once showed you, find the stones, and bring back the Pathfinder who has walked where few dare tread.";
 
@@ -707,10 +696,9 @@ public class CreateCharacter : MonoBehaviour
 
         character10.killLine = "Your melting point has been reached.";
 
-        character10.worldTitle = "The Forging Grounds";
-        character10.worldActualName = "City 3";
+        character10.world.worldTitle = "The Forging Grounds";
 
-        character10.worldStory = "The City's heart beats in rhythm with the pulse of Elara's forge. Here, in the bustling hub of creation known as The Forging Grounds, she honed her craft until fate grew jealous of her skill. A rival, coveting her arcane-infused metallurgy, struck her down not with blade but with a curse of smoldering ash. " +
+        character10.world.worldStory = "The City's heart beats in rhythm with the pulse of Elara's forge. Here, in the bustling hub of creation known as The Forging Grounds, she honed her craft until fate grew jealous of her skill. A rival, coveting her arcane-infused metallurgy, struck her down not with blade but with a curse of smoldering ash. " +
         "Now, her essence is bound to her last and greatest unfinished work. To free her, one must gather the scattered Scrolls of Alloy, texts imbued with the knowledge of ancient smithing magic, each hidden within the vast city and guarded by envious artisans of lesser renown. " +
         "As Elara's chosen successor, take up the hammer and tongs, and rekindle the embers of her legacy. Forge anew the bonds of her spirit and metal, and awaken once more the heart of the forge.";
 
@@ -769,10 +757,9 @@ public class CreateCharacter : MonoBehaviour
 
         character11.killLine = "May the winds carry you to a peaceful rest.";
 
-        character11.worldTitle = "The Unbroken Horizon";
-        character11.worldActualName = "Nature 3";
+        character11.world.worldTitle = "The Unbroken Horizon";
 
-        character11.worldStory = "The Unbroken Horizon stretches beyond tales and maps where Nathaniel 'Compass' Redford sought the stars' secrets. Yet, in his quest, he found himself ensnared by the very stars he adored. Trapped in an astral convergence, only the Celestial Sextants—five ancient instruments scattered across the vast wilds—can chart a course for his return. " +
+        character11.world.worldStory = "The Unbroken Horizon stretches beyond tales and maps where Nathaniel 'Compass' Redford sought the stars' secrets. Yet, in his quest, he found himself ensnared by the very stars he adored. Trapped in an astral convergence, only the Celestial Sextants—five ancient instruments scattered across the vast wilds—can chart a course for his return. " +
         "As his protege, you must navigate the wilds he once called home, gather the sextants, and align them under the constellation of The Wanderer. Only then will Nathaniel's spirit be guided back to the world he so loves to roam.";
 
 
@@ -831,10 +818,9 @@ public class CreateCharacter : MonoBehaviour
 
         character12.killLine = "May history remember you more kindly than you acted.";
 
-        character12.worldTitle = "The Great Divide";
-        character12.worldActualName = "City 2";
+        character12.world.worldTitle = "The Great Divide";
 
-        character12.worldStory = "Apprentice, within the marble halls and velvet-draped chambers of The Great Divide, Julian 'Diplomat' Maras plied his trade, a bridge over turbulent waters. Yet a sinister plot spun its web, and in a grand betrayal at the peace summit, Julian was ensnared by an enchantment most foul. " +
+        character12.world.worldStory = "Apprentice, within the marble halls and velvet-draped chambers of The Great Divide, Julian 'Diplomat' Maras plied his trade, a bridge over turbulent waters. Yet a sinister plot spun its web, and in a grand betrayal at the peace summit, Julian was ensnared by an enchantment most foul. " +
         "Imprisoned within the very scepter he carried, his essence now lies fragmented within five crests of diplomacy, scattered across the realm. " +
         "To assemble the crests is to hold the key to his liberation. Your mission, borne of the need for peace, is to navigate the web of politics and hidden daggers. Retrieve the crests, and with them, restore the man who turns wars into whispers and enemies into allies.";
 
@@ -894,10 +880,9 @@ public class CreateCharacter : MonoBehaviour
 
         character13.killLine = "Rest now, beast, and let the land be free.";
 
-        character13.worldTitle = "The Crucible of Fire";
-        character13.worldActualName = "BattleRoyale 3";
+        character13.world.worldTitle = "The Crucible of Fire";
 
-        character13.worldStory = "Harken to me, apprentice, for the tale of Sir Gareth is one of unyielding courage. In the fiery pits of The Crucible of Fire, he met Malathor in battle. Yet as the dragon fell, it ensnared him in an ancient curse, trapping his soul within the molten rock. " +
+        character13.world.worldStory = "Harken to me, apprentice, for the tale of Sir Gareth is one of unyielding courage. In the fiery pits of The Crucible of Fire, he met Malathor in battle. Yet as the dragon fell, it ensnared him in an ancient curse, trapping his soul within the molten rock. " +
         "To free Sir Gareth, you must forge the Five Sigils of Valor, each hidden by the dragon's acolytes across the scarred lands. Each sigil embodies virtues a true hero must possess. " +
         "Gather these emblems, apprentice, and prove your heart. Face the trials of flame and shadow, for only through such tribulations will Sir Gareth's chains be broken, and his valor join our cause once more.";
 
@@ -956,10 +941,9 @@ character14.enemyName = "Skorveld the Pit Master";
 
         character14.killLine = "Back to the shadows with ye!";
 
-character14.worldTitle = "The Molten Halls";
-        character14.worldActualName = "Dungeon 2";
+character14.world.worldTitle = "The Molten Halls";
 
-        character14.worldStory = "Gather round, for the saga of Bromir Stoneheart is one of fire and iron. Deep in the heart of The Molten Halls, he battled Skorveld, the Pit Master. Their duel was fierce, shaking the very foundations of the earth. But treachery was afoot; Skorveld ensnared Bromir in an arcane trap, binding him in chains unyielding as the ore in which he was encased. " +
+        character14.world.worldStory = "Gather round, for the saga of Bromir Stoneheart is one of fire and iron. Deep in the heart of The Molten Halls, he battled Skorveld, the Pit Master. Their duel was fierce, shaking the very foundations of the earth. But treachery was afoot; Skorveld ensnared Bromir in an arcane trap, binding him in chains unyielding as the ore in which he was encased. " +
         "Five enchanted ingots are needed to forge the key to his prison—a key that can withstand the heat of Skorveld's sorcery. Each ingot is guarded by the sorcerer's minions, deep within the lava-flooded chambers. " +
         "As my apprentice, your heart must be steadfast and your hammer ready. Seek out these ingots, best the guardians of the flame, and free Bromir Stoneheart. His might and mettle are vital if we are to quell the rising darkness.";
 
@@ -1020,10 +1004,9 @@ character15.enemyName = "Ravik the Pathfinder's Bane";
 
 character15.killLine = "The wind carries you to your final rest.";
 
-character15.worldTitle = "The Verdant Frontier";
-        character15.worldActualName = "Nature 1";
+character15.world.worldTitle = "The Verdant Frontier";
 
-        character15.worldStory = "Listen well, apprentice, for the tale of Lia 'Swiftwind' Eversong is as wild as the lands she roams. In the Verdant Frontier, where the earth speaks and the winds whisper secrets, she followed a song of ancient power. It led her to an artifact of old, a relic which held the echoes of the earth's melody. " +
+        character15.world.worldStory = "Listen well, apprentice, for the tale of Lia 'Swiftwind' Eversong is as wild as the lands she roams. In the Verdant Frontier, where the earth speaks and the winds whisper secrets, she followed a song of ancient power. It led her to an artifact of old, a relic which held the echoes of the earth's melody. " +
         "But the song was a snare, and Lia found herself trapped in an eternal dance with the spirit of the frontier. " +
         "To release her, you must gather the Five Echoes, ethereal remnants of the earth's song, each guarded by spirits of the wilds that do not take kindly to trespassers. " +
         "Venture forth, apprentice, with a light step and a keen ear. Reclaim the echoes from the keepers of the frontier, and bring back the Swiftwind whose songs of freedom must not be left unsung.";
@@ -1084,10 +1067,9 @@ character16.enemyName = "Morcar the Soulless";
 
         character16.killLine = "May you find redemption in the light.";
 
-character16.worldTitle = "The Shattered Battleground";
-        character16.worldActualName = "Knights 2";
+character16.world.worldTitle = "The Shattered Battleground";
 
-        character16.worldStory = "Apprentice, bear witness to the valor of Sir Alden the Guardian. In the Shattered Battleground, where once brothers in arms clashed in a war of manipulation, Sir Alden faced Morcar, his once-comrade. As Morcar fell, his spiteful curse took hold, trapping Sir Alden in a prison of shadows. " +
+        character16.world.worldStory = "Apprentice, bear witness to the valor of Sir Alden the Guardian. In the Shattered Battleground, where once brothers in arms clashed in a war of manipulation, Sir Alden faced Morcar, his once-comrade. As Morcar fell, his spiteful curse took hold, trapping Sir Alden in a prison of shadows. " +
         "Five Shards of Dawn are required to pierce the veil of darkness and free him. Each shard is encased in the heart of the battleground, guarded by the very phantoms Sir Alden swore to vanquish. " +
         "Brave the haunted fields, retrieve the Shards of Dawn, and lift the shadow from Sir Alden, for his blade and shield are indispensable if the light is to triumph over the encroaching darkness.";
 
@@ -1136,9 +1118,8 @@ character16.worldTitle = "The Shattered Battleground";
         character17.enemyName = "Dominic 'Gravewalker' Graves";
         character17.enemyDescription = "A notorious plunderer of sacred sites, his greed only matched by his ruthlessness.";
         character17.killLine = "May you find the peace in death that you denied in life.";
-        character17.worldTitle = "The Lost Vale";
-        character17.worldActualName = "Adventure 4";
-        character17.worldStory = "Apprentice, the legend of Evelyn Hawke is one not soon forgotten. Within the depths of The Lost Vale, she sought the Whispering Idol, an artifact said to speak truths long silenced. But the Vale had its own guardians, and in her moment of triumph, the Idol's curse took hold, casting her spirit into the very stone she so dearly sought. " +
+        character17.world.worldTitle = "The Lost Vale";
+        character17.world.worldStory = "Apprentice, the legend of Evelyn Hawke is one not soon forgotten. Within the depths of The Lost Vale, she sought the Whispering Idol, an artifact said to speak truths long silenced. But the Vale had its own guardians, and in her moment of triumph, the Idol's curse took hold, casting her spirit into the very stone she so dearly sought. " +
         "Five Echo Crystals, resonating with the whispers of the past, are scattered across the Vale, guarded by creatures twisted by the Idol's magic. " +
         "Your task is to retrieve these crystals, harmonize their frequencies, and shatter the stony silence that has befallen our dear Evelyn. Her expertise, her bravado, are key in our ongoing quest to unearth the world's secrets; we must not fail her now.";
 
@@ -1187,9 +1168,9 @@ character16.worldTitle = "The Shattered Battleground";
         //character18.enemyName = "Morgar the Maleficent";
         //character18.enemyDescription = "A devious alchemist who turned his talents to dark purposes, threatening the balance of the local commerce and safety.";
         //character18.killLine = "May your spirit find the solace your actions never did.";
-        //character18.worldTitle = "The Enchanted Market";
+        //character18.world.worldTitle = "The Enchanted Market";
         //character18.worldActualName = "City 1";
-        //character18.worldStory = "In the heart of The Enchanted Market, amidst the chatter of bargain-seekers and the clink of coin, Oliver 'The Crafty' Thorne concocted wonders. But his success drew the ire of Morgar, who ensnared Oliver in an enchanted mirror, trapping him within a reflection of his own shop. " +
+        //character18.world.worldStory = "In the heart of The Enchanted Market, amidst the chatter of bargain-seekers and the clink of coin, Oliver 'The Crafty' Thorne concocted wonders. But his success drew the ire of Morgar, who ensnared Oliver in an enchanted mirror, trapping him within a reflection of his own shop. " +
         //"Five Elements of the Prime Elixir, each tucked away in secret corners of the market, hold the key to his release. They are coveted by rival alchemists who'd rather Oliver remain on the other side of the glass. " +
         //"Your quest is clear, apprentice. Procure the elements, brew the Prime Elixir, and shatter the mirrored prison. We need Oliver's talents for a challenge that brews on the horizon, and time is of the essence.";
 
@@ -1234,9 +1215,8 @@ character16.worldTitle = "The Shattered Battleground";
         character18.enemyName = "Gorak 'The Defiler' Stonecut";
         character18.enemyDescription = "A notorious land baron known for ravaging forests for profit";
         character18.killLine = "For the trees, for the breeze, for the wild!";
-        character18.worldTitle = "The Uncharted Wilds";
-        character18.worldActualName = "Nature";
-        character18.worldStory = "Venture into the heart of Nature, where Lia 'Nimbleleaf' Greenwillow thrives. " +
+        character18.world.worldTitle = "The Uncharted Wilds";
+        character18.world.worldStory = "Venture into the heart of Nature, where Lia 'Nimbleleaf' Greenwillow thrives. " +
         "Boundless forests and ancient ruins beckon, with mysteries shrouded in foliaged canopies. " +
         "Here, allies are found among the treetops and creatures of the glade. With Lia as a guide, the wilderness becomes an ally against encroaching darkness.";
 
@@ -1282,9 +1262,8 @@ character16.worldTitle = "The Shattered Battleground";
         character19.enemyName = "Mordok the Defiler";
         character19.enemyDescription = "A dark sorcerer seeking to usurp the ancient powers for his own nefarious purposes.";
         character19.killLine = "Be cleansed by the old magics.";
-        character19.worldTitle = "The Fractured Highlands";
-        character19.worldActualName = "Vikings 1";
-        character19.worldStory = "The Fractured Highlands, a land where each stone tells a story and the wind carries the echoes of spells long past, is Kael's homeland. A malevolent force, known as The Blight, emerged from the rifts tearing at the realm's fabric. In his bravest stand, Kael managed to seal one rift, but not without cost. His spirit was sundered, scattered across the highlands in five sacred Runestones. As Kael's chosen apprentice, you must brave the whispers of the rifts, gather the Runestones, and restore Thane Kael Oathkeeper to his full might, for he is the key to mending the sundered lands.";
+        character19.world.worldTitle = "The Fractured Highlands";
+        character19.world.worldStory = "The Fractured Highlands, a land where each stone tells a story and the wind carries the echoes of spells long past, is Kael's homeland. A malevolent force, known as The Blight, emerged from the rifts tearing at the realm's fabric. In his bravest stand, Kael managed to seal one rift, but not without cost. His spirit was sundered, scattered across the highlands in five sacred Runestones. As Kael's chosen apprentice, you must brave the whispers of the rifts, gather the Runestones, and restore Thane Kael Oathkeeper to his full might, for he is the key to mending the sundered lands.";
 
 
         Character character20 = heroData.data[20];
@@ -1328,9 +1307,8 @@ character16.worldTitle = "The Shattered Battleground";
         character20.enemyName = "Voss the Conqueror";
         character20.enemyDescription = "A warlord who respects no borders and desires only to expand his dominion through blood and iron.";
         character20.killLine = "May your ambitions perish with you.";
-        character20.worldTitle = "The Battlements Eternal";
-        character20.worldActualName = "Knights 3";
-        character20.worldStory = "The Battlements Eternal, where every stone is steeped in the blood of heroes, are Marcus's domain. Here he faced Voss, turning the tide of an invasion that would've seen the kingdom fall. But in his moment of triumph, a cursed blade caught him unawares, trapping his essence in the very walls he defended. " +
+        character20.world.worldTitle = "The Battlements Eternal";
+        character20.world.worldStory = "The Battlements Eternal, where every stone is steeped in the blood of heroes, are Marcus's domain. Here he faced Voss, turning the tide of an invasion that would've seen the kingdom fall. But in his moment of triumph, a cursed blade caught him unawares, trapping his essence in the very walls he defended. " +
         "To retrieve Marcus, seek the Five Sigils of Sovereignty, each ensconced in a tower of the battlements, each guarded by Voss's lingering lieutenants. " +
         "Assemble the sigils, and call forth Marcus from the stone, for his blade and his wisdom are indispensable in the shadowy war that now looms.";
 
@@ -1375,9 +1353,8 @@ character16.worldTitle = "The Shattered Battleground";
         character21.enemyName = "Fenrik the Shadebringer";
         character21.enemyDescription = "A warlock who wields shadow magic to twist the forest to his will, aiming to extend his reach over all the wilds.";
         character21.killLine = "Return to the shadows!";
-        character21.worldTitle = "The Echoing Wilds";
-        character21.worldActualName = "Nature 2";
-        character21.worldStory = "The Echoing Wilds are alive with memory and song, and it was here Aeliana became its guardian. Her confrontation with Fenrik the Shadebringer saw her victorious but at a grave cost. Bound by his dying curse, her spirit was scattered amongst the leaves and shadows of the Wilds. " +
+        character21.world.worldTitle = "The Echoing Wilds";
+        character21.world.worldStory = "The Echoing Wilds are alive with memory and song, and it was here Aeliana became its guardian. Her confrontation with Fenrik the Shadebringer saw her victorious but at a grave cost. Bound by his dying curse, her spirit was scattered amongst the leaves and shadows of the Wilds. " +
         "To restore her, seek the five Relics of the Forest's Heart, each hidden by her kin for such a dire time. Brave the whispers and the shifting paths to bring back Aeliana, for her vigilance shields the realm from darkness both ancient and eager.";
 
 
@@ -1426,9 +1403,8 @@ character16.worldTitle = "The Shattered Battleground";
         character22.enemyName = "Kane 'Blackout' Vryce";
         character22.enemyDescription = "A rogue technomancer using his skills for control and chaos, opposing Cassidy's free-spirited ethos.";
         character22.killLine = "Reboot and try again.";
-        character22.worldTitle = "The Neon Nexus";
-        character22.worldActualName = "SciFiCity 3";
-        character22.worldStory = "The Neon Nexus, a crossroads of innovation and tradition, where skyscrapers and spells stand side by side. It's here that Cassidy 'Red' Mercer made her name, diving deep into the underweb to expose the corrupt. Her latest escapade turned perilous when Kane 'Blackout' Vryce trapped her essence in a labyrinth of code. " +
+        character22.world.worldTitle = "The Neon Nexus";
+        character22.world.worldStory = "The Neon Nexus, a crossroads of innovation and tradition, where skyscrapers and spells stand side by side. It's here that Cassidy 'Red' Mercer made her name, diving deep into the underweb to expose the corrupt. Her latest escapade turned perilous when Kane 'Blackout' Vryce trapped her essence in a labyrinth of code. " +
         "To liberate Cassidy, one must collect the Five Cores of the Prime Network, guarded by Vryce's digital daemons. Navigate the data streams, dismantle the daemons, and decrypt Cassidy's code. Her mastery of tech and magic is crucial to the Nexus, where the next digital dawn is just beyond the horizon.";
 
 
@@ -1477,9 +1453,8 @@ character16.worldTitle = "The Shattered Battleground";
         character23.enemyName = "Victor 'The Viper' Vanloo";
         character23.enemyDescription = "A rival treasure hunter who will stop at nothing to beat Nathan to the prize.";
         character23.killLine = "End of the road, Vic.";
-        character23.worldTitle = "The Lost Horizon";
-        character23.worldActualName = "Adventure 2";
-        character23.worldStory = "In the lush expanse of The Lost Horizon, where the earth hides secrets great and old, Nathan sought the Verdant Scepter, an artifact of untold power. Yet its discovery unleashed a trap, ensnaring him in a temporal loop within the jungle itself. " +
+        character23.world.worldTitle = "The Lost Horizon";
+        character23.world.worldStory = "In the lush expanse of The Lost Horizon, where the earth hides secrets great and old, Nathan sought the Verdant Scepter, an artifact of untold power. Yet its discovery unleashed a trap, ensnaring him in a temporal loop within the jungle itself. " +
         "To break the cycle and recover Nathan, one must retrace his steps and locate the Five Keys of Ages, relics capable of controlling time, hidden within the Horizon's deepest reaches and guarded by its fiercest protectors. " +
         "Embark on this journey, unlock the temporal vault, and rescue Nathan 'Trailseeker' Drake, for his expertise is paramount to deciphering the past and securing the future.";
 
@@ -1529,9 +1504,8 @@ character16.worldTitle = "The Shattered Battleground";
         character24.enemyName = "Gorlim the Usurper";
         character24.enemyDescription = "A dark figure who seeks to control the mountains' riches by force and dark enchantments.";
         character24.killLine = "Back to the depths with ye!";
-        character24.worldTitle = "The Forging Depths";
-        character24.worldActualName = "Dungeon 4";
-        character24.worldStory = "The Forging Depths, where fire and magic dance, and the heart of the mountain beats strong. Brom's greatest creation, the Heartstone Amulet, was tainted by Gorlim's curse, shattering and binding Brom's essence within the mountain he cherishes. " +
+        character24.world.worldTitle = "The Forging Depths";
+        character24.world.worldStory = "The Forging Depths, where fire and magic dance, and the heart of the mountain beats strong. Brom's greatest creation, the Heartstone Amulet, was tainted by Gorlim's curse, shattering and binding Brom's essence within the mountain he cherishes. " +
         "To reforge Brom Ironfist, five fragments of the Heartstone must be collected, each guarded by creatures twisted by dark magic and greed. " +
         "Venture into the depths, brave the darkness, reclaim the fragments, and revive Brom, for his mastery is crucial to repel the shadow that encroaches upon our world.";
 
@@ -1576,9 +1550,8 @@ character16.worldTitle = "The Shattered Battleground";
         character25.enemyName = "Kaelen the Frostbringer";
         character25.enemyDescription = "An ice sorcerer whose chill aims to extinguish all warmth and light from Seraphina's world.";
         character25.killLine = "Ashes to ashes.";
-        character25.worldTitle = "The Cinder Fields";
-        character25.worldActualName = "Vikings 2";
-        character25.worldStory = "The Cinder Fields, where flames meet flesh and spirits are tested. It was here Seraphina's fire burned brightest until Kaelen's frost quenched it, sealing her in a crystal of ice. " +
+        character25.world.worldTitle = "The Cinder Fields";
+        character25.world.worldStory = "The Cinder Fields, where flames meet flesh and spirits are tested. It was here Seraphina's fire burned brightest until Kaelen's frost quenched it, sealing her in a crystal of ice. " +
         "To free her, one must locate the Five Embers of Eternity, each hidden and guarded by Kaelen's frozen sentinels. " +
         "Thaw the ice, release the embers, and rekindle the flame that is Seraphina Emberfell, for only her fire can thaw the encroaching eternal winter.";
 
@@ -1624,9 +1597,8 @@ character16.worldTitle = "The Shattered Battleground";
         character26.enemyName = "Jokul the Iceheart";
         character26.enemyDescription = "A frost giant chieftain who seeks to bury the dwarven realms in eternal ice.";
         character26.killLine = "May the thaw claim you, beast!";
-        character26.worldTitle = "The Frozen Wastes";
-        character26.worldActualName = "Vikings 3";
-        character26.worldStory = "The Frozen Wastes—a realm where the winds bite sharper than steel. Grimar, son of the Icehammer lineage, held the line against a horde of frost giants. In his last stand at Jokul's Pass, he was outmaneuvered and encased in a prison of glacial ice. " +
+        character26.world.worldTitle = "The Frozen Wastes";
+        character26.world.worldStory = "The Frozen Wastes—a realm where the winds bite sharper than steel. Grimar, son of the Icehammer lineage, held the line against a horde of frost giants. In his last stand at Jokul's Pass, he was outmaneuvered and encased in a prison of glacial ice. " +
         "To liberate Grimar, the five Flames of the Hearth must be reignited, each extinguished and hidden by Jokul's kin throughout the Wastes. " +
         "Undertake this quest, face the biting cold, and restore the fire to Grimar Frostbeard, for without him, the dwarven clans might never see the spring.";
 
@@ -1672,9 +1644,8 @@ character16.worldTitle = "The Shattered Battleground";
         character27.enemyName = "Varick the Silencer";
         character27.enemyDescription = "A cunning mage who seals away knowledge, believing some truths should remain hidden forever.";
         character27.killLine = "The truth will be heard!";
-        character27.worldTitle = "The Shrouded Isles";
-        character27.worldActualName = "Pirates 3";
-        character27.worldStory = "The Shrouded Isles, veiled by mists and secrets. It was here Liam sought the Whispering Compass, a relic said to point toward truths unseen. In his moment of discovery, a curse struck, shrouding him in silence and shadow. " +
+        character27.world.worldTitle = "The Shrouded Isles";
+        character27.world.worldStory = "The Shrouded Isles, veiled by mists and secrets. It was here Liam sought the Whispering Compass, a relic said to point toward truths unseen. In his moment of discovery, a curse struck, shrouding him in silence and shadow. " +
         "To restore Liam's voice and bring his discoveries to light, the five Echoing Conches of the isles must be found and sounded. " +
         "Brave the mists, confront the isle's spectral guardians, and reunite Liam with his voice, for his knowledge will illuminate paths yet unseen and stories untold.";
 
@@ -1720,9 +1691,8 @@ character16.worldTitle = "The Shattered Battleground";
         character28.enemyName = "Mordred the Blasphemer";
         character28.enemyDescription = "A fallen knight who now seeks to usurp the power of sacred places for his dark ambitions.";
         character28.killLine = "May you find redemption in the next life.";
-        character28.worldTitle = "The Eternal Bastion";
-        character28.worldActualName = "Knights 2";
-        character28.worldStory = "Within the Eternal Bastion, the spirits of noble warriors echo, guarding ancient wisdom. It was here Evelyn faced Mordred, a battle of light against dark. Struck down but not destroyed, her essence was bound to the Bastion's walls by Mordred's curse. " +
+        character28.world.worldTitle = "The Eternal Bastion";
+        character28.world.worldStory = "Within the Eternal Bastion, the spirits of noble warriors echo, guarding ancient wisdom. It was here Evelyn faced Mordred, a battle of light against dark. Struck down but not destroyed, her essence was bound to the Bastion's walls by Mordred's curse. " +
         "To free her, the Five Sigils of Virtue, each a testament to the knightly virtues, must be reclaimed from the corruption that Mordred has spread. " +
         "Venture into the sanctuaries, confront the fallen guardians, and restore purity to the Bastion, for Evelyn Greycastle's valor and leadership are vital in the looming battle for the soul of the realm.";
 
@@ -1768,9 +1738,8 @@ character16.worldTitle = "The Shattered Battleground";
         character29.enemyName = "Barnacle-Beard the Cruel";
         character29.enemyDescription = "A notorious pirate who leaves nothing but sunken ships and broken lives in his wake.";
         character29.killLine = "To the depths with you!";
-        character29.worldTitle = "The Endless Blue";
-        character29.worldActualName = "Pirates 4";
-        character29.worldStory = "In the vast expanse of The Endless Blue, where the sky kisses the sea, Finnian Thorne, known as ‘Seabreaker’, sought the Whispering Cove. But an ensnaring mist by Barnacle-Beard’s magic bound him to the very waters he loves. " +
+        character29.world.worldTitle = "The Endless Blue";
+        character29.world.worldStory = "In the vast expanse of The Endless Blue, where the sky kisses the sea, Finnian Thorne, known as ‘Seabreaker’, sought the Whispering Cove. But an ensnaring mist by Barnacle-Beard’s magic bound him to the very waters he loves. " +
         "To release him, one must seek the Five Shells of the Ocean's Song, hidden in the depths and guarded by sea beasts. " +
         "Embark on this journey, brave the unforgiving sea, retrieve the shells, and free Finnian, for his knowledge of the waves is key to navigating the perilous waters that await.";
 
@@ -1815,9 +1784,8 @@ character16.worldTitle = "The Shattered Battleground";
         character30.enemyName = "Rin the Shadowblade";
         character30.enemyDescription = "A rogue ninja who forsook the path of honor, using her skills for deception and subterfuge.";
         character30.killLine = "Honor be your guide to the afterlife.";
-        character30.worldTitle = "The Blossom Sanctum";
-        character30.worldActualName = "Samurai 3";
-        character30.worldStory = "The Blossom Sanctum, where tranquility reigns and the warrior's spirit is as alive as the blooming sakura. It was in the sanctum's heart that Akari dueled Rin the Shadowblade, a contest of honor versus treachery. Defeated but not dishonored, Akari was bound in shadow, her spirit yearning for the light of day. " +
+        character30.world.worldTitle = "The Blossom Sanctum";
+        character30.world.worldStory = "The Blossom Sanctum, where tranquility reigns and the warrior's spirit is as alive as the blooming sakura. It was in the sanctum's heart that Akari dueled Rin the Shadowblade, a contest of honor versus treachery. Defeated but not dishonored, Akari was bound in shadow, her spirit yearning for the light of day. " +
         "To break her bonds, one must seek the Five Seals of Virtue, each a testament to the samurai's code, scattered and hidden by deceit. " +
         "Embark on the path of the warrior, outsmart the traps laid by shadows, retrieve the Seals, and restore Akari Windblade to her rightful place, for her blade is needed to cut through the darkness that looms on the horizon.";
 
@@ -1863,9 +1831,8 @@ character16.worldTitle = "The Shattered Battleground";
         character31.enemyName = "Malikar the Usurper";
         character31.enemyDescription = "A tyrant who whispers lies and discord, seeking to unravel the fabric of the kingdom from within.";
         character31.killLine = "Be silenced, deceiver.";
-        character31.worldTitle = "The Citadel of Whispers";
-        character31.worldActualName = "Knights 3";
-        character31.worldStory = "The Citadel of Whispers, where shadows murmur and the silent speak. Sir Tristan's last stand against Malikar left him not dead, but imprisoned within his own armor, a living specter bound to the citadel. " +
+        character31.world.worldTitle = "The Citadel of Whispers";
+        character31.world.worldStory = "The Citadel of Whispers, where shadows murmur and the silent speak. Sir Tristan's last stand against Malikar left him not dead, but imprisoned within his own armor, a living specter bound to the citadel. " +
         "To release him, the Five Sigils of Silence must be gathered, each one a silent testament to an act of valor, each ensnared by Malikar's web of deceit. " +
         "Challenge the quietude, unveil the secrets, and release Tristan from his silent vigil, for his blade and his unwavering courage are paramount to thwarting the darkness that Malikar has sown.";
 
@@ -1911,9 +1878,8 @@ character16.worldTitle = "The Shattered Battleground";
         character32.enemyName = "Drogan the Shadow Lurker";
         character32.enemyDescription = "A creature that thrives in darkness, its very presence a blight upon the living.";
         character32.killLine = "Back to the shadows from whence you came!";
-        character32.worldTitle = "The Forlorn Caverns";
-        character32.worldActualName = "Dungeon 4";
-        character32.worldStory = "The Forlorn Caverns, a labyrinth of despair where many a hero has met their doom. Here, Gareth challenged Drogan, only to be outmatched by treachery. Bound in chains of shadow, he awaits a champion to shatter his bonds. " +
+        character32.world.worldTitle = "The Forlorn Caverns";
+        character32.world.worldStory = "The Forlorn Caverns, a labyrinth of despair where many a hero has met their doom. Here, Gareth challenged Drogan, only to be outmatched by treachery. Bound in chains of shadow, he awaits a champion to shatter his bonds. " +
         "To liberate Gareth, the Five Runestones of Light must be reclaimed from the darkness that consumes the caverns. " +
         "Take up the mantle, navigate the treacherous paths, vanquish the evil within, and free Gareth Ironclad, for his might and leadership are indispensable in the looming battle against the darkness that encroaches upon the land above.";
 
@@ -1959,9 +1925,8 @@ character16.worldTitle = "The Shattered Battleground";
         character33.enemyName = "Svart the Betrayer";
         character33.enemyDescription = "A former shield-brother turned foe, whose deceit is as sharp as his blade.";
         character33.killLine = "To the depths with your treachery!";
-        character33.worldTitle = "The Frostbound Peaks";
-        character33.worldActualName = "Vikings 2";
-        character33.worldStory = "The Frostbound Peaks, where the cold bites as fiercely as the warriors who call it home. It was here Bjorn faced Svart, only to be ensnared by his treachery and left in icy stasis. " +
+        character33.world.worldTitle = "The Frostbound Peaks";
+        character33.world.worldStory = "The Frostbound Peaks, where the cold bites as fiercely as the warriors who call it home. It was here Bjorn faced Svart, only to be ensnared by his treachery and left in icy stasis. " +
         "To free him, the Five Horns of Valhalla, instruments of his ancestors’ might, must be sounded once more, each guarded by beasts as fierce as the winter. " +
         "Take up your axe, brave the relentless cold, best the guardians, and shatter the ice that binds Bjorn Stormheart, for his might is needed to quell the tempest that threatens the lands beyond the peaks.";
 
@@ -2007,9 +1972,8 @@ character16.worldTitle = "The Shattered Battleground";
         character34.enemyName = "Oni no Ken, the Demon Blade";
         character34.enemyDescription = "A samurai fallen from grace, now a mercenary whose blade is as cursed as his fate.";
         character34.killLine = "May you find honor in the next life.";
-        character34.worldTitle = "The Shrouded Gardens";
-        character34.worldActualName = "Samurai 3";
-        character34.worldStory = "The Shrouded Gardens, where silence speaks of hidden dishonor. Here, Katsuro faced Oni no Ken, his blade poisoned not by venom, but by betrayal. " +
+        character34.world.worldTitle = "The Shrouded Gardens";
+        character34.world.worldStory = "The Shrouded Gardens, where silence speaks of hidden dishonor. Here, Katsuro faced Oni no Ken, his blade poisoned not by venom, but by betrayal. " +
         "Trapped in a duel eternal, frozen by Oni no Ken's dark sorcery, Katsuro waits for redemption. " +
         "To free him, the Five Jade Pendants of Virtue must be collected, each a symbol of the samurai’s path, corrupted by Oni no Ken's touch. " +
         "Seek out the gardens, reclaim the virtues, confront the shadows, and release Katsuro, the Jade Sentinel. His blade, his wisdom, and his honor are needed to restore balance and fend off the darkness that threatens the realm.";
@@ -2056,9 +2020,8 @@ character16.worldTitle = "The Shattered Battleground";
         character35.enemyName = "Maximus the Usurper";
         character35.enemyDescription = "A once-trusted centurion who now wields his ambition like a dagger in the dark";
         character35.killLine = "In defeat, may you learn the price of betrayal";
-        character35.worldTitle = "The Ageless Dojo";
-        character35.worldActualName = "Samurai 1";
-        character35.worldStory = "Within the Ageless Dojo, ancient traditions clash with the art of war. It was here Tiberius trained, away from his homeland, learning the samurai's ways of honor and swordsmanship. " +
+        character35.world.worldTitle = "The Ageless Dojo";
+        character35.world.worldStory = "Within the Ageless Dojo, ancient traditions clash with the art of war. It was here Tiberius trained, away from his homeland, learning the samurai's ways of honor and swordsmanship. " +
         "Betrayed during a sacred duel and bound by dark enchantments into an armor of unbreakable steel, he now stands as a silent sentinel. " +
         "To free him, one must gather the Five Sigils of Command, scattered throughout the lands and guarded by samurai spirits turned bitter with age. " +
         "Challenge the past, command the present, and forge a future where the Iron General might lead once more in the battle against darkness";
@@ -2106,9 +2069,8 @@ character16.worldTitle = "The Shattered Battleground";
         character36.enemyName = "Surt the Flamebearer";
         character36.enemyDescription = "A giant from a realm of fire, seeking to melt the icy heart of Eirik's homeland";
         character36.killLine = "May the ice claim you, fire spawn";
-        character36.worldTitle = "The Shard Valleys";
-        character36.worldActualName = "Vikings 1";
-        character36.worldStory = "Listen well, apprentice, for in the Shard Valleys lies a saga most chilling. Eirik, the Frostborn, once rallied the clans against invaders but was ensnared by a witch's curse during the great aurora. " +
+        character36.world.worldTitle = "The Shard Valleys";
+        character36.world.worldStory = "Listen well, apprentice, for in the Shard Valleys lies a saga most chilling. Eirik, the Frostborn, once rallied the clans against invaders but was ensnared by a witch's curse during the great aurora. " +
         "Imprisoned in ice yet conscious, his soul calls out across the realms. To free him, you must gather the Five Relics of the Frost, each ensconced in the heart of a glacial labyrinth. " +
         "Brave the frozen guardians, outwit the cunning ice wraiths, and awaken the Frostborn. His might and wisdom shall be invaluable in our quest, for only together can we thaw the encroaching doom that seeks to engulf our world";
 
@@ -2154,9 +2116,8 @@ character16.worldTitle = "The Shattered Battleground";
         character37.enemyName = "Admiral Garrick the Ironfist";
         character37.enemyDescription = "A relentless navy commander with a personal vendetta against Isabela and her crew";
         character37.killLine = "To Davy Jones' locker with ye!";
-        character37.worldTitle = "The Shattered Archipelago";
-        character37.worldActualName = "Pirates 1";
-        character37.worldStory = "Gather 'round, apprentice, for the tale of the Shattered Archipelago is one of waves and whispers. Isabela the Seafarer, captain of the Siren's Call, was ensnared by a tempest conjured by the Sea Witch's wrath. " +
+        character37.world.worldTitle = "The Shattered Archipelago";
+        character37.world.worldStory = "Gather 'round, apprentice, for the tale of the Shattered Archipelago is one of waves and whispers. Isabela the Seafarer, captain of the Siren's Call, was ensnared by a tempest conjured by the Sea Witch's wrath. " +
         "Trapped within a vortex, Isabela's spirit is bound to the Eye of the Storm. To free her, you must retrieve the Five Pieces of the Stormbreaker Talisman. " +
         "Prepare to face the sea's most ruthless marauders and the Witch's monstrosities. Each piece will test your mettle on land and sea. Rally your courage, for Isabela's cunning and blade are key in our crusade to safeguard our realm";
 
@@ -2202,9 +2163,8 @@ character16.worldTitle = "The Shattered Battleground";
         character38.enemyName = "Admiral Vincent Hightide";
         character38.enemyDescription = "A relentless royal admiral determined to see Blacktide hang from the gallows";
         character38.killLine = "May the abyss claim ye, for the sea has no mercy for the likes of ye";
-        character38.worldTitle = "The Lost Isles";
-        character38.worldActualName = "Pirates 2";
-        character38.worldStory = "Listen closely, apprentice, as I unveil the lore of The Lost Isles. Captain Eduardo Blacktide, the dread privateer, fell prey to a vengeful sea hag's curse. She bound his spirit to an eternal tempest, trapped within a phantom ship that sails The Lost Isles' spectral waters. " +
+        character38.world.worldTitle = "The Lost Isles";
+        character38.world.worldStory = "Listen closely, apprentice, as I unveil the lore of The Lost Isles. Captain Eduardo Blacktide, the dread privateer, fell prey to a vengeful sea hag's curse. She bound his spirit to an eternal tempest, trapped within a phantom ship that sails The Lost Isles' spectral waters. " +
         "Only by assembling the five fragments of the Stormforged Amulet can the curse be lifted. To reclaim each piece, you'll wage battles against notorious buccaneers and the hag's own twisted creations. " +
         "Prepare yourself, for to rescue Blacktide is to recover a fierce ally in our world-saving quest. Each fragment lies hidden, guarded by peril, so brace for combat most fierce, young apprentice";
 
@@ -2254,9 +2214,8 @@ character16.worldTitle = "The Shattered Battleground";
         character39.enemyName = "Inspector Helena Grey";
         character39.enemyDescription = "A tenacious law enforcer who's made it her life's mission to catch The Fox";
         character39.killLine = "In the art of thievery, silence is the final word";
-        character39.worldTitle = "The Heist on High";
-        character39.worldActualName = "Heist 1";
-        character39.worldStory = "Gather 'round, apprentice, and heed the tale of Thorne 'The Fox' Redwood, the master thief who outwitted the most fortified vault in Heist 1. Trapped within his own perfect crime, a spell gone awry has ensnared him in an endless loop of the heist, unable to escape. " +
+        character39.world.worldTitle = "The Heist on High";
+        character39.world.worldStory = "Gather 'round, apprentice, and heed the tale of Thorne 'The Fox' Redwood, the master thief who outwitted the most fortified vault in Heist 1. Trapped within his own perfect crime, a spell gone awry has ensnared him in an endless loop of the heist, unable to escape. " +
         "Five unique treasures, each sealed away and shrouded in enigma, hold the key to breaking his cycle. Steel yourself for encounters with crafty security mages and rival bandits alike. " +
         "Your bravery to face these trials and liberate Redwood is crucial, for his skills will aid us greatly. Let your courage shine through the darkest of escapades";
 
@@ -2302,9 +2261,8 @@ character16.worldTitle = "The Shattered Battleground";
         character40.enemyName = "Mara 'The Iron Whisperer' Sol";
         character40.enemyDescription = "A ruthless heist adversary known for her undetectable infiltrations";
         character40.killLine = "In the grand game of power, only the cunning survive";
-        character40.worldTitle = "The Shadow Network";
-        character40.worldActualName = "Heist";
-        character40.worldStory = "Gather close, apprentice. In the world of shadows and whispers, our master strategist, Julian 'The Strategist' Vale, is trapped in a never-ending cycle of deception and mind games. " +
+        character40.world.worldTitle = "The Shadow Network";
+        character40.world.worldStory = "Gather close, apprentice. In the world of shadows and whispers, our master strategist, Julian 'The Strategist' Vale, is trapped in a never-ending cycle of deception and mind games. " +
         "Five elusive artifacts of immense power are scattered across this world, each guarded by cunning masterminds and their legion of operatives. " +
         "Vale's release is paramount, as his strategic mind holds the key to turning the tides in our favor. You must brave the intricate plots and maze of secrets to recover the artifacts, overcome the puppeteers of this dark world, and release Vale from his perpetual gambit.";
 
@@ -2350,9 +2308,8 @@ character16.worldTitle = "The Shattered Battleground";
         character41.enemyName = "Eva 'The Traditionalist' Moreno";
         character41.enemyDescription = "An industrial tycoon who aims to keep the city in the past";
         character41.killLine = "A new dawn awaits, beyond the shadows of outdated ideals";
-        character41.worldTitle = "The City of Tomorrow";
-        character41.worldActualName = "City2";
-        character41.worldStory = "Listen closely, apprentice. In the ever-evolving landscape of City2, our visionary, Nathan 'The Visionary' Pierce, is caught in a web of corporate espionage and innovation warfare. " +
+        character41.world.worldTitle = "The City of Tomorrow";
+        character41.world.worldStory = "Listen closely, apprentice. In the ever-evolving landscape of City2, our visionary, Nathan 'The Visionary' Pierce, is caught in a web of corporate espionage and innovation warfare. " +
         "To secure his release and harness his expertise for our crusade, we must locate five key innovations, each hidden away and fiercely guarded by reactionary forces. " +
         "With every foe dispatched and each boss vanquished, we inch closer to liberating Nathan and claiming the technological marvels he's prepared for the world's awakening.";
 
@@ -2397,9 +2354,8 @@ character16.worldTitle = "The Shattered Battleground";
         character42.enemyName = "Carmen 'The Marauder' Black";
         character42.enemyDescription = "An infamous plunderer seeking to exploit the secrets Rico uncovers";
         character42.killLine = "Your path ends here, away from the treasures that rightfully belong to history";
-        character42.worldTitle = "The Uncharted Isles";
-        character42.worldActualName = "Pirates4";
-        character42.worldStory = "Gather around, young apprentice. In the treacherous waters of Pirates4, our intrepid explorer, Rico 'The Pathfinder' Vega, is imprisoned by a cabal of corrupt cartographers and greedy plunderers. " +
+        character42.world.worldTitle = "The Uncharted Isles";
+        character42.world.worldStory = "Gather around, young apprentice. In the treacherous waters of Pirates4, our intrepid explorer, Rico 'The Pathfinder' Vega, is imprisoned by a cabal of corrupt cartographers and greedy plunderers. " +
         "To free him and gain his invaluable expertise, we must locate five ancient artifacts, each hidden and guarded by the most dangerous buccaneers. " +
         "Each victory over these swashbucklers brings us closer to reclaiming Rico and the secrets of the ancient world he has promised to share with us.";
 
@@ -2446,9 +2402,8 @@ character16.worldTitle = "The Shattered Battleground";
         character43.enemyName = "Ivan 'The Warlord' Drago";
         character43.enemyDescription = "A renegade operative turned mercenary, seeking to topple governments for profit";
         character43.killLine = "Mission accomplished, target neutralized";
-        character43.worldTitle = "The Battlefield";
-        character43.worldActualName = "BattleRoyale3";
-        character43.worldStory = "Apprentice, listen well. Our mighty warrior, Axel 'The Sentinel' Storm, has been ambushed and is now trapped within the war-torn realm of BattleRoyale3. " +
+        character43.world.worldTitle = "The Battlefield";
+        character43.world.worldStory = "Apprentice, listen well. Our mighty warrior, Axel 'The Sentinel' Storm, has been ambushed and is now trapped within the war-torn realm of BattleRoyale3. " +
         "His survival and our triumph rely on securing five strategic points, each fiercely guarded by enemy factions. " +
         "We must conquer these outposts, defeat the adversaries, and rescue Axel, for his command is vital in our quest to maintain balance in the world.";
 
@@ -2494,9 +2449,8 @@ character16.worldTitle = "The Shattered Battleground";
         character44.enemyName = "Malik 'The Shadow' Darkweaver";
         character44.enemyDescription = "A former member of the Order turned heretic, now wields dark sorcery to bend the will of others";
         character44.killLine = "May the Light have mercy on your soul";
-        character44.worldTitle = "The Sanctified Realms";
-        character44.worldActualName = "Knights2";
-        character44.worldStory = "Apprentice, heed the tale of Vigil 'The Guardian' Lightbearer, ensnared by a treacherous spell in the Sanctified Realms of Knights2. " +
+        character44.world.worldTitle = "The Sanctified Realms";
+        character44.world.worldStory = "Apprentice, heed the tale of Vigil 'The Guardian' Lightbearer, ensnared by a treacherous spell in the Sanctified Realms of Knights2. " +
         "In this land, darkness has veiled the five hallowed sanctuaries. To restore Vigil's freedom and the realm's sanctity, we must reclaim these sacred grounds. " +
         "Arduous battles await against corrupted knights and the dark minions they command. Each victory brings us closer to the artifacts needed to break the spell and ally Vigil in our grand design.";
 
@@ -2541,9 +2495,8 @@ character16.worldTitle = "The Shattered Battleground";
         character45.enemyName = "Duke 'Ironfist' Vandemar";
         character45.enemyDescription = "A ruthless tyrant known for his iron grip on the city and its underground";
         character45.killLine = "Let's make this quick and quiet";
-        character45.worldTitle = "The Thieves' Gambit";
-        character45.worldActualName = "City3";
-        character45.worldStory = "Apprentice, learn of Rolan 'Swiftwind' Thorne, the rogue ensnared in the bustling world of City3. " +
+        character45.world.worldTitle = "The Thieves' Gambit";
+        character45.world.worldStory = "Apprentice, learn of Rolan 'Swiftwind' Thorne, the rogue ensnared in the bustling world of City3. " +
         "A labyrinth of intrigue and danger, this realm is home to the coveted Jewel of Shadows. " +
         "To free Rolan and enlist his skills, we must navigate the treacherous underbelly, facing bandit kings and shadow guilds. " +
         "Each encounter brings us closer to the Jewel, the key to breaking the enchantment binding our potential ally.";
@@ -2589,9 +2542,8 @@ character16.worldTitle = "The Shattered Battleground";
         character46.enemyName = "Vorgar 'The Shadow' Malakar";
         character46.enemyDescription = "A cunning warlord who thrives in chaos and discord, seeking to divide and conquer";
         character46.killLine = "May your spirit find the honor in death that you lacked in life";
-        character46.worldTitle = "The Clan's Reckoning";
-        character46.worldActualName = "Knights1";
-        character46.worldStory = "Hearken to the tale of Kael 'Ironheart' Arden, the valiant warrior bound by honor in Knights1. " +
+        character46.world.worldTitle = "The Clan's Reckoning";
+        character46.world.worldStory = "Hearken to the tale of Kael 'Ironheart' Arden, the valiant warrior bound by honor in Knights1. " +
         "In a world where noble ideals clash with the harsh realities of war, the Sword of Unity lies hidden, bound by ancient magic. " +
         "To liberate Kael and gain a fierce champion, we must cut through the fog of war, challenging betrayers and false kings alike. " +
         "Each battle fought brings us closer to the Sword, the beacon of hope needed to shatter the chains that hold our steadfast warrior.";
@@ -2640,9 +2592,8 @@ character16.worldTitle = "The Shattered Battleground";
         character47.enemyName = "Gunnar 'Skullsplitter' Olafsson";
         character47.enemyDescription = "A renegade Viking lord known for his cruel raids and defiance of the old ways";
         character47.killLine = "'Join the sagas of old, in death as in life.'";
-        character47.worldTitle = "Saga of the Frozen Shores";
-        character47.worldActualName = "Vikings2";
-        character47.worldStory = "Listen well, apprentice. In the icy realm of Vikings2, our hero Bjorn 'Stormheart' Eriksson is trapped. His spirit calls out across the sea, bound by the ancient Rimefrost Shackles. To release him, you must journey across blizzard-swept mountains and challenge the fiercest warriors. Gather the five Runestones, defeat the local jarls and face the treacherous Gunnar 'Skullsplitter' in combat. Only then can Stormheart be freed to join our cause.";
+        character47.world.worldTitle = "Saga of the Frozen Shores";
+        character47.world.worldStory = "Listen well, apprentice. In the icy realm of Vikings2, our hero Bjorn 'Stormheart' Eriksson is trapped. His spirit calls out across the sea, bound by the ancient Rimefrost Shackles. To release him, you must journey across blizzard-swept mountains and challenge the fiercest warriors. Gather the five Runestones, defeat the local jarls and face the treacherous Gunnar 'Skullsplitter' in combat. Only then can Stormheart be freed to join our cause.";
 
 
 
@@ -2688,9 +2639,8 @@ character16.worldTitle = "The Shattered Battleground";
         character48.enemyName = "Morgath 'The Usurper' Blackhand";
         character48.enemyDescription = "A formidable rival who seeks to claim the throne through blood and shadow";
         character48.killLine = "For every son and daughter of this kingdom!";
-        character48.worldTitle = "The Reign of Majesty";
-        character48.worldActualName = "Empire";
-        character48.worldStory = "In the world of Empire, the towering spires and grand castles speak of age-old legacies. " +
+        character48.world.worldTitle = "The Reign of Majesty";
+        character48.world.worldStory = "In the world of Empire, the towering spires and grand castles speak of age-old legacies. " +
         "In this realm, Edmund 'The Lionheart' Redmaine, a king as wise as the ancients, navigates the intricate tapestry of royal duty and destiny. " +
         "Embarking on a quest within these lands, we encounter loyal vassals and treacherous plots, all under the watchful gaze of the king. " +
         "The crown's weight is heavy, the throne's reach far; join in the king’s noble quest for peace and prosperity.";
@@ -2737,9 +2687,8 @@ character16.worldTitle = "The Shattered Battleground";
         character49.enemyName = "Morgath the Defiler";
         character49.enemyDescription = "A warlock known for corrupting the land with dark magic.";
         character49.killLine = "Let the wild reclaim you.";
-        character49.worldTitle = "The Whispering Woods";
-        character49.worldActualName = "Nature";
-        character49.worldStory = "Apprentice, hear the tale of Edmund 'Oakheart' Bracken, the stalwart druid bound by roots to Nature. " +
+        character49.world.worldTitle = "The Whispering Woods";
+        character49.world.worldStory = "Apprentice, hear the tale of Edmund 'Oakheart' Bracken, the stalwart druid bound by roots to Nature. " +
         "Within the heart of the Whispering Woods lies the Life Seed, an artifact of pure growth and restoration. " +
         "To free Edmund, we must delve into the woods' deepest secrets, confront corrupted creatures, and face the treacherous Morgath. " +
         "With every step, the Life Seed pulses with vitality, a beacon of hope in our quest to release the druid and harness his mastery over nature.";
@@ -2786,9 +2735,8 @@ character16.worldTitle = "The Shattered Battleground";
         character50.enemyName = "Maldrax 'The Shadowveil'";
         character50.enemyDescription = "A warlock draped in darkness, seeking to extinguish the light.";
         character50.killLine = "May the light reclaim you.";
-        character50.worldTitle = "The Crusade of the Sunshield";
-        character50.worldActualName = "Knights1";
-        character50.worldStory = "Elara 'Dawnbringer' Sunshield stands as the bastion of hope. " +
+        character50.world.worldTitle = "The Crusade of the Sunshield";
+        character50.world.worldStory = "Elara 'Dawnbringer' Sunshield stands as the bastion of hope. " +
         "Against a backdrop of strife, her quest for unity is the kingdom's last stand against division. " +
         "Join her crusade, restore the fractured lands, and become part of a legend that will shine for the ages.";
 
@@ -2836,9 +2784,8 @@ character16.worldTitle = "The Shattered Battleground";
         character51.enemyName = "Mordak the Soulrender";
         character51.enemyDescription = "A fearsome warlock known for his ruthless campaigns to dominate and subjugate.";
         character51.killLine = "Rest now, your tyranny ends.";
-        character51.worldTitle = "The Valiant Stand";
-        character51.worldActualName = "Knights1";
-        character51.worldStory = "Hearken to the epic saga of Sir Aldric 'The Stoic' Blackheart, a paragon among knights in the realm of Knights1. " +
+        character51.world.worldTitle = "The Valiant Stand";
+        character51.world.worldStory = "Hearken to the epic saga of Sir Aldric 'The Stoic' Blackheart, a paragon among knights in the realm of Knights1. " +
         "This land, shrouded in legend and dotted with ancient strongholds, faces the encroaching blight of Mordak the Soulrender. " +
         "Join the noble knight in a campaign across besieged fort.";
 
@@ -2885,9 +2832,8 @@ character16.worldTitle = "The Shattered Battleground";
         character52.enemyName = "Baron 'Blackbough' Garrick";
         character52.enemyDescription = "A notorious industrialist whose greed threatens to devour the forests";
         character52.killLine = "May the soil claim you back.";
-        character52.worldTitle = "The Greenwood Saga";
-        character52.worldActualName = "Nature";
-        character52.worldStory = "Journey into the saga of Eldric 'Greenstride' Farrow, the scout from the enigmatic realm of Nature. " +
+        character52.world.worldTitle = "The Greenwood Saga";
+        character52.world.worldStory = "Journey into the saga of Eldric 'Greenstride' Farrow, the scout from the enigmatic realm of Nature. " +
         "Here, the ancient Greenwood stands mighty, holding secrets from time immemorial. " +
         "As we align with Eldric, we venture beneath the canopy's embrace, through thickets and past spirits, towards the Heart of Yggdrasil. " +
         "Only by understanding the whispers of leaves and the songs of streams can we help preserve the balance that Eldric so dearly guards.";
@@ -2933,9 +2879,8 @@ character16.worldTitle = "The Shattered Battleground";
         character53.enemyName = "Lord 'Blackvein' Draven";
         character53.enemyDescription = "A disgraced noble who turned to dark sorcery to reclaim his power";
         character53.killLine = "In the name of Valheart, fall!";
-        character53.worldTitle = "The Valiant Chronicles";
-        character53.worldActualName = "Knights";
-        character53.worldStory = "In the chronicles of the Ascendant Order, Lia 'Silverwing' Valheart stands as a paragon of knighthood. " +
+        character53.world.worldTitle = "The Valiant Chronicles";
+        character53.world.worldStory = "In the chronicles of the Ascendant Order, Lia 'Silverwing' Valheart stands as a paragon of knighthood. " +
         "The realm she protects is a place where chivalry and honor are the pillars of society, and knights are the upholders of justice. " +
         "Join her as she battles to preserve the legacy of her ancestors, facing the dark sorcery that encroaches upon her world.";
 
@@ -2983,9 +2928,8 @@ character16.worldTitle = "The Shattered Battleground";
         character54.enemyName = "General 'Ironclad' Torn";
         character54.enemyDescription = "A war-hardened general with a reputation for brutality and no tolerance for shadows";
         character54.killLine = "May the shadows embrace you.";
-        character54.worldTitle = "The Silent Oath";
-        character54.worldActualName = "City2";
-        character54.worldStory = "In the world of City2, the Era of the Veiled Alliance reigns, where shadows dictate the flow of power. " +
+        character54.world.worldTitle = "The Silent Oath";
+        character54.world.worldStory = "In the world of City2, the Era of the Veiled Alliance reigns, where shadows dictate the flow of power. " +
         "Cyrus 'Shadowdancer' Zephyr, once a weapon of the dark, now seeks redemption by challenging the tyrants he once served. " +
         "Join him in the silent oath, through silent streets and whispered plots, where every step could be a dance with death.";
 
@@ -3031,9 +2975,8 @@ character16.worldTitle = "The Shattered Battleground";
         character55.enemyName = "Lord Malachai 'The Dread Sorcerer'";
         character55.enemyDescription = "A fallen mage whose thirst for power led him down a dark path, now a threat to all that is good";
         character55.killLine = "May the light of magic cleanse your soul.";
-        character55.worldTitle = "Guardian of the Enchanted Realms";
-        character55.worldActualName = "Nature";
-        character55.worldStory = "Venture forth into the Nature world, where the balance of magic teeters on the brink. " +
+        character55.world.worldTitle = "Guardian of the Enchanted Realms";
+        character55.world.worldStory = "Venture forth into the Nature world, where the balance of magic teeters on the brink. " +
         "Lady Seraphina 'Ravenwood' Eldur, guardian of the Enchanted Realms, stands as the beacon against encroaching shadows. " +
         "Ally with her to weave spells of protection and explore lush, mystical landscapes on a quest to preserve the harmony of her world.";
 
@@ -3079,9 +3022,8 @@ character16.worldTitle = "The Shattered Battleground";
         character56.enemyName = "Morgana 'The Shadow Queen'";
         character56.enemyDescription = "A sorceress of formidable power, consumed by darkness and bent on domination";
         character56.killLine = "May peace find you in the beyond.";
-        character56.worldTitle = "The Grand Sorcerer's Quest";
-        character56.worldActualName = "Dungeon2";
-        character56.worldStory = "Within the sprawling labyrinths of Dungeon2, Merlin 'The Sage' Ambrosius quests for the Arcane Nexus, " +
+        character56.world.worldTitle = "The Grand Sorcerer's Quest";
+        character56.world.worldStory = "Within the sprawling labyrinths of Dungeon2, Merlin 'The Sage' Ambrosius quests for the Arcane Nexus, " +
         "the heart of magical energy. In this world of both wonder and peril, Merlin seeks brave souls to join him in thwarting " +
         "dark forces that threaten to corrupt the land.";
 
@@ -3127,9 +3069,8 @@ character16.worldTitle = "The Shattered Battleground";
         character57.enemyName = "Black Bart 'The Grave Digger'";
         character57.enemyDescription = "Notorious for pillaging sacred sites for profit";
         character57.killLine = "May you find peace in history.";
-        character57.worldTitle = "Gunslingers and Gold Dust";
-        character57.worldActualName = "Western2";
-        character57.worldStory = "Join Dr. Henry 'Dusty Pages' Callahan in the vast, untamed frontiers of Western2. " +
+        character57.world.worldTitle = "Gunslingers and Gold Dust";
+        character57.world.worldStory = "Join Dr. Henry 'Dusty Pages' Callahan in the vast, untamed frontiers of Western2. " +
         "Here, ancient secrets are buried deep beneath ghost towns and forsaken mines. " +
         "To aid Henry on his quest for the fabled Lost City of Gold, one must brave outlaws, desolate landscapes, and puzzles lost to time.";
 
@@ -3175,9 +3116,8 @@ character16.worldTitle = "The Shattered Battleground";
         character58.enemyName = "Governor Alvaro 'Iron Rule' Mendoza";
         character58.enemyDescription = "A tyrant whose greed is as vast as the seas";
         character58.killLine = "May your sins be absolved in the afterlife.";
-        character58.worldTitle = "Pirates and Plunder";
-        character58.worldActualName = "Pirates3";
-        character58.worldStory = "Immerse in the treacherous waves of Pirates3 where Don Esteban 'El Zorro' Cruz brandishes his sword. " +
+        character58.world.worldTitle = "Pirates and Plunder";
+        character58.world.worldStory = "Immerse in the treacherous waves of Pirates3 where Don Esteban 'El Zorro' Cruz brandishes his sword. " +
         "In this world of sea-faring thieves and gilded galleons, our hero challenges the oppressive elite. " +
         "Join him to navigate through stormy encounters, sword fights atop the crow's nest, and stealthy infiltrations into enemy forts.";
 
@@ -3225,9 +3165,8 @@ character16.worldTitle = "The Shattered Battleground";
         character59.enemyName = "Sir Alaric 'The Treacherous' Roth";
         character59.enemyDescription = "A former comrade whose betrayal cost Marco everything";
         character59.killLine = "Justice, by my hand!";
-        character59.worldTitle = "Battles and Brotherhood";
-        character59.worldActualName = "Knights1";
-        character59.worldStory = "Venture into the world of Knights1, where the echo of clashing swords rings through the valleys. " +
+        character59.world.worldTitle = "Battles and Brotherhood";
+        character59.world.worldStory = "Venture into the world of Knights1, where the echo of clashing swords rings through the valleys. " +
         "Here stands Marco 'Crimson Crest' Valenti, a knight whose honor is as unblemished as his steel. " +
         "To right the wrongs done to him, we must wade through conflicts of steel and subterfuge, facing knights and knaves alike. " +
         "Our quest? To restore a hero to his rightful place and bring about a new era of justice.";
@@ -3881,9 +3820,9 @@ character16.worldTitle = "The Shattered Battleground";
         //character60.enemyName = "Morgath 'The Usurper' Blackhand";
         //character60.enemyDescription = "A formidable rival who seeks to claim the throne through blood and shadow";
         //character60.killLine = "For every son and daughter of this kingdom!";
-        //character60.worldTitle = "The Reign of Majesty";
+        //character60.world.worldTitle = "The Reign of Majesty";
         //character60.worldActualName = "Empire";
-        //character60.worldStory = "In the world of Empire, the towering spires and grand castles speak of age-old legacies. " +
+        //character60.world.worldStory = "In the world of Empire, the towering spires and grand castles speak of age-old legacies. " +
         //"Here, Edmund 'The Lionheart' Redmaine, a king as wise as the ancients, navigates the intricate tapestry of royal duty and destiny. " +
         //"Embarking on a quest within these lands, we encounter loyal vassals and treacherous plots, all under the watchful gaze of the king. " +
         //"The crown's weight is heavy, the throne's reach far; join in the king’s noble quest for peace and prosperity.";
@@ -3934,9 +3873,9 @@ character16.worldTitle = "The Shattered Battleground";
         //character62.enemyName = "Maldrax 'The Shadowveil'";
         //character62.enemyDescription = "A warlock draped in darkness, seeking to extinguish the light.";
         //character62.killLine = "May the light reclaim you.";
-        //character62.worldTitle = "The Crusade of the Sunshield";
+        //character62.world.worldTitle = "The Crusade of the Sunshield";
         //character62.worldActualName = "Knights1";
-        //character62.worldStory = "Elara 'Dawnbringer' Sunshield stands as the bastion of hope. " +
+        //character62.world.worldStory = "Elara 'Dawnbringer' Sunshield stands as the bastion of hope. " +
         //"Against a backdrop of strife, her quest for unity is the kingdom's last stand against division. " +
         //"Join her crusade, restore the fractured lands, and become part of a legend that will shine for the ages.";
 

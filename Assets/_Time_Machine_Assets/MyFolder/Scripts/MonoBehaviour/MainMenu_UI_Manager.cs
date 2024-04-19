@@ -854,7 +854,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             var detailsParent = levelWindowPrefabsArray[i].GetComponentInChildren<ReferenceHolder>().gameObject;
 
             var worldTitleText = detailsParent.transform.GetChild(1).GetComponent<TMP_Text>();
-            worldTitleText.text = heroesData.data[i].worldTitle;
+            worldTitleText.text = heroesData.data[i].world.worldTitle;
 
             var heroNameText = detailsParent.transform.GetChild(2).GetComponent<TMP_Text>();
             heroNameText.text = heroesData.data[i].characterName;

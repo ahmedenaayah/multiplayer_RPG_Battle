@@ -21,145 +21,104 @@ public class HeroesData : ScriptableObject
 [Serializable]
 public class Character
 {
-    [SerializeField] private ActorTypeMap.ActorType actorType;
-    public ActorTypeMap.ActorType actor_Type => actorType;
-    [SerializeField]
+    public string characterName;
     public int heroId;
-    [SerializeField]
     public GameObject charaterPrefab;
 
-    [SerializeField]
+    [SerializeField] private ActorTypeMap.ActorType actorType;
+    public ActorTypeMap.ActorType actor_Type => actorType;
+
+    public Sprite icon;
+
     public List<StatEnhancerItem> enchancerItems;
+
+    //public Sprite heroImageBackground;
+
+    [HideInInspector] public int heroLevel;
+    [HideInInspector] public int heroXp;
+    [HideInInspector] public int maxHP;
+
+    [HideInInspector] public float age;
+    [HideInInspector] public string era;
+    [HideInInspector] public int cost;
+    [HideInInspector] public CharacterClass characterClass;
+    [HideInInspector] public string symbol;
+
+    public float health;
+    public float strength;
+    public float defensePower;
+    public float speed;
+
+    [HideInInspector] public float dexterity;
+    [HideInInspector] public float intelligence;
+    [HideInInspector] public float wisdom;
+    [HideInInspector] public float charisma;
+    [HideInInspector] public float magicPower;
+    [HideInInspector] public float criticalHitChance;
+    [HideInInspector] public float criticalHitDamage;
+    [HideInInspector] public float accuracy;
+    [TextArea]
+
+    public string appearance;
+    [TextArea]
+    [HideInInspector] public string backstory;
+    [TextArea]
+    [HideInInspector] public string personality;
+    [TextArea]
+    [HideInInspector] public string hobbiesAndInterests;
+    [TextArea]
+    [HideInInspector] public string moralAlignment;
+    [TextArea]
+    [HideInInspector] public string flawsAndWeaknesses;
+    [TextArea]
+    [HideInInspector] public string strengthsAndPositiveTraits;
+    [TextArea]
+    [HideInInspector] public string personalGoals;
+    [TextArea]
+    [HideInInspector] public string location;
+    [TextArea]
+    [HideInInspector] public string introductoryDialogue;
+    [TextArea]
+    [HideInInspector] public string attackLine;
+    [TextArea]
+    [HideInInspector] public string equipment;
+    [TextArea]
+    [HideInInspector] public string specialPowers;
+    [TextArea]
+    [HideInInspector] public string requests;
+    [TextArea]
+    [HideInInspector] public string favoriteEnemy;
+    [TextArea]
+    [HideInInspector] public string enemyName;
+    [TextArea]
+    [HideInInspector] public string enemyDescription;
+    [TextArea]
+    [HideInInspector] public string killLine;
 
     public World_Data world;
 
-    [SerializeField]
-    public Sprite icon;
-    public Sprite heroImageBackground;
-    [TextArea]
-    [SerializeField]
-    public string characterName;
-    public int heroLevel;
-    public int heroXp;
-    public int maxHP;
+    // public Ares.Examples.Hero.HeroAbilityAction[] heroAbilityAction_SpecialAttack;
+    [HideInInspector] public Ares.Examples.Hero.HeroAbilityAction[] heroAbilityAction_RegularAttack;
 
-    public float age;
-    [SerializeField]
-    [TextArea]
-    public string era;
-    [SerializeField]
-    public int cost;
-    [SerializeField]   
-    public CharacterClass characterClass;
-    [TextArea]
-    [SerializeField]
-    public string symbol;
-    [SerializeField]
-    public float health;
-    [SerializeField]
-    public float strength;
-    [SerializeField]
-    public float dexterity;
-    [SerializeField]
-    public float intelligence;
-    [SerializeField]
-    public float wisdom;
-    [SerializeField]
-    public float charisma;
-    [SerializeField]
-    public float defensePower;
-    [SerializeField]
-    public float speed;
-    [SerializeField]
-    public float magicPower;
-    [SerializeField]
-    public float criticalHitChance;
-    [SerializeField]
-    public float criticalHitDamage;
-    [SerializeField]
-    public float accuracy;
-    [TextArea]
-    [SerializeField]
-    public string appearance;
-    [TextArea]
-    [SerializeField]
-    public string backstory;
-    [TextArea]
-    [SerializeField]
-    public string personality;
-    [TextArea]
-    [SerializeField]
-   public string hobbiesAndInterests;
-    [TextArea]
-    [SerializeField]
-    public string moralAlignment;
-    [TextArea]
-    [SerializeField]
-     public string flawsAndWeaknesses;
-    [TextArea]
-    [SerializeField]
-    public string strengthsAndPositiveTraits;
-    [TextArea]
-    [SerializeField]
-     public string personalGoals;
-    [TextArea]
-    [SerializeField]
-   public string location;
-    [TextArea]
-    [SerializeField]
-     public string introductoryDialogue;
-    [TextArea]
-    [SerializeField]
-  public string attackLine;
-    [TextArea]
-    [SerializeField]
-    [HideInInspector] public string equipment;
-    [TextArea]
-    [SerializeField]
-     public string specialPowers;
-    [TextArea]
-    [SerializeField]
-     public string requests;
-    [TextArea]
-    [SerializeField]
-    public string favoriteEnemy;
-    [TextArea]
-    [SerializeField]
-     public string enemyName;
-    [TextArea]
-    [SerializeField]
-     public string enemyDescription;
-    [TextArea]
-    [SerializeField]
-    public string killLine;
+    [HideInInspector] public AudioClip attackSound;
+    [HideInInspector] public AudioClip specialAttackSound;
+    [HideInInspector] public AudioClip takeDamageSound;
+    [HideInInspector] public AudioClip healSound;
+    [HideInInspector] public AudioClip exitSound;
 
-    public string worldTitle ;
-
-      public string worldActualName ;
-
-    public string worldStory;
-   // public Ares.Examples.Hero.HeroAbilityAction[] heroAbilityAction_SpecialAttack;
-   public Ares.Examples.Hero.HeroAbilityAction[] heroAbilityAction_RegularAttack;
-
-    public AudioClip attackSound;
-    public AudioClip specialAttackSound;
-    public AudioClip takeDamageSound;
-    public AudioClip healSound;
-    public AudioClip exitSound;
-
-    public Sprite specialAttackButton;
+    [HideInInspector] public Sprite specialAttackButton;
 
 
-    public float AttackDuration = .5f;
-    public GameObject attackThrowPrefab;
+    [HideInInspector] public float AttackDuration = .5f;
+    [HideInInspector] public GameObject attackThrowPrefab;
     [Space]
     public GameObject regularTargetHitEffectPrefab;
     public GameObject specialTargetHitEffectPrefab;
 
-    public string equipmentName;
-    public string specialPowerName;
-    public string equipmentDescription;
-    public string heroEquipped;
+    [HideInInspector] public string equipmentName;
+    [HideInInspector] public string specialPowerName;
+    [HideInInspector] public string equipmentDescription;
+    [HideInInspector] public string heroEquipped;
 
     public int IG;
     public string abilityIDs;
