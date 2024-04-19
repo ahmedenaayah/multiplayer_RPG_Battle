@@ -161,6 +161,9 @@ public class Character
     public string heroEquipped;
 
     public int IG;
+    public string abilityIDs;
+    public string characterNickName;
+    public string abilitiesDescription;
 }
 [Serializable] 
     public class Data
@@ -266,7 +269,8 @@ public class Character
     WarriorMage,
     Scout,
     Technomancer,
-    Corsair
+    Corsair,
+    Mage
 }
     public enum CharacterType
     {
