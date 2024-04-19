@@ -11,6 +11,22 @@ public class LevelManager : MonoBehaviour
 
     private void Awake()
     {
+
+        //string csv = "item_id,item_name,item_class,health_boost,strength_boost,defense_power_boost,speed_boost,stat_enhancement_description\n";
+        //string csv1="";
+        //int i1 = 0;
+        //foreach (StatEnhancerItem item in heroesData.itemsData)
+        //{
+        //    if(i1<70)
+        //    csv = csv+ item.uniqueItemID+","+item.itemName + "," +item.itemClass + "," +item.healthBoost + "," +item.strengthBoost + "," +item.defensePowerBoost + "," +item.speedBoost + "," +item.description + "\n";
+        //    else
+        //        csv1 = csv1 + item.uniqueItemID + "," + item.itemName + "," + item.itemClass + "," + item.healthBoost + "," + item.strengthBoost + "," + item.defensePowerBoost + "," + item.speedBoost + "," + item.description + "\n";
+
+        //    i1++;
+        //}
+        //Debug.Log(csv);
+        //Debug.Log(csv1);
+
         if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
             var currentWorldIndex = PlayerPrefsConfiguration.GetCurrentWorldID()-1;

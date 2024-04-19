@@ -24,7 +24,7 @@ public class CreateItems : MonoBehaviour
         wisdomElixir.speedBoost = 0;
         wisdomElixir.uniqueItemID = 3;
         wisdomElixir.description = "Increases Health by 15% and Defense by 10%";
-        AssetDatabase.CreateAsset(wisdomElixir, "Assets/_ScriptableObjects/StatEnhancerItems/WisdomElixir.asset");
+        AssetDatabase.CreateAsset(wisdomElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/WisdomElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Charisma Elixir
@@ -37,7 +37,7 @@ public class CreateItems : MonoBehaviour
         charismaElixir.speedBoost = 20;  // Enhances speed by 20%
         charismaElixir.uniqueItemID = 4;
         charismaElixir.description = "Boosts speed by 20%.";
-        AssetDatabase.CreateAsset(charismaElixir, "Assets/_ScriptableObjects/StatEnhancerItems/CharismaElixir.asset");
+        AssetDatabase.CreateAsset(charismaElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/CharismaElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Defense Elixir
@@ -50,7 +50,7 @@ public class CreateItems : MonoBehaviour
         defenseElixir.speedBoost = 0;
         defenseElixir.uniqueItemID = 5;
         defenseElixir.description = "Boosts defense by 20%.";
-        AssetDatabase.CreateAsset(defenseElixir, "Assets/_ScriptableObjects/StatEnhancerItems/DefenseElixir.asset");
+        AssetDatabase.CreateAsset(defenseElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/DefenseElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Speed Elixir
@@ -63,7 +63,7 @@ public class CreateItems : MonoBehaviour
         speedElixir.speedBoost = 20; // Boosts speed by 20%
         speedElixir.uniqueItemID = 6;
         speedElixir.description = "Boosts speed by 20%.";
-        AssetDatabase.CreateAsset(speedElixir, "Assets/_ScriptableObjects/StatEnhancerItems/SpeedElixir.asset");
+        AssetDatabase.CreateAsset(speedElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/SpeedElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Fire Resistance Elixir
@@ -76,7 +76,7 @@ public class CreateItems : MonoBehaviour
         fireResistanceElixir.speedBoost = 0;
         fireResistanceElixir.uniqueItemID = 7;
         fireResistanceElixir.description = "Boosts health by 10%.";
-        AssetDatabase.CreateAsset(fireResistanceElixir, "Assets/_ScriptableObjects/StatEnhancerItems/FireResistanceElixir.asset");
+        AssetDatabase.CreateAsset(fireResistanceElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/FireResistanceElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Defense Boost Elixir
@@ -89,7 +89,7 @@ public class CreateItems : MonoBehaviour
         electricResistanceElixir.speedBoost = 0;
         electricResistanceElixir.uniqueItemID = 9;
         electricResistanceElixir.description = "Boosts defense by 10%.";
-        AssetDatabase.CreateAsset(electricResistanceElixir, "Assets/_ScriptableObjects/StatEnhancerItems/DefenseBoostElixir.asset");
+        AssetDatabase.CreateAsset(electricResistanceElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/DefenseBoostElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Speed Boost Elixir
@@ -102,7 +102,7 @@ public class CreateItems : MonoBehaviour
         magicPowerElixir.speedBoost = 20; // Boosts speed by 20%
         magicPowerElixir.uniqueItemID = 11;
         magicPowerElixir.description = "Boosts speed by 20%.";
-        AssetDatabase.CreateAsset(magicPowerElixir, "Assets/_ScriptableObjects/StatEnhancerItems/SpeedBoostElixir.asset");
+        AssetDatabase.CreateAsset(magicPowerElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/SpeedBoostElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Strength Boost Elixir
@@ -115,7 +115,7 @@ public class CreateItems : MonoBehaviour
         criticalHitChanceElixir.speedBoost = 0;
         criticalHitChanceElixir.uniqueItemID = 12;
         criticalHitChanceElixir.description = "Boosts strength by 10%.";
-        AssetDatabase.CreateAsset(criticalHitChanceElixir, "Assets/_ScriptableObjects/StatEnhancerItems/StrengthBoostElixir.asset");
+        AssetDatabase.CreateAsset(criticalHitChanceElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/StrengthBoostElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Dexterity Boost Elixir
@@ -128,7 +128,7 @@ public class CreateItems : MonoBehaviour
         accuracyElixir.speedBoost = 10; // Boosts speed (dexterity) by 10%
         accuracyElixir.uniqueItemID = 14;
         accuracyElixir.description = "Boosts dexterity by 10%.";
-        AssetDatabase.CreateAsset(accuracyElixir, "Assets/_ScriptableObjects/StatEnhancerItems/DexterityBoostElixir.asset");
+        AssetDatabase.CreateAsset(accuracyElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/DexterityBoostElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Defense Boost Elixir II
@@ -141,7 +141,7 @@ public class CreateItems : MonoBehaviour
         elementalResistanceElixir.speedBoost = 0;
         elementalResistanceElixir.uniqueItemID = 15;
         elementalResistanceElixir.description = "Boosts defense by 10%.";
-        AssetDatabase.CreateAsset(elementalResistanceElixir, "Assets/_ScriptableObjects/StatEnhancerItems/DefenseBoostElixirII.asset");
+        AssetDatabase.CreateAsset(elementalResistanceElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/DefenseBoostElixirII.asset");
         AssetDatabase.SaveAssets();
 
         // Swiftness Elixir
@@ -154,7 +154,7 @@ public class CreateItems : MonoBehaviour
         swiftnessElixir.speedBoost = 10;  // Boosts speed by 10%
         swiftnessElixir.uniqueItemID = 16;
         swiftnessElixir.description = "Boosts speed by 10%.";
-        AssetDatabase.CreateAsset(swiftnessElixir, "Assets/_ScriptableObjects/StatEnhancerItems/SwiftnessElixir.asset");
+        AssetDatabase.CreateAsset(swiftnessElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/SwiftnessElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Invisibility Elixir
@@ -167,7 +167,7 @@ public class CreateItems : MonoBehaviour
         invisibilityElixir.speedBoost = 10;  // Boosts speed by 10%
         invisibilityElixir.uniqueItemID = 17;
         invisibilityElixir.description = "Boosts speed by 10%.";
-        AssetDatabase.CreateAsset(invisibilityElixir, "Assets/_ScriptableObjects/StatEnhancerItems/InvisibilityElixir.asset");
+        AssetDatabase.CreateAsset(invisibilityElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/InvisibilityElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Super Strength Elixir
@@ -180,7 +180,7 @@ public class CreateItems : MonoBehaviour
         superStrengthElixir.speedBoost = 0;
         superStrengthElixir.uniqueItemID = 18;
         superStrengthElixir.description = "Boosts strength by 20%.";
-        AssetDatabase.CreateAsset(superStrengthElixir, "Assets/_ScriptableObjects/StatEnhancerItems/SuperStrengthElixir.asset");
+        AssetDatabase.CreateAsset(superStrengthElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/SuperStrengthElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Super Intelligence Elixir
@@ -193,7 +193,7 @@ public class CreateItems : MonoBehaviour
         superIntelligenceElixir.speedBoost = 20;  // Boosts speed by 20%
         superIntelligenceElixir.uniqueItemID = 19;
         superIntelligenceElixir.description = "Boosts speed by 20%.";
-        AssetDatabase.CreateAsset(superIntelligenceElixir, "Assets/_ScriptableObjects/StatEnhancerItems/SuperIntelligenceElixir.asset");
+        AssetDatabase.CreateAsset(superIntelligenceElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/SuperIntelligenceElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Super Wisdom Elixir
@@ -206,7 +206,7 @@ public class CreateItems : MonoBehaviour
         superWisdomElixir.speedBoost = 0;
         superWisdomElixir.uniqueItemID = 20;
         superWisdomElixir.description = "Boosts defense by 20%.";
-        AssetDatabase.CreateAsset(superWisdomElixir, "Assets/_ScriptableObjects/StatEnhancerItems/SuperWisdomElixir.asset");
+        AssetDatabase.CreateAsset(superWisdomElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/SuperWisdomElixir.asset");
         AssetDatabase.SaveAssets();
 
 
@@ -220,7 +220,7 @@ public class CreateItems : MonoBehaviour
         superCharismaElixir.speedBoost = 10; // Adjusted to include allowed speed boost
         superCharismaElixir.uniqueItemID = 21;
         superCharismaElixir.description = "Boosts health, strength, and speed by 10%.";
-        AssetDatabase.CreateAsset(superCharismaElixir, "Assets/_ScriptableObjects/StatEnhancerItems/SuperCharismaElixir.asset");
+        AssetDatabase.CreateAsset(superCharismaElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/SuperCharismaElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Invincibility Elixir - Adjusting to allowed attributes
@@ -233,7 +233,7 @@ public class CreateItems : MonoBehaviour
         invincibilityElixir.speedBoost = 0;
         invincibilityElixir.uniqueItemID = 22;
         invincibilityElixir.description = "Boosts health and defense by 30%.";
-        AssetDatabase.CreateAsset(invincibilityElixir, "Assets/_ScriptableObjects/StatEnhancerItems/InvincibilityElixir.asset");
+        AssetDatabase.CreateAsset(invincibilityElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/InvincibilityElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Speed Boost Elixir
@@ -246,7 +246,7 @@ public class CreateItems : MonoBehaviour
         speedBoostElixir.speedBoost = 20; // Boosts speed by 20%
         speedBoostElixir.uniqueItemID = 23;
         speedBoostElixir.description = "Boosts speed by 20%.";
-        AssetDatabase.CreateAsset(speedBoostElixir, "Assets/_ScriptableObjects/StatEnhancerItems/SpeedBoostElixir.asset");
+        AssetDatabase.CreateAsset(speedBoostElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/SpeedBoostElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Super Magic Power Elixir - Adjusting to include allowed enhancements
@@ -259,7 +259,7 @@ public class CreateItems : MonoBehaviour
         superMagicPowerElixir.speedBoost = 0;
         superMagicPowerElixir.uniqueItemID = 24;
         superMagicPowerElixir.description = "Boosts health, strength, and defense by 10%.";
-        AssetDatabase.CreateAsset(superMagicPowerElixir, "Assets/_ScriptableObjects/StatEnhancerItems/SuperMagicPowerElixir.asset");
+        AssetDatabase.CreateAsset(superMagicPowerElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/SuperMagicPowerElixir.asset");
         AssetDatabase.SaveAssets();
 
 
@@ -275,7 +275,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12345,
             description = "A potion that temporarily increases the drinker's strength by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerPotion, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPotion.asset");
+        AssetDatabase.CreateAsset(statEnhancerPotion, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPotion.asset");
         AssetDatabase.SaveAssets();
 
         // Wisdom Amulet - Adjusting to align with allowed stats (using defense as an example)
@@ -290,7 +290,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12346,
             description = "An amulet that temporarily increases the wearer's defense by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerAmulet, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAmulet.asset");
+        AssetDatabase.CreateAsset(statEnhancerAmulet, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAmulet.asset");
         AssetDatabase.SaveAssets();
 
         // Charisma Ring - Adjusting to align with allowed stats (using speed as an example)
@@ -305,7 +305,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12347,
             description = "A ring that temporarily increases the wearer's speed by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerRing, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerRing.asset");
+        AssetDatabase.CreateAsset(statEnhancerRing, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerRing.asset");
         AssetDatabase.SaveAssets();
 
         // Divine Shield
@@ -320,7 +320,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12348,
             description = "A shield imbued with divine energy, boosting the user's defense power by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerShield, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerShield.asset");
+        AssetDatabase.CreateAsset(statEnhancerShield, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerShield.asset");
         AssetDatabase.SaveAssets();
 
         // Holy Mace
@@ -335,7 +335,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12349,
             description = "A mace imbued with holy energy, increasing the user's strength by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerMace, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerMace.asset");
+        AssetDatabase.CreateAsset(statEnhancerMace, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerMace.asset");
         AssetDatabase.SaveAssets();
 
         // Divine Helm
@@ -350,7 +350,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12350,
             description = "A helm imbued with divine energy, boosting the user's health by 10% and defense power by 5%."
         };
-        AssetDatabase.CreateAsset(statEnhancerHelm, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHelm.asset");
+        AssetDatabase.CreateAsset(statEnhancerHelm, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHelm.asset");
         AssetDatabase.SaveAssets();
 
         // Divine Plate Armor
@@ -365,7 +365,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12351,
             description = "Plate armor imbued with divine energy, increasing the user's health by 15%, strength by 5%, and defense power by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerPlateArmor, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPlateArmor.asset");
+        AssetDatabase.CreateAsset(statEnhancerPlateArmor, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPlateArmor.asset");
         AssetDatabase.SaveAssets();
 
         // Excalibur
@@ -380,7 +380,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12352,
             description = "The legendary sword Excalibur, boosting the user's strength by 15% and speed by 5%."
         };
-        AssetDatabase.CreateAsset(statEnhancerSword, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerSword.asset");
+        AssetDatabase.CreateAsset(statEnhancerSword, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerSword.asset");
         AssetDatabase.SaveAssets();
 
         // Shield of Faith
@@ -397,7 +397,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12353,
             description = "A shield imbued with divine faith, boosting the user's health by 10% and defense power by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerShieldOfFaith, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerShieldOfFaith.asset");
+        AssetDatabase.CreateAsset(statEnhancerShieldOfFaith, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerShieldOfFaith.asset");
         AssetDatabase.SaveAssets();
 
         // Belt of Strength
@@ -413,7 +413,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12354,
             description = "A belt imbued with strength, boosting the user's strength by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerBeltOfStrength, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBeltOfStrength.asset");
+        AssetDatabase.CreateAsset(statEnhancerBeltOfStrength, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBeltOfStrength.asset");
         AssetDatabase.SaveAssets();
 
         // Boots of Speed
@@ -429,7 +429,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12355,
             description = "Boots imbued with speed, enhancing the user's speed by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerBootsOfSpeed, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBootsOfSpeed.asset");
+        AssetDatabase.CreateAsset(statEnhancerBootsOfSpeed, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBootsOfSpeed.asset");
         AssetDatabase.SaveAssets();
 
         // Amulet of Charisma (Renamed to Amulet of Health)
@@ -445,7 +445,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12356,
             description = "An amulet that boosts the user's health by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerAmuletOfCharisma, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAmuletOfCharisma.asset");
+        AssetDatabase.CreateAsset(statEnhancerAmuletOfCharisma, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAmuletOfCharisma.asset");
         AssetDatabase.SaveAssets();
 
         // Shield of Protection
@@ -462,7 +462,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12357,
             description = "A shield imbued with divine energy, enhancing the user's health by 20% and defense power by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerShieldOfProtection, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerShieldOfProtection.asset");
+        AssetDatabase.CreateAsset(statEnhancerShieldOfProtection, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerShieldOfProtection.asset");
         AssetDatabase.SaveAssets();
 
         // Amulet of Wisdom
@@ -479,7 +479,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12358,
             description = "An amulet imbued with the power of strength, boosting the user's strength by 15% and speed by 5%."
         };
-        AssetDatabase.CreateAsset(statEnhancerAmuletOfWisdom, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAmuletOfWisdom.asset");
+        AssetDatabase.CreateAsset(statEnhancerAmuletOfWisdom, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAmuletOfWisdom.asset");
         AssetDatabase.SaveAssets();
 
         // Elven Boots
@@ -496,7 +496,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12359,
             description = "Boots crafted by skilled elven artisans, boosting the user's speed by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerElvenBoots, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerElvenBoots.asset");
+        AssetDatabase.CreateAsset(statEnhancerElvenBoots, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerElvenBoots.asset");
         AssetDatabase.SaveAssets();
 
         // Ring of Charisma
@@ -513,7 +513,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12360,
             description = "A ring that boosts the user's health by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerRingOfCharisma, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerRingOfCharisma.asset");
+        AssetDatabase.CreateAsset(statEnhancerRingOfCharisma, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerRingOfCharisma.asset");
         AssetDatabase.SaveAssets();
 
         // Gauntlets of Power
@@ -530,7 +530,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12361,
             description = "Gauntlets imbued with primal energy, boosting the user's strength by 20% and defense power by 5%."
         };
-        AssetDatabase.CreateAsset(statEnhancerGauntletsOfPower, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerGauntletsOfPower.asset");
+        AssetDatabase.CreateAsset(statEnhancerGauntletsOfPower, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerGauntletsOfPower.asset");
         AssetDatabase.SaveAssets();
 
         // Divine Shield
@@ -547,7 +547,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12362,
             description = "A shield imbued with divine energy, boosting the user's defense power by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerDivineShield, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineShield.asset");
+        AssetDatabase.CreateAsset(statEnhancerDivineShield, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineShield.asset");
         AssetDatabase.SaveAssets();
 
         // Healing Potion
@@ -564,7 +564,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12361,
             description = "A potion that restores 50% of health when consumed."
         };
-        AssetDatabase.CreateAsset(statEnhancerHealingPotion, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHealingPotion.asset");
+        AssetDatabase.CreateAsset(statEnhancerHealingPotion, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHealingPotion.asset");
         AssetDatabase.SaveAssets();
 
         // Holy Water
@@ -581,7 +581,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12362,
             description = "A vial of holy water, typically used for ceremonial purposes,  providing Health boost by 20%."
         };
-        AssetDatabase.CreateAsset(statEnhancerHolyWater, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHolyWater.asset");
+        AssetDatabase.CreateAsset(statEnhancerHolyWater, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHolyWater.asset");
         AssetDatabase.SaveAssets();
 
         // Divine Hammer
@@ -598,7 +598,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12363,
             description = "A hammer imbued with divine energy, increasing the user's strength by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerDivineHammer, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineHammer.asset");
+        AssetDatabase.CreateAsset(statEnhancerDivineHammer, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineHammer.asset");
         AssetDatabase.SaveAssets();
 
         // Divine Sword
@@ -615,7 +615,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12364,
             description = "A sword imbued with divine energy, increasing the user's strength by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerDivineSword, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineSword.asset");
+        AssetDatabase.CreateAsset(statEnhancerDivineSword, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineSword.asset");
         AssetDatabase.SaveAssets();
 
         // Divine Helm
@@ -632,7 +632,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12366,
             description = "A helm imbued with divine energy, increasing the user's defense power by 5%."
         };
-        AssetDatabase.CreateAsset(statEnhancerDivineHelm, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineHelm.asset");
+        AssetDatabase.CreateAsset(statEnhancerDivineHelm, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineHelm.asset");
         AssetDatabase.SaveAssets();
 
         // Divine Armor
@@ -649,7 +649,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12367,
             description = "Armor imbued with divine energy, increasing the user's defense power by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerDivineArmor, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineArmor.asset");
+        AssetDatabase.CreateAsset(statEnhancerDivineArmor, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineArmor.asset");
         AssetDatabase.SaveAssets();
 
         // Divine Axe
@@ -666,7 +666,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12368,
             description = "An axe imbued with divine energy, boosting the user's strength by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerDivineAxe, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineAxe.asset");
+        AssetDatabase.CreateAsset(statEnhancerDivineAxe, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineAxe.asset");
         AssetDatabase.SaveAssets();
 
         // Divine Mace
@@ -683,7 +683,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12369,
             description = "A mace imbued with divine energy, increasing the user's strength by 8%."
         };
-        AssetDatabase.CreateAsset(statEnhancerDivineMace, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineMace.asset");
+        AssetDatabase.CreateAsset(statEnhancerDivineMace, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDivineMace.asset");
         AssetDatabase.SaveAssets();
 
         // Spear of Truth
@@ -700,7 +700,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12371,
             description = "A spear imbued with the power of truth, boosting the user's strength by 10% and speed by 5%."
         };
-        AssetDatabase.CreateAsset(statEnhancerSpear, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerSpear.asset");
+        AssetDatabase.CreateAsset(statEnhancerSpear, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerSpear.asset");
         AssetDatabase.SaveAssets();
         // Trident of the Seas
         StatEnhancerItem statEnhancerTrident = new StatEnhancerItem
@@ -716,7 +716,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12372,
             description = "A trident imbued with the power of the seas, boosting the user's strength by 8% and speed by 4%."
         };
-        AssetDatabase.CreateAsset(statEnhancerTrident, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerTrident.asset");
+        AssetDatabase.CreateAsset(statEnhancerTrident, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerTrident.asset");
         AssetDatabase.SaveAssets();
 
         // Pike of Lightning
@@ -733,7 +733,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12373,
             description = "A pike imbued with the power of lightning, increasing the user's strength by 12% and speed by 6%."
         };
-        AssetDatabase.CreateAsset(statEnhancerPike, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPike.asset");
+        AssetDatabase.CreateAsset(statEnhancerPike, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPike.asset");
         AssetDatabase.SaveAssets();
 
         // Halberd of Flame
@@ -750,7 +750,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12374,
             description = "A halberd imbued with the power of flame, boosting the user's strength by 15% and speed by 7%."
         };
-        AssetDatabase.CreateAsset(statEnhancerHalberd, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHalberd.asset");
+        AssetDatabase.CreateAsset(statEnhancerHalberd, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHalberd.asset");
         AssetDatabase.SaveAssets();
 
         // Glaive of Ice
@@ -767,7 +767,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12375,
             description = "A glaive imbued with the power of ice, increasing the user's strength by 12% and speed by 6%."
         };
-        AssetDatabase.CreateAsset(statEnhancerGlaive, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerGlaive.asset");
+        AssetDatabase.CreateAsset(statEnhancerGlaive, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerGlaive.asset");
         AssetDatabase.SaveAssets();
 
         // Naginata of Wind
@@ -784,7 +784,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12376,
             description = "A naginata imbued with the power of wind, boosting the user's strength by 10% and speed by 5%."
         };
-        AssetDatabase.CreateAsset(statEnhancerNaginata, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerNaginata.asset");
+        AssetDatabase.CreateAsset(statEnhancerNaginata, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerNaginata.asset");
         AssetDatabase.SaveAssets();
 
 
@@ -803,7 +803,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12379,
             description = "A javelin imbued with the power of fire, boosting the user's strength and speed by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerJavelin, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerJavelin.asset");
+        AssetDatabase.CreateAsset(statEnhancerJavelin, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerJavelin.asset");
         AssetDatabase.SaveAssets();
 
         // Divine Lance
@@ -820,7 +820,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12380,
             description = "A lance imbued with the power of divinity, increasing the user's strength by 15% and speed by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerLance, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerLance.asset");
+        AssetDatabase.CreateAsset(statEnhancerLance, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerLance.asset");
         AssetDatabase.SaveAssets();
 
         // Grim Reaper's Scythe
@@ -837,7 +837,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12381,
             description = "The legendary scythe of the Grim Reaper, boosting the user's strength and speed by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerScythe, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerScythe.asset");
+        AssetDatabase.CreateAsset(statEnhancerScythe, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerScythe.asset");
         AssetDatabase.SaveAssets();
 
         // Quiver of Speed
@@ -854,7 +854,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12835,
             description = "A magical quiver that boosts the user's speed by 15%, enhancing agility and reaction time."
         };
-        AssetDatabase.CreateAsset(statEnhancerQuiver, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerQuiver.asset");
+        AssetDatabase.CreateAsset(statEnhancerQuiver, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerQuiver.asset");
         AssetDatabase.SaveAssets();
 
         // Venomous Bolts
@@ -872,7 +872,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "venom (ability to poison enemies with each shot)",
             description = "A set of bolts that boosts speed by 10% and is coated in a deadly venom, which poisons enemies upon contact."
         };
-        AssetDatabase.CreateAsset(statEnhancerBolts, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBolts.asset");
+        AssetDatabase.CreateAsset(statEnhancerBolts, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBolts.asset");
         AssetDatabase.SaveAssets();
 
 
@@ -890,7 +890,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12837,
             description = "A high-tech scope that increases the user's speed by 20%."
         };
-        AssetDatabase.CreateAsset(statEnhancerScope, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerScope.asset");
+        AssetDatabase.CreateAsset(statEnhancerScope, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerScope.asset");
         AssetDatabase.SaveAssets();
 
         // Explosive Bolts
@@ -908,7 +908,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "explosion (ability to cause an explosion on impact)",
             description = "A set of bolts rigged to explode on impact, enhancing speed by 10% and providing explosive capabilities."
         };
-        AssetDatabase.CreateAsset(statEnhancerBolts2, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBolts2.asset");
+        AssetDatabase.CreateAsset(statEnhancerBolts2, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBolts2.asset");
         AssetDatabase.SaveAssets();
 
         // Incendiary Bolts
@@ -926,7 +926,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "fire (ability to ignite enemies with each shot)",
             description = "A set of bolts that enhance speed by 10% and can ignite enemies, causing ongoing fire damage."
         };
-        AssetDatabase.CreateAsset(statEnhancerBolts3, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBolts3.asset");
+        AssetDatabase.CreateAsset(statEnhancerBolts3, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBolts3.asset");
         AssetDatabase.SaveAssets();
 
         // Butterfly Knife
@@ -943,7 +943,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12840,
             description = "A sleek and deadly butterfly knife that increases the user's speed by 20%."
         };
-        AssetDatabase.CreateAsset(statEnhancerKnife, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerKnife.asset");
+        AssetDatabase.CreateAsset(statEnhancerKnife, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerKnife.asset");
         AssetDatabase.SaveAssets();
 
         // Magical Cooking Ingredients
@@ -958,7 +958,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "restoration (ability to restore health points to the user and allies)",
             description = "A rare and exotic set of cooking ingredients that boosts health by 20%, allowing the user to restore health points to themselves and their allies."
         };
-        AssetDatabase.CreateAsset(statEnhancerCookingIngredients, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerCookingIngredients.asset");
+        AssetDatabase.CreateAsset(statEnhancerCookingIngredients, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerCookingIngredients.asset");
         AssetDatabase.SaveAssets();
 
         // Forbidden Cookbook
@@ -976,7 +976,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "knowledge (ability to learn new recipes and cooking techniques)",
             description = "An ancient and forbidden cookbook filled with secret recipes that increase the user's cognitive capabilities by 20%."
         };
-        AssetDatabase.CreateAsset(statEnhancerCookbook, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerCookbook.asset");
+        AssetDatabase.CreateAsset(statEnhancerCookbook, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerCookbook.asset");
         AssetDatabase.SaveAssets();
 
         // Magical Spices
@@ -994,7 +994,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "enhancement (ability to enhance the flavor and nutritional value of food)",
             description = "A rare blend of spices that boosts the culinary strength of dishes by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerSpices, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerSpices.asset");
+        AssetDatabase.CreateAsset(statEnhancerSpices, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerSpices.asset");
         AssetDatabase.SaveAssets();
 
         // Magical Herbs
@@ -1012,7 +1012,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "restoration (ability to restore health points to the user and allies)",
             description = "Herbs that increase health restoration capabilities by 10%, imbued with magical properties."
         };
-        AssetDatabase.CreateAsset(statEnhancerHerbs, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHerbs.asset");
+        AssetDatabase.CreateAsset(statEnhancerHerbs, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHerbs.asset");
         AssetDatabase.SaveAssets();
 
         // Magical Sauces
@@ -1030,7 +1030,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "influence (ability to increase the charisma and charm of the user)",
             description = "Enchanting sauces that boost preparation speed by 10%, enhancing charisma in culinary presentations."
         };
-        AssetDatabase.CreateAsset(statEnhancerSauces, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerSauces.asset");
+        AssetDatabase.CreateAsset(statEnhancerSauces, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerSauces.asset");
         AssetDatabase.SaveAssets();
 
         // Magical Meat
@@ -1048,7 +1048,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "fortification (ability to increase the health and strength of the user)",
             description = "Exotic meat that fortifies the body, increasing health by 20% and physical strength by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerMeat, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerMeat.asset");
+        AssetDatabase.CreateAsset(statEnhancerMeat, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerMeat.asset");
         AssetDatabase.SaveAssets();
 
         // Magical Fish
@@ -1066,7 +1066,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "agility (ability to increase the dexterity and speed of the user)",
             description = "Enchanted fish that enhances speed by 15%, promoting agility and quicker movements."
         };
-        AssetDatabase.CreateAsset(statEnhancerFish, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerFish.asset");
+        AssetDatabase.CreateAsset(statEnhancerFish, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerFish.asset");
         AssetDatabase.SaveAssets();
 
         // Magical Poultry
@@ -1085,7 +1085,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "enlightenment (ability to increase the intelligence of the user)",
             description = "Poultry that enlightens the mind, increasing intelligence by 20%."
         };
-        AssetDatabase.CreateAsset(statEnhancerPoultry, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPoultry.asset");
+        AssetDatabase.CreateAsset(statEnhancerPoultry, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPoultry.asset");
         AssetDatabase.SaveAssets();
         // Frenzy Potion
         StatEnhancerItem statEnhancerFrenzyPotion = new StatEnhancerItem
@@ -1101,7 +1101,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12353,
             description = "A potion that drives the user into a frenzy, boosting their strength by 20% for a limited time."
         };
-        AssetDatabase.CreateAsset(statEnhancerFrenzyPotion, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerFrenzyPotion.asset");
+        AssetDatabase.CreateAsset(statEnhancerFrenzyPotion, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerFrenzyPotion.asset");
         AssetDatabase.SaveAssets();
 
         // Bloodthirsty Axe
@@ -1118,7 +1118,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12354,
             description = "A powerful and deadly axe that boosts the user's strength by 20%."
         };
-        AssetDatabase.CreateAsset(statEnhancerBloodThirstyAxe, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBloodThirstyAxe.asset");
+        AssetDatabase.CreateAsset(statEnhancerBloodThirstyAxe, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBloodThirstyAxe.asset");
         AssetDatabase.SaveAssets();
 
         // Frenzy Axe
@@ -1135,7 +1135,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12355,  // Ensure unique ID is correctly assigned; might be a typo since it's same as the axe above
             description = "An axe that fuels the user's inner fury, boosting health by 15 points, strength by 25 points, defense by 5 points, and speed by 5 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerAxe, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAxe.asset");
+        AssetDatabase.CreateAsset(statEnhancerAxe, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAxe.asset");
         AssetDatabase.SaveAssets();
 
         // Wrath Hammer
@@ -1152,7 +1152,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12356,  // Corrected to a unique ID for this item
             description = "A hammer imbued with the power of rage, boosting the user's health by 10 points and strength by 30 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerHammer, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHammer.asset");
+        AssetDatabase.CreateAsset(statEnhancerHammer, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerHammer.asset");
         AssetDatabase.SaveAssets();
 
 
@@ -1170,7 +1170,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12356,
             description = "A powerful axe imbued with the elements of frost and fire, boosting the user's strength by 20% and speed by 10%."
         };
-        AssetDatabase.CreateAsset(berserkerAxe, "Assets/_ScriptableObjects/StatEnhancerItems/berserkerAxe.asset");
+        AssetDatabase.CreateAsset(berserkerAxe, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/berserkerAxe.asset");
         AssetDatabase.SaveAssets();
 
         // Venomous Dagger
@@ -1187,7 +1187,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12353,
             description = "A wickedly sharp dagger that enhances the user's strength by 5% and speed by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerDagger, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDagger.asset");
+        AssetDatabase.CreateAsset(statEnhancerDagger, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDagger.asset");
         AssetDatabase.SaveAssets();
 
         // Master Thief's Throwing Knives
@@ -1204,7 +1204,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12354,
             description = "A set of finely crafted throwing knives that enhance the user's speed by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerThrowingKnives, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerThrowingKnives.asset");
+        AssetDatabase.CreateAsset(statEnhancerThrowingKnives, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerThrowingKnives.asset");
         AssetDatabase.SaveAssets();
 
         // Master Lockpick Set
@@ -1221,7 +1221,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12345,
             description = "A set of expertly crafted lockpicks that enhance the user's speed by 5%."
         };
-        AssetDatabase.CreateAsset(lockpickSet, "Assets/_ScriptableObjects/StatEnhancerItems/lockpickSet.asset");
+        AssetDatabase.CreateAsset(lockpickSet, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/lockpickSet.asset");
         AssetDatabase.SaveAssets();
 
         // Shadow Cloak
@@ -1238,7 +1238,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12346,
             description = "A cloak made of shadow-infused fabric that increases the user's defense power by 5 points and speed by 5 points."
         };
-        AssetDatabase.CreateAsset(shadowCloak, "Assets/_ScriptableObjects/StatEnhancerItems/shadowCloak.asset");
+        AssetDatabase.CreateAsset(shadowCloak, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/shadowCloak.asset");
         AssetDatabase.SaveAssets();
 
         // Thieves' Tools
@@ -1255,7 +1255,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12347,
             description = "A set of specialized tools used by thieves, enhancing the user's speed by 5 points."
         };
-        AssetDatabase.CreateAsset(thievesTools, "Assets/_ScriptableObjects/StatEnhancerItems/thievesTools.asset");
+        AssetDatabase.CreateAsset(thievesTools, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/thievesTools.asset");
         AssetDatabase.SaveAssets();
 
         // Demonic Orb
@@ -1272,7 +1272,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12353,
             description = "A dark and mysterious orb imbued with demonic energy, increasing the user's speed by 5 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerOrb, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerOrb.asset");
+        AssetDatabase.CreateAsset(statEnhancerOrb, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerOrb.asset");
         AssetDatabase.SaveAssets();
 
         // Demonic Contract
@@ -1289,7 +1289,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12354,
             description = "A cursed document containing a pact with a powerful demon, granting access to forbidden knowledge and dark magic."
         };
-        AssetDatabase.CreateAsset(statEnhancerDemonicContract, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDemonicContract.asset");
+        AssetDatabase.CreateAsset(statEnhancerDemonicContract, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDemonicContract.asset");
         AssetDatabase.SaveAssets();
 
         // Demonic Amulet
@@ -1306,7 +1306,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12355,
             description = "A wickedly ornate amulet imbued with demonic energy, enhancing the user's defense power by 10 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerDemonicAmulet, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDemonicAmulet.asset");
+        AssetDatabase.CreateAsset(statEnhancerDemonicAmulet, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDemonicAmulet.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerDemonicTome = new StatEnhancerItem
@@ -1322,7 +1322,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12356,
             description = "A dense and ancient tome filled with forbidden knowledge and dark magic spells, allowing the user to tap into the power of the abyss. Use with caution."
         };
-        AssetDatabase.CreateAsset(statEnhancerDemonicTome, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDemonicTome.asset");
+        AssetDatabase.CreateAsset(statEnhancerDemonicTome, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDemonicTome.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerDemonicFamiliar = new StatEnhancerItem
@@ -1338,7 +1338,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12357,
             description = "A small and mischievous demon bound to the user's will, aiding them in combat and serving as a source of dark magic. Be warned, these creatures are not to be trusted."
         };
-        AssetDatabase.CreateAsset(statEnhancerDemonicFamiliar, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDemonicFamiliar.asset");
+        AssetDatabase.CreateAsset(statEnhancerDemonicFamiliar, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDemonicFamiliar.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerInfernalChain = new StatEnhancerItem
@@ -1354,7 +1354,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12358,
             description = "A cursed and smoldering chain imbued with the power of the hellfire, increasing the user's magic power by 10 points, critical hit chance by 5%, and critical hit damage by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerInfernalChain, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerInfernalChain.asset");
+        AssetDatabase.CreateAsset(statEnhancerInfernalChain, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerInfernalChain.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerDemonHeart = new StatEnhancerItem
@@ -1370,7 +1370,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12359,
             description = "A pulsating and corrupted heart ripped from a demon's chest, offering a temporary boost in health to the user at the cost of their soul."
         };
-        AssetDatabase.CreateAsset(statEnhancerDemonHeart, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDemonHeart.asset");
+        AssetDatabase.CreateAsset(statEnhancerDemonHeart, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerDemonHeart.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerEagleEyeBow = new StatEnhancerItem
@@ -1386,7 +1386,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12360,
             description = "A sleek and powerful bow imbued with the keen eyesight of an eagle, increasing the user's dexterity by 5 points, speed by 5 points, critical hit chance by 5%, critical hit damage by 5%, and accuracy by 10 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerEagleEyeBow, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerEagleEyeBow.asset");
+        AssetDatabase.CreateAsset(statEnhancerEagleEyeBow, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerEagleEyeBow.asset");
         AssetDatabase.SaveAssets();
         StatEnhancerItem statEnhancerPhoenixFeatherArrows = new StatEnhancerItem
         {
@@ -1401,7 +1401,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12361,
             description = "Arrows imbued with the fiery essence of a phoenix, increasing the user's critical hit chance by 10% and critical hit damage by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerPhoenixFeatherArrows, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPhoenixFeatherArrows.asset");
+        AssetDatabase.CreateAsset(statEnhancerPhoenixFeatherArrows, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPhoenixFeatherArrows.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerShadowStealthArrows = new StatEnhancerItem
@@ -1417,7 +1417,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12362,
             description = "Arrows coated in a special shadow-infused oil, allowing the user to strike with greater stealth and accuracy, increasing accuracy by 10 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerShadowStealthArrows, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerShadowStealthArrows.asset");
+        AssetDatabase.CreateAsset(statEnhancerShadowStealthArrows, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerShadowStealthArrows.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerBow = new StatEnhancerItem
@@ -1433,7 +1433,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12353,
             description = "A finely crafted elven longbow, increasing the user's strength by 10 points, dexterity by 15 points, speed by 10 points, critical hit chance by 10%, critical hit damage by 15%, and accuracy by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerBow, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBow.asset");
+        AssetDatabase.CreateAsset(statEnhancerBow, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBow.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerFlameWand = new StatEnhancerItem
@@ -1449,7 +1449,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12354,
             description = "A wand imbued with the power of flames, increasing the user's dexterity by 10 points, speed by 10 points, magic power by 15 points, and critical hit chance and damage by 5% and 20% respectively."
         };
-        AssetDatabase.CreateAsset(statEnhancerFlameWand, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerFlameWand.asset");
+        AssetDatabase.CreateAsset(statEnhancerFlameWand, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerFlameWand.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerFireRing = new StatEnhancerItem
@@ -1465,7 +1465,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12355,
             description = "A ring imbued with the power of flames, increasing the user's intelligence by 15 points, magic power by 20 points, critical hit chance by 10%, and critical hit damage by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerFireRing, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerFireRing.asset");
+        AssetDatabase.CreateAsset(statEnhancerFireRing, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerFireRing.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerInfernoAmulet = new StatEnhancerItem
@@ -1481,7 +1481,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12356,
             description = "An amulet imbued with the power of flames, increasing the user's charisma by 15 points, magic power by 25 points, and critical hit chance and damage by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerInfernoAmulet, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerInfernoAmulet.asset");
+        AssetDatabase.CreateAsset(statEnhancerInfernoAmulet, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerInfernoAmulet.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerBoots = new StatEnhancerItem
@@ -1497,7 +1497,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12357,
             description = "A pair of boots imbued with the power of the inferno, increasing the user's wisdom by 10 points, charisma by 5 points, and magic power by 15 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerBoots, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBoots.asset");
+        AssetDatabase.CreateAsset(statEnhancerBoots, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBoots.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem fireBeads = new StatEnhancerItem
@@ -1512,7 +1512,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12356,
             description = "Beads imbued with the power of fire, increasing the user's intelligence by 10 points and magic power by 15 points, as well as increasing critical hit chance by 5%."
         };
-        AssetDatabase.CreateAsset(fireBeads, "Assets/_ScriptableObjects/StatEnhancerItems/fireBeads.asset");
+        AssetDatabase.CreateAsset(fireBeads, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/fireBeads.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem flameBeads = new StatEnhancerItem
@@ -1527,7 +1527,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12357,
             description = "Beads imbued with the fierce flames of the phoenix, increasing the user's intelligence by 10 points, dexterity by 5 points, speed by 5 points, and magic power by 15 points, as well as increasing critical hit chance by 5%."
         };
-        AssetDatabase.CreateAsset(flameBeads, "Assets/_ScriptableObjects/StatEnhancerItems/flameBeads.asset");
+        AssetDatabase.CreateAsset(flameBeads, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/flameBeads.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem infernoBeads = new StatEnhancerItem
@@ -1542,7 +1542,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12358,
             description = "Beads imbued with the intense heat of an inferno, increasing the user's intelligence by 15 points, dexterity by 5 points, speed by 5 points, magic power by 20 points, and critical hit chance by 10%."
         };
-        AssetDatabase.CreateAsset(infernoBeads, "Assets/_ScriptableObjects/StatEnhancerItems/infernoBeads.asset");
+        AssetDatabase.CreateAsset(infernoBeads, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/infernoBeads.asset");
         AssetDatabase.SaveAssets();
 
         //StatEnhancerItem flameBeads = new StatEnhancerItem
@@ -1557,7 +1557,7 @@ public class CreateItems : MonoBehaviour
         //    uniqueItemID = 12357,
         //    description = "Beads imbued with the fierce flames of the phoenix, increasing the user's intelligence by 10 points, dexterity by 5 points, speed by 5 points, and magic power by 15 points, as well as increasing critical hit chance by 5%."
         //};
-        AssetDatabase.CreateAsset(flameBeads, "Assets/_ScriptableObjects/StatEnhancerItems/flameBeads.asset");
+        AssetDatabase.CreateAsset(flameBeads, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/flameBeads.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerBroadsword = new StatEnhancerItem
@@ -1572,7 +1572,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12353,
             description = "A powerful broadsword imbued with the ability to slay demons, increasing the user's health by 10 points, strength by 10 points, dexterity by 10 points, speed by 10 points, and critical hit damage by 20%."
         };
-        AssetDatabase.CreateAsset(statEnhancerBroadsword, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBroadsword.asset");
+        AssetDatabase.CreateAsset(statEnhancerBroadsword, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBroadsword.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerKatana = new StatEnhancerItem
@@ -1587,7 +1587,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12354,
             description = "The legendary katana Kusanagi, increasing the user's strength by 10 points, dexterity by 10 points, speed by 10 points, critical hit chance by 10%, and critical hit damage by 15%."
         };
-        AssetDatabase.CreateAsset(statEnhancerKatana, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerKatana.asset");
+        AssetDatabase.CreateAsset(statEnhancerKatana, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerKatana.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerClaymore = new StatEnhancerItem
@@ -1602,7 +1602,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12355,
             description = "The massive claymore Gram, increasing the user's health by 10 points, strength by 15 points, dexterity by 5 points, speed by 5 points, and critical hit damage by 20%."
         };
-        AssetDatabase.CreateAsset(statEnhancerClaymore, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerClaymore.asset");
+        AssetDatabase.CreateAsset(statEnhancerClaymore, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerClaymore.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerRapier = new StatEnhancerItem
@@ -1617,7 +1617,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12354,
             description = "A slender and elegant rapier, favored by those who rely on speed and precision in combat. Increases the user's strength by 5 points, dexterity by 20 points, speed by 15 points, critical hit chance by 15%, and critical hit damage by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerRapier, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerRapier.asset");
+        AssetDatabase.CreateAsset(statEnhancerRapier, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerRapier.asset");
         AssetDatabase.SaveAssets();
 
 
@@ -1638,7 +1638,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 4567,
             description = "A sharp and deadly cutlass wielded by ruthless pirates, increasing the user's strength by 10 points, defense power by 5 points, and speed by 5 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerCutlass, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerCutlass.asset");
+        AssetDatabase.CreateAsset(statEnhancerCutlass, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerCutlass.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerPistol = new StatEnhancerItem
@@ -1653,7 +1653,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 7890,
             description = "A trusty pistol favored by pirates, increasing the user's speed by 10 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerPistol, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPistol.asset");
+        AssetDatabase.CreateAsset(statEnhancerPistol, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPistol.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerTreasureMap = new StatEnhancerItem
@@ -1665,7 +1665,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 7891,
             description = "A map leading to a hidden treasure, granting the user a chance to discover valuable loot on their adventures."
         };
-        AssetDatabase.CreateAsset(statEnhancerTreasureMap, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerTreasureMap.asset");
+        AssetDatabase.CreateAsset(statEnhancerTreasureMap, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerTreasureMap.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerParrot = new StatEnhancerItem
@@ -1677,7 +1677,7 @@ public class CreateItems : MonoBehaviour
             specialPowers = "Sneak Attack",
             description = "A loyal parrot companion that can distract enemies and allow the user to perform surprise attacks."
         };
-        AssetDatabase.CreateAsset(statEnhancerParrot, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerParrot.asset");
+        AssetDatabase.CreateAsset(statEnhancerParrot, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerParrot.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerPirateEyePatch = new StatEnhancerItem
@@ -1691,7 +1691,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 98765,
             description = "A rugged pirate's eye patch that increases the user's strength by 10 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerPirateEyePatch, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPirateEyePatch.asset");
+        AssetDatabase.CreateAsset(statEnhancerPirateEyePatch, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPirateEyePatch.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerPirateHook = new StatEnhancerItem
@@ -1705,7 +1705,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 67890,
             description = "A sharp pirate's hook that increases the user's strength by 15 points and critical hit damage by 20%."
         };
-        AssetDatabase.CreateAsset(statEnhancerPirateHook, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPirateHook.asset");
+        AssetDatabase.CreateAsset(statEnhancerPirateHook, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPirateHook.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerPirateParrot = new StatEnhancerItem
@@ -1719,7 +1719,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12345,
             description = "A talkative pirate's parrot that increases the user's charisma by 20 points and accuracy by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerPirateParrot, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPirateParrot.asset");
+        AssetDatabase.CreateAsset(statEnhancerPirateParrot, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPirateParrot.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerPoison = new StatEnhancerItem
@@ -1733,7 +1733,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12354,
             description = "A flask filled with a deadly poison that increases the user's dexterity by 5 points and critical hit chance by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerPoison, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPoison.asset");
+        AssetDatabase.CreateAsset(statEnhancerPoison, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPoison.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerAntidote = new StatEnhancerItem
@@ -1747,7 +1747,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12355,
             description = "An elixir that neutralizes any poison in the user's system and increases their wisdom by 10 points and accuracy by 5."
         };
-        AssetDatabase.CreateAsset(statEnhancerAntidote, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAntidote.asset");
+        AssetDatabase.CreateAsset(statEnhancerAntidote, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAntidote.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerPotion2 = new StatEnhancerItem
@@ -1760,7 +1760,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12354,
             description = "A potion that grants the user an additional 20 points of strength."
         };
-        AssetDatabase.CreateAsset(statEnhancerPotion2, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPotion2.asset");
+        AssetDatabase.CreateAsset(statEnhancerPotion2, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPotion2.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerPotion3 = new StatEnhancerItem
@@ -1774,7 +1774,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12355,
             description = "A potion that grants the user an additional 20 points of dexterity and speed."
         };
-        AssetDatabase.CreateAsset(statEnhancerPotion3, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPotion3.asset");
+        AssetDatabase.CreateAsset(statEnhancerPotion3, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPotion3.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerElixir = new StatEnhancerItem
@@ -1798,7 +1798,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 98765,
             description = "A rare and powerful elixir that increases the user's health by 50 points, intelligence and wisdom by 10 points, and all other stats by 5 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerElixir, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerElixir.asset");
+        AssetDatabase.CreateAsset(statEnhancerElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerElixir.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerWand = new StatEnhancerItem
@@ -1816,7 +1816,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12353,
             description = "A powerful wand imbued with the magic of a dragon's claw, increasing the user's intelligence by 15 points, wisdom by 10 points, charisma by 5 points, magic power by 10 points, critical hit chance by 5%, and critical hit damage by 20%."
         };
-        AssetDatabase.CreateAsset(statEnhancerWand, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerWand.asset");
+        AssetDatabase.CreateAsset(statEnhancerWand, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerWand.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerRobe = new StatEnhancerItem
@@ -1834,7 +1834,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12354,
             description = "A finely crafted robe worn by wise sages, increasing the user's intelligence by 10 points, wisdom by 15 points, charisma by 5 points, defense power by 5 points, magic power by 10 points, and accuracy by 5 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerRobe, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerRobe.asset");
+        AssetDatabase.CreateAsset(statEnhancerRobe, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerRobe.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerBook = new StatEnhancerItem
@@ -1853,7 +1853,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12355,
             description = "An ancient tome filled with powerful spells and incantations, increasing the user's intelligence by 10 points, wisdom by 10 points, charisma by 10 points, magic power by 20 points, critical hit chance by 5%, and critical hit damage by 5%."
         };
-        AssetDatabase.CreateAsset(statEnhancerBook, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBook.asset");
+        AssetDatabase.CreateAsset(statEnhancerBook, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerBook.asset");
         AssetDatabase.SaveAssets();
 
 
@@ -1871,7 +1871,7 @@ public class CreateItems : MonoBehaviour
         //    uniqueItemID = 12354,
         //    description = "A flask filled with a deadly poison that increases the user's dexterity by 5 points and critical hit chance by 10%."
         //};
-        //AssetDatabase.CreateAsset(statEnhancerPoison, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPoison.asset");
+        //AssetDatabase.CreateAsset(statEnhancerPoison, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPoison.asset");
         //AssetDatabase.SaveAssets();
 
         //StatEnhancerItem statEnhancerAntidote = new StatEnhancerItem
@@ -1887,7 +1887,7 @@ public class CreateItems : MonoBehaviour
         //    uniqueItemID = 12355,
         //    description = "An elixir that neutralizes any poison in the user's system and increases their wisdom by 10 points and accuracy by 5."
         //};
-        //AssetDatabase.CreateAsset(statEnhancerAntidote, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAntidote.asset");
+        //AssetDatabase.CreateAsset(statEnhancerAntidote, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerAntidote.asset");
         //AssetDatabase.SaveAssets();
 
         //StatEnhancerItem statEnhancerPotion2 = new StatEnhancerItem
@@ -1903,7 +1903,7 @@ public class CreateItems : MonoBehaviour
         //    uniqueItemID = 12354,
         //    description = "A potion that grants the user an additional 20 points of strength."
         //};
-        //AssetDatabase.CreateAsset(statEnhancerPotion2, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPotion2.asset");
+        //AssetDatabase.CreateAsset(statEnhancerPotion2, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPotion2.asset");
         //AssetDatabase.SaveAssets();
 
         //StatEnhancerItem statEnhancerPotion3 = new StatEnhancerItem
@@ -1919,7 +1919,7 @@ public class CreateItems : MonoBehaviour
         //    uniqueItemID = 12355,
         //    description = "A potion that grants the user an additional 20 points of dexterity and speed."
         //};
-        //AssetDatabase.CreateAsset(statEnhancerPotion3, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPotion3.asset");
+        //AssetDatabase.CreateAsset(statEnhancerPotion3, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerPotion3.asset");
         //AssetDatabase.SaveAssets();
 
         //StatEnhancerItem statEnhancerElixir = new StatEnhancerItem
@@ -1935,7 +1935,7 @@ public class CreateItems : MonoBehaviour
         //    uniqueItemID = 98765,
         //    description = "A rare and powerful elixir that increases the user's health by 50 points and all other stats by 5 points."
         //};
-        AssetDatabase.CreateAsset(statEnhancerElixir, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerElixir.asset");
+        AssetDatabase.CreateAsset(statEnhancerElixir, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerElixir.asset");
         AssetDatabase.SaveAssets();
 
         // Mage Items
@@ -1952,7 +1952,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12355,
             description = "A rare and ancient scroll containing powerful enchantments, increasing the user's intelligence by 25 points, wisdom by 20 points, and magic power by 30 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerScroll, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerScroll.asset");
+        AssetDatabase.CreateAsset(statEnhancerScroll, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerScroll.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerWand1 = new StatEnhancerItem
@@ -1968,7 +1968,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 98765,
             description = "The infamous wand of the dark wizard Voldemort, increasing the user's intelligence by 15 points, wisdom by 10 points, and magic power by 15 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerWand1, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerWand1.asset");
+        AssetDatabase.CreateAsset(statEnhancerWand1, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerWand1.asset");
         AssetDatabase.SaveAssets();
 
         // Warrior Items
@@ -1985,7 +1985,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12353,
             description = "A trusty six-shooter, increasing the user's dexterity by 10 points and speed by 5 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerGun, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerGun.asset");
+        AssetDatabase.CreateAsset(statEnhancerGun, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerGun.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem statEnhancerRope = new StatEnhancerItem
@@ -2001,7 +2001,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12354,
             description = "A trusty lasso, increasing the user's strength by 5 points and speed by 5 points."
         };
-        AssetDatabase.CreateAsset(statEnhancerRope, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerRope.asset");
+        AssetDatabase.CreateAsset(statEnhancerRope, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerRope.asset");
         AssetDatabase.SaveAssets();
 
 
@@ -2021,7 +2021,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12345,
             description = "These gauntlets imbued with frost magic increase the user's strength by 5 points and speed by 10 points."
         };
-        AssetDatabase.CreateAsset(frostbiteGauntlets, "Assets/_ScriptableObjects/StatEnhancerItems/frostbiteGauntlets.asset");
+        AssetDatabase.CreateAsset(frostbiteGauntlets, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/frostbiteGauntlets.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem icicleScepter = new StatEnhancerItem
@@ -2039,7 +2039,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12346,
             description = "This scepter imbued with ice magic increases the user's wisdom by 10 points, charisma by 5 points, defense power by 5 points, speed by 5 points, and magic power by 15 points."
         };
-        AssetDatabase.CreateAsset(icicleScepter, "Assets/_ScriptableObjects/StatEnhancerItems/icicleScepter.asset");
+        AssetDatabase.CreateAsset(icicleScepter, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/icicleScepter.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem frozenHeartAmulet = new StatEnhancerItem
@@ -2054,7 +2054,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12347,
             description = "This amulet imbued with frost magic increases the user's health by 10 points, charisma by 10 points, and defense power by 10 points."
         };
-        AssetDatabase.CreateAsset(frozenHeartAmulet, "Assets/_ScriptableObjects/StatEnhancerItems/frozenHeartAmulet.asset");
+        AssetDatabase.CreateAsset(frozenHeartAmulet, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/frozenHeartAmulet.asset");
         AssetDatabase.SaveAssets();
 
         // Continue with the rest of the objects...
@@ -2073,7 +2073,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12355,
             description = "A cunning trap set by a goblin, increasing the user's speed by 5 points and critical hit damage by 10%."
         };
-        AssetDatabase.CreateAsset(statEnhancerTrap, "Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerTrap.asset");
+        AssetDatabase.CreateAsset(statEnhancerTrap, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/statEnhancerTrap.asset");
         AssetDatabase.SaveAssets();
 
         // Define the remaining objects similarly...
@@ -2093,7 +2093,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 45689,
             description = "A vial of sparkling fairy dust, increasing the user's health by 5 points, speed by 15 points, magic power by 10 points, and accuracy by 10%."
         };
-        AssetDatabase.CreateAsset(fairyDust, "Assets/_ScriptableObjects/StatEnhancerItems/fairyDust.asset");
+        AssetDatabase.CreateAsset(fairyDust, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/fairyDust.asset");
         AssetDatabase.SaveAssets();
 
         // Define the remaining objects similarly...
@@ -2115,7 +2115,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 45690,
             description = "A shimmering fairy wand, increasing the user's defense power by 5 points and magic power by 15 points."
         };
-        AssetDatabase.CreateAsset(fairyWand, "Assets/_ScriptableObjects/StatEnhancerItems/fairyWand.asset");
+        AssetDatabase.CreateAsset(fairyWand, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/fairyWand.asset");
         AssetDatabase.SaveAssets();
         StatEnhancerItem fairyWings = new StatEnhancerItem
         {
@@ -2132,7 +2132,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 45691,
             description = "A pair of delicate fairy wings, increasing the user's health by 10 points, strength by 5 points, defense power by 10 points, speed by 10 points, magic power by 10 points, and accuracy by 5%."
         };
-        AssetDatabase.CreateAsset(fairyWings, "Assets/_ScriptableObjects/StatEnhancerItems/fairyWings.asset");
+        AssetDatabase.CreateAsset(fairyWings, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/fairyWings.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem plasmaCannon = new StatEnhancerItem
@@ -2150,7 +2150,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 83475,
             description = "A powerful plasma cannon, increasing the user's dexterity by 15 points, intelligence by 15 points, speed by 10 points, critical hit chance by 10%, critical hit damage by 10%, and accuracy by 15 points."
         };
-        AssetDatabase.CreateAsset(plasmaCannon, "Assets/_ScriptableObjects/StatEnhancerItems/plasmaCannon.asset");
+        AssetDatabase.CreateAsset(plasmaCannon, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/plasmaCannon.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem powerArmor = new StatEnhancerItem
@@ -2167,7 +2167,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 56289,
             description = "A heavily fortified power armor, increasing the user's health by 20 points, strength by 15 points, dexterity by 10 points, defense power by 20 points, and speed by 5 points."
         };
-        AssetDatabase.CreateAsset(powerArmor, "Assets/_ScriptableObjects/StatEnhancerItems/powerArmor.asset");
+        AssetDatabase.CreateAsset(powerArmor, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/powerArmor.asset");
         AssetDatabase.SaveAssets();
 
         // Define the remaining objects similarly...
@@ -2188,7 +2188,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12345,
             description = "A futuristic laser gun, increasing the user's strength by 10 points, dexterity by 10 points, intelligence by 10 points, speed by 10 points, critical hit chance by 10%, critical hit damage by 10%, and accuracy by 10 points."
         };
-        AssetDatabase.CreateAsset(laserGun, "Assets/_ScriptableObjects/StatEnhancerItems/laserGun.asset");
+        AssetDatabase.CreateAsset(laserGun, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/laserGun.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem spaceSuit = new StatEnhancerItem
@@ -2206,7 +2206,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 54321,
             description = "A high-tech space suit, increasing the user's health by 10 points, intelligence by 10 points, wisdom by 10 points, defense power by 10 points, magic power by 10 points, and critical hit chance by 5%."
         };
-        AssetDatabase.CreateAsset(spaceSuit, "Assets/_ScriptableObjects/StatEnhancerItems/spaceSuit.asset");
+        AssetDatabase.CreateAsset(spaceSuit, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/spaceSuit.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem cyberneticEnhancements = new StatEnhancerItem
@@ -2227,7 +2227,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 23456,
             description = "Advanced cybernetic enhancements, increasing the user's health by 10 points, strength by 10 points, dexterity by 10 points, intelligence by 10 points, wisdom by 10 points, speed by 10 points, critical hit chance by 10%, critical hit damage by 10%, and accuracy by 10 points."
         };
-        AssetDatabase.CreateAsset(cyberneticEnhancements, "Assets/_ScriptableObjects/StatEnhancerItems/cyberneticEnhancements.asset");
+        AssetDatabase.CreateAsset(cyberneticEnhancements, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/cyberneticEnhancements.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem holyWater = new StatEnhancerItem
@@ -2248,7 +2248,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 45692,
             description = "A vial of holy water, increasing the user's health by 10 points, strength by 5 points, wisdom by 10 points, charisma by 10 points, defense power by 10 points, speed by 5 points, magic power by 10 points, and accuracy by 5%."
         };
-        AssetDatabase.CreateAsset(holyWater, "Assets/_ScriptableObjects/StatEnhancerItems/holyWater.asset");
+        AssetDatabase.CreateAsset(holyWater, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/holyWater.asset");
         AssetDatabase.SaveAssets();
 
         // Define the remaining objects similarly...
@@ -2274,7 +2274,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 45693,
             description = "A poison dart, increasing the user's health by 5 points, strength by 5 points, dexterity by 10 points, intelligence by 5 points, wisdom by 5 points, charisma by 5 points, defense power by 5 points, speed by 10 points, magic power by 5 points, critical hit chance by 10%, and critical hit damage by 5%."
         };
-        AssetDatabase.CreateAsset(poisonDartStatEnhancerItem, "Assets/_ScriptableObjects/StatEnhancerItems/poisonDartStatEnhancerItem.asset");
+        AssetDatabase.CreateAsset(poisonDartStatEnhancerItem, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/poisonDartStatEnhancerItem.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem laserGunStatEnhancerItem = new StatEnhancerItem
@@ -2298,7 +2298,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 45694,
             description = "A laser gun, increasing the user's health by 5 points, strength by 5 points, dexterity by 5 points, intelligence by 10 points, wisdom by 5 points, charisma by 5 points, defense power by 5 points, speed by 5 points, magic power by 10 points, critical hit chance by 5%, and critical hit damage by 10%."
         };
-        AssetDatabase.CreateAsset(laserGunStatEnhancerItem, "Assets/_ScriptableObjects/StatEnhancerItems/laserGunStatEnhancerItem.asset");
+        AssetDatabase.CreateAsset(laserGunStatEnhancerItem, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/laserGunStatEnhancerItem.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem holyAura = new StatEnhancerItem
@@ -2322,7 +2322,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12345,
             description = "A glowing aura of divine energy, increasing the user's health by 20 points, strength by 10 points, dexterity by 5 points, intelligence by 5 points, wisdom by 10 points, charisma by 5 points, defense power by 20 points, speed by 5 points, magic power by 5 points, critical hit chance by 5%, and critical hit damage by 5%."
         };
-        AssetDatabase.CreateAsset(holyAura, "Assets/_ScriptableObjects/StatEnhancerItems/holyAura.asset");
+        AssetDatabase.CreateAsset(holyAura, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/holyAura.asset");
         AssetDatabase.SaveAssets();
 
         StatEnhancerItem holyShield = new StatEnhancerItem
@@ -2346,8 +2346,18 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12347,
             description = "A glowing shield imbued with holy magic, increasing the user's defense power by 30 points."
         };
-        AssetDatabase.CreateAsset(holyShield, "Assets/_ScriptableObjects/StatEnhancerItems/holyShield.asset");
+        AssetDatabase.CreateAsset(holyShield, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/holyShield.asset");
         AssetDatabase.SaveAssets();
+
+
+
+
+
+
+
+
+
+
 
         Consumable_Item divineSmite = new Consumable_Item
         {
@@ -2360,7 +2370,7 @@ public class CreateItems : MonoBehaviour
             uniqueItemID = 12346,
             description = "A mighty strike infused with holy magic, dealing 100 points of damage to a single enemy."
         };
-        AssetDatabase.CreateAsset(divineSmite, "Assets/_ScriptableObjects/Consumable_Items/divineSmite.asset");
+        AssetDatabase.CreateAsset(divineSmite, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/divineSmite.asset");
         AssetDatabase.SaveAssets();
 
         Consumable_Item healingPotion = new Consumable_Item
@@ -2385,7 +2395,7 @@ public class CreateItems : MonoBehaviour
             description = "A potion that restores 50% of the user's maximum health.",
             healingAmount = 50
         };
-        AssetDatabase.CreateAsset(healingPotion, "Assets/_ScriptableObjects/StatEnhancerItems/healingPotion.asset");
+        AssetDatabase.CreateAsset(healingPotion, "Assets/_Time_Machine_Assets/_ScriptableObjects/StatEnhancerItems/healingPotion.asset");
         AssetDatabase.SaveAssets();
 
 
@@ -2399,7 +2409,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 15,
             uniqueItemID = 12346,
             description = "A divine grenade imbued with holy magic, dealing 75 points of damage to enemies within a 15-unit radius."
-        }; AssetDatabase.CreateAsset(holyGrenade, "Assets/_ScriptableObjects/Consumable_Items/holyGrenade.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(holyGrenade, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/holyGrenade.asset"); AssetDatabase.SaveAssets();
 
 
 
@@ -2413,7 +2423,7 @@ public class CreateItems : MonoBehaviour
             freezeDuration = 5,
             uniqueItemID = 12346,
             description = "A spear imbued with icy magic, dealing 40 points of damage and freezing enemies for 5 seconds."
-        }; AssetDatabase.CreateAsset(iceSpear, "Assets/_ScriptableObjects/Consumable_Items/iceSpear.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(iceSpear, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/iceSpear.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item holyLight = new Consumable_Item
         {
@@ -2425,7 +2435,7 @@ public class CreateItems : MonoBehaviour
             healingAmount = 20,
             uniqueItemID = 12347,
             description = "A burst of holy light, dealing 30 points of damage to enemies and healing allies for 20 points."
-        }; AssetDatabase.CreateAsset(holyLight, "Assets/_ScriptableObjects/Consumable_Items/holyLight.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(holyLight, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/holyLight.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item shadowClone = new Consumable_Item
         {
@@ -2436,7 +2446,7 @@ public class CreateItems : MonoBehaviour
             damage = 50,
             uniqueItemID = 12348,
             description = "A shadowy clone of the user, dealing 50 points of damage and lasting for 10 seconds."
-        }; AssetDatabase.CreateAsset(shadowClone, "Assets/_ScriptableObjects/Consumable_Items/shadowClone.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(shadowClone, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/shadowClone.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item flameThrower = new Consumable_Item
         {
@@ -2448,7 +2458,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 15,
             uniqueItemID = 12350,
             description = "A powerful flame thrower, dealing 35 points of damage to enemies within a 15-unit radius for 5 seconds."
-        }; AssetDatabase.CreateAsset(flameThrower, "Assets/_ScriptableObjects/Consumable_Items/flameThrower.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(flameThrower, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/flameThrower.asset"); AssetDatabase.SaveAssets();
 
 
         Consumable_Item iceBlast = new Consumable_Item
@@ -2461,7 +2471,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 10,
             uniqueItemID = 12347,
             description = "A blast of freezing ice, capable of dealing 50 points of damage to enemies within a 10-unit radius."
-        }; AssetDatabase.CreateAsset(iceBlast, "Assets/_ScriptableObjects/Consumable_Items/iceBlast.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(iceBlast, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/iceBlast.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item holyNova = new Consumable_Item
         {
@@ -2473,7 +2483,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 10,
             uniqueItemID = 12348,
             description = "A powerful burst of holy energy, capable of dealing 50 points of damage to enemies within a 10-unit radius."
-        }; AssetDatabase.CreateAsset(holyNova, "Assets/_ScriptableObjects/Consumable_Items/holyNova.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(holyNova, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/holyNova.asset"); AssetDatabase.SaveAssets();
         Consumable_Item acidSpray = new Consumable_Item
         {
             itemName = "Acid Spray",
@@ -2484,7 +2494,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 10,
             uniqueItemID = 12349,
             description = "A spray of corrosive acid, capable of dealing 50 points of damage to enemies within a 10-unit radius."
-        }; AssetDatabase.CreateAsset(acidSpray, "Assets/_ScriptableObjects/Consumable_Items/acidSpray.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(acidSpray, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/acidSpray.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item shadowBolt = new Consumable_Item
         {
@@ -2496,7 +2506,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 10,
             uniqueItemID = 12350,
             description = "A bolt of shadow magic, capable of dealing 50 points of damage to enemies within a 10-unit radius."
-        }; AssetDatabase.CreateAsset(shadowBolt, "Assets/_ScriptableObjects/Consumable_Items/shadowBolt.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(shadowBolt, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/shadowBolt.asset"); AssetDatabase.SaveAssets();
 
 
         Consumable_Item holySmite = new Consumable_Item
@@ -2508,7 +2518,7 @@ public class CreateItems : MonoBehaviour
             damage = 75,
             uniqueItemID = 12347,
             description = "A powerful blast of holy energy, dealing 75 points of damage to a single target and potentially stunning them for a short duration."
-        }; AssetDatabase.CreateAsset(holySmite, "Assets/_ScriptableObjects/Consumable_Items/holySmite.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(holySmite, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/holySmite.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item divineIntervention = new Consumable_Item
         {
@@ -2520,7 +2530,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 10,
             uniqueItemID = 12348,
             description = "A massive burst of divine energy, dealing 100 points of damage to enemies within a 10-unit radius and potentially stunning them for a long duration."
-        }; AssetDatabase.CreateAsset(divineIntervention, "Assets/_ScriptableObjects/Consumable_Items/divineIntervention.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(divineIntervention, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/divineIntervention.asset"); AssetDatabase.SaveAssets();
 
 
         Consumable_Item holySpear = new Consumable_Item
@@ -2533,7 +2543,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 5,
             uniqueItemID = 34521,
             description = "A holy spear imbued with divine energy, dealing 75 points of damage to enemies within a 5-unit radius."
-        }; AssetDatabase.CreateAsset(holySpear, "Assets/_ScriptableObjects/Consumable_Items/holySpear.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(holySpear, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/holySpear.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item lightningSpear = new Consumable_Item
         {
@@ -2545,7 +2555,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 8,
             uniqueItemID = 23456,
             description = "A spear imbued with lightning magic, dealing 50 points of damage to enemies within an 8-unit radius."
-        }; AssetDatabase.CreateAsset(lightningSpear, "Assets/_ScriptableObjects/Consumable_Items/lightningSpear.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(lightningSpear, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/lightningSpear.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item flamingSpear = new Consumable_Item
         {
@@ -2557,7 +2567,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 6,
             uniqueItemID = 45678,
             description = "A spear imbued with fiery magic, dealing 60 points of damage to enemies within a 6-unit radius."
-        }; AssetDatabase.CreateAsset(flamingSpear, "Assets/_ScriptableObjects/Consumable_Items/flamingSpear.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(flamingSpear, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/flamingSpear.asset"); AssetDatabase.SaveAssets();
 
 
 
@@ -2571,7 +2581,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 5,
             uniqueItemID = 23456,
             description = "Special bolts imbued with explosive magic, dealing 30 points of damage to enemies within a 5-unit radius when shot from a crossbow."
-        }; AssetDatabase.CreateAsset(explosiveBolts, "Assets/_ScriptableObjects/Consumable_Items/explosiveBolts.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(explosiveBolts, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/explosiveBolts.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item poisonBolts = new Consumable_Item
         {
@@ -2582,7 +2592,7 @@ public class CreateItems : MonoBehaviour
             damage = 20,
             uniqueItemID = 34567,
             description = "Bolts coated in a deadly poison, dealing 20 points of damage over a 10-second duration to enemies hit by them."
-        }; AssetDatabase.CreateAsset(poisonBolts, "Assets/_ScriptableObjects/Consumable_Items/poisonBolts.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(poisonBolts, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/poisonBolts.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item flamingBolts = new Consumable_Item
         {
@@ -2593,7 +2603,7 @@ public class CreateItems : MonoBehaviour
             damage = 25,
             uniqueItemID = 45678,
             description = "Bolts set ablaze with fire magic, dealing 25 points of damage over a 5-second duration to enemies hit by them."
-        }; AssetDatabase.CreateAsset(flamingBolts, "Assets/_ScriptableObjects/Consumable_Items/flamingBolts.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(flamingBolts, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/flamingBolts.asset"); AssetDatabase.SaveAssets();
 
 
 
@@ -2608,7 +2618,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 5,
             uniqueItemID = 56789,
             description = "A steaming hot pot of spicy stew, capable of dealing 20 points of damage to enemies within a 5-unit radius and causing them to become stunned for a short period of time."
-        }; AssetDatabase.CreateAsset(spicyStew, "Assets/_ScriptableObjects/Consumable_Items/spicyStew.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(spicyStew, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/spicyStew.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item poisonCake = new Consumable_Item
         {
@@ -2620,7 +2630,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 0,
             uniqueItemID = 34567,
             description = "A deceptively delicious cake laced with deadly poison, capable of dealing 30 points of damage to a single target."
-        }; AssetDatabase.CreateAsset(poisonCake, "Assets/_ScriptableObjects/Consumable_Items/poisonCake.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(poisonCake, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/poisonCake.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item explosivePie = new Consumable_Item
         {
@@ -2632,7 +2642,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffectRadius = 10,
             uniqueItemID = 23456,
             description = "A pie packed with explosive filling, capable of dealing 40 points of damage to enemies within a 10-unit radius."
-        }; AssetDatabase.CreateAsset(explosivePie, "Assets/_ScriptableObjects/Consumable_Items/explosivePie.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(explosivePie, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/explosivePie.asset"); AssetDatabase.SaveAssets();
 
 
 
@@ -2646,7 +2656,7 @@ public class CreateItems : MonoBehaviour
             areaOfEffect = 10,
             uniqueItemID = 62781,
             description = "A bomb filled with fiery magic, dealing 50 points of damage to all enemies within a 10-unit radius."
-        }; AssetDatabase.CreateAsset(fireBomb, "Assets/_ScriptableObjects/Consumable_Items/fireBomb.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(fireBomb, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/fireBomb.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item iceShard = new Consumable_Item
         {
@@ -2658,7 +2668,7 @@ public class CreateItems : MonoBehaviour
             freezeDuration = 5,
             uniqueItemID = 17292,
             description = "A shard of ice imbued with frost magic, dealing 30 points of damage to a single enemy and freezing them for 5 seconds."
-        }; AssetDatabase.CreateAsset(iceShard, "Assets/_ScriptableObjects/Consumable_Items/iceShard.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(iceShard, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/iceShard.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item lightningBolt = new Consumable_Item
         {
@@ -2670,7 +2680,7 @@ public class CreateItems : MonoBehaviour
             stunDuration = 3,
             uniqueItemID = 84736,
             description = "A bolt of lightning summoned from the sky, dealing 40 points of damage to a single enemy and stunning them for 3 seconds."
-        }; AssetDatabase.CreateAsset(lightningBolt, "Assets/_ScriptableObjects/Consumable_Items/lightningBolt.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(lightningBolt, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/lightningBolt.asset"); AssetDatabase.SaveAssets();
 
         Consumable_Item poisonDart = new Consumable_Item
         {
@@ -2682,7 +2692,7 @@ public class CreateItems : MonoBehaviour
             poisonDuration = 8,
             uniqueItemID = 29487,
             description = "A dart coated in a deadly poison, dealing 20 points of damage to a single enemy and poisoning them for 8 seconds."
-        }; AssetDatabase.CreateAsset(poisonDart, "Assets/_ScriptableObjects/Consumable_Items/poisonDart.asset"); AssetDatabase.SaveAssets();
+        }; AssetDatabase.CreateAsset(poisonDart, "Assets/_Time_Machine_Assets/_ScriptableObjects/Consumable_Items/poisonDart.asset"); AssetDatabase.SaveAssets();
 
 
 
