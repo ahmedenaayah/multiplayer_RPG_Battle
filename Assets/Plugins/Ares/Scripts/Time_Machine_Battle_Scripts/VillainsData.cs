@@ -18,6 +18,10 @@ public class VillainsData : ScriptableObject
 public class VillainCharacter
 {
     public int villainId;
+    [SerializeField] private ActorTypeMap.ActorType actorType;
+    public ActorTypeMap.ActorType actor_Type => actorType;
+
+
     [SerializeField]
     public GameObject characterPrefab;
     [SerializeField]
@@ -144,5 +148,22 @@ public class VillainCharacter
     public AudioClip takeDamageSound;
     public AudioClip healSound;
     public AudioClip exitSound;
+
+
+    public void SetVillainType(string value)
+    {
+        if (value == "Healer")
+        {
+            actorType = ActorTypeMap.ActorType.Healer;
+        }
+        else if (value == "Mage")
+        {
+            actorType = ActorTypeMap.ActorType.Mage;
+        }
+        else if (value == "Warrior")
+        {
+            actorType = ActorTypeMap.ActorType.Warrior;
+        }
+    }
 
 }

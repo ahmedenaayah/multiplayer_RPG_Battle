@@ -22,6 +22,7 @@ public class HeroesData : ScriptableObject
 public class Character
 {
     [SerializeField] private ActorTypeMap.ActorType actorType;
+    public ActorTypeMap.ActorType actor_Type => actorType;
     [SerializeField]
     public int heroId;
     [SerializeField]

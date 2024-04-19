@@ -383,16 +383,16 @@ namespace Ares
 
 
             var attackingActor = actorComponentHolder.battleManager.battle.GetCurrentActor();
-             
-          //  var attackingActorType = attackingActor.hero ? attackingActor.hero.actorType : attackingActor.villain.actorType;
-           // var targetActorType = hero ? hero.actorType : villain.actorType;
 
-           // var multiplier = Examples.GameManager.Instance.actorTypeMap.GetActorAttackMultipler(attackingActorType, targetActorType);
+            var attackingActorType = attackingActor.actorComponentHolder.hero ? attackingActor.actorComponentHolder.heroCharacterData.actor_Type : attackingActor.actorComponentHolder.villainCharacterData.actor_Type;
+            var targetActorType = actorComponentHolder.hero ? actorComponentHolder.heroCharacterData.actor_Type : actorComponentHolder.villainCharacterData.actor_Type;
 
-            // Debug.Log(displayName + " original power  " + power+" multiplier "+multiplier);
+            var multiplier = Examples.GameManager.Instance.actorTypeMap.GetActorAttackMultipler(attackingActorType, targetActorType);
 
-           // power = (int)(power * multiplier);
-            // Debug.Log(displayName+" Taking Damage -  "+power);
+            Debug.Log(displayName + " original power  " + power + " multiplier " + multiplier);
+
+            power = (int)(power * multiplier);
+            Debug.Log(displayName + " Taking Damage -  " + power);
 
             var debugString = "Last Damage Taken " + power + " From " + attackingActor.displayName;
 

@@ -302,7 +302,10 @@ namespace Ares.Examples
                             }
                         }
                     }
-                } 
+                }
+
+                villain.SetVillainType(column[2]);
+
             }
 #if UNITY_EDITOR
 
