@@ -206,27 +206,19 @@ namespace Ares.Examples
         /// <remarks>The actor type is set to one of the values in the ActorTypeMap.ActorType enumeration based on the input string value.</remarks>
         public void SetActorType(string csvActorTypeString)
         {
-            if (csvActorTypeString == "BACTERIA")
+            if (csvActorTypeString == "Healer")
             {
-                actorType = ActorTypeMap.ActorType.Bacteria;
+                actorType = ActorTypeMap.ActorType.Healer;
             }
-            else if (csvActorTypeString == "FUNGI")
+            else if (csvActorTypeString == "Mage")
             {
-                actorType = ActorTypeMap.ActorType.Fungi;
+                actorType = ActorTypeMap.ActorType.Mage;
             }
-            else if (csvActorTypeString == "PARASITE")
+            else if (csvActorTypeString == "Warrior")
             {
-                actorType = ActorTypeMap.ActorType.Parasites;
+                actorType = ActorTypeMap.ActorType.Warrior;
             }
-            else if (csvActorTypeString == "VIRUS")
-            {
-                actorType = ActorTypeMap.ActorType.Virus;
-            }
-            else
-            {
-                actorType = ActorTypeMap.ActorType.Virus;
-
-            }
+          
         }
 
         /// <summary>Starts the component.</summary>

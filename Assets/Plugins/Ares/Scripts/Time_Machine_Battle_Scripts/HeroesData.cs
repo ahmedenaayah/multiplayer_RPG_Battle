@@ -21,7 +21,7 @@ public class HeroesData : ScriptableObject
 [Serializable]
 public class Character
 {
-
+    [SerializeField] private ActorTypeMap.ActorType actorType;
     [SerializeField]
     public int heroId;
     [SerializeField]
@@ -164,6 +164,26 @@ public class Character
     public string abilityIDs;
     public string characterNickName;
     public string abilitiesDescription;
+
+    /// <summary>
+    /// set type of hero
+    /// </summary>
+    /// <param name="value"></param>
+    public void SetHeroType(string value)
+    {
+        if (value == "Healer")
+        {
+            actorType = ActorTypeMap.ActorType.Healer;
+        }
+        else if (value == "Mage")
+        {
+            actorType = ActorTypeMap.ActorType.Mage;
+        }
+        else if (value == "Warrior")
+        {
+            actorType = ActorTypeMap.ActorType.Warrior;
+        }
+    }
 }
 [Serializable] 
     public class Data
@@ -234,25 +254,7 @@ public class Character
         }*/
     }
 
-        /// <summary>
-        /// set type of hero
-        /// </summary>
-        /// <param name="value"></param>
-        public void SetHeroType(string value)
-        {
-            /*if (value == "ANTIBODY")
-            {
-                heroType = HeroType.Antibody;
-            }
-            else if (value == "TOXIN")
-            {
-                heroType = HeroType.Toxin;
-            }
-            else if (value == "GRANULE")
-            {
-                heroType = HeroType.Granule;
-            }*/
-        }
+       
     }
     public enum CharacterClass
     {

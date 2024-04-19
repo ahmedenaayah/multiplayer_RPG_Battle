@@ -165,17 +165,17 @@ namespace Ares.Examples
         /// <remarks>The value must be one of the following: "ANTIBODY", "TOXIN", or "GRANULE".</remarks>
         public void SetActorType(string value)
         {
-            if (value == "ANTIBODY")
+            if (value == "Healer")
             {
-                actorType = ActorTypeMap.ActorType.Antibody;
+                actorType = ActorTypeMap.ActorType.Healer;
             }
-            else if (value == "TOXIN")
+            else if (value == "Mage")
             {
-                actorType = ActorTypeMap.ActorType.Toxin;
+                actorType = ActorTypeMap.ActorType.Mage;
             }
-            else if (value == "GRANULE")
+            else if (value == "Warrior")
             {
-                actorType = ActorTypeMap.ActorType.Granule;
+                actorType = ActorTypeMap.ActorType.Warrior;
             }
         }
 

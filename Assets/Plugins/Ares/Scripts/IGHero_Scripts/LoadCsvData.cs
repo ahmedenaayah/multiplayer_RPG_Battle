@@ -188,13 +188,13 @@ namespace Ares.Examples
                 heroesData.data[i].heroLevel = int.Parse(column[currentColumn++]);
                 heroesData.data[i].heroXp = int.Parse(column[currentColumn++]);
                 heroesData.data[i].maxHP = int.Parse(column[currentColumn++]);
-                heroesData.data[i].magicPower = int.Parse(column[currentColumn++]);
+               // heroesData.data[i].magicPower = int.Parse(column[currentColumn++]);
                 heroesData.data[i].strength = int.Parse(column[currentColumn++]);
                 heroesData.data[i].defensePower = int.Parse(column[currentColumn++]);
                 heroesData.data[i].speed = int.Parse(column[currentColumn++]);
 
                 var regularAbilityActionIdString = column[currentColumn];
-                regularAbilityActionIdString = regularAbilityActionIdString.Replace('"', string.Empty[0]);
+//                regularAbilityActionIdString = regularAbilityActionIdString.Replace('"', string.Empty[0]);
                 if (regularAbilityActionIdString.Length > 0)
                 { 
                     int[] regularAttackIds = Array.ConvertAll(regularAbilityActionIdString.Split('|'), int.Parse);
@@ -211,6 +211,8 @@ namespace Ares.Examples
                         }
                     }
                 }
+
+                heroesData.data[i].SetHeroType(column[10]);
  
             }
 #if UNITY_EDITOR

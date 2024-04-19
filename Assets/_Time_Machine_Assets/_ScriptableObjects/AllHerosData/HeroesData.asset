@@ -42,21 +42,21 @@ MonoBehaviour:
     characterName: Hakim the Healer
     heroLevel: 1
     heroXp: 2
-    maxHP: 400
+    maxHP: 70
     age: 63
     era: The Alchemical Renaissance
     cost: 1200
     characterClass: 11
     symbol: The Mortar and Pestle entwined with a Serpent
     health: 70
-    strength: 50
+    strength: 5
     dexterity: 10
     intelligence: 18
     wisdom: 20
     charisma: 15
-    defensePower: 30
-    speed: 120
-    magicPower: 100
+    defensePower: 4
+    speed: 12
+    magicPower: 5
     criticalHitChance: 5
     criticalHitDamage: 20
     accuracy: 15
@@ -114,16 +114,16 @@ MonoBehaviour:
       forth, for in the balance hangs not only the fate of a healer but the very
       essence of the healing art itself."
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 7
+      heroAbilityActionName: Heal one hero
+      heroAbilitydescription: Heal one hero
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      powerFormula: CASTER_MAX_HP
+      heroAbilityActionTargetType: 5
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -172,20 +172,20 @@ MonoBehaviour:
     characterName: Sir Cedric the Valiant
     heroLevel: 1
     heroXp: 3
-    maxHP: 400
+    maxHP: 100
     age: 34
     era: The Age of Chivalry
     cost: 1500
     characterClass: 8
     symbol: A silver lion on a crimson shield
     health: 100
-    strength: 70
+    strength: 12
     dexterity: 12
     intelligence: 10
     wisdom: 14
     charisma: 16
-    defensePower: 40
-    speed: 130
+    defensePower: 10
+    speed: 6
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 30
@@ -293,20 +293,20 @@ MonoBehaviour:
     characterName: Gorath the Warbringer
     heroLevel: 1
     heroXp: 4
-    maxHP: 400
+    maxHP: 105
     age: 41
     era: The Sundered Lands
     cost: 2000
     characterClass: 4
     symbol: Two crossed axes over a mountain
     health: 120
-    strength: 80
+    strength: 14
     dexterity: 9
     intelligence: 8
     wisdom: 11
     charisma: 13
-    defensePower: 50
-    speed: 110
+    defensePower: 12
+    speed: 7
     magicPower: 100
     criticalHitChance: 10
     criticalHitDamage: 40
@@ -358,16 +358,16 @@ MonoBehaviour:
       chains be broken. Releasing him is more than a rescue\u2014it is the reclamation
       of a force that can turn the tide of war in our favor."
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -416,20 +416,20 @@ MonoBehaviour:
     characterName: Ariella of the Crystal Spire
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 85
     age: 124
     era: The Twilight Eon
     cost: 2500
     characterClass: 10
     symbol: A radiant gem encased in silver vine
     health: 85
-    strength: 50
+    strength: 7
     dexterity: 18
     intelligence: 17
     wisdom: 16
     charisma: 20
-    defensePower: 30
-    speed: 100
+    defensePower: 5
+    speed: 10
     magicPower: 100
     criticalHitChance: 12
     criticalHitDamage: 25
@@ -482,15 +482,15 @@ MonoBehaviour:
       of a knight and the wisdom of a sage, for Ariella's fate is intertwined with
       the very destiny of the forest she calls home.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+    - heroAbilityActionId: 15
+      heroAbilityActionName: Slowness Status
+      heroAbilitydescription: Slowness Status
+      hitChance: 0.25
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: 
       heroAbilityActionTargetType: 4
       afflictionType: 5
     attackSound: {fileID: 0}
@@ -540,20 +540,20 @@ MonoBehaviour:
     characterName: Zeta-5, Sentinel of the Nexus
     heroLevel: 1
     heroXp: 2
-    maxHP: 400
+    maxHP: 90
     age: 200
     era: The Epoch of Infinity
     cost: 3000
     characterClass: 20
     symbol: A glowing orb encircled by a ring of binary code
     health: 110
-    strength: 80
+    strength: 13
     dexterity: 14
     intelligence: 20
     wisdom: 15
     charisma: 7
-    defensePower: 40
-    speed: 110
+    defensePower: 9
+    speed: 7
     magicPower: 100
     criticalHitChance: 13
     criticalHitDamage: 35
@@ -660,20 +660,20 @@ MonoBehaviour:
     characterName: Marshal James 'Ironside' Corbett
     heroLevel: 1
     heroXp: 1
-    maxHP: 400
+    maxHP: 95
     age: 36
     era: The Frontier Epoch
     cost: 2200
     characterClass: 21
     symbol: A silver star with two crossed revolvers beneath
     health: 90
-    strength: 60
+    strength: 15
     dexterity: 16
     intelligence: 12
     wisdom: 13
     charisma: 15
-    defensePower: 90
-    speed: 100
+    defensePower: 10
+    speed: 6
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 30
@@ -724,16 +724,16 @@ MonoBehaviour:
       the Marshal, and with him, peace to the trails that he once so diligently protected.
       Your path is one of danger, young deputy, but righteousness guides your hand."
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Heavy Damage
+      heroAbilitydescription: Heavy Damage To Enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -782,20 +782,20 @@ MonoBehaviour:
     characterName: Eliana the Sage
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 100
     age: 27
     era: The Age of Enlightenment
     cost: 1800
     characterClass: 11
     symbol: A golden leaf enclosed in a circle of light
     health: 80
-    strength: 70
+    strength: 6
     dexterity: 12
     intelligence: 17
     wisdom: 18
     charisma: 16
-    defensePower: 40
-    speed: 130
+    defensePower: 11
+    speed: 5
     magicPower: 100
     criticalHitChance: 5
     criticalHitDamage: 20
@@ -843,16 +843,16 @@ MonoBehaviour:
       Eliana. Your journey will be one of growth and rebirth. Seek the seeds, and
       in doing so, sow the seeds of Morgath's defeat."
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 6
+      heroAbilityActionName: Heal all heroes
+      heroAbilitydescription: Heal all heroes
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      powerFormula: CASTER_MAX_HP
+      heroAbilityActionTargetType: 7
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -901,20 +901,20 @@ MonoBehaviour:
     characterName: Madeline 'Quickdraw' Boone
     heroLevel: 1
     heroXp: 4
-    maxHP: 400
+    maxHP: 105
     age: 28
     era: The Era of Revolvers
     cost: 1900
     characterClass: 22
     symbol: A silver bullet encased in flame
     health: 88
-    strength: 60
+    strength: 17
     dexterity: 19
     intelligence: 12
     wisdom: 14
     charisma: 17
-    defensePower: 30
-    speed: 150
+    defensePower: 12
+    speed: 7
     magicPower: 100
     criticalHitChance: 17
     criticalHitDamage: 30
@@ -963,16 +963,16 @@ MonoBehaviour:
       your true test awaits\u2014justice calls for a steady hand and an even steadier
       heart."
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -1021,20 +1021,20 @@ MonoBehaviour:
     characterName: Victoria 'Vex' Sterling
     heroLevel: 1
     heroXp: 2
-    maxHP: 400
+    maxHP: 110
     age: 30
     era: The Modern Age
     cost: 2400
     characterClass: 23
     symbol: A magnifying glass crossed with a skyscraper
     health: 82
-    strength: 50
+    strength: 18
     dexterity: 14
     intelligence: 18
     wisdom: 16
     charisma: 17
-    defensePower: 40
-    speed: 150
+    defensePower: 13
+    speed: 8
     magicPower: 100
     criticalHitChance: 9
     criticalHitDamage: 24
@@ -1084,15 +1084,26 @@ MonoBehaviour:
       digital undercurrents and real-world dangers to compile the cores and bring
       'Vex' back to where she shines brightest.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+    - heroAbilityActionId: 13
+      heroAbilityActionName: Confusion Status
+      heroAbilitydescription: Confusion Status
+      hitChance: 0.5
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: 
+      heroAbilityActionTargetType: 4
+      afflictionType: 5
+    - heroAbilityActionId: 14
+      heroAbilityActionName: Tiredness Status
+      heroAbilitydescription: Tiredness Status
+      hitChance: 0.7
+      actionType: 3
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
       heroAbilityActionTargetType: 4
       afflictionType: 5
     attackSound: {fileID: 0}
@@ -1142,20 +1153,20 @@ MonoBehaviour:
     characterName: Tristan 'Pathfinder' Hale
     heroLevel: 1
     heroXp: 4
-    maxHP: 400
+    maxHP: 115
     age: 35
     era: The Age of the Wandering
     cost: 2300
     characterClass: 24
     symbol: A hawk in flight over an open plain
     health: 95
-    strength: 60
+    strength: 19
     dexterity: 18
     intelligence: 13
     wisdom: 16
     charisma: 12
-    defensePower: 90
-    speed: 90
+    defensePower: 14
+    speed: 9
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 28
@@ -1203,16 +1214,16 @@ MonoBehaviour:
       you must now follow the paths he once showed you, find the stones, and bring
       back the Pathfinder who has walked where few dare tread.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -1261,20 +1272,20 @@ MonoBehaviour:
     characterName: Elara the Artisan
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 120
     age: 24
     era: The Age of Renaissance
     cost: 1700
     characterClass: 25
     symbol: An anvil and a hammer crossed over a gear
     health: 82
-    strength: 60
+    strength: 20
     dexterity: 16
     intelligence: 17
     wisdom: 12
     charisma: 14
-    defensePower: 80
-    speed: 110
+    defensePower: 15
+    speed: 10
     magicPower: 100
     criticalHitChance: 8
     criticalHitDamage: 20
@@ -1382,20 +1393,20 @@ MonoBehaviour:
     characterName: Nathaniel 'Compass' Redford
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 125
     age: 28
     era: The Epoch of Discovery
     cost: 2000
     characterClass: 26
     symbol: A compass rose with a gleaming star at its center
     health: 88
-    strength: 60
+    strength: 21
     dexterity: 16
     intelligence: 15
     wisdom: 14
     charisma: 18
-    defensePower: 80
-    speed: 110
+    defensePower: 16
+    speed: 11
     magicPower: 100
     criticalHitChance: 10
     criticalHitDamage: 26
@@ -1447,16 +1458,16 @@ MonoBehaviour:
       constellation of The Wanderer. Only then will Nathaniel's spirit be guided
       back to the world he so loves to roam."
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -1505,20 +1516,20 @@ MonoBehaviour:
     characterName: Julian 'Diplomat' Maras
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 130
     age: 31
     era: The Age of Alliances
     cost: 2500
     characterClass: 27
     symbol: A silver-tongued serpent wrapped around a golden scepter
     health: 80
-    strength: 60
+    strength: 22
     dexterity: 12
     intelligence: 17
     wisdom: 15
     charisma: 20
-    defensePower: 80
-    speed: 110
+    defensePower: 17
+    speed: 12
     magicPower: 100
     criticalHitChance: 8
     criticalHitDamage: 21
@@ -1567,15 +1578,15 @@ MonoBehaviour:
       navigate the web of politics and hidden daggers. Retrieve the crests, and with
       them, restore the man who turns wars into whispers and enemies into allies.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+    - heroAbilityActionId: 13
+      heroAbilityActionName: Confusion Status
+      heroAbilitydescription: Confusion Status
+      hitChance: 0.5
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: 
       heroAbilityActionTargetType: 4
       afflictionType: 5
     attackSound: {fileID: 0}
@@ -1625,20 +1636,20 @@ MonoBehaviour:
     characterName: Sir Gareth the Vigilant
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 135
     age: 40
     era: The Epoch of Heroes
     cost: 2800
     characterClass: 8
     symbol: A phoenix rising from flames upon a shield
     health: 100
-    strength: 60
+    strength: 23
     dexterity: 12
     intelligence: 14
     wisdom: 16
     charisma: 15
-    defensePower: 80
-    speed: 110
+    defensePower: 18
+    speed: 13
     magicPower: 100
     criticalHitChance: 13
     criticalHitDamage: 30
@@ -1745,20 +1756,20 @@ MonoBehaviour:
     characterName: Bromir Stoneheart
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 140
     age: 157
     era: The Deep Delve
     cost: 2700
     characterClass: 12
     symbol: A mountain with a heart of fire
     health: 120
-    strength: 60
+    strength: 24
     dexterity: 13
     intelligence: 14
     wisdom: 16
     charisma: 12
-    defensePower: 80
-    speed: 110
+    defensePower: 19
+    speed: 14
     magicPower: 100
     criticalHitChance: 14
     criticalHitDamage: 32
@@ -1810,16 +1821,16 @@ MonoBehaviour:
       Seek out these ingots, best the guardians of the flame, and free Bromir Stoneheart.
       His might and mettle are vital if we are to quell the rising darkness."
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -1868,20 +1879,20 @@ MonoBehaviour:
     characterName: Lia 'Swiftwind' Eversong
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 145
     age: 22
     era: The Age of Exploration
     cost: 1900
     characterClass: 30
     symbol: A swift horse against a backdrop of a rising sun
     health: 85
-    strength: 60
+    strength: 25
     dexterity: 18
     intelligence: 14
     wisdom: 12
     charisma: 15
-    defensePower: 80
-    speed: 110
+    defensePower: 20
+    speed: 15
     magicPower: 100
     criticalHitChance: 16
     criticalHitDamage: 24
@@ -1934,16 +1945,16 @@ MonoBehaviour:
       frontier, and bring back the Swiftwind whose songs of freedom must not be left
       unsung.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -1992,20 +2003,20 @@ MonoBehaviour:
     characterName: Sir Alden the Guardian
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 150
     age: 34
     era: The Age of Legends
     cost: 3000
     characterClass: 10
     symbol: A shield emblazoned with a green, flourishing tree
     health: 110
-    strength: 60
+    strength: 26
     dexterity: 13
     intelligence: 12
     wisdom: 15
     charisma: 17
-    defensePower: 80
-    speed: 110
+    defensePower: 21
+    speed: 16
     magicPower: 100
     criticalHitChance: 14
     criticalHitDamage: 26
@@ -2111,20 +2122,20 @@ MonoBehaviour:
     characterName: Lia 'Nimbleleaf' Greenwillow
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 155
     age: 24
     era: Era of Discovery
     cost: 8000
     characterClass: 30
     symbol: A swift arrow over a field of green
     health: 90
-    strength: 60
+    strength: 27
     dexterity: 26
     intelligence: 22
     wisdom: 18
     charisma: 20
-    defensePower: 80
-    speed: 110
+    defensePower: 22
+    speed: 17
     magicPower: 100
     criticalHitChance: 20
     criticalHitDamage: 30
@@ -2162,16 +2173,16 @@ MonoBehaviour:
       of the glade. With Lia as a guide, the wilderness becomes an ally against encroaching
       darkness.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -2220,20 +2231,20 @@ MonoBehaviour:
     characterName: Oliver 'The Crafty' Thorne
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 160
     age: 48
     era: The Age of Prosperity
     cost: 1500
     characterClass: 28
     symbol: A bubbling potion vial over an open flame
     health: 70
-    strength: 60
+    strength: 28
     dexterity: 14
     intelligence: 17
     wisdom: 15
     charisma: 16
-    defensePower: 80
-    speed: 110
+    defensePower: 23
+    speed: 18
     magicPower: 100
     criticalHitChance: 5
     criticalHitDamage: 10
@@ -2280,16 +2291,16 @@ MonoBehaviour:
       brew the Prime Elixir, and shatter the mirrored prison. We need Oliver's talents
       for a challenge that brews on the horizon, and time is of the essence.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -2338,20 +2349,20 @@ MonoBehaviour:
     characterName: Thane Kael Oathkeeper
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 165
     age: 45
     era: The Sundered Realms
     cost: 3200
     characterClass: 29
     symbol: A wolf's head superimposed on a pair of crossed swords
     health: 115
-    strength: 60
+    strength: 29
     dexterity: 14
     intelligence: 13
     wisdom: 15
     charisma: 13
-    defensePower: 80
-    speed: 110
+    defensePower: 24
+    speed: 19
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 27
@@ -2399,16 +2410,16 @@ MonoBehaviour:
       the Runestones, and restore Thane Kael Oathkeeper to his full might, for he
       is the key to mending the sundered lands.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -2457,20 +2468,20 @@ MonoBehaviour:
     characterName: Marcus Valeran
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 170
     age: 38
     era: The Age of Kings
     cost: 3100
     characterClass: 8
     symbol: A stoic lion rampant on a field of stars
     health: 115
-    strength: 60
+    strength: 30
     dexterity: 12
     intelligence: 14
     wisdom: 15
     charisma: 13
-    defensePower: 80
-    speed: 110
+    defensePower: 25
+    speed: 20
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 28
@@ -2575,20 +2586,20 @@ MonoBehaviour:
     characterName: Aeliana Whisperwind
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 175
     age: 27
     era: The Veiled Epoch
     cost: 2100
     characterClass: 24
     symbol: A silver hawk in flight over a silent forest
     health: 95
-    strength: 60
+    strength: 31
     dexterity: 18
     intelligence: 15
     wisdom: 14
     charisma: 13
-    defensePower: 80
-    speed: 110
+    defensePower: 26
+    speed: 21
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 26
@@ -2635,16 +2646,16 @@ MonoBehaviour:
       a dire time. Brave the whispers and the shifting paths to bring back Aeliana,
       for her vigilance shields the realm from darkness both ancient and eager.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -2693,20 +2704,20 @@ MonoBehaviour:
     characterName: Cassidy 'Red' Mercer
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 180
     age: 26
     era: The Digital Renaissance
     cost: 2000
     characterClass: 31
     symbol: A cybernetic phoenix rising from a circuit board
     health: 80
-    strength: 60
+    strength: 32
     dexterity: 17
     intelligence: 19
     wisdom: 13
     charisma: 16
-    defensePower: 80
-    speed: 110
+    defensePower: 27
+    speed: 22
     magicPower: 100
     criticalHitChance: 14
     criticalHitDamage: 22
@@ -2752,15 +2763,15 @@ MonoBehaviour:
       the daemons, and decrypt Cassidy's code. Her mastery of tech and magic is crucial
       to the Nexus, where the next digital dawn is just beyond the horizon.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+    - heroAbilityActionId: 13
+      heroAbilityActionName: Confusion Status
+      heroAbilitydescription: Confusion Status
+      hitChance: 0.5
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: 
       heroAbilityActionTargetType: 4
       afflictionType: 5
     attackSound: {fileID: 0}
@@ -2810,20 +2821,20 @@ MonoBehaviour:
     characterName: Nathan 'Trailseeker' Drake
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 185
     age: 35
     era: The New Age of Discovery
     cost: 2300
     characterClass: 26
     symbol: An ancient coin with a compass engraved on its face
     health: 88
-    strength: 60
+    strength: 33
     dexterity: 16
     intelligence: 15
     wisdom: 12
     charisma: 17
-    defensePower: 80
-    speed: 110
+    defensePower: 28
+    speed: 23
     magicPower: 100
     criticalHitChance: 10
     criticalHitDamage: 24
@@ -2871,16 +2882,16 @@ MonoBehaviour:
       Drake, for his expertise is paramount to deciphering the past and securing
       the future.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -2929,20 +2940,20 @@ MonoBehaviour:
     characterName: Brom Ironfist
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 190
     age: 132
     era: Era of Deep Delving
     cost: 2700
     characterClass: 29
     symbol: An anvil surrounded by arcane runes
     health: 120
-    strength: 60
+    strength: 34
     dexterity: 13
     intelligence: 14
     wisdom: 17
     charisma: 10
-    defensePower: 80
-    speed: 110
+    defensePower: 29
+    speed: 24
     magicPower: 100
     criticalHitChance: 12
     criticalHitDamage: 30
@@ -2988,16 +2999,16 @@ MonoBehaviour:
       and revive Brom, for his mastery is crucial to repel the shadow that encroaches
       upon our world.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -3046,20 +3057,20 @@ MonoBehaviour:
     characterName: Seraphina Emberfell
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 195
     age: 32
     era: The Age of Ashes
     cost: 2600
     characterClass: 12
     symbol: A phoenix rising from flames
     health: 100
-    strength: 60
+    strength: 35
     dexterity: 14
     intelligence: 12
     wisdom: 13
     charisma: 15
-    defensePower: 80
-    speed: 110
+    defensePower: 30
+    speed: 25
     magicPower: 100
     criticalHitChance: 14
     criticalHitDamage: 25
@@ -3102,16 +3113,16 @@ MonoBehaviour:
       the ice, release the embers, and rekindle the flame that is Seraphina Emberfell,
       for only her fire can thaw the encroaching eternal winter.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Heavy Damage
+      heroAbilitydescription: Heavy Damage To Enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -3160,20 +3171,20 @@ MonoBehaviour:
     characterName: Grimar Frostbeard
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 200
     age: 147
     era: The Icy Epoch
     cost: 2800
     characterClass: 4
     symbol: Two crossed axes over a mountain
     health: 130
-    strength: 60
+    strength: 36
     dexterity: 11
     intelligence: 12
     wisdom: 16
     charisma: 9
-    defensePower: 80
-    speed: 110
+    defensePower: 31
+    speed: 26
     magicPower: 100
     criticalHitChance: 13
     criticalHitDamage: 32
@@ -3278,20 +3289,20 @@ MonoBehaviour:
     characterName: Liam Sunward
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 205
     age: 29
     era: The Epoch of Enlightenment
     cost: 2200
     characterClass: 12
     symbol: A golden sunburst over an open book
     health: 92
-    strength: 60
+    strength: 37
     dexterity: 15
     intelligence: 18
     wisdom: 12
     charisma: 17
-    defensePower: 80
-    speed: 110
+    defensePower: 32
+    speed: 27
     magicPower: 100
     criticalHitChance: 10
     criticalHitDamage: 20
@@ -3337,16 +3348,16 @@ MonoBehaviour:
       isle's spectral guardians, and reunite Liam with his voice, for his knowledge
       will illuminate paths yet unseen and stories untold.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -3395,20 +3406,20 @@ MonoBehaviour:
     characterName: Evelyn Greycastle
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 210
     age: 24
     era: Era of Sanctity
     cost: 2400
     characterClass: 10
     symbol: A lion's head over a shield
     health: 110
-    strength: 60
+    strength: 38
     dexterity: 13
     intelligence: 14
     wisdom: 15
     charisma: 16
-    defensePower: 80
-    speed: 110
+    defensePower: 33
+    speed: 28
     magicPower: 100
     criticalHitChance: 12
     criticalHitDamage: 26
@@ -3454,16 +3465,16 @@ MonoBehaviour:
       restore purity to the Bastion, for Evelyn Greycastle's valor and leadership
       are vital in the looming battle for the soul of the realm.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -3512,20 +3523,20 @@ MonoBehaviour:
     characterName: "Finnian \u2018Seabreaker\u2019 Thorne"
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 215
     age: 34
     era: The Maritime Age
     cost: 2500
     characterClass: 12
     symbol: A ship's wheel and the cresting wave
     health: 105
-    strength: 60
+    strength: 39
     dexterity: 18
     intelligence: 14
     wisdom: 13
     charisma: 16
-    defensePower: 80
-    speed: 110
+    defensePower: 34
+    speed: 29
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 28
@@ -3571,16 +3582,16 @@ MonoBehaviour:
       for his knowledge of the waves is key to navigating the perilous waters that
       await."
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -3629,20 +3640,20 @@ MonoBehaviour:
     characterName: Akari Windblade
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 220
     age: 27
     era: The Shogunate Epoch
     cost: 3000
     characterClass: 12
     symbol: A cherry blossom against a crescent moon
     health: 98
-    strength: 60
+    strength: 40
     dexterity: 17
     intelligence: 16
     wisdom: 14
     charisma: 18
-    defensePower: 80
-    speed: 110
+    defensePower: 35
+    speed: 30
     magicPower: 100
     criticalHitChance: 10
     criticalHitDamage: 24
@@ -3747,20 +3758,20 @@ MonoBehaviour:
     characterName: Sir Tristan Veil
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 225
     age: 35
     era: The Age of Chivalry
     cost: 3200
     characterClass: 12
     symbol: A closed helm above a shrouded crest
     health: 115
-    strength: 60
+    strength: 41
     dexterity: 12
     intelligence: 13
     wisdom: 15
     charisma: 10
-    defensePower: 80
-    speed: 110
+    defensePower: 36
+    speed: 31
     magicPower: 100
     criticalHitChance: 10
     criticalHitDamage: 30
@@ -3866,20 +3877,20 @@ MonoBehaviour:
     characterName: Gareth Ironclad
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 230
     age: 32
     era: The Underworld Epoch
     cost: 2800
     characterClass: 12
     symbol: A shield bearing the mark of an ancient labyrinth
     health: 120
-    strength: 60
+    strength: 42
     dexterity: 12
     intelligence: 14
     wisdom: 16
     charisma: 13
-    defensePower: 80
-    speed: 110
+    defensePower: 37
+    speed: 32
     magicPower: 100
     criticalHitChance: 8
     criticalHitDamage: 32
@@ -3927,16 +3938,16 @@ MonoBehaviour:
       indispensable in the looming battle against the darkness that encroaches upon
       the land above.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -3985,20 +3996,20 @@ MonoBehaviour:
     characterName: Bjorn Stormheart
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 235
     age: 36
     era: The Viking Ascendancy
     cost: 2900
     characterClass: 4
     symbol: Two axes crossed over a thundercloud
     health: 130
-    strength: 60
+    strength: 43
     dexterity: 13
     intelligence: 11
     wisdom: 10
     charisma: 17
-    defensePower: 80
-    speed: 110
+    defensePower: 38
+    speed: 33
     magicPower: 100
     criticalHitChance: 12
     criticalHitDamage: 26
@@ -4044,16 +4055,16 @@ MonoBehaviour:
       best the guardians, and shatter the ice that binds Bjorn Stormheart, for his
       might is needed to quell the tempest that threatens the lands beyond the peaks."
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Heavy Damage
+      heroAbilitydescription: Heavy Damage To Enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -4102,20 +4113,20 @@ MonoBehaviour:
     characterName: Katsuro, the Jade Sentinel
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 240
     age: 40
     era: The Edo Enlightenment
     cost: 3100
     characterClass: 12
     symbol: A crane in flight against a full moon
     health: 110
-    strength: 60
+    strength: 44
     dexterity: 18
     intelligence: 15
     wisdom: 16
     charisma: 14
-    defensePower: 80
-    speed: 110
+    defensePower: 39
+    speed: 34
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 28
@@ -4220,20 +4231,20 @@ MonoBehaviour:
     characterName: Tiberius, the Iron General
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 245
     age: 48
     era: The Era of Conquest
     cost: 3500
     characterClass: 12
     symbol: A golden eagle clutching a set of arrows
     health: 115
-    strength: 60
+    strength: 45
     dexterity: 12
     intelligence: 17
     wisdom: 16
     charisma: 19
-    defensePower: 80
-    speed: 110
+    defensePower: 40
+    speed: 35
     magicPower: 100
     criticalHitChance: 10
     criticalHitDamage: 30
@@ -4280,16 +4291,16 @@ MonoBehaviour:
       Challenge the past, command the present, and forge a future where the Iron
       General might lead once more in the battle against darkness
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -4338,20 +4349,20 @@ MonoBehaviour:
     characterName: Eirik the Frostborn
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 250
     age: 34
     era: The Frozen Epoch
     cost: 2500
     characterClass: 4
     symbol: A silver bear paw overlaid on a field of ice
     health: 120
-    strength: 60
+    strength: 46
     dexterity: 14
     intelligence: 10
     wisdom: 8
     charisma: 15
-    defensePower: 80
-    speed: 110
+    defensePower: 41
+    speed: 36
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 40
@@ -4397,16 +4408,16 @@ MonoBehaviour:
       for only together can we thaw the encroaching doom that seeks to engulf our
       world
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -4455,20 +4466,20 @@ MonoBehaviour:
     characterName: Isabela the Seafarer
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 255
     age: 28
     era: The Golden Age of Sail
     cost: 3000
     characterClass: 32
     symbol: A golden compass rose with a sapphire at its heart
     health: 100
-    strength: 60
+    strength: 47
     dexterity: 18
     intelligence: 17
     wisdom: 14
     charisma: 20
-    defensePower: 80
-    speed: 110
+    defensePower: 42
+    speed: 37
     magicPower: 100
     criticalHitChance: 20
     criticalHitDamage: 25
@@ -4515,16 +4526,16 @@ MonoBehaviour:
       piece will test your mettle on land and sea. Rally your courage, for Isabela's
       cunning and blade are key in our crusade to safeguard our realm
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -4573,20 +4584,20 @@ MonoBehaviour:
     characterName: Captain Eduardo Blacktide
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 260
     age: 33
     era: Age of Corsairs
     cost: 5000
     characterClass: 12
     symbol: A silver kraken enveloping a globe
     health: 120
-    strength: 60
+    strength: 48
     dexterity: 14
     intelligence: 18
     wisdom: 15
     charisma: 19
-    defensePower: 80
-    speed: 110
+    defensePower: 43
+    speed: 38
     magicPower: 100
     criticalHitChance: 10
     criticalHitDamage: 30
@@ -4690,20 +4701,20 @@ MonoBehaviour:
     characterName: Thorne 'The Fox' Redwood
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 265
     age: 31
     era: Era of Shadows
     cost: 6000
     characterClass: 12
     symbol: A silver fox enveloped in shadow
     health: 110
-    strength: 60
+    strength: 49
     dexterity: 20
     intelligence: 22
     wisdom: 19
     charisma: 18
-    defensePower: 80
-    speed: 110
+    defensePower: 44
+    speed: 39
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 25
@@ -4747,16 +4758,16 @@ MonoBehaviour:
       Your bravery to face these trials and liberate Redwood is crucial, for his
       skills will aid us greatly. Let your courage shine through the darkest of escapades
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -4805,20 +4816,20 @@ MonoBehaviour:
     characterName: Julian 'The Strategist' Vale
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 270
     age: 35
     era: Era of Sophistication
     cost: 7500
     characterClass: 12
     symbol: A chess knight surrounded by a laurel wreath
     health: 100
-    strength: 60
+    strength: 50
     dexterity: 18
     intelligence: 25
     wisdom: 21
     charisma: 24
-    defensePower: 80
-    speed: 110
+    defensePower: 45
+    speed: 40
     magicPower: 100
     criticalHitChance: 10
     criticalHitDamage: 20
@@ -4860,16 +4871,16 @@ MonoBehaviour:
       and maze of secrets to recover the artifacts, overcome the puppeteers of this
       dark world, and release Vale from his perpetual gambit.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -4918,20 +4929,20 @@ MonoBehaviour:
     characterName: Nathan 'The Visionary' Pierce
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 175
     age: 30
     era: Era of Progress
     cost: 9000
     characterClass: 12
     symbol: A radiant lightbulb over a city skyline
     health: 100
-    strength: 60
+    strength: 20
     dexterity: 20
     intelligence: 27
     wisdom: 22
     charisma: 23
-    defensePower: 80
-    speed: 110
+    defensePower: 20
+    speed: 41
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 25
@@ -4972,15 +4983,15 @@ MonoBehaviour:
       boss vanquished, we inch closer to liberating Nathan and claiming the technological
       marvels he's prepared for the world's awakening.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+    - heroAbilityActionId: 14
+      heroAbilityActionName: Tiredness Status
+      heroAbilitydescription: Tiredness Status
+      hitChance: 0.7
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: 
       heroAbilityActionTargetType: 4
       afflictionType: 5
     attackSound: {fileID: 0}
@@ -5030,20 +5041,20 @@ MonoBehaviour:
     characterName: Rico 'The Pathfinder' Vega
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 275
     age: 34
     era: Age of Discovery
     cost: 12000
     characterClass: 26
     symbol: A compass superimposed on a map
     health: 110
-    strength: 60
+    strength: 51
     dexterity: 22
     intelligence: 24
     wisdom: 19
     charisma: 21
-    defensePower: 80
-    speed: 110
+    defensePower: 46
+    speed: 42
     magicPower: 100
     criticalHitChance: 20
     criticalHitDamage: 30
@@ -5082,16 +5093,16 @@ MonoBehaviour:
       us closer to reclaiming Rico and the secrets of the ancient world he has promised
       to share with us.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -5140,20 +5151,20 @@ MonoBehaviour:
     characterName: Axel 'The Sentinel' Storm
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 280
     age: 38
     era: Modern Warfare
     cost: 15000
     characterClass: 12
     symbol: Two crossed rifles behind a shield
     health: 130
-    strength: 60
+    strength: 52
     dexterity: 19
     intelligence: 20
     wisdom: 17
     charisma: 15
-    defensePower: 80
-    speed: 110
+    defensePower: 47
+    speed: 43
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 35
@@ -5249,20 +5260,20 @@ MonoBehaviour:
     characterName: Vigil 'The Guardian' Lightbearer
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 285
     age: 42
     era: Ancient Mystics
     cost: 16000
     characterClass: 10
     symbol: A beacon shining over a fortress
     health: 145
-    strength: 60
+    strength: 53
     dexterity: 18
     intelligence: 22
     wisdom: 25
     charisma: 20
-    defensePower: 80
-    speed: 110
+    defensePower: 48
+    speed: 44
     magicPower: 100
     criticalHitChance: 20
     criticalHitDamage: 30
@@ -5303,16 +5314,16 @@ MonoBehaviour:
       brings us closer to the artifacts needed to break the spell and ally Vigil
       in our grand design.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -5361,20 +5372,20 @@ MonoBehaviour:
     characterName: Rolan 'Swiftwind' Thorne
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 290
     age: 29
     era: Age of Strife
     cost: 12000
     characterClass: 15
     symbol: A swift red hawk in flight
     health: 110
-    strength: 60
+    strength: 54
     dexterity: 28
     intelligence: 20
     wisdom: 17
     charisma: 22
-    defensePower: 80
-    speed: 110
+    defensePower: 49
+    speed: 45
     magicPower: 100
     criticalHitChance: 25
     criticalHitDamage: 35
@@ -5414,16 +5425,16 @@ MonoBehaviour:
       guilds. Each encounter brings us closer to the Jewel, the key to breaking the
       enchantment binding our potential ally.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Heavy Damage
+      heroAbilitydescription: Heavy Damage To Enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -5472,20 +5483,20 @@ MonoBehaviour:
     characterName: Kael 'Ironheart' Arden
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 295
     age: 34
     era: Era of Turmoil
     cost: 15000
     characterClass: 12
     symbol: A stoic mountain, unyielding and proud
     health: 150
-    strength: 60
+    strength: 55
     dexterity: 14
     intelligence: 16
     wisdom: 12
     charisma: 19
-    defensePower: 80
-    speed: 110
+    defensePower: 50
+    speed: 46
     magicPower: 100
     criticalHitChance: 20
     criticalHitDamage: 40
@@ -5582,20 +5593,20 @@ MonoBehaviour:
     characterName: Bjorn 'Stormheart' Eriksson
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 300
     age: 34
     era: Era of Conquest
     cost: 15000
     characterClass: 12
     symbol: Two crossed axes over a stormy sea
     health: 150
-    strength: 60
+    strength: 56
     dexterity: 16
     intelligence: 14
     wisdom: 12
     charisma: 18
-    defensePower: 80
-    speed: 110
+    defensePower: 51
+    speed: 47
     magicPower: 100
     criticalHitChance: 20
     criticalHitDamage: 40
@@ -5635,16 +5646,16 @@ MonoBehaviour:
       Runestones, defeat the local jarls and face the treacherous Gunnar 'Skullsplitter'
       in combat. Only then can Stormheart be freed to join our cause.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -5693,20 +5704,20 @@ MonoBehaviour:
     characterName: Edmund 'The Lionheart' Redmaine
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 305
     age: 52
     era: The Golden Age
     cost: 25000
     characterClass: 12
     symbol: A regal lion crowned in gold
     health: 170
-    strength: 60
+    strength: 57
     dexterity: 15
     intelligence: 25
     wisdom: 27
     charisma: 30
-    defensePower: 80
-    speed: 110
+    defensePower: 52
+    speed: 48
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 25
@@ -5805,20 +5816,20 @@ MonoBehaviour:
     characterName: Edmund 'Oakheart' Bracken
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 310
     age: 47
     era: Era of Enlightenment
     cost: 8500
     characterClass: 3
     symbol: A sturdy oak with deep roots
     health: 135
-    strength: 60
+    strength: 58
     dexterity: 15
     intelligence: 24
     wisdom: 26
     charisma: 18
-    defensePower: 80
-    speed: 110
+    defensePower: 53
+    speed: 49
     magicPower: 100
     criticalHitChance: 20
     criticalHitDamage: 40
@@ -5860,16 +5871,16 @@ MonoBehaviour:
       vitality, a beacon of hope in our quest to release the druid and harness his
       mastery over nature.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -5918,20 +5929,20 @@ MonoBehaviour:
     characterName: Elara 'Dawnbringer' Sunshield
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 315
     age: 27
     era: Era of Enlightenment
     cost: 15000
     characterClass: 10
     symbol: A radiant sunburst with a sword
     health: 135
-    strength: 60
+    strength: 59
     dexterity: 16
     intelligence: 19
     wisdom: 21
     charisma: 24
-    defensePower: 80
-    speed: 110
+    defensePower: 54
+    speed: 50
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 30
@@ -5966,16 +5977,16 @@ MonoBehaviour:
       division. Join her crusade, restore the fractured lands, and become part of
       a legend that will shine for the ages.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -6024,7 +6035,7 @@ MonoBehaviour:
     characterName: Sir Aldric 'The Stoic' Blackheart
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 320
     age: 37
     era: Era of Legends
     cost: 15000
@@ -6036,8 +6047,8 @@ MonoBehaviour:
     intelligence: 18
     wisdom: 21
     charisma: 19
-    defensePower: 80
-    speed: 110
+    defensePower: 55
+    speed: 51
     magicPower: 100
     criticalHitChance: 15
     criticalHitDamage: 20
@@ -6135,20 +6146,20 @@ MonoBehaviour:
     characterName: Eldric 'Greenstride' Farrow
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 325
     age: 27
     era: Era of Verdant Mysteries
     cost: 14000
     characterClass: 30
     symbol: An emerald leaf crossed by a silver arrow
     health: 100
-    strength: 60
+    strength: 61
     dexterity: 30
     intelligence: 24
     wisdom: 21
     charisma: 19
-    defensePower: 80
-    speed: 110
+    defensePower: 56
+    speed: 52
     magicPower: 100
     criticalHitChance: 20
     criticalHitDamage: 40
@@ -6189,16 +6200,16 @@ MonoBehaviour:
       Only by understanding the whispers of leaves and the songs of streams can we
       help preserve the balance that Eldric so dearly guards.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -6247,20 +6258,20 @@ MonoBehaviour:
     characterName: Lia 'Silverwing' Valheart
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 330
     age: 25
     era: Era of the Ascendant Order
     cost: 15000
     characterClass: 12
     symbol: A soaring falcon against a full moon
     health: 135
-    strength: 60
+    strength: 62
     dexterity: 19
     intelligence: 15
     wisdom: 14
     charisma: 20
-    defensePower: 80
-    speed: 110
+    defensePower: 57
+    speed: 53
     magicPower: 100
     criticalHitChance: 20
     criticalHitDamage: 40
@@ -6298,16 +6309,16 @@ MonoBehaviour:
       of justice. Join her as she battles to preserve the legacy of her ancestors,
       facing the dark sorcery that encroaches upon her world.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Heavy Damage
+      heroAbilitydescription: Heavy Damage To Enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -6356,20 +6367,20 @@ MonoBehaviour:
     characterName: Cyrus 'Shadowdancer' Zephyr
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 335
     age: 27
     era: Era of the Veiled Alliance
     cost: 14000
     characterClass: 12
     symbol: A silhouetted figure with twin blades crossed
     health: 100
-    strength: 60
+    strength: 63
     dexterity: 30
     intelligence: 22
     wisdom: 18
     charisma: 19
-    defensePower: 80
-    speed: 110
+    defensePower: 58
+    speed: 54
     magicPower: 100
     criticalHitChance: 30
     criticalHitDamage: 40
@@ -6408,16 +6419,16 @@ MonoBehaviour:
       Join him in the silent oath, through silent streets and whispered plots, where
       every step could be a dance with death.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -6466,20 +6477,20 @@ MonoBehaviour:
     characterName: Lady Seraphina 'Ravenwood' Eldur
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 340
     age: 24
     era: Twilight of the Enchanted Realms
     cost: 16000
     characterClass: 18
     symbol: An elegant raven perched atop a silver crescent moon
     health: 95
-    strength: 60
+    strength: 64
     dexterity: 23
     intelligence: 26
     wisdom: 24
     charisma: 25
-    defensePower: 80
-    speed: 110
+    defensePower: 59
+    speed: 55
     magicPower: 100
     criticalHitChance: 20
     criticalHitDamage: 30
@@ -6577,20 +6588,20 @@ MonoBehaviour:
     characterName: Merlin 'The Sage' Ambrosius
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 180
     age: 73
     era: Era of Legends
     cost: 20000
     characterClass: 12
     symbol: An ancient tome bound in dragon scales
     health: 85
-    strength: 60
+    strength: 25
     dexterity: 15
     intelligence: 30
     wisdom: 32
     charisma: 24
-    defensePower: 80
-    speed: 110
+    defensePower: 20
+    speed: 56
     magicPower: 100
     criticalHitChance: 18
     criticalHitDamage: 25
@@ -6629,15 +6640,15 @@ MonoBehaviour:
       both wonder and peril, Merlin seeks brave souls to join him in thwarting dark
       forces that threaten to corrupt the land.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+    - heroAbilityActionId: 14
+      heroAbilityActionName: Tiredness Status
+      heroAbilitydescription: Tiredness Status
+      hitChance: 0.7
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: 
       heroAbilityActionTargetType: 4
       afflictionType: 5
     attackSound: {fileID: 0}
@@ -6687,20 +6698,20 @@ MonoBehaviour:
     characterName: Dr. Henry 'Dusty Pages' Callahan
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 185
     age: 38
     era: Era of Expansion
     cost: 8000
     characterClass: 12
     symbol: A golden compass, always pointing to the next adventure
     health: 95
-    strength: 60
+    strength: 26
     dexterity: 20
     intelligence: 26
     wisdom: 22
     charisma: 19
-    defensePower: 80
-    speed: 110
+    defensePower: 21
+    speed: 57
     magicPower: 100
     criticalHitChance: 21
     criticalHitDamage: 20
@@ -6736,15 +6747,15 @@ MonoBehaviour:
       forsaken mines. To aid Henry on his quest for the fabled Lost City of Gold,
       one must brave outlaws, desolate landscapes, and puzzles lost to time.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+    - heroAbilityActionId: 13
+      heroAbilityActionName: Confusion Status
+      heroAbilitydescription: Confusion Status
+      hitChance: 0.5
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: 
       heroAbilityActionTargetType: 4
       afflictionType: 5
     attackSound: {fileID: 0}
@@ -6794,20 +6805,20 @@ MonoBehaviour:
     characterName: Don Esteban 'El Zorro' Cruz
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 345
     age: 34
     era: Golden Age of Piracy
     cost: 15000
     characterClass: 12
     symbol: A silver rapier crossed over a black zorro mask
     health: 120
-    strength: 60
+    strength: 65
     dexterity: 26
     intelligence: 22
     wisdom: 19
     charisma: 24
-    defensePower: 80
-    speed: 110
+    defensePower: 60
+    speed: 58
     magicPower: 100
     criticalHitChance: 30
     criticalHitDamage: 40
@@ -6844,16 +6855,16 @@ MonoBehaviour:
       stormy encounters, sword fights atop the crow's nest, and stealthy infiltrations
       into enemy forts.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Damage random enemy
+      heroAbilitydescription: Damage random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -6902,20 +6913,20 @@ MonoBehaviour:
     characterName: Marco 'Crimson Crest' Valenti
     heroLevel: 1
     heroXp: 6
-    maxHP: 400
+    maxHP: 350
     age: 37
     era: The Age of Empires
     cost: 13000
     characterClass: 12
     symbol: A blood-red plume atop a gilded helmet
     health: 145
-    strength: 60
+    strength: 66
     dexterity: 17
     intelligence: 16
     wisdom: 14
     charisma: 18
-    defensePower: 80
-    speed: 110
+    defensePower: 61
+    speed: 59
     magicPower: 100
     criticalHitChance: 20
     criticalHitDamage: 30
@@ -6953,16 +6964,16 @@ MonoBehaviour:
       knaves alike. Our quest? To restore a hero to his rightful place and bring
       about a new era of justice.
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Damage one enemy
-      heroAbilitydescription: Damages one enemy
+    - heroAbilityActionId: 3
+      heroAbilityActionName: Damage all enemy
+      heroAbilitydescription: Damage all enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 8
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}

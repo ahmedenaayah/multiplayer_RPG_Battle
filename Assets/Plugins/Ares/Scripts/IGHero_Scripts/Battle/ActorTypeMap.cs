@@ -51,7 +51,7 @@ public class ActorTypeMap : ScriptableObject
 
     public enum ActorType
     {
-        Antibody, Toxin, Granule, Bacteria, Virus, Algae, Parasites, Fungi, None
+       Healer,Mage,Warrior,None
 
     }
     /// <summary>Represents the type of matrix for an actor.</summary>
@@ -72,114 +72,55 @@ public class ActorTypeMap : ScriptableObject
     {
         switch (attackActorType)
         {
-            case ActorType.Antibody:
+            case ActorType.Healer:
                 switch (targetActorType)
                 {
-                    case ActorType.Virus:
+                    case ActorType.Healer:
                         return ActorMatrix.None;
 
-                    case ActorType.Bacteria:
+                    case ActorType.Mage:
                         return ActorMatrix.Strong;
 
-                    case ActorType.Fungi:
+                    case ActorType.Warrior:
                         return ActorMatrix.Weak;
 
-                    case ActorType.Parasites:
-                        return ActorMatrix.Weak;
+
                 }
 
                 break;
 
-            case ActorType.Granule:
+            case ActorType.Mage:
                 switch (targetActorType)
                 {
-                    case ActorType.Virus:
+                    case ActorType.Healer:
+                        return ActorMatrix.None;
+
+                    case ActorType.Mage:
+                        return ActorMatrix.Strong;
+
+                    case ActorType.Warrior:
                         return ActorMatrix.Weak;
 
-                    case ActorType.Bacteria:
-                        return ActorMatrix.None;
 
-                    case ActorType.Fungi:
-                        return ActorMatrix.Strong;
-
-                    case ActorType.Parasites:
-                        return ActorMatrix.Strong;
-                }
-
-                break;
-
-            case ActorType.Toxin:
-                switch (targetActorType)
-                {
-                    case ActorType.Virus:
-                        return ActorMatrix.Strong;
-
-                    case ActorType.Bacteria:
-                        return ActorMatrix.Weak;
-
-                    case ActorType.Fungi:
-                        return ActorMatrix.None;
-
-                    case ActorType.Parasites:
-                        return ActorMatrix.None;
                 }
                 break;
 
-            case ActorType.Virus:
+            case ActorType.Warrior:
                 switch (targetActorType)
                 {
-                    case ActorType.Antibody:
+                    case ActorType.Healer:
                         return ActorMatrix.None;
 
-                    case ActorType.Granule:
+                    case ActorType.Mage:
+                        return ActorMatrix.Strong;
+
+                    case ActorType.Warrior:
                         return ActorMatrix.Weak;
 
-                    case ActorType.Toxin:
-                        return ActorMatrix.Strong;
+
                 }
                 break;
 
-            case ActorType.Bacteria:
-                switch (targetActorType)
-                {
-                    case ActorType.Antibody:
-                        return ActorMatrix.Strong;
-
-                    case ActorType.Granule:
-                        return ActorMatrix.None;
-
-                    case ActorType.Toxin:
-                        return ActorMatrix.Weak;
-                }
-                break;
-
-            case ActorType.Fungi:
-                switch (targetActorType)
-                {
-                    case ActorType.Antibody:
-                        return ActorMatrix.Weak;
-
-                    case ActorType.Granule:
-                        return ActorMatrix.Strong;
-
-                    case ActorType.Toxin:
-                        return ActorMatrix.None;
-                }
-                break;
-
-            case ActorType.Parasites:
-                switch (targetActorType)
-                {
-                    case ActorType.Antibody:
-                        return ActorMatrix.Weak;
-
-                    case ActorType.Granule:
-                        return ActorMatrix.Strong;
-
-                    case ActorType.Toxin:
-                        return ActorMatrix.None;
-                }
-                break;
         }
         return ActorMatrix.None;
     }
@@ -256,34 +197,22 @@ public class ActorTypeMap : ScriptableObject
     /// <remarks>If the string value doesn't match any of the ActorType enum values, ActorType.None is returned.</remarks>
     public ActorType GetActorType(string value)
     {
-        if (value == ActorType.Antibody.ToString())
+        if (value == ActorType.Healer.ToString())
         {
-            return ActorType.Antibody;
+            return ActorType.Healer;
         }
-        else if (value == ActorType.Toxin.ToString())
+        else if (value == ActorType.Mage.ToString())
         {
-            return ActorType.Toxin;
+            return ActorType.Mage;
         }
-        else if (value == ActorType.Granule.ToString())
+        else if (value == ActorType.Warrior.ToString())
         {
-            return ActorType.Granule;
+            return ActorType.Warrior;
         }
-        else if (value == ActorType.Bacteria.ToString())
+        else
         {
-            return ActorType.Bacteria;
+            return ActorType.None;
+
         }
-        else if (value == ActorType.Virus.ToString())
-        {
-            return ActorType.Virus;
-        }
-        else if (value == ActorType.Fungi.ToString())
-        {
-            return ActorType.Fungi;
-        }
-        else if (value == ActorType.Parasites.ToString())
-        {
-            return ActorType.Parasites;
-        }
-        return ActorType.None;
     }
 }
