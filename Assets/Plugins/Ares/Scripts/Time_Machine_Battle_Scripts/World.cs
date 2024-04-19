@@ -28,7 +28,7 @@ public class World_Data
     public UseCount use;
     public Sprite worldBackgroundImage;
 
-    [HideInInspector] public string worldActualName;
+    public string worldActualName;
     [HideInInspector] public int WorldUse;
 
     [HideInInspector] public Sprite windowImage;
