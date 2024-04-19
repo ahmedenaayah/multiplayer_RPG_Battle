@@ -1101,48 +1101,48 @@ character16.worldTitle = "The Shattered Battleground";
     Character character17 = heroData.data[17];
 
         heroIdCount = heroIdCount + 1;
-         character17.characterName = "Lia 'Nimbleleaf' Greenwillow";
-        character17.age = 24;
-        character17.era = "Era of Discovery";
-        character17.cost = 8000;
-        character17.characterClass = CharacterClass.Scout;
-        character17.symbol = "A swift arrow over a field of green";
-        character17.health = 90; // Light on her feet, she avoids harm's way.
-        character17.strength = 14; // Her strength lies in agility, not brute force.
-        character17.dexterity = 26; // Quick and precise, she moves like the wind.
-        character17.intelligence = 22; // Street-smart and shrewd, a survivalist.
-        character17.wisdom = 18; // Her experiences have taught her well.
-        character17.charisma = 20; // Her youthful vigor and charm are infectious.
-        character17.defensePower = 10; // Prefers evasion over armor.
-        character17.speed = 28; // Among the fastest of her kind.
-        character17.magicPower = 7; // Has a touch of the mystic arts for stealth and healing.
-        character17.criticalHitChance = 20;
-        character17.criticalHitDamage = 30;
-        character17.accuracy = 25; // Rarely misses her target.
-        character17.appearance = "Lia's deep, piercing eyes hold the secret paths of the forests she roams.";
+        character17.characterName = "Evelyn 'Trailblazer' Hawke";
+        character17.age = 29; // Prime of her life, brimming with curiosity and courage.
+        character17.era = "The Era of Mysteries";
+        character17.cost = 2200; // Her expertise in recovering lost artifacts is priceless.
+        character17.characterClass = CharacterClass.Explorer;
+        character17.symbol = "A golden compass overlaid on an ancient scroll"; // Representing her quest for knowledge and navigation through the unknown.
+        character17.health = 90; // Toughened by her many expeditions.
+        character17.strength = 12; // More reliant on skill than brute strength.
+        character17.dexterity = 17; // Agile and precise, crucial for avoiding traps and dangers in ancient ruins.
+        character17.intelligence = 18; // Exceptionally clever, with an academic's mind and a field agent's savvy.
+        character17.wisdom = 15; // Prudent and reflective, aware of the weight of history.
+        character17.charisma = 14; // Engaging and capable, she can rally a team or charm a local guide.
+        character17.defensePower = 11; // Wears gear that balances protection with mobility.
+        character17.speed = 15; // Quick and light on her feet, essential for navigating treacherous terrains.
+        character17.magicPower = 0; // Finds her magic in the secrets of the past, not in spells.
+        character17.criticalHitChance = 9; // Opportunistic, taking chances when they arise.
+        character17.criticalHitDamage = 25; // Strikes vital points with precision when necessary.
+        character17.accuracy = 16; // Her findings are meticulous, and so is her aim with a throwing knife.
+        character17.appearance = "Evelyn stands ready for whatever the untamed wilds may throw her way, her eyes alight with the thrill of discovery.";
 
-        character17.backstory = "Raised in the outskirts, Lia learned the secrets of the woodlands from her ranger father.";
-        character17.personality = "Cheerful and resourceful, with an insatiable curiosity for the unknown.";
-        character17.hobbiesAndInterests = "Mapping uncharted territories, collecting rare herbs.";
-        character17.moralAlignment = "Neutral good";
-        character17.flawsAndWeaknesses = "Sometimes too trusting of strangers, overly fond of rare trinkets.";
-        character17.strengthsAndPositiveTraits = "Exceptional pathfinder, unparalleled marksman, empathic to nature.";
-        character17.personalGoals = "To chart the most secretive paths and make the unknown known.";
-        character17.location = "The untamed wilderness or perched high in a treetop lookout.";
-        character17.introductoryDialogue = "The wilds hold secrets you couldn’t imagine. Shall we explore?";
-        character17.attackLine = "Let my aim be true.";
-        character17.equipment = "Recurve bow (3500 gold), leather armor (1500 gold), herbalist's pouch (500 gold)";
-        character17.specialPowers = "Camouflage (melds with nature), Eagle Eye (sees great distances), Whisperwind (moves silently)";
-        character17.requests = "Seeking rare seeds, maps to lost cities.";
-        character17.favoriteEnemy = "Destroyers of nature, such as poachers and defilers.";
-        character17.enemyName = "Gorak 'The Defiler' Stonecut";
-        character17.enemyDescription = "A notorious land baron known for ravaging forests for profit";
-        character17.killLine = "For the trees, for the breeze, for the wild!";
-        character17.worldTitle = "The Uncharted Wilds";
-        character17.worldActualName = "Nature";
-        character17.worldStory = "Venture into the heart of Nature, where Lia 'Nimbleleaf' Greenwillow thrives. " +
-        "Boundless forests and ancient ruins beckon, with mysteries shrouded in foliaged canopies. " +
-        "Here, allies are found among the treetops and creatures of the glade. With Lia as a guide, the wilderness becomes an ally against encroaching darkness.";
+        character17.backstory = "Born to a family of scholars, Evelyn 'Trailblazer' Hawke found her calling in the field, deciphering riddles of the old world and bringing their treasures back to light.";
+        character17.personality = "Evelyn is fearless, driven by an insatiable thirst for adventure and understanding, tempered with a quick wit and sharper intellect.";
+        character17.hobbiesAndInterests = "She spends her downtime poring over ancient texts or honing her survival skills in the wilds.";
+        character17.moralAlignment = "chaotic good"; // She operates on instinct, driven by a desire to do good, even if it means bending the rules.
+        character17.flawsAndWeaknesses = "Her curiosity can lead her into danger, and she sometimes acts before fully considering the consequences.";
+        character17.strengthsAndPositiveTraits = "Resourceful, knowledgeable in ancient cultures, and an adept problem solver.";
+        character17.personalGoals = "To discover an artifact that will redefine history and shed light on a forgotten era.";
+        character17.location = "Typically found at the brink of a new discovery, her boots muddy from her latest venture into the unknown.";
+        character17.introductoryDialogue = "Evelyn Hawke, at your service. There's no relic too hidden, no mystery too deep.";
+        character17.attackLine = "Here's a little trick I picked up in the tombs!";
+        character17.equipment = "Reinforced Explorer's Outfit (350 gold), Well-Worn Whip (250 gold), Satchel of Exploration (300 gold);";
+        character17.specialPowers = "Glyph Reading (deciphers ancient scripts), Trap Sense (detects and disarms traps), Survivalist's Endurance (sustains less damage and recovers quickly);";
+        character17.requests = "Evelyn seeks forgotten maps, rare manuscripts, and the promise of adventure in uncharted territories.";
+        character17.favoriteEnemy = "Tomb raiders and artifact smugglers.";
+        character17.enemyName = "Dominic 'Gravewalker' Graves";
+        character17.enemyDescription = "A notorious plunderer of sacred sites, his greed only matched by his ruthlessness.";
+        character17.killLine = "May you find the peace in death that you denied in life.";
+        character17.worldTitle = "The Lost Vale";
+        character17.worldActualName = "Adventure 4";
+        character17.worldStory = "Apprentice, the legend of Evelyn Hawke is one not soon forgotten. Within the depths of The Lost Vale, she sought the Whispering Idol, an artifact said to speak truths long silenced. But the Vale had its own guardians, and in her moment of triumph, the Idol's curse took hold, casting her spirit into the very stone she so dearly sought. " +
+        "Five Echo Crystals, resonating with the whispers of the past, are scattered across the Vale, guarded by creatures twisted by the Idol's magic. " +
+        "Your task is to retrieve these crystals, harmonize their frequencies, and shatter the stony silence that has befallen our dear Evelyn. Her expertise, her bravado, are key in our ongoing quest to unearth the world's secrets; we must not fail her now.";
 
 
 
@@ -3234,6 +3234,614 @@ character16.worldTitle = "The Shattered Battleground";
         "To right the wrongs done to him, we must wade through conflicts of steel and subterfuge, facing knights and knaves alike. " +
         "Our quest? To restore a hero to his rightful place and bring about a new era of justice.";
 
+
+
+
+        character.characterName = "Hakim the Healer";
+        character.characterClass = CharacterClass.Healer;
+        character.characterNickName = "Doc";
+        character.health = 70;
+        character.strength = 5;
+        character.defensePower = 4;
+        character.speed = 12;
+        character.abilityIDs = "7"; // Heal one hero
+        character.abilitiesDescription = "Doc can heal only one hero at a time.";
+
+        character1.characterName = "Sir Cedric the Valiant";
+        character1.characterClass = CharacterClass.Warrior;
+        character1.characterNickName = "Valiant";
+        character1.health = 100;
+        character1.strength = 12;
+        character1.defensePower = 10;
+        character1.speed = 6;
+        character1.abilityIDs = "1"; // Damage one enemy
+        character1.abilitiesDescription = "Valiant can target and damage a single enemy with precision.";
+
+        character2.characterName = "Gorath the Warbringer";
+        character2.characterClass = CharacterClass.Warrior;
+        character2.characterNickName = "Warbringer";
+        character2.health = 105;
+        character2.strength = 14;
+        character2.defensePower = 12;
+        character2.speed = 7;
+        character2.abilityIDs = "3"; // Damage all enemies
+        character2.abilitiesDescription = "Warbringer unleashes fury to damage all enemies in battle.";
+
+        character3.characterName = "Ariella of the Crystal Spire";
+        character3.characterClass = CharacterClass.Warrior;
+        character3.characterNickName = "Crystal";
+        character3.health = 85;
+        character3.strength = 7;
+        character3.defensePower = 5;
+        character3.speed = 10;
+        character3.abilityIDs = "15"; // Slowness Status
+        character3.abilitiesDescription = "Crystal can cast a slowness curse, reducing enemy speed by 50%.";
+
+        character4.characterName = "Zeta-5, Sentinel of the Nexus";
+        character4.characterClass = CharacterClass.Warrior;
+        character4.characterNickName = "Nexus";
+        character4.health = 90;
+        character4.strength = 13;
+        character4.defensePower = 9;
+        character4.speed = 7;
+        character4.abilityIDs = "1"; // Damage one enemy
+        character4.abilitiesDescription = "Nexus focuses to deliver powerful blows to a single enemy.";
+
+        character5.characterName = "Marshal James 'Ironside' Corbett";
+        character5.characterClass = CharacterClass.Warrior;
+        character5.characterNickName = "Ironside";
+        character5.health = 95;
+        character5.strength = 15;
+        character5.defensePower = 10;
+        character5.speed = 6;
+        character5.abilityIDs = "17"; // Heavy Damage
+        character5.abilitiesDescription = "Ironside deals significant damage to a random enemy.";
+
+
+        character6.characterName = "Eliana the Sage";
+        character6.characterClass = CharacterClass.Healer;
+        character6.characterNickName = "Sage";
+        character6.health = 100;
+        character6.strength = 6;
+        character6.defensePower = 11;
+        character6.speed = 5;
+        character6.abilityIDs = "6"; // Heal all heroes
+        character6.abilitiesDescription = "Sage provides healing to all heroes, ensuring their continued fighting capability.";
+
+        character7.characterName = "Madeline 'Quickdraw' Boone";
+        character7.characterClass = CharacterClass.Warrior;
+        character7.characterNickName = "Quickdraw";
+        character7.health = 105;
+        character7.strength = 17;
+        character7.defensePower = 12;
+        character7.speed = 7;
+        character7.abilityIDs = "2"; // Damage random enemy
+        character7.abilitiesDescription = "Quickdraw's shots can randomly hit any enemy.";
+
+        character8.characterName = "Victoria 'Vex' Sterling";
+        character8.characterClass = CharacterClass.Mage;
+        character8.characterNickName = "Vex";
+        character8.health = 110;
+        character8.strength = 18;
+        character8.defensePower = 13;
+        character8.speed = 8;
+        character8.abilityIDs = "13|14"; // Confusion Status, Tiredness Status
+        character8.abilitiesDescription = "Vex can cast spells to confuse or tire opponents, potentially making them attack their allies or weakening their combat abilities.";
+
+        character9.characterName = "Tristan 'Pathfinder' Hale";
+        character9.characterClass = CharacterClass.Warrior;
+        character9.characterNickName = "Pathfinder";
+        character9.health = 115;
+        character9.strength = 19;
+        character9.defensePower = 14;
+        character9.speed = 9;
+        character9.abilityIDs = "3"; // Damage all enemy
+        character9.abilitiesDescription = "Pathfinder strikes all enemies with ranged precision.";
+
+        character10.characterName = "Elara the Artisan";
+        character10.characterClass = CharacterClass.Warrior;
+        character10.characterNickName = "Artisan";
+        character10.health = 120;
+        character10.strength = 20;
+        character10.defensePower = 15;
+        character10.speed = 10;
+        character10.abilityIDs = "1"; // Damage one enemy
+        character10.abilitiesDescription = "Artisan focuses her skills to deliver a precise strike to a single enemy.";
+
+        character11.characterName = "Nathaniel 'Compass' Redford";
+        character11.characterClass = CharacterClass.Warrior;
+        character11.characterNickName = "Compass";
+        character11.health = 125;
+        character11.strength = 21;
+        character11.defensePower = 16;
+        character11.speed = 11;
+        character11.abilityIDs = "2"; // Damage random enemy
+        character11.abilitiesDescription = "Compass's explorative shots randomly target enemies, exploiting their vulnerabilities.";
+
+        character12.characterName = "Julian 'Diplomat' Maras";
+        character12.characterClass = CharacterClass.Mage;
+        character12.characterNickName = "Diplomat";
+        character12.health = 130;
+        character12.strength = 22;
+        character12.defensePower = 17;
+        character12.speed = 12;
+        character12.abilityIDs = "13"; // Confusion Status
+        character12.abilitiesDescription = "Diplomat employs his negotiating skills to confuse an enemy, causing potential friendly fire incidents.";
+
+        character13.characterName = "Sir Gareth the Vigilant";
+        character13.characterClass = CharacterClass.Warrior;
+        character13.characterNickName = "Vigilant";
+        character13.health = 135;
+        character13.strength = 23;
+        character13.defensePower = 18;
+        character13.speed = 13;
+        character13.abilityIDs = "1"; // Damage one enemy
+        character13.abilitiesDescription = "Vigilant defends his allies with a focused attack on a single foe, showcasing his knightly prowess.";
+
+
+        character14.characterName = "Bromir Stoneheart";
+        character14.characterClass = CharacterClass.Warrior;
+        character14.characterNickName = "Stoneheart";
+        character14.health = 140;
+        character14.strength = 24;
+        character14.defensePower = 19;
+        character14.speed = 14;
+        character14.abilityIDs = "3"; // Damage all enemy
+        character14.abilitiesDescription = "Stoneheart channels his inner strength to inflict damage on all enemies simultaneously.";
+
+        character15.characterName = "Lia 'Swiftwind' Eversong";
+        character15.characterClass = CharacterClass.Warrior;
+        character15.characterNickName = "Swiftwind";
+        character15.health = 145;
+        character15.strength = 25;
+        character15.defensePower = 20;
+        character15.speed = 15;
+        character15.abilityIDs = "2"; // Damage random enemy
+        character15.abilitiesDescription = "Swiftwind's agile attacks randomly strike enemies, reflecting her swift scouting skills.";
+
+        character16.characterName = "Sir Alden the Guardian";
+        character16.characterClass = CharacterClass.Warrior;
+        character16.characterNickName = "Guardian";
+        character16.health = 150;
+        character16.strength = 26;
+        character16.defensePower = 21;
+        character16.speed = 16;
+        character16.abilityIDs = "1"; // Damage one enemy
+        character16.abilitiesDescription = "Guardian delivers a powerful blow to a single enemy, protecting his allies through focused defense.";
+
+        character17.characterName = "Evelyn 'Trailblazer' Hawke";
+        character17.characterClass = CharacterClass.Warrior;
+        character17.characterNickName = "Trailblazer";
+        character17.health = 155;
+        character17.strength = 27;
+        character17.defensePower = 22;
+        character17.speed = 17;
+        character17.abilityIDs = "2"; // Damage random enemy
+        character17.abilitiesDescription = "Trailblazer's pioneering spirit enables her to randomly target and disrupt enemy formations with her attacks.";
+
+        character18.characterName = "Lia 'Nimbleleaf' Greenwillow";
+        character18.characterClass = CharacterClass.Warrior;
+        character18.characterNickName = "Nimbleleaf";
+        character18.health = 160;
+        character18.strength = 28;
+        character18.defensePower = 23;
+        character18.speed = 18;
+        character18.abilityIDs = "2"; // Damage random enemy
+        character18.abilitiesDescription = "Nimbleleaf's quick movements allow her to randomly damage enemies with unpredictable strikes.";
+
+        character19.characterName = "Thane Kael Oathkeeper";
+        character19.characterClass = CharacterClass.Warrior;
+        character19.characterNickName = "Oathkeeper";
+        character19.health = 165;
+        character19.strength = 29;
+        character19.defensePower = 24;
+        character19.speed = 19;
+        character19.abilityIDs = "3"; // Damage all enemy
+        character19.abilitiesDescription = "Oathkeeper unleashes his arcane wrath, damaging all enemies with a burst of magical energy.";
+
+        character20.characterName = "Marcus Valeran";
+        character20.characterClass = CharacterClass.Warrior;
+        character20.characterNickName = "Valeran";
+        character20.health = 170;
+        character20.strength = 30;
+        character20.defensePower = 25;
+        character20.speed = 20;
+        character20.abilityIDs = "1"; // Damage one enemy
+        character20.abilitiesDescription = "Valeran stands firm, delivering decisive strikes to a single adversary with knightly precision.";
+
+        character21.characterName = "Aeliana Whisperwind";
+        character21.characterClass = CharacterClass.Warrior;
+        character21.characterNickName = "Whisperwind";
+        character21.health = 175;
+        character21.strength = 31;
+        character21.defensePower = 26;
+        character21.speed = 21;
+        character21.abilityIDs = "2"; // Damage random enemy
+        character21.abilitiesDescription = "Whisperwind's sharpshooting skills enable her to hit random targets with deadly accuracy.";
+
+        character22.characterName = "Cassidy 'Red' Mercer";
+        character22.characterClass = CharacterClass.Mage;
+        character22.characterNickName = "Techno";
+        character22.health = 180;
+        character22.strength = 32;
+        character22.defensePower = 27;
+        character22.speed = 22;
+        character22.abilityIDs = "13"; // Confusion Status
+        character22.abilitiesDescription = "Techno uses advanced gadgets to disorient enemies, causing confusion among their ranks.";
+
+
+        character23.characterName = "Nathan 'Trailseeker' Drake";
+        character23.characterClass = CharacterClass.Warrior;
+        character23.characterNickName = "Trailseeker";
+        character23.health = 185;
+        character23.strength = 33;
+        character23.defensePower = 28;
+        character23.speed = 23;
+        character23.abilityIDs = "2"; // Damage random enemy
+        character23.abilitiesDescription = "Trailseeker's explorative instincts allow him to launch unpredictable attacks on random foes.";
+
+        character24.characterName = "Brom Ironfist";
+        character24.characterClass = CharacterClass.Warrior;
+        character24.characterNickName = "Ironfist";
+        character24.health = 190;
+        character24.strength = 34;
+        character24.defensePower = 29;
+        character24.speed = 24;
+        character24.abilityIDs = "3"; // Damage all enemy
+        character24.abilitiesDescription = "Ironfist wields his immense strength to inflict damage on all enemies, showcasing his battlefield control.";
+
+        character25.characterName = "Seraphina Emberfell";
+        character25.characterClass = CharacterClass.Warrior;
+        character25.characterNickName = "Emberfell";
+        character25.health = 195;
+        character25.strength = 35;
+        character25.defensePower = 30;
+        character25.speed = 25;
+        character25.abilityIDs = "17"; // Heavy Damage
+        character25.abilitiesDescription = "Emberfell channels her fierce energy to deal significant damage to a random enemy.";
+
+        character26.characterName = "Grimar Frostbeard";
+        character26.characterClass = CharacterClass.Warrior;
+        character26.characterNickName = "Frostbeard";
+        character26.health = 200;
+        character26.strength = 36;
+        character26.defensePower = 31;
+        character26.speed = 26;
+        character26.abilityIDs = "1"; // Damage one enemy
+        character26.abilitiesDescription = "Frostbeard uses his seasoned warrior skills to deliver a powerful strike to a single enemy.";
+
+        character27.characterName = "Liam Sunward";
+        character27.characterClass = CharacterClass.Warrior;
+        character27.characterNickName = "Sunward";
+        character27.health = 205;
+        character27.strength = 37;
+        character27.defensePower = 32;
+        character27.speed = 27;
+        character27.abilityIDs = "3"; // Damage all enemy
+        character27.abilitiesDescription = "Sunward commands the battlefield with radiant fury, damaging all enemies with his strategic might.";
+
+        character28.characterName = "Evelyn Greycastle";
+        character28.characterClass = CharacterClass.Warrior;
+        character28.characterNickName = "Greycastle";
+        character28.health = 210;
+        character28.strength = 38;
+        character28.defensePower = 33;
+        character28.speed = 28;
+        character28.abilityIDs = "2"; // Damage random enemy
+        character28.abilitiesDescription = "Greycastle's tactical acumen allows her to strike unpredictably across the battlefield, targeting foes with precision.";
+
+        character29.characterName = "Finnian ‘Seabreaker’ Thorne";
+        character29.characterClass = CharacterClass.Warrior;
+        character29.characterNickName = "Seabreaker";
+        character29.health = 215;
+        character29.strength = 39;
+        character29.defensePower = 34;
+        character29.speed = 29;
+        character29.abilityIDs = "3"; // Damage all enemy
+        character29.abilitiesDescription = "Seabreaker's stormy wrath engulfs all enemies in battle, reflecting his mastery of naval combat.";
+
+        character30.characterName = "Akari Windblade";
+        character30.characterClass = CharacterClass.Warrior;
+        character30.characterNickName = "Windblade";
+        character30.health = 220;
+        character30.strength = 40;
+        character30.defensePower = 35;
+        character30.speed = 30;
+        character30.abilityIDs = "1"; // Damage one enemy
+        character30.abilitiesDescription = "Windblade channels the air's might to deliver a slicing blow to a single enemy, cutting through defenses with ease.";
+
+
+        character31.characterName = "Sir Tristan Veil";
+        character31.characterClass = CharacterClass.Warrior;
+        character31.characterNickName = "Veil";
+        character31.health = 225;
+        character31.strength = 41;
+        character31.defensePower = 36;
+        character31.speed = 31;
+        character31.abilityIDs = "1"; // Damage one enemy
+        character31.abilitiesDescription = "Veil focuses his martial prowess to deliver a powerful strike to a single enemy.";
+
+        character32.characterName = "Gareth Ironclad";
+        character32.characterClass = CharacterClass.Warrior;
+        character32.characterNickName = "Ironclad";
+        character32.health = 230;
+        character32.strength = 42;
+        character32.defensePower = 37;
+        character32.speed = 32;
+        character32.abilityIDs = "3"; // Damage all enemy
+        character32.abilitiesDescription = "Ironclad wields his strength to inflict damage on all enemies, showcasing his battlefield control.";
+
+        character33.characterName = "Bjorn Stormheart";
+        character33.characterClass = CharacterClass.Warrior;
+        character33.characterNickName = "Stormheart";
+        character33.health = 235;
+        character33.strength = 43;
+        character33.defensePower = 38;
+        character33.speed = 33;
+        character33.abilityIDs = "17"; // Heavy Damage
+        character33.abilitiesDescription = "Stormheart channels his fierce energy to deal significant damage to a random enemy.";
+
+        character34.characterName = "Katsuro, the Jade Sentinel";
+        character34.characterClass = CharacterClass.Warrior;
+        character34.characterNickName = "Sentinel";
+        character34.health = 240;
+        character34.strength = 44;
+        character34.defensePower = 39;
+        character34.speed = 34;
+        character34.abilityIDs = "1"; // Damage one enemy
+        character34.abilitiesDescription = "Sentinel uses his disciplined technique to precisely strike a single foe.";
+
+        character35.characterName = "Tiberius, the Iron General";
+        character35.characterClass = CharacterClass.Warrior;
+        character35.characterNickName = "General";
+        character35.health = 245;
+        character35.strength = 45;
+        character35.defensePower = 40;
+        character35.speed = 35;
+        character35.abilityIDs = "3"; // Damage all enemy
+        character35.abilitiesDescription = "General commands the battlefield, damaging all enemies with his strategic might.";
+
+        character36.characterName = "Eirik the Frostborn";
+        character36.characterClass = CharacterClass.Warrior;
+        character36.characterNickName = "Frostborn";
+        character36.health = 250;
+        character36.strength = 46;
+        character36.defensePower = 41;
+        character36.speed = 36;
+        character36.abilityIDs = "2"; // Damage random enemy
+        character36.abilitiesDescription = "Frostborn unleashes his chilly wrath to randomly strike enemies with icy precision.";
+
+        character37.characterName = "Isabela the Seafarer";
+        character37.characterClass = CharacterClass.Warrior;
+        character37.characterNickName = "Seafarer";
+        character37.health = 255;
+        character37.strength = 47;
+        character37.defensePower = 42;
+        character37.speed = 37;
+        character37.abilityIDs = "3"; // Damage all enemy
+        character37.abilitiesDescription = "Seafarer commands the waves to damage all enemies, showing her mastery of naval combat.";
+
+        character38.characterName = "Captain Eduardo Blacktide";
+        character38.characterClass = CharacterClass.Warrior;
+        character38.characterNickName = "Blacktide";
+        character38.health = 260;
+        character38.strength = 48;
+        character38.defensePower = 43;
+        character38.speed = 38;
+        character38.abilityIDs = "1"; // Damage one enemy
+        character38.abilitiesDescription = "Blacktide focuses his pirate cunning to deliver a devastating blow to a single enemy.";
+
+        character39.characterName = "Thorne 'The Fox' Redwood";
+        character39.characterClass = CharacterClass.Warrior;
+        character39.characterNickName = "Fox";
+        character39.health = 265;
+        character39.strength = 49;
+        character39.defensePower = 44;
+        character39.speed = 39;
+        character39.abilityIDs = "2"; // Damage random enemy
+        character39.abilitiesDescription = "Fox's cunning attacks allow him to strike randomly at enemies, mimicking the unpredictability of his namesake.";
+
+
+        character40.characterName = "Julian 'The Strategist' Vale";
+        character40.characterClass = CharacterClass.Warrior;
+        character40.characterNickName = "Strategist";
+        character40.health = 270;
+        character40.strength = 50;
+        character40.defensePower = 45;
+        character40.speed = 40;
+        character40.abilityIDs = "3"; // Damage all enemy
+        character40.abilitiesDescription = "Strategist uses his tactical acumen to inflict damage on all enemies simultaneously, orchestrating the battlefield with precision.";
+
+        character41.characterName = "Nathan 'The Visionary' Pierce";
+        character41.characterClass = CharacterClass.Mage;
+        character41.characterNickName = "Visionary";
+        character41.health = 175; // Mages have lower health and defense but high utility
+        character41.strength = 20;
+        character41.defensePower = 20;
+        character41.speed = 41;
+        character41.abilityIDs = "14"; // Tiredness Status
+        character41.abilitiesDescription = "Visionary casts a spell to induce tiredness in an enemy, slowing their movements and diminishing their combat effectiveness.";
+
+        character42.characterName = "Rico 'The Pathfinder' Vega";
+        character42.characterClass = CharacterClass.Warrior;
+        character42.characterNickName = "Pathfinder";
+        character42.health = 275;
+        character42.strength = 51;
+        character42.defensePower = 46;
+        character42.speed = 42;
+        character42.abilityIDs = "2"; // Damage random enemy
+        character42.abilitiesDescription = "Pathfinder expertly navigates the battlefield to launch surprise attacks on random foes.";
+
+        character43.characterName = "Axel 'The Sentinel' Storm";
+        character43.characterClass = CharacterClass.Warrior;
+        character43.characterNickName = "Sentinel";
+        character43.health = 280;
+        character43.strength = 52;
+        character43.defensePower = 47;
+        character43.speed = 43;
+        character43.abilityIDs = "1"; // Damage one enemy
+        character43.abilitiesDescription = "Sentinel stands his ground, delivering powerful strikes to protect his allies from harm.";
+
+        character44.characterName = "Vigil 'The Guardian' Lightbearer";
+        character44.characterClass = CharacterClass.Warrior;
+        character44.characterNickName = "Guardian";
+        character44.health = 285;
+        character44.strength = 53;
+        character44.defensePower = 48;
+        character44.speed = 44;
+        character44.abilityIDs = "3"; // Damage all enemy
+        character44.abilitiesDescription = "Guardian commands the field with valor, dealing damage to all enemies in sight.";
+
+        character45.characterName = "Rolan 'Swiftwind' Thorne";
+        character45.characterClass = CharacterClass.Warrior;
+        character45.characterNickName = "Swiftwind";
+        character45.health = 290;
+        character45.strength = 54;
+        character45.defensePower = 49;
+        character45.speed = 45;
+        character45.abilityIDs = "17"; // Heavy Damage
+        character45.abilitiesDescription = "Swiftwind utilizes his quick reflexes to deal a heavy blow to a random enemy, demonstrating his rapid assault skills.";
+
+        character46.characterName = "Kael 'Ironheart' Arden";
+        character46.characterClass = CharacterClass.Warrior;
+        character46.characterNickName = "Ironheart";
+        character46.health = 295;
+        character46.strength = 55;
+        character46.defensePower = 50;
+        character46.speed = 46;
+        character46.abilityIDs = "1"; // Damage one enemy
+        character46.abilitiesDescription = "Ironheart enforces his will through a powerful strike to a single enemy, fortifying his allies' morale.";
+
+        character47.characterName = "Bjorn 'Stormheart' Eriksson";
+        character47.characterClass = CharacterClass.Warrior;
+        character47.characterNickName = "Stormheart";
+        character47.health = 300;
+        character47.strength = 56;
+        character47.defensePower = 51;
+        character47.speed = 47;
+        character47.abilityIDs = "3"; // Damage all enemy
+        character47.abilitiesDescription = "Stormheart unleashes his tempestuous fury, striking all enemies with the force of a storm.";
+
+        character48.characterName = "Edmund 'The Lionheart' Redmaine";
+        character48.characterClass = CharacterClass.Warrior;
+        character48.characterNickName = "Lionheart";
+        character48.health = 305;
+        character48.strength = 57;
+        character48.defensePower = 52;
+        character48.speed = 48;
+        character48.abilityIDs = "1"; // Damage one enemy
+        character48.abilitiesDescription = "Lionheart strikes with the courage of a king, delivering a powerful blow to a single enemy.";
+
+        character49.characterName = "Edmund 'Oakheart' Bracken";
+        character49.characterClass = CharacterClass.Warrior;
+        character49.characterNickName = "Oakheart";
+        character49.health = 310;
+        character49.strength = 58;
+        character49.defensePower = 53;
+        character49.speed = 49;
+        character49.abilityIDs = "3"; // Damage all enemy
+        character49.abilitiesDescription = "Oakheart uses his enduring strength to damage all enemies, standing as steadfast as an oak.";
+
+
+        character50.characterName = "Elara 'Dawnbringer' Sunshield";
+        character50.characterClass = CharacterClass.Warrior;
+        character50.characterNickName = "Dawnbringer";
+        character50.health = 315;
+        character50.strength = 59;
+        character50.defensePower = 54;
+        character50.speed = 50;
+        character50.abilityIDs = "2"; // Damage random enemy
+        character50.abilitiesDescription = "Dawnbringer's attacks illuminate the battlefield, randomly striking enemies with the light of dawn.";
+
+        character51.characterName = "Sir Aldric 'The Stoic' Blackheart";
+        character51.characterClass = CharacterClass.Warrior;
+        character51.characterNickName = "Stoic";
+        character51.health = 320;
+        character51.strength = 60;
+        character51.defensePower = 55;
+        character51.speed = 51;
+        character51.abilityIDs = "1"; // Damage one enemy
+        character51.abilitiesDescription = "Stoic targets his foes with a calm precision, delivering devastating blows with a single strike.";
+
+        character52.characterName = "Eldric 'Greenstride' Farrow";
+        character52.characterClass = CharacterClass.Warrior;
+        character52.characterNickName = "Greenstride";
+        character52.health = 325;
+        character52.strength = 61;
+        character52.defensePower = 56;
+        character52.speed = 52;
+        character52.abilityIDs = "2"; // Damage random enemy
+        character52.abilitiesDescription = "Greenstride moves with the swiftness of the forest winds, randomly targeting enemies with his attacks.";
+
+        character53.characterName = "Lia 'Silverwing' Valheart";
+        character53.characterClass = CharacterClass.Warrior;
+        character53.characterNickName = "Silverwing";
+        character53.health = 330;
+        character53.strength = 62;
+        character53.defensePower = 57;
+        character53.speed = 53;
+        character53.abilityIDs = "17"; // Heavy Damage
+        character53.abilitiesDescription = "Silverwing descends upon her foes with grace, dealing heavy damage to a randomly chosen enemy.";
+
+        character54.characterName = "Cyrus 'Shadowdancer' Zephyr";
+        character54.characterClass = CharacterClass.Warrior;
+        character54.characterNickName = "Shadowdancer";
+        character54.health = 335;
+        character54.strength = 63;
+        character54.defensePower = 58;
+        character54.speed = 54;
+        character54.abilityIDs = "3"; // Damage all enemy
+        character54.abilitiesDescription = "Shadowdancer weaves through shadows, striking all enemies with the grace of a dancer.";
+
+        character55.characterName = "Lady Seraphina 'Ravenwood' Eldur";
+        character55.characterClass = CharacterClass.Warrior;
+        character55.characterNickName = "Ravenwood";
+        character55.health = 340;
+        character55.strength = 64;
+        character55.defensePower = 59;
+        character55.speed = 55;
+        character55.abilityIDs = "1"; // Damage one enemy
+        character55.abilitiesDescription = "Ravenwood channels her noble spirit to deliver a precise and powerful strike to a single enemy.";
+
+        character56.characterName = "Merlin 'The Sage' Ambrosius";
+        character56.characterClass = CharacterClass.Mage;
+        character56.characterNickName = "Sage";
+        character56.health = 180; // Mages have lower health and defense but high utility
+        character56.strength = 25;
+        character56.defensePower = 20;
+        character56.speed = 56;
+        character56.abilityIDs = "14"; // Tiredness Status
+        character56.abilitiesDescription = "Sage casts ancient spells to tire enemies, reducing their combat effectiveness with his profound wisdom.";
+
+        character57.characterName = "Dr. Henry 'Dusty Pages' Callahan";
+        character57.characterClass = CharacterClass.Mage;
+        character57.characterNickName = "Dusty";
+        character57.health = 185;
+        character57.strength = 26;
+        character57.defensePower = 21;
+        character57.speed = 57;
+        character57.abilityIDs = "13"; // Confusion Status
+        character57.abilitiesDescription = "Dusty uses his vast knowledge to confuse enemies, casting disarray among their ranks with his magical incantations.";
+
+        character58.characterName = "Don Esteban 'El Zorro' Cruz";
+        character58.characterClass = CharacterClass.Warrior;
+        character58.characterNickName = "Zorro";
+        character58.health = 345;
+        character58.strength = 65;
+        character58.defensePower = 60;
+        character58.speed = 58;
+        character58.abilityIDs = "2"; // Damage random enemy
+        character58.abilitiesDescription = "Zorro wields his rapier with legendary finesse, unpredictably striking enemies across the battlefield.";
+
+        character59.characterName = "Marco 'Crimson Crest' Valenti";
+        character59.characterClass = CharacterClass.Warrior;
+        character59.characterNickName = "Crimson";
+        character59.health = 350;
+        character59.strength = 66;
+        character59.defensePower = 61;
+        character59.speed = 59;
+        character59.abilityIDs = "3"; // Damage all enemy
+        character59.abilitiesDescription = "Crimson dominates the battlefield with sweeping attacks, his crimson blade striking fear and damage into all foes.";
         //Character character60 = heroData.data[60];
 
 
