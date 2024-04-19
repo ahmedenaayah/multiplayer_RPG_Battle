@@ -1,28 +1,28 @@
-hero_ability_action_id,hero_ability_action_name,hero_ability_action_type,hero_ability_value_type,hero_ability_value,infliction_chances_percentage,target_type
-1,50 points of damage to enemies,DAMAGE,Constant,50,100,RANDOM_ENEMY
-2,100 points of damage to enemies ,DAMAGE,Constant,100,100,RANDOM_ENEMY
-3,100 points of damage to a single enemy,DAMAGE,Constant,100,100,RANDOM_ENEMY
-4,dealing 50 points of damage to enemies,DAMAGE,Constant,50,100,SELECTED_VILLAIN
-5,40 points of damage to enemies,DAMAGE,Constant,40,100,SELECTED_VILLAIN
-6,50 points of damage to all enemies ,DAMAGE,Constant,50,100,SELECTED_VILLAIN
-7,35 points of damage to enemies,DAMAGE,Constant,35,100,ALL_VILLAINS_IN_BATTLE
-8,25 points of damage,DAMAGE,Constant,25,100,RANDOM_ENEMY
-9,60 points of damage to enemies ,DAMAGE,Constant,60,100,SELECTED_VILLAIN
-10,restores 50% of the user's maximum health.,HEAL,Formula,TARGET_MAX_HP/2,100,SELECTED_HERO
-11,50 points of damage to enemies,DAMAGE,Constant,50,100,RANDOM_ENEMY
-12,30 points of damage to enemies,DAMAGE,Constant,30,100,SELECTED_VILLAIN
-13,Energy Shied Action ,HEAL,Constant,0,100,ALL_HEROES_IN_BATTLE
-14,50 points of damage to enemies,DAMAGE,Constant,50,100,SELECTED_VILLAIN
-15,Defend Action,DAMAGE,Constant,75,100,SELECTED_VILLAIN
-16,Heal all hereos,HEAL,Formula,TARGET_MAX_HP,100,ALL_HEROES_IN_BATTLE
-17,50 points of damage to enemies,DAMAGE,Constant,50,100,SELECTED_VILLAIN
-18,30 points of damage to a single enemy,DAMAGE,Constant,30,100,RANDOM_ENEMY
-19,Invisible Item Action,DAMAGE,Constant,40,100,SELECTED_VILLAIN
-20,40 points of damage to a single enemy,DAMAGE,Constant,40,100,SELECTED_VILLAIN
-21,50 points of damage to enemies,DAMAGE,Constant,50,100,RANDOM_ENEMY
-22,20 points of damage over a 10-second duration to enemies hit by them.,DAMAGE,Constant,20,100,ALL_VILLAINS_IN_BATTLE
-23,dealing 60 points of damage to a single target.,DAMAGE,Constant,60,100,SELECTED_VILLAIN
-24,20 points of damage to a single enemy,DAMAGE,Constant,20,100,ALL_VILLAINS_IN_BATTLE
-25,40 points of damage to a single enemy,DAMAGE,Constant,40,100,RANDOM_ENEMY
-26,dealing 50 points of damage to enemies,DAMAGE,Constant,50,100,SELECTED_VILLAIN
-27,dealing 20 points of damage,DAMAGE,Constant,20,100,RANDOM_ENEMY
+hero_ability_action_id,hero_ability_action_name,hero_ability_action_type,hero_ability_value_type,hero_ability_value,infliction_chances_percentage,target_type,hero_ability_description
+1,Acid Spray,DAMAGE,Constant,50,100,RANDOM_ENEMY,"Sprays acid, damaging a random enemy."
+2,Divine Intervention,HEAL,Formula,TARGET_MAX_HP/2,100,ALL_HEROES_IN_BATTLE,"Restores health and cures debuffs to all heroes."
+3,Divine Smite,DAMAGE,Constant,100,100,SELECTED_VILLAIN,"Deals significant holy damage to a targeted enemy."
+4,Explosive Bolts,DAMAGE,Constant,50,100,ALL_VILLAINS_IN_BATTLE,"Arrows explode upon impact, hitting all enemies."
+5,Explosive Pie,DAMAGE,Constant,40,100,RANDOM_ENEMY,"Pie explodes on contact, damaging a random enemy."
+6,Fire Bomb,DAMAGE,Constant,50,100,ALL_VILLAINS_IN_BATTLE,"Throws a bomb that sets all enemies aflame."
+7,Flame Thrower,DAMAGE,Constant,35,100,ALL_VILLAINS_IN_BATTLE,"Shoots a cone of fire, burning all in its path."
+8,Flaming Bolts,DAMAGE,Constant,25,100,RANDOM_ENEMY,"Arrows set the target on fire, causing burn damage."
+9,Flaming Spear,DAMAGE,Constant,60,100,SELECTED_VILLAIN,"Spear attack that sets the target aflame."
+10,Healing Potion,HEAL,Formula,TARGET_MAX_HP/2,100,SELECTED_HERO,"Heals the user for half their max health."
+11,Holy Grenade,DAMAGE,Constant,50,100,ALL_VILLAINS_IN_BATTLE,"Grenade releases holy blast, damaging all enemies."
+12,Holy Light,HEAL,Formula,TARGET_MAX_HP,100,ALL_HEROES_IN_BATTLE,"Emits a healing light that restores full health to all allies."
+13,Holy Nova,HEAL,Constant,0,100,ALL_HEROES_IN_BATTLE,"Casts a protective shield, healing all heroes."
+14,Holy Smite,DAMAGE,Constant,50,100,ALL_VILLAINS_IN_BATTLE,"Smite foes with holy power, affecting all enemies."
+15,Holy Spear,DAMAGE,Constant,75,100,SELECTED_VILLAIN,"Holy energy empowers the spear, heavily damaging one enemy."
+16,Ice Blast,DAMAGE,Constant,50,100,ALL_VILLAINS_IN_BATTLE,"Releases a chilling blast, freezing all enemies."
+17,Ice Shard,DAMAGE,Constant,50,100,RANDOM_ENEMY,"Launches a sharp ice shard at a random enemy."
+18,Ice Spear,DAMAGE,Constant,30,100,SELECTED_VILLAIN,"Ice spear chills and damages one selected enemy."
+19,Invisibility Elixir,HEAL,Constant,40,100,SELF,"Consuming this makes the user temporarily invisible."
+20,Lightning Bolt,DAMAGE,Constant,40,100,SELECTED_VILLAIN,"Electrocutes a chosen enemy with a high voltage strike."
+21,Lightning Spear,DAMAGE,Constant,50,100,SELECTED_VILLAIN,"Lightning-infused spear strike damages one enemy."
+22,Poison Bolts,DAMAGE,Constant,20,100,ALL_VILLAINS_IN_BATTLE,"Multiple enemies suffer poisoning from these bolts."
+23,Poison Cake,DAMAGE,Constant,60,100,RANDOM_ENEMY,"Enemy consuming this cake experiences severe poisoning."
+24,Poison Dart,DAMAGE,Constant,20,100,SELECTED_VILLAIN,"Dart inflicts poison on a single enemy."
+25,Shadow Bolt,DAMAGE,Constant,40,100,RANDOM_ENEMY,"Unleashes a bolt of shadow energy at a random foe."
+26,Shadow Clone,HEAL,Constant,50,100,SELF,"Creates shadow decoys to distract and absorb attacks."
+27,Spicy Stew,DAMAGE,Constant,20,100,RANDOM_ENEMY,"Consumption or splash causes burns to one enemy."

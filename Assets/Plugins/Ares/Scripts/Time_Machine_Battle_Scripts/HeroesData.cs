@@ -98,7 +98,7 @@ public class Character
     public World_Data world;
 
     // public Ares.Examples.Hero.HeroAbilityAction[] heroAbilityAction_SpecialAttack;
-    [HideInInspector] public Ares.Examples.Hero.HeroAbilityAction[] heroAbilityAction_RegularAttack;
+    public Ares.Examples.Hero.HeroAbilityAction[] heroAbilityAction_RegularAttack;
 
     [HideInInspector] public AudioClip attackSound;
     [HideInInspector] public AudioClip specialAttackSound;

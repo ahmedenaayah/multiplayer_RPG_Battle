@@ -80,7 +80,7 @@ public class StatEnhancerItem : ScriptableObject
 
     public enum ItemClass
     {
-        Blacksmith, Tanner, Pyromancer, Alchemist, Druid, Berserker, Shooter, Scifi, Bard, Archer, Knight, Soldier, Pirate, Paladin, Healer, Warrior, Wizard, Priest, Mage, Rogue, Thief, Chef, Warlock, None,
-        Enum
+         Healer, Warrior, Mage
+       
     }
 }
