@@ -22,6 +22,7 @@ public class HeroesData : ScriptableObject
 public class Character
 {
     public string characterName;
+
     public int heroId;
     public GameObject charaterPrefab;
 
@@ -124,6 +125,9 @@ public class Character
     public string abilityIDs;
     public string characterNickName;
     public string abilitiesDescription;
+
+    public int gemReward;
+    public int coinReward;
 
     /// <summary>
     /// set type of hero

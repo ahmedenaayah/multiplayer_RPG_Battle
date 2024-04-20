@@ -29,6 +29,8 @@ public class VillainCharacter
     [TextArea]
     [SerializeField]
     public string villainName;
+    [SerializeField]
+    public string villainNickName;
 
     public bool isBoss;
 
@@ -39,12 +41,13 @@ public class VillainCharacter
     public float itemDropChance;
     public int randomItemDropIds;
 
+    public int reward_XP;
+
     public float AttackDuration = .5f;
     public GameObject attackThrowPrefab;
     [Space]
     public GameObject regularTargetHitEffectPrefab;
     public GameObject specialTargetHitEffectPrefab;
-
 
     public int age;
     [SerializeField]
@@ -87,6 +90,12 @@ public class VillainCharacter
     public float accuracy;
     public int reugular_ability_id;
     public float special_Ability_id;
+
+    [TextArea]
+    [SerializeField]
+    public string abilityDescription;
+
+
     [TextArea]
     [SerializeField]
     public string appearance;

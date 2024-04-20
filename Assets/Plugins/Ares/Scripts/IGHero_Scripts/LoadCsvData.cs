@@ -27,6 +27,7 @@ namespace Ares.Examples
             if (Directory.Exists(Application.dataPath + "/CSVs"))
             {
                 Debug.Log("InitCSVData1");
+                SetStatEnhancerItems();
                 SetConsumableItemAbilityActions();
                 SetHeroAbilities();
                 SetVillainAbilities();
@@ -180,23 +181,45 @@ namespace Ares.Examples
 
             for (var i = 0; i < rows.Length - 1; i++)
             {
+                /* hero_id,-------------0
+                 * hero_name, -------------1
+                 * hero_level,-------------2
+                 * xp,  --------------------3
+                 * hp,----------------------4
+                 * strength,----------------5
+                 * defend_strength,---------6
+                 * speed,-------------------7
+                 * ability_actions_id,-------------8
+                 * ability_description,-------------9
+                 * hero_class,-------------10
+                 * nickname,-------------11
+                 * gem_reward,-------------12
+                 * coin_reward,-------------13
+                 * stat_enhancer_items-------------14
+                */
 
                 var column = rows[i + 1].Split(',');
                 var currentColumn = 2;
+                heroesData.data[i].heroId = int.Parse(column[0]);  
+                heroesData.data[i].characterName = column[1];
+                heroesData.data[i].heroLevel = int.Parse(column[2]);
+                heroesData.data[i].heroXp = int.Parse(column[3]);
+                heroesData.data[i].maxHP = int.Parse(column[4]);
+                heroesData.data[i].strength = int.Parse(column[5]);
+                heroesData.data[i].defensePower = int.Parse(column[6]);
+                heroesData.data[i].speed = int.Parse(column[7]);
+                var regularAbilityActionIdString = column[8];
+                heroesData.data[i].abilitiesDescription = column[9];
+                heroesData.data[i].characterClass = (CharacterClass)Enum.Parse(typeof(CharacterClass), column[10].Replace("\"", ""));
+                heroesData.data[i].characterNickName = column[11];
+                heroesData.data[i].gemReward = int.Parse(column[12]);
+                heroesData.data[i].coinReward = int.Parse(column[13]);
+                Array statEnhancerItemsArray = Array.ConvertAll(column[14].Replace("\"", "").Split('|'), int.Parse);
 
-                // hero.heroId = int.Parse(column[currentColumn++]);                 
-                heroesData.data[i].heroLevel = int.Parse(column[currentColumn++]);
-                heroesData.data[i].heroXp = int.Parse(column[currentColumn++]);
-                heroesData.data[i].maxHP = int.Parse(column[currentColumn++]);
-               // heroesData.data[i].magicPower = int.Parse(column[currentColumn++]);
-                heroesData.data[i].strength = int.Parse(column[currentColumn++]);
-                heroesData.data[i].defensePower = int.Parse(column[currentColumn++]);
-                heroesData.data[i].speed = int.Parse(column[currentColumn++]);
+                Debug.Log(column[10]);
 
-                var regularAbilityActionIdString = column[currentColumn];
-//                regularAbilityActionIdString = regularAbilityActionIdString.Replace('"', string.Empty[0]);
                 if (regularAbilityActionIdString.Length > 0)
-                { 
+                {
                     int[] regularAttackIds = Array.ConvertAll(regularAbilityActionIdString.Split('|'), int.Parse);
                     heroesData.data[i].heroAbilityAction_RegularAttack = new Hero.HeroAbilityAction[regularAttackIds.Length];
 
@@ -206,10 +229,21 @@ namespace Ares.Examples
                         {
                             if (regularAttackIds[j] == heroAbilityActions[action].heroAbilityActionId)
                             {
-                                 heroesData.data[i].heroAbilityAction_RegularAttack[j] = heroAbilityActions[action];
+                                heroesData.data[i].heroAbilityAction_RegularAttack[j] = heroAbilityActions[action];
                             }
                         }
                     }
+                }
+
+
+
+
+                int i1=0;
+                foreach (int i2 in statEnhancerItemsArray)
+                {
+
+                    heroesData.data[i].enchancerItems[i1] = statEnhancerItems[i2] ;
+                    i1++;
                 }
 
                 heroesData.data[i].SetHeroType(column[10]);
@@ -256,6 +290,52 @@ namespace Ares.Examples
             SetVillains(villainAbilityActions);
         }
 
+
+        private void SetStatEnhancerItems()
+        {
+            var path = $"{Application.dataPath}/CSVs/StatEnhancerItems.csv";
+
+            if (!File.Exists(path))
+            {
+                return;
+            }
+            Debug.Log(" In setting Heroes Data ");
+
+            var rows = File.ReadAllLines(path);
+
+            for (var i = 0; i < rows.Length - 1; i++)
+            {
+
+                var column = rows[i + 1].Split(',');
+                /*
+                 * 
+                 * item_id,------------------------0
+                 * item_name,------------------------1
+                 * item_class,------------------------2
+                 * health_boost,------------------------3
+                 * strength_boost,------------------------4
+                 * defense_power_boost,-------------------5
+                 * speed_boost,---------------------------6
+                 * stat_enhancement_description-----------7
+                */
+                statEnhancerItems[i].uniqueItemID = int.Parse(column[0]);
+                statEnhancerItems[i].itemName = column[1];
+                statEnhancerItems[i].itemClass = (StatEnhancerItem.ItemClass)Enum.Parse(typeof(StatEnhancerItem.ItemClass), column[2].Replace("\"", ""));
+                statEnhancerItems[i].healthBoost = int.Parse(column[3]);
+                statEnhancerItems[i].strengthBoost = int.Parse(column[4]);
+                statEnhancerItems[i].defensePowerBoost = int.Parse(column[5]);
+                statEnhancerItems[i].speedBoost = int.Parse(column[6]);
+                statEnhancerItems[i].description = column[7];
+          
+            }
+#if UNITY_EDITOR
+
+          //  EditorUtility.SetDirty(statEnhancerItems);
+#endif
+            //playerPrefData.SetHeroesData(heroes);
+        }
+
+
         /// <summary>Sets the properties of the villains from a CSV file.</summary>
         /// <param name="villainAbilityActions">An array of villain ability actions.</param>
         /// <remarks>The CSV file should be located at Application.dataPath/CSVs/Villain.csv. The method reads the file and sets the properties of the villains accordingly. If the file doesn't exist, the method returns without doing anything. The method also sets the data in the player preferences.</remarks>
@@ -270,6 +350,7 @@ namespace Ares.Examples
 
             Debug.Log(" In setting Villains Data ");
 
+          
             var rows = File.ReadAllLines(path);
 
             for (var i = 0; i < rows.Length - 1; i++)
@@ -278,15 +359,55 @@ namespace Ares.Examples
                 var currentColumn = 6;
                 var villain = villainsData.data[i];
 
-              //  villain.level = column[currentColumn++];
-               // villain.villainXp = column[currentColumn++];
-                villain.maxHP = int.Parse(column[currentColumn++]);
-                villain.magicPower = int.Parse(column[currentColumn++]);
-                villain.strength = int.Parse(column[currentColumn++]);
-                villain.defensePower = int.Parse(column[currentColumn++]);
-                villain.speed = int.Parse(column[currentColumn++]);
-                  
-                var regularAbilityActionIdString = column[currentColumn++];
+                /*
+           * villain_id,------------------------0
+           * villain_name,------------------------1
+           * villain_type,------------------------2
+           * boss_spawn_minion_percent,------------------------3
+           * villain_level,------------------------4
+           * xp,------------------------------------------------5
+           * hp,------------------------------------------------6
+           * mp,------------------------------------------------7
+           * attack_strength,------------------------8
+           * defend_strength,------------------------9
+           * speed,------------------------10
+           * regular_villain_ability_action_ids,------------------------11
+           * abilityDescription,------------------------12
+           * villain_nickname,------------------------13
+           * reward_xp------------------------14
+          */
+                const int CSV_column_id_for_VillainID = 0; // Villain ID
+                const int CSV_column_id_for_VillainName = 1; // Villain Name
+                const int CSV_column_id_for_VillainType = 2; // Villain Type
+                const int CSV_column_id_for_BossSpawnMinionPercent = 3; // Boss Spawn Minion Percent
+                const int CSV_column_id_for_VillainLevel = 4; // Villain Level
+                const int CSV_column_id_for_XP = 5; // XP
+                const int CSV_column_id_for_HP = 6; // HP
+                const int CSV_column_id_for_MP = 7; // MP
+                const int CSV_column_id_for_AttackStrength = 8; // Attack Strength
+                const int CSV_column_id_for_DefendStrength = 9; // Defend Strength
+                const int CSV_column_id_for_Speed = 10; // Speed
+                const int CSV_column_id_for_VillainAbilityActionIDs = 11; // Regular Villain Ability Action IDs
+                const int CSV_column_id_for_AbilityDescription = 12; // Ability Description
+                const int CSV_column_id_for_VillainNickname = 13; // Villain Nickname
+                const int CSV_column_id_for_RewardXP = 14; // Reward XP
+
+
+                villain.villainId = int.Parse(column[CSV_column_id_for_VillainID]);
+                villain.villainName = column[CSV_column_id_for_VillainName];
+                villain.villainClass =column[CSV_column_id_for_VillainType].Replace("\"", "");
+                villain.SetVillainType(villain.villainClass);
+                villain.maxHP = int.Parse(column[CSV_column_id_for_HP]);
+                villain.strength = int.Parse(column[CSV_column_id_for_AttackStrength]);
+                villain.defensePower = int.Parse(column[CSV_column_id_for_DefendStrength]);
+                villain.speed = int.Parse(column[CSV_column_id_for_Speed]);
+                var regularAbilityActionIdString = column[CSV_column_id_for_VillainAbilityActionIDs];
+                villain.abilityDescription = column[CSV_column_id_for_AbilityDescription];
+                villain.villainNickName = column[CSV_column_id_for_VillainNickname];
+                Debug.Log(int.Parse(column[CSV_column_id_for_RewardXP]));
+                villain.reward_XP = int.Parse(column[CSV_column_id_for_RewardXP]);
+
+
                 if (regularAbilityActionIdString.Length > 0)
                 {
                     int[] abilityActionIds = Array.ConvertAll(regularAbilityActionIdString.Split('|'), int.Parse);
