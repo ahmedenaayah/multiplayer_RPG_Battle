@@ -53,6 +53,50 @@ namespace Ares.Examples
         public const int VillainNickname = 13; // Villain Nickname
         public const int RewardXP = 14; // Reward XP
     }
+    public class CSV_column_ids_for_StatEnhancerItem
+    {
+        public const int ItemID = 0; // Item ID
+        public const int ItemName = 1; // Item Name
+        public const int ItemClass = 2; // Item Class
+        public const int HealthBoost = 3; // Health Boost
+        public const int StrengthBoost = 4; // Strength Boost
+        public const int DefensePowerBoost = 5; // Defense Power Boost
+        public const int SpeedBoost = 6; // Speed Boost
+        public const int StatEnhancementDescription = 7; // Stat Enhancement Description
+    }
+
+    public class CSV_column_ids_for_HeroAbilityAction
+    {
+        public const int HeroAbilityActionID = 0; // Hero Ability Action ID
+        public const int HeroAbilityActionName = 1; // Hero Ability Action Name
+        public const int HeroAbilityActionType = 2; // Hero Ability Action Type
+        public const int HeroAbilityDescription = 3; // Hero Ability Description
+        public const int HeroAbilityValueType = 4; // Hero Ability Value Type
+        public const int HeroAbilityValue = 5; // Hero Ability Value
+        public const int InflictionChancesPercentage = 6; // Infliction Chances Percentage
+        public const int TargetType = 7; // Target Type
+    }
+    public class CSV_column_ids_for_ConsumableItems_Abiities
+    {
+        public const int ConsumableItemActionID = 0; // Consumable Item Action ID
+        public const int ConsumableItemActionName = 1; // Consumable Item Action Name
+        public const int ConsumableItemActionType = 2; // Consumable Item Action Type
+        public const int ConsumableItemValueType = 3; // Consumable Item Value Type
+        public const int ConsumableItemValue = 4; // Consumable Item Value
+        public const int InflictionChancesPercentage = 5; // Infliction Chances Percentage
+        public const int TargetType = 6; // Target Type
+        public const int ShortDescription = 7; // Short Description
+    }
+
+    public class CSV_column_ids_for_Consumable_Items
+    {
+        public const int ItemID = 0; // Item ID
+        public const int ItemName = 1; // Item Name
+        public const int ConsumableItemActionsIDs = 2; // Consumable Item Actions ID
+        public const int ConsumableItemDescription = 3; // Consumable Item Description
+        public const int ConsumableItemClasses = 4; // Consumable Item Classes
+        public const int ConsumableItemNickName = 4; //nick_name
+    }
 
     [CreateAssetMenu(fileName = "CSVData", menuName = "IGHero/CSVData")]
     /// <summary>A scriptable object for loading CSV data.</summary>
@@ -103,24 +147,44 @@ namespace Ares.Examples
                 return;
             }
             Debug.Log("In Consumable_Item_Abililty_Actions ...");
+             /* 
+             * consumable_item_action_id,
+             * consumable_item_action_name,
+             * consumable_item_action_type,
+             * consumable_item_value_type,
+             * consumable_item_value,
+             * infliction_chances_percentage,
+             * target_type,
+             * short_description,
+           
+            */
 
             var rows = File.ReadAllLines(path);
+            List<List<string>> parsedRows = new List<List<string>>();
+
+            for (int i = 0; i < rows.Length; i++)
+            {
+                parsedRows.Add(ParseCSVRow(rows[i]));
+            }
+
             var itemAbilityActions = new Hero.HeroAbilityAction[rows.Length - 1];
 
-            for (var i = 0; i < rows.Length - 1; i++)
+            for (var i = 0; i < parsedRows.Count - 1; i++)
             {
-                var column = rows[i + 1].Split(',');
-                var currentColumn = 0;
+                List<string> row = parsedRows[i + 1];
 
                 itemAbilityActions[i] = new Hero.HeroAbilityAction();
-                itemAbilityActions[i].heroAbilityActionId = int.Parse(column[currentColumn++]);
-                itemAbilityActions[i].heroAbilityActionName = column[currentColumn++];
-                itemAbilityActions[i].SetAbilityActionType(column[currentColumn++]);
- 
-                itemAbilityActions[i].SetPowerValueType(column[currentColumn++], column[currentColumn++]);
+                itemAbilityActions[i].heroAbilityActionId = int.Parse(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionID]);
+                itemAbilityActions[i].heroAbilityActionName = row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionName];
+                itemAbilityActions[i].heroAbilitydescription = row[CSV_column_ids_for_ConsumableItems_Abiities.ShortDescription];
 
-                itemAbilityActions[i].SetHitChance(int.Parse(column[currentColumn++]));
-                itemAbilityActions[i].SetTargetType(column[currentColumn]);
+                itemAbilityActions[i].SetAbilityActionType(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionType]);
+ 
+                itemAbilityActions[i].SetPowerValueType(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemValueType], row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemValue]);
+
+                itemAbilityActions[i].SetHitChance(int.Parse(row[CSV_column_ids_for_ConsumableItems_Abiities.InflictionChancesPercentage]));
+                itemAbilityActions[i].SetTargetType(row[CSV_column_ids_for_ConsumableItems_Abiities.TargetType]);
+
             }
 
             SetConsumableItemData(itemAbilityActions);
@@ -131,6 +195,7 @@ namespace Ares.Examples
         /// <remarks>If the file doesn't exist, this method does nothing.</remarks>
         private void SetConsumableItemData(Hero.HeroAbilityAction[] itemActions)
         {
+
             var path = $"{Application.dataPath}/CSVs/ConsumableItem.csv";
 
             if (!File.Exists(path))
@@ -138,15 +203,33 @@ namespace Ares.Examples
                 return;
             }
 
+            /*
+               * item_id,
+               * item_name,
+               * consumable_item_actions_ids, 
+               * consumable_item_description, 
+               * consumable_item_classes
+                *nick_name
+             */
             var rows = File.ReadAllLines(path);
+            List<List<string>> parsedRows = new List<List<string>>();
 
-            for (var i = 0; i < rows.Length - 1; i++)
+            for (int i = 0; i < rows.Length; i++)
             {
-                var column = rows[i + 1].Split(',');
- 
-                var itemActionIdsString = column[2];
+                parsedRows.Add(ParseCSVRow(rows[i]));
+            }
+            for (var i = 0; i < parsedRows.Count - 1; i++)
+            {
+                List<string> row = parsedRows[i + 1];
+                var itemActionIdsString = row[CSV_column_ids_for_Consumable_Items.ConsumableItemActionsIDs];
+                Debug.Log(items[i]);
                 var consumableItem = items[i];
-                consumableItem.uniqueItemID = i + 1;
+                consumableItem.uniqueItemID = int.Parse(row[CSV_column_ids_for_Consumable_Items.ItemID]);
+                consumableItem.itemName = row[CSV_column_ids_for_Consumable_Items.ItemName];
+                consumableItem.itemClasses = consumableItem.GetItemClasses(row[CSV_column_ids_for_Consumable_Items.ConsumableItemClasses]);
+
+                consumableItem.description = row[CSV_column_ids_for_Consumable_Items.ConsumableItemDescription];
+                consumableItem.itemNickName = row[CSV_column_ids_for_Consumable_Items.ConsumableItemNickName];
 
                 if (itemActionIdsString.Length > 0)
                 {
@@ -185,23 +268,39 @@ namespace Ares.Examples
             {
                 return;
             }
-
+            /*
+             * hero_ability_action_id,
+             * hero_ability_action_name,
+             * hero_ability_action_type,
+             * hero_ability_description,
+             * hero_ability_value_type,
+             * hero_ability_value,
+             * infliction_chances_percentage,
+             * target_type
+            */
+            Debug.Log(" In setting Heroes Data ");
             var rows = File.ReadAllLines(path);
+            List<List<string>> parsedRows = new List<List<string>>();
+
+            for (int i = 0; i < rows.Length; i++)
+            {
+                parsedRows.Add(ParseCSVRow(rows[i]));
+            }
             var heroAbilityActions = new Hero.HeroAbilityAction[rows.Length - 1];
 
-            for (var i = 0; i < rows.Length - 1; i++)
+            for (var i = 0; i < parsedRows.Count - 1; i++)
             {
-                var column = rows[i + 1].Split(',');
-                var currentColumn = 0;
+                List<string> row = parsedRows[i + 1];
+
 
                 heroAbilityActions[i] = new Hero.HeroAbilityAction();
-                heroAbilityActions[i].heroAbilityActionId = int.Parse(column[currentColumn++]);
-                heroAbilityActions[i].heroAbilityActionName = column[currentColumn++];
-                heroAbilityActions[i].SetAbilityActionType(column[currentColumn++]);
-                heroAbilityActions[i].heroAbilitydescription = column[currentColumn++];
-                heroAbilityActions[i].SetPowerValueType(column[currentColumn++], column[currentColumn++]);
-                heroAbilityActions[i].SetHitChance(int.Parse(column[currentColumn++]));
-                heroAbilityActions[i].SetTargetType(column[currentColumn]);
+                heroAbilityActions[i].heroAbilityActionId = int.Parse(row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityActionID]);
+                heroAbilityActions[i].heroAbilityActionName = row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityActionName];
+                heroAbilityActions[i].SetAbilityActionType(row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityActionType]);
+                heroAbilityActions[i].heroAbilitydescription = row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityDescription];
+                heroAbilityActions[i].SetPowerValueType(row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityValueType], row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityValue]);
+                heroAbilityActions[i].SetHitChance(int.Parse(row[CSV_column_ids_for_HeroAbilityAction.InflictionChancesPercentage]));
+                heroAbilityActions[i].SetTargetType(row[CSV_column_ids_for_HeroAbilityAction.TargetType]);
 
                 heroAbilityActions[i].afflictionType = AfflictionData.AfflictionType.None;
             }
@@ -390,14 +489,14 @@ namespace Ares.Examples
                  * speed_boost,---------------------------6
                  * stat_enhancement_description-----------7
                 */
-                statEnhancerItems[i].uniqueItemID = int.Parse(row[0]);
-                statEnhancerItems[i].itemName = row[1];
-                statEnhancerItems[i].itemClass = (StatEnhancerItem.ItemClass)Enum.Parse(typeof(StatEnhancerItem.ItemClass), row[2].Replace("\"", ""));
-                statEnhancerItems[i].healthBoost = int.Parse(row[3]);
-                statEnhancerItems[i].strengthBoost = int.Parse(row[4]);
-                statEnhancerItems[i].defensePowerBoost = int.Parse(row[5]);
-                statEnhancerItems[i].speedBoost = int.Parse(row[6]);
-                statEnhancerItems[i].description = row[7];
+                statEnhancerItems[i].uniqueItemID = int.Parse(row[CSV_column_ids_for_StatEnhancerItem.ItemID]);
+                statEnhancerItems[i].itemName = row[CSV_column_ids_for_StatEnhancerItem.ItemName];
+                statEnhancerItems[i].itemClass = (StatEnhancerItem.ItemClass)Enum.Parse(typeof(StatEnhancerItem.ItemClass), row[CSV_column_ids_for_StatEnhancerItem.ItemClass].Replace("\"", ""));
+                statEnhancerItems[i].healthBoost = int.Parse(row[CSV_column_ids_for_StatEnhancerItem.HealthBoost]);
+                statEnhancerItems[i].strengthBoost = int.Parse(row[CSV_column_ids_for_StatEnhancerItem.StrengthBoost]);
+                statEnhancerItems[i].defensePowerBoost = int.Parse(row[CSV_column_ids_for_StatEnhancerItem.DefensePowerBoost]);
+                statEnhancerItems[i].speedBoost = int.Parse(row[CSV_column_ids_for_StatEnhancerItem.SpeedBoost]);
+                statEnhancerItems[i].description = row[CSV_column_ids_for_StatEnhancerItem.StatEnhancementDescription];
           
             }
 #if UNITY_EDITOR

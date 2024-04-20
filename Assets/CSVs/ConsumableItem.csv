@@ -1,28 +1,37 @@
-item_id,item_name,consumable_item_actions_id
-1,Acid Spray,1
-2,Divine Intervention,2
-3,Divine Smite,3
-4,Explosive Bolts,4
-5,Explosive Pie,5
-6,Fire Bomb,6
-7,Flame Thrower,7
-8,Flaming Bolts,8
-9,Flaming Spear,9
-10,Healing Potion,10
-11,Holy Grenade,11
-12,Holy Light,12
-13,Holy Nova,13
-14,Holy Smite,14
-15,Holy Spear,15
-16,Ice Blast,16
-17,Ice Shard,17
-18,Ice Spear,18
-19,Invisibility Elixir,19
-20,Lightning Bolt,20
-21,Lightning Spear,21
-22,Poison Bolts,22
-23,Poison Cake,23
-24,Poison Dart,24
-25,Shadow Bolt,25
-26,Shadow Clone,26
-27,Spicy Stew,27
+item_id, item_name, consumable_item_actions_id, consumable_item_description, consumable_item_class, nick_name
+1, Acid Spray, 1|13, "Combines a caustic attack against a random enemy with a divine shield that protects all allies.", Mage|Healer, "Sizzle Shield"
+2, Divine Intervention, 2|27, "Heals all heroes by 50% of their max health and inflicts minor burns to a random enemy.", Healer|Mage, "Guardian Blaze"
+3, Divine Smite, 3|28, "Delivers a powerful holy strike to a selected villain, and casts confusion on all enemies, disrupting their strategies.", Mage, "Holy Chaos"
+4, Explosive Bolts, 4, "Fires arrows that deal damage to all enemies simultaneously", Warrior|Mage, "Scatter Shot"
+5, Explosive Pie, 5|25, "A deceptively dangerous dessert that hits a random enemy for significant damage, and envelops another in shadow.", Warrior, "Surprise Shadow"
+6, Fire Bomb, 6|35, "A fiery explosive that deals damage to all enemies within the blast radius, coupled with a toxic cloud that poisons them over time.", Mage, "Inferno Toxin"
+7, Flame Thrower, 7|36, "A weapon that spews fire, burning all enemies in battle, and throws them into disarray with a confusion effect.", Warrior|Mage, "Conflagrate Chaos"
+8, Flaming Bolts, 8, "Arrows imbued with fire magic, hitting a random enemy for burn damage.", Mage, "Blazer Arrow"
+9, Flaming Spear, 9|21, "A spear that carries the wrath of fire, targeting a single villain for high burn damage, followed by a thunderous electrocution.", Warrior|Mage, "Piercing Storm"
+10, Healing Potion, 10, "A magical potion that restores half of a hero's maximum health.", Healer, "Half Heal"
+11, Holy Grenade, 11|14, "A sacred explosive that deals holy damage to all enemies with a burst of holy light for added effect.", Mage|Warrior, "Holy Onslaught"
+12, Holy Light, 12|13, "A radiant spell that fully restores health to all allies and adds a protective shield.", Healer, "Radiance Revive"
+13, Holy Nova, 13, "Casts a protective shield on all allies while healing them.", Healer, "Sanctum Shield"
+14, Holy Smite, 14, "Smashes all enemies with a burst of holy light causing damage.", Mage|Warrior, "Divine Retribution"
+15, Holy Spear, 15, "Deals 75 holy damage to one villain", Mage|Warrior, "Sacred Pierce"
+16, Ice Blast, 16|17, "Unleashes a frost explosion combined with a chilling spike, freezing and damaging all enemies.", Mage, "Arctic Blast"
+17, Ice Shard, 17, "Hurls a spike of ice at a random enemy, dealing chill damage.", Warrior|Mage, "Icicle Strike"
+18, Ice Spear, 18, "Throws a javelin made of ice at a selected villain, causing freeze damage.", Mage, "Chill Lance"
+19, Invisibility Elixir, 19|26, "A brew that makes the user invisible, aiding in self-healing and evasion, while also creating decoys.", Healer, "Ghostly Decoy"
+20, Lightning Bolt, 20|21, "Strikes a selected villain with a powerful bolt of lightning, followed by another electrifying spear attack.", Mage, "Electro Sequence"
+21, Lightning Spear, 21, "A spear charged with electrical energy, targeting a single villain for electrocution.", Warrior|Mage, "Thunder Thrust"
+22, Poison Bolts, 22|23, "Launches arrows coated with toxin, affecting all enemies with poison damage, followed by a poisoned cake to a random enemy.", Mage, "Venomous Volley"
+23, Poison Cake, 23, "An enticing cake that delivers a potent poison to a random enemy when consumed.", Warrior|Mage, "Lethal Layer"
+24, Poison Dart, 24, "A toxic dart that poisons a selected villain, weakening their defenses.", Mage, "Toxic Toss"
+25, Shadow Bolt, 25|26, "Casts a bolt of shadow magic at a random enemy, enveloping them in darkness, combined with creating decoys.", Mage|Warrior, "Dark Deception"
+26, Shadow Clone, 26, "Creates decoys of the user, confusing enemies and increasing survival chances.", Healer|Mage, "Mirror Mist"
+27, Spicy Stew, 27|28, "A fiery stew that causes minor burn damage to a random enemy while confusing all foes with a mist of disarray.", Warrior|Mage, "Blazing Confusion"
+28, Confuse Enemy, 28, "Applies confusion to all foes", Mage, "Fog of Doubt"
+29, Exhaustion Hex, 29, "Reduces energy of all enemies", Mage, "Weary Curse"
+30, Slow Trap, 30, "Decreases speed of all enemies", Mage, "Crawl Glyph"
+31, Clear Mind, 31, "Removes confusion from all allies", Healer, "Clarity Chant"
+32, Energize, 32, "Removes exhaustion from all allies", Healer, "Stamina Spirit"
+33, Speed Mend, 33, "Removes slowness from all allies", Healer, "Breeze Amulet"
+34, Cleansing Orb, 34, "Removes all status effects from all allies", Healer, "Purity Sphere"
+35, General Antidote, 35, "Removes all status effects from all allies", Healer, "Total Cleanse"
+36, Area Confuse, 36, "Confuses all enemies, reducing attack precision", Mage, "Chaos Cloud"

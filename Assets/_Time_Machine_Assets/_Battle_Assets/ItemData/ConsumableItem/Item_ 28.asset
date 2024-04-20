@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 28
   m_EditorClassIdentifier: 
   displayName: Shadow Bolt
-  description: A bolt of shadow magic, capable of dealing 50 points of damage to
-    enemies within a 10-unit radius.
+  description: Casts a bolt of shadow magic at a random enemy, enveloping them in
+    darkness, combined with creating decoys.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -67,6 +67,29 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
+  - action: 1
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 50
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 0
+    targetType: 1
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

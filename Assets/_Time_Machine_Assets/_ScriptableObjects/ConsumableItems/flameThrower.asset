@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: flameThrower
   m_EditorClassIdentifier: 
   itemName: Flame Thrower
+  itemNickName: Warrior|Mage
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: a9147b7de83454b4088e13b0a9bda9ed, type: 2}
   itemClass: Pyromancer
+  itemClasses: 0100000002000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: daaed6e26157c354cb14ee6722e88fe8, type: 3}
   healthBoost: 0
@@ -32,8 +34,8 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 7
-  description: A powerful flame thrower, dealing 35 points of damage to enemies within
-    a 15-unit radius for 5 seconds.
+  description: A weapon that spews fire, burning all enemies in battle, and throws
+    them into disarray with a confusion effect.
   specialPowers: 
   areaOfEffectRadius: 15
   freezeDuration: 0
@@ -54,8 +56,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 7
-    heroAbilityActionName: Flame Thrower
-    heroAbilitydescription: 
+    heroAbilityActionName: Blaze Spewer
+    heroAbilitydescription: Burns all enemies for 35 damage
     hitChance: 1
     actionType: 0
     powerType: 0
@@ -64,5 +66,16 @@ MonoBehaviour:
     powerFormula: 
     heroAbilityActionTargetType: 8
     afflictionType: 5
+  - heroAbilityActionId: 36
+    heroAbilityActionName: Area Confuse
+    heroAbilitydescription: Confuses all enemies, reducing attack precision
+    hitChance: 0.5
+    actionType: 3
+    powerType: 0
+    power1: 20
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 8
+    afflictionType: 0
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 6255401877423121132, guid: a9e9ada4e63bdbf43be8c097dcd39fc6, type: 3}

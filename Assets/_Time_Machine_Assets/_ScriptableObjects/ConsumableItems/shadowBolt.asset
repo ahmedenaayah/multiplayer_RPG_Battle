@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: shadowBolt
   m_EditorClassIdentifier: 
   itemName: Shadow Bolt
+  itemNickName: Mage|Warrior
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 8327002edd361413eb9890eb81bba225, type: 2}
   itemClass: Warlock
+  itemClasses: 0200000001000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: 751a391a204e33143ba603f18271eaed, type: 3}
   healthBoost: 0
@@ -32,8 +34,8 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 25
-  description: A bolt of shadow magic, capable of dealing 50 points of damage to
-    enemies within a 10-unit radius.
+  description: Casts a bolt of shadow magic at a random enemy, enveloping them in
+    darkness, combined with creating decoys.
   specialPowers: 
   areaOfEffectRadius: 10
   freezeDuration: 0
@@ -54,8 +56,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 25
-    heroAbilityActionName: Shadow Bolt
-    heroAbilitydescription: 
+    heroAbilityActionName: Darkness Bolt
+    heroAbilitydescription: Hits random enemy with shadow for 40 damage
     hitChance: 1
     actionType: 0
     powerType: 0
@@ -63,6 +65,17 @@ MonoBehaviour:
     power2: 0
     powerFormula: 
     heroAbilityActionTargetType: 2
+    afflictionType: 5
+  - heroAbilityActionId: 26
+    heroAbilityActionName: Doppelganger
+    heroAbilitydescription: Creates decoys for user
+    hitChance: 1
+    actionType: 1
+    powerType: 0
+    power1: 50
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 0
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1367524025346344, guid: 6cafdbfaf7721574da6e8085c467291c, type: 3}

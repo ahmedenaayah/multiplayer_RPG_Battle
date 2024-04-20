@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: explosivePie
   m_EditorClassIdentifier: 
   itemName: Explosive Pie
+  itemNickName: Warrior
   price: 100
   available: 2
   itemData: {fileID: 11400000, guid: fffb7dc48dd5049c2ac108702a7395fe, type: 2}
   itemClass: Chef
+  itemClasses: 01000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: 36101e3559216bf4eb995740b0ccb846, type: 3}
   healthBoost: 0
@@ -32,8 +34,8 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 5
-  description: A pie packed with explosive filling, capable of dealing 40 points
-    of damage to enemies within a 10-unit radius.
+  description: A deceptively dangerous dessert that hits a random enemy for significant
+    damage, and envelops another in shadow.
   specialPowers: 
   areaOfEffectRadius: 10
   freezeDuration: 0
@@ -54,8 +56,19 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 5
-    heroAbilityActionName: Explosive Pie
-    heroAbilitydescription: 
+    heroAbilityActionName: Boom Pie
+    heroAbilitydescription: Hits random enemy for 40 damage
+    hitChance: 1
+    actionType: 0
+    powerType: 0
+    power1: 40
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 2
+    afflictionType: 5
+  - heroAbilityActionId: 25
+    heroAbilityActionName: Darkness Bolt
+    heroAbilitydescription: Hits random enemy with shadow for 40 damage
     hitChance: 1
     actionType: 0
     powerType: 0

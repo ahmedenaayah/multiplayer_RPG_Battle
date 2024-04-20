@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 1
   m_EditorClassIdentifier: 
   displayName: Acid Spray
-  description: A spray of corrosive acid, capable of dealing 50 points of damage
-    to enemies within a 10-unit radius.
+  description: Combines a caustic attack against a random enemy with a divine shield
+    that protects all allies.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -67,6 +67,29 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
+  - action: 1
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.375
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 0
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 7
+    targetType: 0
+    hasDifferentTargets: 1
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

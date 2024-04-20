@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 11
   m_EditorClassIdentifier: 
   displayName: Holy Grenade
-  description: A divine grenade imbued with holy magic, dealing 50 points of damage
-    to enemies within a 15-unit radius.
+  description: A sacred explosive that deals holy damage to all enemies with a burst
+    of holy light for added effect.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -67,6 +67,29 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
+  - action: 0
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.375
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 50
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 8
+    targetType: 0
+    hasDifferentTargets: 1
+    specialHealTargets: 1
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

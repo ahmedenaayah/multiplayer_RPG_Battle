@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 6
   m_EditorClassIdentifier: 
   displayName: Fire Bomb
-  description: A bomb filled with fiery magic, dealing 50 points of damage to all
-    enemies within a 10-unit radius.
+  description: A fiery explosive that deals damage to all enemies within the blast
+    radius, coupled with a toxic cloud that poisons them over time.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -67,6 +67,29 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
+  - action: 0
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.375
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 15
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 8
+    targetType: 0
+    hasDifferentTargets: 1
+    specialHealTargets: 1
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

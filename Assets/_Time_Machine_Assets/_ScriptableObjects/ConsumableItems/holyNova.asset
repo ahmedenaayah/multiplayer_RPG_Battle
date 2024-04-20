@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: holyNova
   m_EditorClassIdentifier: 
   itemName: Holy Nova
+  itemNickName: Healer
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: fabc7602051d0432da41c0bd56d1030d, type: 2}
   itemClass: Priest
+  itemClasses: 00000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: f1cc1d4a63eb9ca4f9107d1b2049984a, type: 3}
   healthBoost: 0
@@ -32,8 +34,7 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 13
-  description: A powerful burst of holy energy, capable of dealing 50 points of damage
-    to enemies within a 10-unit radius.
+  description: Casts a protective shield on all allies while healing them.
   specialPowers: 
   areaOfEffectRadius: 10
   freezeDuration: 0
@@ -54,8 +55,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 13
-    heroAbilityActionName: Holy Nova
-    heroAbilitydescription: 
+    heroAbilityActionName: Divine Shield
+    heroAbilitydescription: Heals and protects all allies
     hitChance: 1
     actionType: 1
     powerType: 0

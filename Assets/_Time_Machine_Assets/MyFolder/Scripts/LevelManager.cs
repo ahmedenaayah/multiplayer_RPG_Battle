@@ -27,6 +27,8 @@ public class LevelManager : MonoBehaviour
         //Debug.Log(csv);
         //Debug.Log(csv1);
 
+
+
         if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
             var currentWorldIndex = PlayerPrefsConfiguration.GetCurrentWorldID()-1;

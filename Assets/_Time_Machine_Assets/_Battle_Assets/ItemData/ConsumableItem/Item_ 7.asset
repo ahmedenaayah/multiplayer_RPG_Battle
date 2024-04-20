@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 7
   m_EditorClassIdentifier: 
   displayName: Flame Thrower
-  description: A powerful flame thrower, dealing 35 points of damage to enemies within
-    a 15-unit radius for 5 seconds.
+  description: A weapon that spews fire, burning all enemies in battle, and throws
+    them into disarray with a confusion effect.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -67,6 +67,29 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
+  - action: 3
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.375
+    normalizedProcessTime: 1
+    chance: 0.5
+    power1: 20
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 8
+    targetType: 0
+    hasDifferentTargets: 1
+    specialHealTargets: 1
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

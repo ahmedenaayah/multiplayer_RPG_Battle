@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: iceShard
   m_EditorClassIdentifier: 
   itemName: Ice Shard
+  itemNickName: Warrior|Mage
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 9d166a27f306a43d6914e165950feac5, type: 2}
   itemClass: Pyromancer
+  itemClasses: 0100000002000000
   itemType: Consumable
   itemIcon: {fileID: 21300000, guid: 6a274bd37b22e3e41971d37fe6f603a8, type: 3}
   healthBoost: 0
@@ -32,8 +34,7 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 17
-  description: A shard of ice imbued with frost magic, dealing 30 points of damage
-    to a single enemy and freezing them for 5 seconds.
+  description: Hurls a spike of ice at a random enemy, dealing chill damage.
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 5
@@ -54,8 +55,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 17
-    heroAbilityActionName: Ice Shard
-    heroAbilitydescription: 
+    heroAbilityActionName: Chill Spike
+    heroAbilitydescription: Hits random enemy for 50 ice damage
     hitChance: 1
     actionType: 0
     powerType: 0

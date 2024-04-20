@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: holyLight
   m_EditorClassIdentifier: 
   itemName: Holy Light
+  itemNickName: Healer
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: cccd1c9de643a4dc3870b83067ce88e9, type: 2}
   itemClass: Priest
+  itemClasses: 00000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: 490e8a682ddaff34390ab8d259866a99, type: 3}
   healthBoost: 0
@@ -32,8 +34,8 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 12
-  description: A burst of holy light, dealing 30 points of damage to enemies and
-    healing allies for 20 points.
+  description: A radiant spell that fully restores health to all allies and adds
+    a protective shield.
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -54,14 +56,25 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 12
-    heroAbilityActionName: Holy Light
-    heroAbilitydescription: 
+    heroAbilityActionName: Radiance
+    heroAbilitydescription: Fully heals all allies
     hitChance: 1
     actionType: 1
     powerType: 2
     power1: 0
     power2: 0
     powerFormula: TARGET_MAX_HP
+    heroAbilityActionTargetType: 7
+    afflictionType: 5
+  - heroAbilityActionId: 13
+    heroAbilityActionName: Divine Shield
+    heroAbilitydescription: Heals and protects all allies
+    hitChance: 1
+    actionType: 1
+    powerType: 0
+    power1: 0
+    power2: 0
+    powerFormula: 
     heroAbilityActionTargetType: 7
     afflictionType: 5
   AttackDuration: 0.5

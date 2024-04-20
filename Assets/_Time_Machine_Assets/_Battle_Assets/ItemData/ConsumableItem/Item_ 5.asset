@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 5
   m_EditorClassIdentifier: 
   displayName: Explosive Pie
-  description: A pie packed with explosive filling, capable of dealing 40 points
-    of damage to enemies within a 10-unit radius.
+  description: A deceptively dangerous dessert that hits a random enemy for significant
+    damage, and envelops another in shadow.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -67,6 +67,29 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
+  - action: 0
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 40
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 2
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

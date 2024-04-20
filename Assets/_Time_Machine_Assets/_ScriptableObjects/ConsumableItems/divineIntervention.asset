@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: divineIntervention
   m_EditorClassIdentifier: 
   itemName: Divine Intervention
+  itemNickName: Healer|Mage
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: cb8d40f672e1b446884947f527248567, type: 2}
   itemClass: Paladin
+  itemClasses: 0000000002000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: e6094935b16dafd46840af7cb757c906, type: 3}
   healthBoost: 0
@@ -32,8 +34,8 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 2
-  description: A massive burst of divine energy, dealing 100 points of damage to
-    enemies within a 10-unit radius and potentially stunning them for a long duration.
+  description: Heals all heroes by 50% of their max health and inflicts minor burns
+    to a random enemy.
   specialPowers: 
   areaOfEffectRadius: 10
   freezeDuration: 0
@@ -54,8 +56,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 2
-    heroAbilityActionName: Divine Intervention
-    heroAbilitydescription: 
+    heroAbilityActionName: Blessed Aid
+    heroAbilitydescription: Heals all heroes for 50% health
     hitChance: 1
     actionType: 1
     powerType: 2
@@ -63,6 +65,17 @@ MonoBehaviour:
     power2: 0
     powerFormula: TARGET_MAX_HP/2
     heroAbilityActionTargetType: 7
+    afflictionType: 5
+  - heroAbilityActionId: 27
+    heroAbilityActionName: Hot Mess
+    heroAbilitydescription: Burns random enemy for 20 damage
+    hitChance: 1
+    actionType: 0
+    powerType: 0
+    power1: 20
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 2
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1183884577445174, guid: 20808be4addbd9c4e9cc9d468a0e9a48, type: 3}

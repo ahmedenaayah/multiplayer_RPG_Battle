@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 9
   m_EditorClassIdentifier: 
   displayName: Flaming Spear
-  description: A spear imbued with fiery magic, dealing 60 points of damage to enemies
-    within a 6-unit radius.
+  description: A spear that carries the wrath of fire, targeting a single villain
+    for high burn damage, followed by a thunderous electrocution.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -67,6 +67,29 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
+  - action: 0
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 50
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 4
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

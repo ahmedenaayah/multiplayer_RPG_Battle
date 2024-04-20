@@ -19,11 +19,11 @@ MonoBehaviour:
     actorType: 0
     icon: {fileID: 21300000, guid: e1caf7500ecd1bd47a9b4e145b734792, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: c0e70e8fe5e1c43838691a304719ea8c, type: 2}
-    - {fileID: 11400000, guid: 1e4a86281077d43b88482ee0ef9db70d, type: 2}
-    - {fileID: 11400000, guid: 316c9226856fb4ecf88a023d48296887, type: 2}
-    - {fileID: 11400000, guid: 936e04a007d4d408aad8a179eece933a, type: 2}
-    - {fileID: 11400000, guid: 4803dc2d953b74c8d86f321187c8989f, type: 2}
+    - {fileID: 11400000, guid: 34095389615844f59b1d087c6d031632, type: 2}
+    - {fileID: 11400000, guid: 0fae11d59225f467d95c16457fc9fb09, type: 2}
+    - {fileID: 11400000, guid: 68ae5751821a04cf2adf7dbd0502fff2, type: 2}
+    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 2
     maxHP: 70
@@ -148,7 +148,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 7
       heroAbilityActionName: Single Heal
-      heroAbilitydescription: '"Heals one selected hero"'
+      heroAbilitydescription: Heals one selected hero
       hitChance: 1
       actionType: 1
       powerType: 2
@@ -173,26 +173,28 @@ MonoBehaviour:
     heroEquipped: Plasma
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Doc
+    abilitiesDescription: Doc can heal only one hero at a time.
+    gemReward: 30
+    coinReward: 10
   - characterName: Sir Cedric the Valiant
     heroId: 2
     charaterPrefab: {fileID: 111886, guid: 10b8f8b81a78d2b488d260466a8883d3, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 3d5ebb33541cb43488834121759d1eb9, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 5ec6e98e76970450d8ff00ae5665bc02, type: 2}
-    - {fileID: 11400000, guid: 77c55d4c1034143f1aca5e9420764c96, type: 2}
-    - {fileID: 11400000, guid: b12a058419aa040c1864f585fc1af550, type: 2}
-    - {fileID: 11400000, guid: 8ba3491077c0b4b8ca3cf1b73b8cfbd1, type: 2}
-    - {fileID: 11400000, guid: d4fa9f35109fb408d9083f5416c6a039, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 3
     maxHP: 100
     age: 34
     era: The Age of Chivalry
     cost: 1500
-    characterClass: 8
+    characterClass: 12
     symbol: A silver lion on a crimson shield
     health: 100
     strength: 12
@@ -292,16 +294,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+    - heroAbilityActionId: 2
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 2
       afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -319,26 +321,28 @@ MonoBehaviour:
     heroEquipped: Memoria
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Valiant
+    abilitiesDescription: Valiant can target and damage a single enemy with precision.
+    gemReward: 10
+    coinReward: 30
   - characterName: Gorath the Warbringer
     heroId: 3
     charaterPrefab: {fileID: 112422, guid: 8cd752dc36d412b4bba2efd06775153a, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 16a257c3566131c458188f2ba9b13c11, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 36ae52933e47c4e1995db9eb4383f44a, type: 2}
-    - {fileID: 11400000, guid: af10af8642e8a4406b7f5ae58e82be37, type: 2}
-    - {fileID: 11400000, guid: 569c9226476f1437eaba015929b129e7, type: 2}
-    - {fileID: 11400000, guid: e417d8ab2f1bc4a199d5df6f9895c13c, type: 2}
-    - {fileID: 11400000, guid: 01cef3598d3d04ec896e33ee1b12c99d, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 4
     maxHP: 105
     age: 41
     era: The Sundered Lands
     cost: 2000
-    characterClass: 4
+    characterClass: 12
     symbol: Two crossed axes over a mountain
     health: 120
     strength: 14
@@ -442,7 +446,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -467,26 +471,28 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Warbringer
+    abilitiesDescription: Warbringer unleashes fury to damage all enemies in battle.
+    gemReward: 10
+    coinReward: 35
   - characterName: Ariella of the Crystal Spire
     heroId: 4
     charaterPrefab: {fileID: 131680, guid: 11ffba29df14c054aa5a2695b18e9f59, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: 36b99c8b5583dff4a95139604355a831, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 9b95d4847fac941b387290bfa98ff896, type: 2}
-    - {fileID: 11400000, guid: c346f8e09f14441cb8d7679a8822ed3d, type: 2}
-    - {fileID: 11400000, guid: 62da8162734b04b5aa072450688ea01a, type: 2}
-    - {fileID: 11400000, guid: 865b2c88b21104d83b165151e5548032, type: 2}
-    - {fileID: 11400000, guid: 0667b0de9ccda4e56be05528bcc2bdea, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 828fc4ad4011a4dae9ac26447156ef55, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 85
     age: 124
     era: The Twilight Eon
     cost: 2500
-    characterClass: 10
+    characterClass: 33
     symbol: A radiant gem encased in silver vine
     health: 85
     strength: 7
@@ -591,7 +597,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 15
       heroAbilityActionName: Chaos Orb
-      heroAbilitydescription: '"Casts random status effect"'
+      heroAbilitydescription: Casts random status effect
       hitChance: 1
       actionType: 3
       powerType: 0
@@ -616,26 +622,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
-  - characterName: Zeta-5, Sentinel of the Nexus
+    characterNickName: Crystal
+    abilitiesDescription: Crystal can cast a slowness curse reducing enemy speed
+      by 50%.
+    gemReward: 10
+    coinReward: 40
+  - characterName: Zeta-5 Sentinel of the Nexus
     heroId: 5
     charaterPrefab: {fileID: 1112095941276756, guid: 9173cd04cd0fa7d478bdcc707b3aab84, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: a73375b71614c7b48b315bab37f5551b, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 2d5c1b24b44a141a7863d362eba8e0c2, type: 2}
-    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
-    - {fileID: 11400000, guid: 0fae11d59225f467d95c16457fc9fb09, type: 2}
-    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
-    - {fileID: 11400000, guid: 9139b7e67d0ad41d4add05800b18ea3a, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 2
     maxHP: 90
     age: 200
     era: The Epoch of Infinity
     cost: 3000
-    characterClass: 20
+    characterClass: 33
     symbol: A glowing orb encircled by a ring of binary code
     health: 110
     strength: 13
@@ -744,7 +753,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -769,26 +778,28 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Nexus
+    abilitiesDescription: Nexus focuses to deliver powerful blows to a single enemy.
+    gemReward: 10
+    coinReward: 45
   - characterName: Marshal James 'Ironside' Corbett
     heroId: 6
     charaterPrefab: {fileID: 1040643676778012, guid: 15a550206f811c346b37f3a3f4495178, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: b9856edba25a56e45bc5273a6d2a1c8e, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 4b7d246447b7f4dc58c44c2c436b9579, type: 2}
-    - {fileID: 11400000, guid: 1c4a31bb691e6425fb06be044334a7ff, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
     - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
-    - {fileID: 11400000, guid: e914b8ae328194b3bad56d69dcbd8dae, type: 2}
-    - {fileID: 11400000, guid: 19e8ce1c62f884fe6bab9377eb9bd18d, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 1
     maxHP: 95
     age: 36
     era: The Frontier Epoch
     cost: 2200
-    characterClass: 21
+    characterClass: 12
     symbol: A silver star with two crossed revolvers beneath
     health: 90
     strength: 15
@@ -890,17 +901,17 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 0
-      heroAbilityActionName: 
-      heroAbilitydescription: 
-      hitChance: 0
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Mighty Blow
+      heroAbilitydescription: Delivers significant damage
+      hitChance: 1
       actionType: 0
-      powerType: 0
+      powerType: 2
       power1: 0
       power2: 0
-      powerFormula: 
-      heroAbilityActionTargetType: 0
-      afflictionType: 0
+      powerFormula: CASTER_ATTACK
+      heroAbilityActionTargetType: 2
+      afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -917,19 +928,21 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Ironside
+    abilitiesDescription: Ironside deals significant damage to a random enemy.
+    gemReward: 10
+    coinReward: 50
   - characterName: Eliana the Sage
     heroId: 7
     charaterPrefab: {fileID: 1188022232007446, guid: 63c8d29e2141cad4d8cb0b3c8294778e, type: 3}
     actorType: 0
     icon: {fileID: 21300000, guid: a361e18b3d296674b8b0480f06cd8abe, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 4c0a178c818364ed9a4e81cdf24d5428, type: 2}
-    - {fileID: 11400000, guid: 638e30fe6eddc450a8e34c0600179317, type: 2}
-    - {fileID: 11400000, guid: d23a6f6466ec548e2ae1571ffda571a9, type: 2}
-    - {fileID: 11400000, guid: b54d7d42dd7e64e7e82625d8149f66f1, type: 2}
-    - {fileID: 11400000, guid: a11f1cce2d94d4dfa8200790dd992944, type: 2}
+    - {fileID: 11400000, guid: 34095389615844f59b1d087c6d031632, type: 2}
+    - {fileID: 11400000, guid: 47561c41b752348cbb300d7eeaf3fc8f, type: 2}
+    - {fileID: 11400000, guid: 0426af45a0853471c8a967033de5e567, type: 2}
+    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 100
@@ -1043,7 +1056,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 6
       heroAbilityActionName: Mass Healing
-      heroAbilitydescription: '"Restores health to all heroes"'
+      heroAbilitydescription: Restores health to all heroes
       hitChance: 1
       actionType: 1
       powerType: 2
@@ -1068,26 +1081,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Sage
+    abilitiesDescription: Sage provides healing to all heroes ensuring their continued
+      fighting capability.
+    gemReward: 35
+    coinReward: 15
   - characterName: Madeline 'Quickdraw' Boone
     heroId: 8
     charaterPrefab: {fileID: 1506550050545096, guid: 24362449162558a49bc6904c0fda923a, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: 7b5b1123b6a37a041acd3feba576cb4d, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: a11f1cce2d94d4dfa8200790dd992944, type: 2}
-    - {fileID: 11400000, guid: b54d7d42dd7e64e7e82625d8149f66f1, type: 2}
-    - {fileID: 11400000, guid: 4882fb7bc2a264ae2a9eecd2dfafdc19, type: 2}
-    - {fileID: 11400000, guid: d23a6f6466ec548e2ae1571ffda571a9, type: 2}
-    - {fileID: 11400000, guid: 638e30fe6eddc450a8e34c0600179317, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 4
     maxHP: 105
     age: 28
     era: The Era of Revolvers
     cost: 1900
-    characterClass: 22
+    characterClass: 33
     symbol: A silver bullet encased in flame
     health: 88
     strength: 17
@@ -1194,8 +1210,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1220,26 +1236,28 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Quickdraw
+    abilitiesDescription: Quickdraw's shots can randomly hit any enemy.
+    gemReward: 10
+    coinReward: 55
   - characterName: Victoria 'Vex' Sterling
     heroId: 9
     charaterPrefab: {fileID: 165542, guid: b18f8b4669bd235479d8699c07b1020d, type: 3}
     actorType: 1
     icon: {fileID: 21300000, guid: 08172e2accea8764296386fe62b28cb0, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: e914b8ae328194b3bad56d69dcbd8dae, type: 2}
-    - {fileID: 11400000, guid: 1c4a31bb691e6425fb06be044334a7ff, type: 2}
-    - {fileID: 11400000, guid: 8ba3491077c0b4b8ca3cf1b73b8cfbd1, type: 2}
-    - {fileID: 11400000, guid: 47561c41b752348cbb300d7eeaf3fc8f, type: 2}
-    - {fileID: 11400000, guid: d54a0265d1d164d709f22fc86e06efb1, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 2
     maxHP: 110
     age: 30
     era: The Modern Age
     cost: 2400
-    characterClass: 23
+    characterClass: 33
     symbol: A magnifying glass crossed with a skyscraper
     health: 82
     strength: 18
@@ -1348,7 +1366,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 13
       heroAbilityActionName: Exhaustion Hex
-      heroAbilitydescription: '"Reduces enemy''s energy"'
+      heroAbilitydescription: Reduces enemy's energy
       hitChance: 0.7
       actionType: 3
       powerType: 0
@@ -1359,7 +1377,7 @@ MonoBehaviour:
       afflictionType: 5
     - heroAbilityActionId: 14
       heroAbilityActionName: Slow Trap
-      heroAbilitydescription: '"Decreases enemy speed"'
+      heroAbilitydescription: Decreases enemy speed
       hitChance: 0.25
       actionType: 3
       powerType: 0
@@ -1384,26 +1402,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Vex
+    abilitiesDescription: Vex can cast spells to confuse or tire opponents potentially
+      making them attack their allies or weakening their combat abilities.
+    gemReward: 40
+    coinReward: 20
   - characterName: Tristan 'Pathfinder' Hale
     heroId: 10
     charaterPrefab: {fileID: 139570, guid: 6ff9e4b8027e4b54ba8cccf95fad6052, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 7e6ff92d4e457134183325ff3b016e93, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 1c676cc63c6e74ae4a3310bb915984db, type: 2}
-    - {fileID: 11400000, guid: 457d7bfed995b45cb956f29b187cb0e7, type: 2}
-    - {fileID: 11400000, guid: 264767f3df1ed465aa80444c2964a117, type: 2}
-    - {fileID: 11400000, guid: d8ee668a8e462494db919847eaad0234, type: 2}
-    - {fileID: 11400000, guid: 7730e9259c11e4b29b6d1ad288cd4cba, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 4
     maxHP: 115
     age: 35
     era: The Age of the Wandering
     cost: 2300
-    characterClass: 24
+    characterClass: 12
     symbol: A hawk in flight over an open plain
     health: 95
     strength: 19
@@ -1511,7 +1532,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1536,26 +1557,28 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Pathfinder
+    abilitiesDescription: Pathfinder strikes all enemies with ranged precision.
+    gemReward: 10
+    coinReward: 60
   - characterName: Elara the Artisan
     heroId: 11
     charaterPrefab: {fileID: 1279540086164470, guid: 1ce018254c84fda46ba5da21046e614e, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 75bbdf30d66e91749968caaad4f5f3cb, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 1c676cc63c6e74ae4a3310bb915984db, type: 2}
-    - {fileID: 11400000, guid: 264767f3df1ed465aa80444c2964a117, type: 2}
-    - {fileID: 11400000, guid: 0426af45a0853471c8a967033de5e567, type: 2}
-    - {fileID: 11400000, guid: 457d7bfed995b45cb956f29b187cb0e7, type: 2}
-    - {fileID: 11400000, guid: daec4c54642704591a76c0117fcad904, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 120
     age: 24
     era: The Age of Renaissance
     cost: 1700
-    characterClass: 25
+    characterClass: 12
     symbol: An anvil and a hammer crossed over a gear
     health: 82
     strength: 20
@@ -1658,7 +1681,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1683,26 +1706,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Artisan
+    abilitiesDescription: Artisan focuses her skills to deliver a precise strike
+      to a single enemy.
+    gemReward: 10
+    coinReward: 65
   - characterName: Nathaniel 'Compass' Redford
     heroId: 12
     charaterPrefab: {fileID: 1664101817984758, guid: 099791a23777ad8479106c27268a4fd1, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: afb9d2c12656ff7448ae203a4a577954, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: c2e563a132be948dd97426c6f8c62964, type: 2}
-    - {fileID: 11400000, guid: 417709815f9064f2492bb9ee312b8b0e, type: 2}
     - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
-    - {fileID: 11400000, guid: 828fc4ad4011a4dae9ac26447156ef55, type: 2}
-    - {fileID: 11400000, guid: cb134cf632a90480b9237ca83fcb4d4f, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 125
     age: 28
     era: The Epoch of Discovery
     cost: 2000
-    characterClass: 26
+    characterClass: 12
     symbol: A compass rose with a gleaming star at its center
     health: 88
     strength: 21
@@ -1805,8 +1831,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1831,26 +1857,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Compass
+    abilitiesDescription: Compass's explorative shots randomly target enemies exploiting
+      their vulnerabilities.
+    gemReward: 10
+    coinReward: 70
   - characterName: Julian 'Diplomat' Maras
     heroId: 13
     charaterPrefab: {fileID: 1297717960451648, guid: 10b964f589d35eb4c8ed8441ddc13ceb, type: 3}
     actorType: 1
     icon: {fileID: 21300000, guid: caaa98b27a46d0f489de930f3719dc44, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: e5e8359648b974824872e13482228190, type: 2}
-    - {fileID: 11400000, guid: 391a02da6206347caba0d9d08a27269c, type: 2}
-    - {fileID: 11400000, guid: 18667b5a5a5754b6f80e4633c89cac72, type: 2}
-    - {fileID: 11400000, guid: 522fefb8a048a4497903a50ced127067, type: 2}
-    - {fileID: 11400000, guid: 1e987c1c84dc24b25a6183fe81672fc0, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 130
     age: 31
     era: The Age of Alliances
     cost: 2500
-    characterClass: 27
+    characterClass: 33
     symbol: A silver-tongued serpent wrapped around a golden scepter
     health: 80
     strength: 22
@@ -1959,7 +1988,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 13
       heroAbilityActionName: Exhaustion Hex
-      heroAbilitydescription: '"Reduces enemy''s energy"'
+      heroAbilitydescription: Reduces enemy's energy
       hitChance: 0.7
       actionType: 3
       powerType: 0
@@ -1984,26 +2013,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Diplomat
+    abilitiesDescription: Diplomat employs his negotiating skills to confuse an enemy
+      causing potential friendly fire incidents.
+    gemReward: 45
+    coinReward: 25
   - characterName: Sir Gareth the Vigilant
     heroId: 14
     charaterPrefab: {fileID: 119458, guid: a6ebdfa58063c6e40a19612fc9013404, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 5fdebadadb416c94e909f6ee40dd5e79, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 1e987c1c84dc24b25a6183fe81672fc0, type: 2}
-    - {fileID: 11400000, guid: c2e563a132be948dd97426c6f8c62964, type: 2}
-    - {fileID: 11400000, guid: 522fefb8a048a4497903a50ced127067, type: 2}
-    - {fileID: 11400000, guid: 18667b5a5a5754b6f80e4633c89cac72, type: 2}
-    - {fileID: 11400000, guid: 95ffee8eb1b65466aa456dadba593404, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 135
     age: 40
     era: The Epoch of Heroes
     cost: 2800
-    characterClass: 8
+    characterClass: 12
     symbol: A phoenix rising from flames upon a shield
     health: 100
     strength: 23
@@ -2111,7 +2143,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2136,19 +2168,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Vigilant
+    abilitiesDescription: Vigilant defends his allies with a focused attack on a
+      single foe showcasing his knightly prowess.
+    gemReward: 10
+    coinReward: 75
   - characterName: Bromir Stoneheart
     heroId: 15
     charaterPrefab: {fileID: 147178, guid: cb4c55143b7840648a254f9d2288de23, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: bcf156b1f38e8c54887ecea049bbc360, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 569c9226476f1437eaba015929b129e7, type: 2}
-    - {fileID: 11400000, guid: 17f4c0b9accbe45e08aacaad20405a1e, type: 2}
-    - {fileID: 11400000, guid: e417d8ab2f1bc4a199d5df6f9895c13c, type: 2}
-    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
-    - {fileID: 11400000, guid: 01cef3598d3d04ec896e33ee1b12c99d, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 140
@@ -2260,7 +2295,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2285,26 +2320,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Stoneheart
+    abilitiesDescription: Stoneheart channels his inner strength to inflict damage
+      on all enemies simultaneously.
+    gemReward: 10
+    coinReward: 80
   - characterName: Lia 'Swiftwind' Eversong
     heroId: 16
     charaterPrefab: {fileID: 1073265682936482, guid: 4d9a3b480cf51eb4093430526a91b618, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: 954a67f940f929c4ab8ba4332698eb8e, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: af10af8642e8a4406b7f5ae58e82be37, type: 2}
-    - {fileID: 11400000, guid: e417d8ab2f1bc4a199d5df6f9895c13c, type: 2}
-    - {fileID: 11400000, guid: 36ae52933e47c4e1995db9eb4383f44a, type: 2}
-    - {fileID: 11400000, guid: 569c9226476f1437eaba015929b129e7, type: 2}
-    - {fileID: 11400000, guid: 17f4c0b9accbe45e08aacaad20405a1e, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 145
     age: 22
     era: The Age of Exploration
     cost: 1900
-    characterClass: 30
+    characterClass: 33
     symbol: A swift horse against a backdrop of a rising sun
     health: 85
     strength: 25
@@ -2415,8 +2453,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2441,26 +2479,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Swiftwind
+    abilitiesDescription: Swiftwind's agile attacks randomly strike enemies reflecting
+      her swift scouting skills.
+    gemReward: 10
+    coinReward: 85
   - characterName: Sir Alden the Guardian
     heroId: 17
     charaterPrefab: {fileID: 1464560505294906, guid: e4cd5d747323c1549a4f33f5d1b43648, type: 3}
-    actorType: 2
+    actorType: 0
     icon: {fileID: 21300000, guid: 22d1502432c6edb488e5afb88f58fc1b, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: df832af0455d04fd6a6e35bca1d335b0, type: 2}
-    - {fileID: 11400000, guid: 36b0ab05b01b041199a835945e929def, type: 2}
-    - {fileID: 11400000, guid: b6f704a1c8b224d0588b10e7f9d79a3c, type: 2}
-    - {fileID: 11400000, guid: 7fdbfe52b0f7640c593e0904297da0af, type: 2}
-    - {fileID: 11400000, guid: 58626420d4fe74492aa2ca34b8d9107a, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 150
     age: 34
     era: The Age of Legends
     cost: 3000
-    characterClass: 10
+    characterClass: 11
     symbol: A shield emblazoned with a green, flourishing tree
     health: 110
     strength: 26
@@ -2568,7 +2609,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2593,26 +2634,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Guardian
+    abilitiesDescription: Guardian delivers a powerful blow to a single enemy protecting
+      his allies through focused defense.
+    gemReward: 10
+    coinReward: 90
   - characterName: Evelyn 'Trailblazer' Hawke
     heroId: 18
     charaterPrefab: {fileID: 1876497922086962, guid: 7aad5b0274fd2894eafec31a58e26a32, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: be9b7c45cb8bcd245beaa5e792e7823a, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: ef1f6b0f775d84e8cbc3f579a97d448a, type: 2}
-    - {fileID: 11400000, guid: dfe03b7f82cd848de91c25676628136e, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
     - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
     - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
-    - {fileID: 11400000, guid: 3333197dbcc14427a94d4f31ef51f7c1, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 155
     age: 24
     era: Era of Discovery
     cost: 8000
-    characterClass: 30
+    characterClass: 12
     symbol: A swift arrow over a field of green
     health: 90
     strength: 27
@@ -2701,8 +2745,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2727,26 +2771,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Trailblazer
+    abilitiesDescription: Trailblazer's pioneering spirit enables her to randomly
+      target and disrupt enemy formations with her attacks.
+    gemReward: 10
+    coinReward: 95
   - characterName: Lia 'Nimbleleaf' Greenwillow
     heroId: 19
     charaterPrefab: {fileID: 1832220664399794, guid: 7d8f04e4e7ef6f44b9263618513889d6, type: 3}
-    actorType: 2
+    actorType: 0
     icon: {fileID: 21300000, guid: 4f3c8663134e01746808c38c43bea797, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 831eefb5fda814afab11bcdb2fc9a056, type: 2}
-    - {fileID: 11400000, guid: 0f654e84a7a4f43b9a8e9a75c00f6068, type: 2}
-    - {fileID: 11400000, guid: e6b8c40296845404380a0401113886d9, type: 2}
-    - {fileID: 11400000, guid: 2d9a6f20e3532473b9b25281ae2b9ed9, type: 2}
-    - {fileID: 11400000, guid: 530a12eb35f754421802b8f95b60b4aa, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 160
     age: 24
     era: Era of Discovery
     cost: 8000
-    characterClass: 30
+    characterClass: 11
     symbol: A swift arrow over a field of green
     health: 90
     strength: 28
@@ -2835,8 +2882,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2861,26 +2908,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Nimbleleaf
+    abilitiesDescription: Nimbleleaf's quick movements allow her to randomly damage
+      enemies with unpredictable strikes.
+    gemReward: 10
+    coinReward: 100
   - characterName: Thane Kael Oathkeeper
     heroId: 20
     charaterPrefab: {fileID: 140428, guid: 1a114115d90d1424e81192fb8e9d1707, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: c4dd3a9878fd8f24fbf35087ae2d675d, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 2d9a6f20e3532473b9b25281ae2b9ed9, type: 2}
-    - {fileID: 11400000, guid: e6b8c40296845404380a0401113886d9, type: 2}
-    - {fileID: 11400000, guid: 530a12eb35f754421802b8f95b60b4aa, type: 2}
-    - {fileID: 11400000, guid: 26e53e2a3088a4fefb2f793b8361af59, type: 2}
-    - {fileID: 11400000, guid: 0f654e84a7a4f43b9a8e9a75c00f6068, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 165
     age: 45
     era: The Sundered Realms
     cost: 3200
-    characterClass: 29
+    characterClass: 33
     symbol: A wolf's head superimposed on a pair of crossed swords
     health: 115
     strength: 29
@@ -2980,7 +3030,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3005,26 +3055,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Oathkeeper
+    abilitiesDescription: Oathkeeper unleashes his arcane wrath damaging all enemies
+      with a burst of magical energy.
+    gemReward: 15
+    coinReward: 100
   - characterName: Marcus Valeran
     heroId: 21
     charaterPrefab: {fileID: 1802106617107410, guid: d92135ad358905d4fb49fde6b090a7bd, type: 3}
-    actorType: 2
+    actorType: 0
     icon: {fileID: 21300000, guid: 5613d80bfaacc664faf86e1569ecbd7d, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: e6b8c40296845404380a0401113886d9, type: 2}
-    - {fileID: 11400000, guid: bf78c8179a00f48debf4cbe0e4a0fd92, type: 2}
-    - {fileID: 11400000, guid: 26e53e2a3088a4fefb2f793b8361af59, type: 2}
-    - {fileID: 11400000, guid: 0f654e84a7a4f43b9a8e9a75c00f6068, type: 2}
-    - {fileID: 11400000, guid: 831eefb5fda814afab11bcdb2fc9a056, type: 2}
+    - {fileID: 11400000, guid: 34095389615844f59b1d087c6d031632, type: 2}
+    - {fileID: 11400000, guid: 0fae11d59225f467d95c16457fc9fb09, type: 2}
+    - {fileID: 11400000, guid: 68ae5751821a04cf2adf7dbd0502fff2, type: 2}
+    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 170
     age: 38
     era: The Age of Kings
     cost: 3100
-    characterClass: 8
+    characterClass: 11
     symbol: A stoic lion rampant on a field of stars
     health: 115
     strength: 30
@@ -3123,7 +3176,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3148,26 +3201,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Valeran
+    abilitiesDescription: Valeran stands firm delivering decisive strikes to a single
+      adversary with knightly precision.
+    gemReward: 15
+    coinReward: 105
   - characterName: Aeliana Whisperwind
     heroId: 22
     charaterPrefab: {fileID: 1650546493241158, guid: 34afac1353c69ea4781a55e29a16ce13, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: a367733e55f2f004997c0a0f29c43796, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 354ac79cbd1e640c1a91fc8639d3f0f8, type: 2}
-    - {fileID: 11400000, guid: 2903edccb42c14f68ab6b6b79b027e73, type: 2}
-    - {fileID: 11400000, guid: 0d3180e022f87438ab99a60fd3f5db41, type: 2}
-    - {fileID: 11400000, guid: 5719a9c70e3f74d5cac11e5fb7bf45a6, type: 2}
-    - {fileID: 11400000, guid: 8dedf1b1544994489a758f92f256c561, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 175
     age: 27
     era: The Veiled Epoch
     cost: 2100
-    characterClass: 24
+    characterClass: 33
     symbol: A silver hawk in flight over a silent forest
     health: 95
     strength: 31
@@ -3272,8 +3328,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3298,26 +3354,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Whisperwind
+    abilitiesDescription: Whisperwind's sharpshooting skills enable her to hit random
+      targets with deadly accuracy.
+    gemReward: 15
+    coinReward: 110
   - characterName: Cassidy 'Red' Mercer
     heroId: 23
     charaterPrefab: {fileID: 107314, guid: 841e8e4f1a54c754396b7559d1cc6fad, type: 3}
     actorType: 1
     icon: {fileID: 21300000, guid: c48a224d1de221e459128ed640395a5d, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: a7f321361ce464f2cb58e3e5d6a2dfbc, type: 2}
-    - {fileID: 11400000, guid: f1a018f90c50f4efd82fcf82db25f214, type: 2}
-    - {fileID: 11400000, guid: 354ac79cbd1e640c1a91fc8639d3f0f8, type: 2}
-    - {fileID: 11400000, guid: 5719a9c70e3f74d5cac11e5fb7bf45a6, type: 2}
-    - {fileID: 11400000, guid: d98cdd8955e644af2affdcc4c1fea5cf, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 180
     age: 26
     era: The Digital Renaissance
     cost: 2000
-    characterClass: 31
+    characterClass: 33
     symbol: A cybernetic phoenix rising from a circuit board
     health: 80
     strength: 32
@@ -3423,7 +3482,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 13
       heroAbilityActionName: Exhaustion Hex
-      heroAbilitydescription: '"Reduces enemy''s energy"'
+      heroAbilitydescription: Reduces enemy's energy
       hitChance: 0.7
       actionType: 3
       powerType: 0
@@ -3448,26 +3507,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Red
+    abilitiesDescription: Techno uses advanced gadgets to disorient enemies causing
+      confusion among their ranks.
+    gemReward: 50
+    coinReward: 30
   - characterName: Nathan 'Trailseeker' Drake
     heroId: 24
     charaterPrefab: {fileID: 183828, guid: 5f6cbb0f4dd572e47ab1ee6c2a3a36d1, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 8d19976dd775cce429d58e0b0a80cc2e, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: a7f321361ce464f2cb58e3e5d6a2dfbc, type: 2}
-    - {fileID: 11400000, guid: f1a018f90c50f4efd82fcf82db25f214, type: 2}
-    - {fileID: 11400000, guid: 8dedf1b1544994489a758f92f256c561, type: 2}
-    - {fileID: 11400000, guid: 2903edccb42c14f68ab6b6b79b027e73, type: 2}
-    - {fileID: 11400000, guid: 354ac79cbd1e640c1a91fc8639d3f0f8, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 185
     age: 35
     era: The New Age of Discovery
     cost: 2300
-    characterClass: 26
+    characterClass: 12
     symbol: An ancient coin with a compass engraved on its face
     health: 88
     strength: 33
@@ -3573,8 +3635,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3599,26 +3661,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Trailseeker
+    abilitiesDescription: Trailseeker's explorative instincts allow him to launch
+      unpredictable attacks on random foes.
+    gemReward: 15
+    coinReward: 115
   - characterName: Brom Ironfist
     heroId: 25
     charaterPrefab: {fileID: 1209543301476556, guid: 953667ada6702494d8d9c1a11b7c9142, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: bd13dfb69fd1cb84da77dc9795865203, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 2349d50918f3e4219a4f0ccb5d25a1a9, type: 2}
-    - {fileID: 11400000, guid: 433bc7269b94a4580b55d17117c47c73, type: 2}
-    - {fileID: 11400000, guid: 15fc894a535c346e19fb65bf1a668f77, type: 2}
-    - {fileID: 11400000, guid: 49200eeb187a04449b7b356708eb957b, type: 2}
-    - {fileID: 11400000, guid: 2d9f77dd1986840c88cb027c657eebf8, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 190
     age: 132
     era: Era of Deep Delving
     cost: 2700
-    characterClass: 29
+    characterClass: 12
     symbol: An anvil surrounded by arcane runes
     health: 120
     strength: 34
@@ -3716,7 +3781,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3741,26 +3806,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Ironfist
+    abilitiesDescription: Ironfist wields his immense strength to inflict damage
+      on all enemies showcasing his battlefield control.
+    gemReward: 15
+    coinReward: 120
   - characterName: Seraphina Emberfell
     heroId: 26
     charaterPrefab: {fileID: 1290725874115128, guid: 071b4da7cfff18347a371c677585b749, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: d6c1fb8d9dcd5724d9e5ebc05c6958ca, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 433bc7269b94a4580b55d17117c47c73, type: 2}
-    - {fileID: 11400000, guid: e822d97c5be9246ac98b55481b75e9e8, type: 2}
-    - {fileID: 11400000, guid: 2349d50918f3e4219a4f0ccb5d25a1a9, type: 2}
-    - {fileID: 11400000, guid: 763dfca5f18eb4e8497ec906a46fd2d9, type: 2}
-    - {fileID: 11400000, guid: 15fc894a535c346e19fb65bf1a668f77, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 195
     age: 32
     era: The Age of Ashes
     cost: 2600
-    characterClass: 12
+    characterClass: 33
     symbol: A phoenix rising from flames
     health: 100
     strength: 35
@@ -3853,17 +3921,17 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 0
-      heroAbilityActionName: 
-      heroAbilitydescription: 
-      hitChance: 0
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Mighty Blow
+      heroAbilitydescription: Delivers significant damage
+      hitChance: 1
       actionType: 0
-      powerType: 0
+      powerType: 2
       power1: 0
       power2: 0
-      powerFormula: 
-      heroAbilityActionTargetType: 0
-      afflictionType: 0
+      powerFormula: CASTER_ATTACK
+      heroAbilityActionTargetType: 2
+      afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -3880,26 +3948,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Emberfell
+    abilitiesDescription: Emberfell channels her fierce energy to deal significant
+      damage to a random enemy.
+    gemReward: 15
+    coinReward: 125
   - characterName: Grimar Frostbeard
     heroId: 27
     charaterPrefab: {fileID: 182532, guid: 7ddd5b27ab7654c40949fb96e05807cf, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 9b8305b766b3716499305ddf76ef5917, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 49200eeb187a04449b7b356708eb957b, type: 2}
-    - {fileID: 11400000, guid: 763dfca5f18eb4e8497ec906a46fd2d9, type: 2}
-    - {fileID: 11400000, guid: 2349d50918f3e4219a4f0ccb5d25a1a9, type: 2}
-    - {fileID: 11400000, guid: fcc6d4f0fed514fe6ac9c28e8cd271db, type: 2}
-    - {fileID: 11400000, guid: 2d9f77dd1986840c88cb027c657eebf8, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 200
     age: 147
     era: The Icy Epoch
     cost: 2800
-    characterClass: 4
+    characterClass: 12
     symbol: Two crossed axes over a mountain
     health: 130
     strength: 36
@@ -3998,7 +4069,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -4023,19 +4094,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Frostbeard
+    abilitiesDescription: Frostbeard uses his seasoned warrior skills to deliver
+      a powerful strike to a single enemy.
+    gemReward: 15
+    coinReward: 130
   - characterName: Liam Sunward
     heroId: 28
     charaterPrefab: {fileID: 1017586554783874, guid: 757a35894f2fe494dbce37fef717ec21, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 4a2ed09aba272874fb5f84ad28d286a6, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 2703d3cfc8e4148b6800027324c3a9a7, type: 2}
-    - {fileID: 11400000, guid: 36ae52933e47c4e1995db9eb4383f44a, type: 2}
-    - {fileID: 11400000, guid: 569c9226476f1437eaba015929b129e7, type: 2}
-    - {fileID: 11400000, guid: 01cef3598d3d04ec896e33ee1b12c99d, type: 2}
-    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 205
@@ -4147,7 +4221,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -4172,26 +4246,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Sunward
+    abilitiesDescription: Sunward commands the battlefield with radiant fury damaging
+      all enemies with his strategic might.
+    gemReward: 15
+    coinReward: 135
   - characterName: Evelyn Greycastle
     heroId: 29
     charaterPrefab: {fileID: 1648894326030724, guid: 64248d7556eb9e14a8ec891a7189d23a, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: 17c94bfcabac9274f91be3d2c21a818d, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 5a293bd1a3d5f44b5bf00a50594dfe95, type: 2}
-    - {fileID: 11400000, guid: 9f199d78a1b484ed7ab56a938f123bb0, type: 2}
-    - {fileID: 11400000, guid: e5e8359648b974824872e13482228190, type: 2}
-    - {fileID: 11400000, guid: 417709815f9064f2492bb9ee312b8b0e, type: 2}
-    - {fileID: 11400000, guid: 1e987c1c84dc24b25a6183fe81672fc0, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 210
     age: 24
     era: Era of Sanctity
     cost: 2400
-    characterClass: 10
+    characterClass: 33
     symbol: A lion's head over a shield
     health: 110
     strength: 38
@@ -4295,8 +4372,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -4321,19 +4398,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Greycastle
+    abilitiesDescription: Greycastle's tactical acumen allows her to strike unpredictably
+      across the battlefield targeting foes with precision.
+    gemReward: 15
+    coinReward: 140
   - characterName: "Finnian \u2018Seabreaker\u2019 Thorne"
     heroId: 30
     charaterPrefab: {fileID: 180246, guid: 4fd72ede44298284b89704ad0b9dedad, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: faa9ca045e32e0049b73bdfcd5f11b0f, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: ffc46436ed14c49ffb6ee3ce2e5bc7b0, type: 2}
-    - {fileID: 11400000, guid: 4803dc2d953b74c8d86f321187c8989f, type: 2}
-    - {fileID: 11400000, guid: 936e04a007d4d408aad8a179eece933a, type: 2}
-    - {fileID: 11400000, guid: 1e4a86281077d43b88482ee0ef9db70d, type: 2}
-    - {fileID: 11400000, guid: c0e70e8fe5e1c43838691a304719ea8c, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 215
@@ -4438,7 +4518,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -4463,26 +4543,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Seabreaker
+    abilitiesDescription: Seabreaker's stormy wrath engulfs all enemies in battle
+      reflecting his mastery of naval combat.
+    gemReward: 15
+    coinReward: 145
   - characterName: Akari Windblade
     heroId: 31
     charaterPrefab: {fileID: 142674, guid: bdada2a617695db4f84095cb35715a3d, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: 325e24e2ad9f43349b9ed045fcf52afe, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 1a9060f74ab82426b91458f860523428, type: 2}
-    - {fileID: 11400000, guid: 212233df0f195407ca37f2f6170344f5, type: 2}
-    - {fileID: 11400000, guid: 5173d08e67fc041029a30ab953e4536c, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
     - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
-    - {fileID: 11400000, guid: 4d154a8055b0144669a62d6bc8ae0e8a, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 220
     age: 27
     era: The Shogunate Epoch
     cost: 3000
-    characterClass: 12
+    characterClass: 33
     symbol: A cherry blossom against a crescent moon
     health: 98
     strength: 40
@@ -4581,7 +4664,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -4606,19 +4689,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Windblade
+    abilitiesDescription: Windblade channels the air's might to deliver a slicing
+      blow to a single enemy cutting through defenses with ease.
+    gemReward: 15
+    coinReward: 150
   - characterName: Sir Tristan Veil
     heroId: 32
     charaterPrefab: {fileID: 1141520575075298, guid: 5abb89308c635e14892303e34c77726c, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 8c70215b8c0a51b499f2f7cae482727c, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: a439aed7db9814810990a3799514bf16, type: 2}
-    - {fileID: 11400000, guid: 31d85207c684443a6858e6984d7cd75c, type: 2}
-    - {fileID: 11400000, guid: 31a60f037995846dda3ecabb41bd6090, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
     - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
-    - {fileID: 11400000, guid: 4640b247dbf6f4b3abbca23e0a328237, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 225
@@ -4732,7 +4818,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -4757,19 +4843,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Veil
+    abilitiesDescription: Veil focuses his martial prowess to deliver a powerful
+      strike to a single enemy.
+    gemReward: 15
+    coinReward: 155
   - characterName: Gareth Ironclad
     heroId: 33
     charaterPrefab: {fileID: 1111616552182794, guid: f89037950aa30d043a119f48c2aa5f3e, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: e7b409765fca9364586cae9498a1d50b, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: a435b7527ccaf4cfb8db78f637946d2f, type: 2}
-    - {fileID: 11400000, guid: 182101ee4dd804671908f8d1fa92e02b, type: 2}
-    - {fileID: 11400000, guid: cd1e99191d9a347edbc9f4636f539eee, type: 2}
-    - {fileID: 11400000, guid: ba76233b386fe44668ff87dc34a72540, type: 2}
-    - {fileID: 11400000, guid: e9d77d9fdeac14419808fcca79b8ec43, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 230
@@ -4876,7 +4965,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -4901,26 +4990,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Ironclad
+    abilitiesDescription: Ironclad wields his strength to inflict damage on all enemies
+      showcasing his battlefield control.
+    gemReward: 15
+    coinReward: 160
   - characterName: Bjorn Stormheart
     heroId: 34
     charaterPrefab: {fileID: 146822, guid: 4d2dad51c4104a64c92ad2c036c8f6cc, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: a17ca3fbe63c38e498301715357eb699, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 2d5c1b24b44a141a7863d362eba8e0c2, type: 2}
-    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
-    - {fileID: 11400000, guid: 0fae11d59225f467d95c16457fc9fb09, type: 2}
-    - {fileID: 11400000, guid: 9139b7e67d0ad41d4add05800b18ea3a, type: 2}
-    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 235
     age: 36
     era: The Viking Ascendancy
     cost: 2900
-    characterClass: 4
+    characterClass: 12
     symbol: Two axes crossed over a thundercloud
     health: 130
     strength: 43
@@ -5017,17 +5109,17 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 0
-      heroAbilityActionName: 
-      heroAbilitydescription: 
-      hitChance: 0
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Mighty Blow
+      heroAbilitydescription: Delivers significant damage
+      hitChance: 1
       actionType: 0
-      powerType: 0
+      powerType: 2
       power1: 0
       power2: 0
-      powerFormula: 
-      heroAbilityActionTargetType: 0
-      afflictionType: 0
+      powerFormula: CASTER_ATTACK
+      heroAbilityActionTargetType: 2
+      afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -5044,19 +5136,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
-  - characterName: Katsuro, the Jade Sentinel
+    characterNickName: Stormheart
+    abilitiesDescription: Stormheart channels his fierce energy to deal significant
+      damage to a random enemy.
+    gemReward: 15
+    coinReward: 165
+  - characterName: Katsuro the Jade Sentinel
     heroId: 35
     charaterPrefab: {fileID: 141740, guid: 53f27aab0f2572a499cc7b38e5e092a7, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: a63206fd974a94246858dfa9e3dbbdac, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 2d5c1b24b44a141a7863d362eba8e0c2, type: 2}
-    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
-    - {fileID: 11400000, guid: 78921503f13c749d391dc73e338b5eb7, type: 2}
-    - {fileID: 11400000, guid: 0fae11d59225f467d95c16457fc9fb09, type: 2}
-    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 240
@@ -5169,7 +5264,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -5194,19 +5289,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
-  - characterName: Tiberius, the Iron General
+    characterNickName: Sentinel
+    abilitiesDescription: Sentinel uses his disciplined technique to precisely strike
+      a single foe.
+    gemReward: 15
+    coinReward: 170
+  - characterName: Tiberius the Iron General
     heroId: 36
     charaterPrefab: {fileID: 145716, guid: 3827052637b90d34087ce42945162d23, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 861b612b907e03043b212720db02599d, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 95ffee8eb1b65466aa456dadba593404, type: 2}
-    - {fileID: 11400000, guid: 18667b5a5a5754b6f80e4633c89cac72, type: 2}
     - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
-    - {fileID: 11400000, guid: 522fefb8a048a4497903a50ced127067, type: 2}
-    - {fileID: 11400000, guid: 391a02da6206347caba0d9d08a27269c, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 245
@@ -5313,7 +5411,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -5338,26 +5436,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: General
+    abilitiesDescription: General commands the battlefield damaging all enemies with
+      his strategic might.
+    gemReward: 15
+    coinReward: 175
   - characterName: Eirik the Frostborn
     heroId: 37
     charaterPrefab: {fileID: 1120664368450518, guid: 99454aa1bd3d70344af7fb23aa28deb2, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: 3471f027e44b8ff4bb6d11bb2e5232b5, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 0800bc89bf61e416cb2896a9da4f3788, type: 2}
-    - {fileID: 11400000, guid: ccce66d682a7a46f7a5a25ee244f6f38, type: 2}
-    - {fileID: 11400000, guid: 812216dc6bf904e038d57232c0a001ff, type: 2}
-    - {fileID: 11400000, guid: 711ab9d04957f4dfe970013d8df6877d, type: 2}
-    - {fileID: 11400000, guid: 27cbca519fbec41e9bed5ebe85e721a9, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 250
     age: 34
     era: The Frozen Epoch
     cost: 2500
-    characterClass: 4
+    characterClass: 33
     symbol: A silver bear paw overlaid on a field of ice
     health: 120
     strength: 46
@@ -5454,8 +5555,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -5480,26 +5581,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Frostborn
+    abilitiesDescription: Frostborn unleashes his chilly wrath to randomly strike
+      enemies with icy precision.
+    gemReward: 15
+    coinReward: 180
   - characterName: Isabela the Seafarer
     heroId: 38
     charaterPrefab: {fileID: 102334, guid: 9f907d6996365d14f98f919ae28e1e7f, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: bafbc8814a690f34a944f0e0d2f18c3a, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 35f543404d22b40b280018972ce6f326, type: 2}
-    - {fileID: 11400000, guid: 2f37011f76bac4be4b823dd39dc39d8d, type: 2}
-    - {fileID: 11400000, guid: 3ab56e36c9002476284da336fa1fa888, type: 2}
-    - {fileID: 11400000, guid: 063535ed3047a42898decbaed5e40945, type: 2}
-    - {fileID: 11400000, guid: 798e718a8013140e2bbcbbded261b7b4, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 255
     age: 28
     era: The Golden Age of Sail
     cost: 3000
-    characterClass: 32
+    characterClass: 33
     symbol: A golden compass rose with a sapphire at its heart
     health: 100
     strength: 47
@@ -5598,7 +5702,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -5623,19 +5727,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Seafarer
+    abilitiesDescription: Seafarer commands the waves to damage all enemies showing
+      her mastery of naval combat.
+    gemReward: 15
+    coinReward: 185
   - characterName: Captain Eduardo Blacktide
     heroId: 39
     charaterPrefab: {fileID: 192002, guid: bc4987e2fb189ec4d96488b047577016, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: a1fda8f56d7bdf7428b00b183df7f7d4, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: ffc46436ed14c49ffb6ee3ce2e5bc7b0, type: 2}
-    - {fileID: 11400000, guid: 936e04a007d4d408aad8a179eece933a, type: 2}
-    - {fileID: 11400000, guid: 4803dc2d953b74c8d86f321187c8989f, type: 2}
-    - {fileID: 11400000, guid: c0e70e8fe5e1c43838691a304719ea8c, type: 2}
-    - {fileID: 11400000, guid: 316c9226856fb4ecf88a023d48296887, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 260
@@ -5747,7 +5854,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -5772,19 +5879,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Blacktide
+    abilitiesDescription: Blacktide focuses his pirate cunning to deliver a devastating
+      blow to a single enemy.
+    gemReward: 15
+    coinReward: 190
   - characterName: Thorne 'The Fox' Redwood
     heroId: 40
     charaterPrefab: {fileID: 153506, guid: 5e488cfd825ce044395037d93a9d8eb6, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: d1420e076e80f5149aded4d9d95d1bc0, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: ffc46436ed14c49ffb6ee3ce2e5bc7b0, type: 2}
-    - {fileID: 11400000, guid: 316c9226856fb4ecf88a023d48296887, type: 2}
-    - {fileID: 11400000, guid: 1e4a86281077d43b88482ee0ef9db70d, type: 2}
-    - {fileID: 11400000, guid: 4803dc2d953b74c8d86f321187c8989f, type: 2}
-    - {fileID: 11400000, guid: c0e70e8fe5e1c43838691a304719ea8c, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 265
@@ -5887,8 +5997,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -5913,19 +6023,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Fox
+    abilitiesDescription: Fox's cunning attacks allow him to strike randomly at enemies
+      mimicking the unpredictability of his namesake.
+    gemReward: 15
+    coinReward: 195
   - characterName: Julian 'The Strategist' Vale
     heroId: 41
     charaterPrefab: {fileID: 128674, guid: 471247d5cf89b2c46bcde0f08524197e, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 8d1335c60249b3d46a3e48ca443330cd, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 798e718a8013140e2bbcbbded261b7b4, type: 2}
-    - {fileID: 11400000, guid: 0800bc89bf61e416cb2896a9da4f3788, type: 2}
-    - {fileID: 11400000, guid: 711ab9d04957f4dfe970013d8df6877d, type: 2}
-    - {fileID: 11400000, guid: 3ab56e36c9002476284da336fa1fa888, type: 2}
-    - {fileID: 11400000, guid: 35f543404d22b40b280018972ce6f326, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 270
@@ -6026,7 +6139,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -6051,26 +6164,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Strategist
+    abilitiesDescription: Strategist uses his tactical acumen to inflict damage on
+      all enemies simultaneously orchestrating the battlefield with precision.
+    gemReward: 15
+    coinReward: 200
   - characterName: Nathan 'The Visionary' Pierce
     heroId: 42
     charaterPrefab: {fileID: 193394, guid: 8b753eb53206fd5498417a55a5868692, type: 3}
     actorType: 1
     icon: {fileID: 21300000, guid: 9fc8996afea767841bea0d097207fa96, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 0fae11d59225f467d95c16457fc9fb09, type: 2}
-    - {fileID: 11400000, guid: 78921503f13c749d391dc73e338b5eb7, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
     - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
-    - {fileID: 11400000, guid: 2d5c1b24b44a141a7863d362eba8e0c2, type: 2}
-    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 175
     age: 30
     era: Era of Progress
     cost: 9000
-    characterClass: 12
+    characterClass: 33
     symbol: A radiant lightbulb over a city skyline
     health: 100
     strength: 20
@@ -6170,7 +6286,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 14
       heroAbilityActionName: Slow Trap
-      heroAbilitydescription: '"Decreases enemy speed"'
+      heroAbilitydescription: Decreases enemy speed
       hitChance: 0.25
       actionType: 3
       powerType: 0
@@ -6195,26 +6311,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Visionary
+    abilitiesDescription: Visionary casts a spell to induce tiredness in an enemy
+      slowing their movements and diminishing their combat effectiveness.
+    gemReward: 55
+    coinReward: 35
   - characterName: Rico 'The Pathfinder' Vega
     heroId: 43
     charaterPrefab: {fileID: 178864, guid: 298b6af3224b899419309b7d9e05ace7, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: 5a6f1090dd5314741ab582a9f0369a6f, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 95ffee8eb1b65466aa456dadba593404, type: 2}
-    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
-    - {fileID: 11400000, guid: 522fefb8a048a4497903a50ced127067, type: 2}
-    - {fileID: 11400000, guid: 417709815f9064f2492bb9ee312b8b0e, type: 2}
-    - {fileID: 11400000, guid: 5a293bd1a3d5f44b5bf00a50594dfe95, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 275
     age: 34
     era: Age of Discovery
     cost: 12000
-    characterClass: 26
+    characterClass: 33
     symbol: A compass superimposed on a map
     health: 110
     strength: 51
@@ -6311,8 +6430,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -6337,19 +6456,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Pathfinder
+    abilitiesDescription: Pathfinder expertly navigates the battlefield to launch
+      surprise attacks on random foes.
+    gemReward: 15
+    coinReward: 205
   - characterName: Axel 'The Sentinel' Storm
     heroId: 44
     charaterPrefab: {fileID: 1938837853794670, guid: 30c23f6bcd4f35648bbfc61c9f671e51, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: c0b25564b36ea524d85897a595947b6f, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 40d4eff7b41214e92acb4cfe8817112f, type: 2}
-    - {fileID: 11400000, guid: 3862180bc86d24b6482ddf045652d179, type: 2}
-    - {fileID: 11400000, guid: f0b04eeaa053b4c378f3a8cba218e6cc, type: 2}
-    - {fileID: 11400000, guid: 0254286c86ded4e388eb13f2ca8fb960, type: 2}
-    - {fileID: 11400000, guid: 0e698ccdedd0e48dd8ce76208d19a419, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 280
@@ -6453,7 +6575,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -6478,26 +6600,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Sentinel
+    abilitiesDescription: Sentinel stands his ground delivering powerful strikes
+      to protect his allies from harm.
+    gemReward: 15
+    coinReward: 210
   - characterName: Vigil 'The Guardian' Lightbearer
     heroId: 45
     charaterPrefab: {fileID: 171874, guid: 8f6b0c88789bc024189afa8e609cf122, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 9f25efd9852e96a4cb3db535efecd4ff, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 1bdd7e04c862547cc8660862d20a5f71, type: 2}
     - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
-    - {fileID: 11400000, guid: 1368d8639cd1a4296b1d26248323d332, type: 2}
-    - {fileID: 11400000, guid: 9c40a2d62515243bda9e15802d6390a0, type: 2}
-    - {fileID: 11400000, guid: 68ae5751821a04cf2adf7dbd0502fff2, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 285
     age: 42
     era: Ancient Mystics
     cost: 16000
-    characterClass: 10
+    characterClass: 12
     symbol: A beacon shining over a fortress
     health: 145
     strength: 53
@@ -6590,7 +6715,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -6615,26 +6740,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Guardian
+    abilitiesDescription: Guardian commands the field with valor dealing damage to
+      all enemies in sight.
+    gemReward: 15
+    coinReward: 215
   - characterName: Rolan 'Swiftwind' Thorne
     heroId: 46
     charaterPrefab: {fileID: 1081611355395424, guid: 61c8455b95d3bfb42af9fe65cee9d8e5, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 558fe61d3b499e24b84f6b4878088c6f, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: f0b04eeaa053b4c378f3a8cba218e6cc, type: 2}
-    - {fileID: 11400000, guid: ffe20c8968ff0414280d62e786ab95e9, type: 2}
-    - {fileID: 11400000, guid: 1bdd7e04c862547cc8660862d20a5f71, type: 2}
-    - {fileID: 11400000, guid: 68ae5751821a04cf2adf7dbd0502fff2, type: 2}
-    - {fileID: 11400000, guid: 9c40a2d62515243bda9e15802d6390a0, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 290
     age: 29
     era: Age of Strife
     cost: 12000
-    characterClass: 15
+    characterClass: 12
     symbol: A swift red hawk in flight
     health: 110
     strength: 54
@@ -6731,17 +6859,17 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 0
-      heroAbilityActionName: 
-      heroAbilitydescription: 
-      hitChance: 0
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Mighty Blow
+      heroAbilitydescription: Delivers significant damage
+      hitChance: 1
       actionType: 0
-      powerType: 0
+      powerType: 2
       power1: 0
       power2: 0
-      powerFormula: 
-      heroAbilityActionTargetType: 0
-      afflictionType: 0
+      powerFormula: CASTER_ATTACK
+      heroAbilityActionTargetType: 2
+      afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -6758,19 +6886,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Swiftwind
+    abilitiesDescription: Swiftwind utilizes his quick reflexes to deal a heavy blow
+      to a random enemy demonstrating his rapid assault skills.
+    gemReward: 15
+    coinReward: 220
   - characterName: Kael 'Ironheart' Arden
     heroId: 47
     charaterPrefab: {fileID: 1782384603142300, guid: 32eb347f03c37014080d0c1fba9fae61, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 8098667e8e83ce54284341ef52dd53cf, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 417709815f9064f2492bb9ee312b8b0e, type: 2}
-    - {fileID: 11400000, guid: 1e987c1c84dc24b25a6183fe81672fc0, type: 2}
-    - {fileID: 11400000, guid: 391a02da6206347caba0d9d08a27269c, type: 2}
-    - {fileID: 11400000, guid: e5e8359648b974824872e13482228190, type: 2}
-    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 295
@@ -6875,7 +7006,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -6900,19 +7031,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Ironheart
+    abilitiesDescription: Ironheart enforces his will through a powerful strike to
+      a single enemy fortifying his allies' morale.
+    gemReward: 15
+    coinReward: 225
   - characterName: Bjorn 'Stormheart' Eriksson
     heroId: 48
     charaterPrefab: {fileID: 1978041737891688, guid: 830eb2bdeec3f2748985b1d3847d67ce, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 8b80aa403c5100b4f8798b3455cfa968, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
-    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
-    - {fileID: 11400000, guid: 3d6af00f3c34e4d528bed108ee4b8ca9, type: 2}
-    - {fileID: 11400000, guid: df55b57343112422dba791c6d12215ac, type: 2}
-    - {fileID: 11400000, guid: 23f1cbbb6c2b5460daf91cfa5d9eeb80, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 300
@@ -7012,7 +7146,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7037,19 +7171,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Stormheart
+    abilitiesDescription: Stormheart unleashes his tempestuous fury striking all
+      enemies with the force of a storm.
+    gemReward: 15
+    coinReward: 230
   - characterName: Edmund 'The Lionheart' Redmaine
     heroId: 49
     charaterPrefab: {fileID: 1746487477772876, guid: b5d4c07da841dd144bdf28adb111286b, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: b901188f52142c740a0ba831b9b9a7d9, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
-    - {fileID: 11400000, guid: 0fae11d59225f467d95c16457fc9fb09, type: 2}
-    - {fileID: 11400000, guid: 9139b7e67d0ad41d4add05800b18ea3a, type: 2}
-    - {fileID: 11400000, guid: 2d5c1b24b44a141a7863d362eba8e0c2, type: 2}
-    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 305
@@ -7156,7 +7293,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7181,26 +7318,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Lionheart
+    abilitiesDescription: Lionheart strikes with the courage of a king delivering
+      a powerful blow to a single enemy.
+    gemReward: 15
+    coinReward: 235
   - characterName: Edmund 'Oakheart' Bracken
     heroId: 50
     charaterPrefab: {fileID: 105566, guid: 81a28c375b28168439a9968612b54c17, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 04412c329fe166d4a9b3bd96d27c30d1, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 7b83113dfe62546a296154d43397a80f, type: 2}
-    - {fileID: 11400000, guid: 8dedf1b1544994489a758f92f256c561, type: 2}
-    - {fileID: 11400000, guid: 5719a9c70e3f74d5cac11e5fb7bf45a6, type: 2}
-    - {fileID: 11400000, guid: d98cdd8955e644af2affdcc4c1fea5cf, type: 2}
-    - {fileID: 11400000, guid: 354ac79cbd1e640c1a91fc8639d3f0f8, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 310
     age: 47
     era: Era of Enlightenment
     cost: 8500
-    characterClass: 3
+    characterClass: 12
     symbol: A sturdy oak with deep roots
     health: 135
     strength: 58
@@ -7294,7 +7434,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7319,26 +7459,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Oakheart
+    abilitiesDescription: Oakheart uses his enduring strength to damage all enemies
+      standing as steadfast as an oak.
+    gemReward: 15
+    coinReward: 240
   - characterName: Elara 'Dawnbringer' Sunshield
     heroId: 51
     charaterPrefab: {fileID: 1894328743908022, guid: 5d82e2f297ff1dd4bb44e0f66bb7402b, type: 3}
-    actorType: 2
+    actorType: 0
     icon: {fileID: 21300000, guid: c637f80552227d248afc3ff9eee87dc5, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 2d3e2654eebca4230815d9b889221601, type: 2}
-    - {fileID: 11400000, guid: a15944203b5524bb7ab8d746524f4505, type: 2}
-    - {fileID: 11400000, guid: b47b1a89ec6f8460e8e469758f73de26, type: 2}
     - {fileID: 11400000, guid: 34095389615844f59b1d087c6d031632, type: 2}
-    - {fileID: 11400000, guid: aebc974de5f414db7ae951119d3b2b20, type: 2}
+    - {fileID: 11400000, guid: 47561c41b752348cbb300d7eeaf3fc8f, type: 2}
+    - {fileID: 11400000, guid: 0426af45a0853471c8a967033de5e567, type: 2}
+    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 315
     age: 27
     era: Era of Enlightenment
     cost: 15000
-    characterClass: 10
+    characterClass: 11
     symbol: A radiant sunburst with a sword
     health: 135
     strength: 59
@@ -7431,8 +7574,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7457,26 +7600,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Dawnbringer
+    abilitiesDescription: Dawnbringer's attacks illuminate the battlefield randomly
+      striking enemies with the light of dawn.
+    gemReward: 15
+    coinReward: 245
   - characterName: Sir Aldric 'The Stoic' Blackheart
     heroId: 52
     charaterPrefab: {fileID: 169604, guid: 507f5dc602b42c549a32a51aa9236bb1, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 1c6d75e34cbcbb940898cff5673b4295, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
-    - {fileID: 11400000, guid: aebc974de5f414db7ae951119d3b2b20, type: 2}
-    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
-    - {fileID: 11400000, guid: df55b57343112422dba791c6d12215ac, type: 2}
-    - {fileID: 11400000, guid: 2d3e2654eebca4230815d9b889221601, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 320
     age: 37
     era: Era of Legends
     cost: 15000
-    characterClass: 8
+    characterClass: 12
     symbol: A black heart pierced by a silver sword
     health: 140
     strength: 60
@@ -7569,7 +7715,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7594,26 +7740,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Stoic
+    abilitiesDescription: Stoic targets his foes with a calm precision delivering
+      devastating blows with a single strike.
+    gemReward: 15
+    coinReward: 250
   - characterName: Eldric 'Greenstride' Farrow
     heroId: 53
     charaterPrefab: {fileID: 1430950555806150, guid: 63fa37b7e3d3d55419d5ef09d7f1ebf7, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: ecf1ab4a57f64b440be8f14381e298a3, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 2d5c1b24b44a141a7863d362eba8e0c2, type: 2}
-    - {fileID: 11400000, guid: 78921503f13c749d391dc73e338b5eb7, type: 2}
-    - {fileID: 11400000, guid: 0fae11d59225f467d95c16457fc9fb09, type: 2}
-    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
-    - {fileID: 11400000, guid: 9139b7e67d0ad41d4add05800b18ea3a, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 325
     age: 27
     era: Era of Verdant Mysteries
     cost: 14000
-    characterClass: 30
+    characterClass: 33
     symbol: An emerald leaf crossed by a silver arrow
     health: 100
     strength: 61
@@ -7706,8 +7855,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7732,26 +7881,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Greenstride
+    abilitiesDescription: Greenstride moves with the swiftness of the forest winds
+      randomly targeting enemies with his attacks.
+    gemReward: 15
+    coinReward: 255
   - characterName: Lia 'Silverwing' Valheart
     heroId: 54
     charaterPrefab: {fileID: 1608198229272546, guid: 68813e3f18422044094750f43ff6381b, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: 0587e8eb68655ce44a5357dc8a27a3c5, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 9139b7e67d0ad41d4add05800b18ea3a, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
     - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
-    - {fileID: 11400000, guid: 78921503f13c749d391dc73e338b5eb7, type: 2}
-    - {fileID: 11400000, guid: 0fae11d59225f467d95c16457fc9fb09, type: 2}
-    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 330
     age: 25
     era: Era of the Ascendant Order
     cost: 15000
-    characterClass: 12
+    characterClass: 33
     symbol: A soaring falcon against a full moon
     health: 135
     strength: 62
@@ -7839,17 +7991,17 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 0
-      heroAbilityActionName: 
-      heroAbilitydescription: 
-      hitChance: 0
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Mighty Blow
+      heroAbilitydescription: Delivers significant damage
+      hitChance: 1
       actionType: 0
-      powerType: 0
+      powerType: 2
       power1: 0
       power2: 0
-      powerFormula: 
-      heroAbilityActionTargetType: 0
-      afflictionType: 0
+      powerFormula: CASTER_ATTACK
+      heroAbilityActionTargetType: 2
+      afflictionType: 5
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -7866,26 +8018,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Silverwing
+    abilitiesDescription: Silverwing descends upon her foes with grace dealing heavy
+      damage to a randomly chosen enemy.
+    gemReward: 15
+    coinReward: 260
   - characterName: Cyrus 'Shadowdancer' Zephyr
     heroId: 55
     charaterPrefab: {fileID: 133108, guid: 5c6271bf41944f94eab970950c2036a8, type: 3}
-    actorType: 2
+    actorType: 1
     icon: {fileID: 21300000, guid: cdd60a1b7ede6d3468fd34cbe6f60b3b, type: 3}
     enchancerItems:
     - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
-    - {fileID: 11400000, guid: df55b57343112422dba791c6d12215ac, type: 2}
-    - {fileID: 11400000, guid: 23f1cbbb6c2b5460daf91cfa5d9eeb80, type: 2}
-    - {fileID: 11400000, guid: 2d3e2654eebca4230815d9b889221601, type: 2}
-    - {fileID: 11400000, guid: 34095389615844f59b1d087c6d031632, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 335
     age: 27
     era: Era of the Veiled Alliance
     cost: 14000
-    characterClass: 12
+    characterClass: 33
     symbol: A silhouetted figure with twin blades crossed
     health: 100
     strength: 63
@@ -7983,7 +8138,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -8008,26 +8163,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Shadowdancer
+    abilitiesDescription: Shadowdancer weaves through shadows striking all enemies
+      with the grace of a dancer.
+    gemReward: 15
+    coinReward: 265
   - characterName: Lady Seraphina 'Ravenwood' Eldur
     heroId: 56
     charaterPrefab: {fileID: 1819260798650952, guid: 96256c2234452c641863ebbc421be660, type: 3}
-    actorType: 2
+    actorType: 0
     icon: {fileID: 21300000, guid: aca74f7c42c47364e9d720a83df83e0f, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: cb134cf632a90480b9237ca83fcb4d4f, type: 2}
-    - {fileID: 11400000, guid: 95ffee8eb1b65466aa456dadba593404, type: 2}
-    - {fileID: 11400000, guid: 5a293bd1a3d5f44b5bf00a50594dfe95, type: 2}
-    - {fileID: 11400000, guid: 522fefb8a048a4497903a50ced127067, type: 2}
-    - {fileID: 11400000, guid: c2e563a132be948dd97426c6f8c62964, type: 2}
+    - {fileID: 11400000, guid: 34095389615844f59b1d087c6d031632, type: 2}
+    - {fileID: 11400000, guid: 47561c41b752348cbb300d7eeaf3fc8f, type: 2}
+    - {fileID: 11400000, guid: 0426af45a0853471c8a967033de5e567, type: 2}
+    - {fileID: 11400000, guid: 63180782fe80e42b9829b79f3b29dffe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 340
     age: 24
     era: Twilight of the Enchanted Realms
     cost: 16000
-    characterClass: 18
+    characterClass: 11
     symbol: An elegant raven perched atop a silver crescent moon
     health: 95
     strength: 64
@@ -8119,7 +8277,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: '"Strikes a selected villain"'
+      heroAbilitydescription: Strikes a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -8144,26 +8302,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Ravenwood
+    abilitiesDescription: Ravenwood channels her noble spirit to deliver a precise
+      and powerful strike to a single enemy.
+    gemReward: 15
+    coinReward: 270
   - characterName: Merlin 'The Sage' Ambrosius
     heroId: 57
     charaterPrefab: {fileID: 1125088666059422, guid: 252a512dd98766344a3e98962ce240d7, type: 3}
     actorType: 1
     icon: {fileID: 21300000, guid: 1602190aab1eb40438a8f0fa5139cf0d, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: ffc46436ed14c49ffb6ee3ce2e5bc7b0, type: 2}
-    - {fileID: 11400000, guid: c0e70e8fe5e1c43838691a304719ea8c, type: 2}
-    - {fileID: 11400000, guid: 316c9226856fb4ecf88a023d48296887, type: 2}
-    - {fileID: 11400000, guid: 4803dc2d953b74c8d86f321187c8989f, type: 2}
-    - {fileID: 11400000, guid: 936e04a007d4d408aad8a179eece933a, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
+    - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 180
     age: 73
     era: Era of Legends
     cost: 20000
-    characterClass: 12
+    characterClass: 33
     symbol: An ancient tome bound in dragon scales
     health: 85
     strength: 25
@@ -8254,7 +8415,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 14
       heroAbilityActionName: Slow Trap
-      heroAbilitydescription: '"Decreases enemy speed"'
+      heroAbilitydescription: Decreases enemy speed
       hitChance: 0.25
       actionType: 3
       powerType: 0
@@ -8279,26 +8440,29 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Sage
+    abilitiesDescription: Sage casts ancient spells to tire enemies reducing their
+      combat effectiveness with his profound wisdom.
+    gemReward: 60
+    coinReward: 40
   - characterName: Dr. Henry 'Dusty Pages' Callahan
     heroId: 58
     charaterPrefab: {fileID: 1214723647702548, guid: e85f10072d335224984d9b8ae2e93843, type: 3}
     actorType: 1
     icon: {fileID: 21300000, guid: c1ce03b6c32272749bb449ab2b151cf9, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: 36ae52933e47c4e1995db9eb4383f44a, type: 2}
+    - {fileID: 11400000, guid: 1c2d845b0ff774eff92f662c75bf4a41, type: 2}
+    - {fileID: 11400000, guid: 4d6fe556eda254f5bb403685d2c4c4d3, type: 2}
     - {fileID: 11400000, guid: da3012b212352467fa3d5b6f515d4656, type: 2}
-    - {fileID: 11400000, guid: 2703d3cfc8e4148b6800027324c3a9a7, type: 2}
-    - {fileID: 11400000, guid: af10af8642e8a4406b7f5ae58e82be37, type: 2}
-    - {fileID: 11400000, guid: e417d8ab2f1bc4a199d5df6f9895c13c, type: 2}
+    - {fileID: 11400000, guid: 3a716402544804281a405d3cdcad2cbe, type: 2}
+    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 185
     age: 38
     era: Era of Expansion
     cost: 8000
-    characterClass: 12
+    characterClass: 33
     symbol: A golden compass, always pointing to the next adventure
     health: 95
     strength: 26
@@ -8393,7 +8557,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 13
       heroAbilityActionName: Exhaustion Hex
-      heroAbilitydescription: '"Reduces enemy''s energy"'
+      heroAbilitydescription: Reduces enemy's energy
       hitChance: 0.7
       actionType: 3
       powerType: 0
@@ -8418,19 +8582,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Dusty
+    abilitiesDescription: Dusty uses his vast knowledge to confuse enemies casting
+      disarray among their ranks with his magical incantations.
+    gemReward: 65
+    coinReward: 45
   - characterName: Don Esteban 'El Zorro' Cruz
     heroId: 59
     charaterPrefab: {fileID: 1964704263138806, guid: e3d9a5b7a19f9684d9b63308cdfa95bd, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: 0fec80c3a96d64440b205f00e3baa58c, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: d23a6f6466ec548e2ae1571ffda571a9, type: 2}
-    - {fileID: 11400000, guid: 4c0a178c818364ed9a4e81cdf24d5428, type: 2}
-    - {fileID: 11400000, guid: b54d7d42dd7e64e7e82625d8149f66f1, type: 2}
-    - {fileID: 11400000, guid: a11f1cce2d94d4dfa8200790dd992944, type: 2}
-    - {fileID: 11400000, guid: 4882fb7bc2a264ae2a9eecd2dfafdc19, type: 2}
+    - {fileID: 11400000, guid: cd36bcf05ae244a01a1d23c6f670b588, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: c64211869d7c944c0bfe30d77bcb7944, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 345
@@ -8525,8 +8692,8 @@ MonoBehaviour:
       worldDescription: 
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
-      heroAbilityActionName: Rogue Shot
-      heroAbilitydescription: '"Hits a random enemy"'
+      heroAbilityActionName: Random Shot
+      heroAbilitydescription: Hits a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -8551,19 +8718,22 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Zorro
+    abilitiesDescription: Zorro wields his rapier with legendary finesse unpredictably
+      striking enemies across the battlefield.
+    gemReward: 15
+    coinReward: 275
   - characterName: Marco 'Crimson Crest' Valenti
     heroId: 60
     charaterPrefab: {fileID: 1909684287215924, guid: 79afc9c23d10f214e88a30efad8e7724, type: 3}
     actorType: 2
     icon: {fileID: 21300000, guid: f935693975e786742a6ca729826d9f24, type: 3}
     enchancerItems:
-    - {fileID: 11400000, guid: b47b1a89ec6f8460e8e469758f73de26, type: 2}
-    - {fileID: 11400000, guid: aebc974de5f414db7ae951119d3b2b20, type: 2}
-    - {fileID: 11400000, guid: a15944203b5524bb7ab8d746524f4505, type: 2}
-    - {fileID: 11400000, guid: 9ba5ab34480ed4080b94cbd88ac04494, type: 2}
-    - {fileID: 11400000, guid: 3d6af00f3c34e4d528bed108ee4b8ca9, type: 2}
+    - {fileID: 11400000, guid: fddaef23969774fbc8ee1cd770ace157, type: 2}
+    - {fileID: 11400000, guid: 3bfa6297bde4b4928abd8038da16895e, type: 2}
+    - {fileID: 11400000, guid: eb680bb7e233d46cc874bc0ce80ed735, type: 2}
+    - {fileID: 11400000, guid: f0982139629e24bd0a1b87eeb1954e98, type: 2}
+    - {fileID: 11400000, guid: 5793b6b1f9ba64cc98cfe6d3e9553ed2, type: 2}
     heroLevel: 1
     heroXp: 6
     maxHP: 350
@@ -8667,7 +8837,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: '"Attacks all enemies"'
+      heroAbilitydescription: Attacks all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -8692,8 +8862,11 @@ MonoBehaviour:
     heroEquipped: 
     IG: 100
     abilityIDs: 
-    characterNickName: 
-    abilitiesDescription: 
+    characterNickName: Crimson
+    abilitiesDescription: Crimson dominates the battlefield with sweeping attacks
+      his crimson blade striking fear and damage into all foes.
+    gemReward: 15
+    coinReward: 280
   itemsData:
   - {fileID: 11400000, guid: c0e70e8fe5e1c43838691a304719ea8c, type: 2}
   - {fileID: 11400000, guid: 0f654e84a7a4f43b9a8e9a75c00f6068, type: 2}
@@ -8869,3 +9042,12 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b9cc439f8f26b294c92cd3645a2dcc6a, type: 2}
   - {fileID: 11400000, guid: c2774118e44df55479b87fb51470fc75, type: 2}
   - {fileID: 11400000, guid: 56e1f8855ddfdc84996657d5c95530bb, type: 2}
+  - {fileID: 11400000, guid: 4d8ec9a7bd18245c2819700c2aa9797f, type: 2}
+  - {fileID: 11400000, guid: 72d7093f7529848a5948aec89a7ce469, type: 2}
+  - {fileID: 11400000, guid: 536d94f6cbbc84df3aec711799c6923e, type: 2}
+  - {fileID: 11400000, guid: 47cfce9d4935e48a69d1f38cd53189dc, type: 2}
+  - {fileID: 11400000, guid: 8137afe12d93d4929a775fa0cd9c5932, type: 2}
+  - {fileID: 11400000, guid: 688fb4cfbcc8b4095aff6bb197c91769, type: 2}
+  - {fileID: 11400000, guid: 72dfcf826b494435b8ccf84a29ebd6dc, type: 2}
+  - {fileID: 11400000, guid: a8ae6bf0e58204c34ba3867689d134d9, type: 2}
+  - {fileID: 11400000, guid: 61a4b157f3f0247e99704926395ca62e, type: 2}

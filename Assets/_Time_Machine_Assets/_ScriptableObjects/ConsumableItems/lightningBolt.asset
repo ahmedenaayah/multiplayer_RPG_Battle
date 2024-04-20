@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: lightningBolt
   m_EditorClassIdentifier: 
   itemName: Lightning Bolt
+  itemNickName: Mage
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 9926aa70886444e61a77379b9529755f, type: 2}
   itemClass: Aeromancer
+  itemClasses: 02000000
   itemType: Consumable
   itemIcon: {fileID: 21300000, guid: 14c83dd9d8a182a4d90783072074b701, type: 3}
   healthBoost: 0
@@ -32,8 +34,8 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 20
-  description: A bolt of lightning summoned from the sky, dealing 40 points of damage
-    to a single enemy and stunning them for 3 seconds.
+  description: Strikes a selected villain with a powerful bolt of lightning, followed
+    by another electrifying spear attack.
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -54,12 +56,23 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 20
-    heroAbilityActionName: Lightning Bolt
-    heroAbilitydescription: 
+    heroAbilityActionName: Thunder Strike
+    heroAbilitydescription: Electrocutes one villain for 40 damage
     hitChance: 1
     actionType: 0
     powerType: 0
     power1: 40
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 4
+    afflictionType: 5
+  - heroAbilityActionId: 21
+    heroAbilityActionName: Storm Spear
+    heroAbilitydescription: Electrocutes one villain for 50 damage
+    hitChance: 1
+    actionType: 0
+    powerType: 0
+    power1: 50
     power2: 0
     powerFormula: 
     heroAbilityActionTargetType: 4

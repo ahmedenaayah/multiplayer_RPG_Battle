@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 21
   m_EditorClassIdentifier: 
   displayName: Lightning Bolt
-  description: A bolt of lightning summoned from the sky, dealing 40 points of damage
-    to a single enemy and stunning them for 3 seconds.
+  description: Strikes a selected villain with a powerful bolt of lightning, followed
+    by another electrifying spear attack.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -67,6 +67,29 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
+  - action: 0
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 50
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 4
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

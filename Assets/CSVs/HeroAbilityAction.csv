@@ -1,6 +1,6 @@
 hero_ability_action_id,hero_ability_action_name,hero_ability_action_type,hero_ability_description,hero_ability_value_type,hero_ability_value,infliction_chances_percentage,target_type
 1,Targeted Strike,DAMAGE,"Strikes a selected villain",Formula,CASTER_ATTACK,100,SELECTED_VILLAIN
-2,Rogue Shot,DAMAGE,"Hits a random enemy",Formula,CASTER_ATTACK,100,RANDOM_ENEMY
+2,Random Shot,DAMAGE,"Hits a random enemy",Formula,CASTER_ATTACK,100,RANDOM_ENEMY
 3,Area Assault,DAMAGE,"Attacks all enemies",Formula,CASTER_ATTACK,100,ALL_VILLAINS_IN_BATTLE
 4,Solace,HEAL,"Heals self fully",Formula,CASTER_ATTACK,100,SELF
 5,Precision Jab,DAMAGE,"Small fixed damage hit",Constant,20,100,SELECTED_VILLAIN
@@ -15,3 +15,4 @@ hero_ability_action_id,hero_ability_action_name,hero_ability_action_type,hero_ab
 14,Slow Trap,SLOWNESS_STATUS_EFFECT,"Decreases enemy speed",Constant,30,25,SELECTED_VILLAIN
 15,Chaos Orb,RANDOM_STATUS_EFFECT,"Casts random status effect",Constant,30,100,SELECTED_VILLAIN
 16,Mighty Blow,DAMAGE,"Delivers significant damage",Formula,CASTER_ATTACK,100,RANDOM_ENEMY
+17,Mighty Blow,DAMAGE,"Delivers significant damage",Formula,CASTER_ATTACK,100,RANDOM_ENEMY

@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: healingPotion
   m_EditorClassIdentifier: 
   itemName: Healing Potion
+  itemNickName: Healer
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: eadd1aee8cfdc401792890bc91b7b6fd, type: 2}
   itemClass: Swordsman
+  itemClasses: 00000000
   itemType: Consumable
   itemIcon: {fileID: 21300000, guid: 5986117b81f38974aabbeeaa93a798c0, type: 3}
   healthBoost: 0
@@ -32,7 +34,7 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 10
-  description: A potion that restores 50% of the user's maximum health.
+  description: A magical potion that restores half of a hero's maximum health.
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -53,8 +55,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 10
-    heroAbilityActionName: Healing Potion
-    heroAbilitydescription: 
+    heroAbilityActionName: Life Draught
+    heroAbilitydescription: Heals one hero for 50% health
     hitChance: 1
     actionType: 1
     powerType: 2

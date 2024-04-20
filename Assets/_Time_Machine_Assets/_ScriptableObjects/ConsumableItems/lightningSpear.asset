@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: lightningSpear
   m_EditorClassIdentifier: 
   itemName: Lightning Spear
+  itemNickName: Warrior|Mage
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 3d8e13c5092564ed6a248f0ed296df21, type: 2}
   itemClass: Warrior
+  itemClasses: 0100000002000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: e2a3e19b446228b45809a955be7bdbd1, type: 3}
   healthBoost: 0
@@ -32,8 +34,8 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 21
-  description: A spear imbued with lightning magic, dealing 50 points of damage to
-    enemies within an 8-unit radius.
+  description: A spear charged with electrical energy, targeting a single villain
+    for electrocution.
   specialPowers: 
   areaOfEffectRadius: 8
   freezeDuration: 0
@@ -54,8 +56,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 21
-    heroAbilityActionName: Lightning Spear
-    heroAbilitydescription: 
+    heroAbilityActionName: Storm Spear
+    heroAbilitydescription: Electrocutes one villain for 50 damage
     hitChance: 1
     actionType: 0
     powerType: 0

@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: spicyStew
   m_EditorClassIdentifier: 
   itemName: Spicy Stew
+  itemNickName: Warrior|Mage
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: e9f78ce1e471a49c7835b97d124b56f1, type: 2}
   itemClass: Chef
+  itemClasses: 0100000002000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: 2a187f1c59b6b304aaef353426a8cc52, type: 3}
   healthBoost: 0
@@ -32,9 +34,8 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 27
-  description: A steaming hot pot of spicy stew, capable of dealing 20 points of
-    damage to enemies within a 5-unit radius and causing them to become stunned for
-    a short period of time.
+  description: A fiery stew that causes minor burn damage to a random enemy while
+    confusing all foes with a mist of disarray.
   specialPowers: 
   areaOfEffectRadius: 5
   freezeDuration: 0
@@ -55,8 +56,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 27
-    heroAbilityActionName: Spicy Stew
-    heroAbilitydescription: 
+    heroAbilityActionName: Hot Mess
+    heroAbilitydescription: Burns random enemy for 20 damage
     hitChance: 1
     actionType: 0
     powerType: 0
@@ -65,5 +66,16 @@ MonoBehaviour:
     powerFormula: 
     heroAbilityActionTargetType: 2
     afflictionType: 5
+  - heroAbilityActionId: 28
+    heroAbilityActionName: Confuse Enemy
+    heroAbilitydescription: Applies confusion to all foes
+    hitChance: 0.5
+    actionType: 3
+    powerType: 0
+    power1: 30
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 8
+    afflictionType: 0
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1961964258596952, guid: eca1ff6741def5a468081e17839fc91e, type: 3}

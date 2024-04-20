@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: divineSmite
   m_EditorClassIdentifier: 
   itemName: Divine Smite
+  itemNickName: Mage
   price: 100
   available: 4
   itemData: {fileID: 11400000, guid: 4c950062beb0a482d90a9be86789e692, type: 2}
   itemClass: Paladin
+  itemClasses: 02000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: c67b203d3854b93409a8aee64d66b70a, type: 3}
   healthBoost: 0
@@ -32,8 +34,8 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 3
-  description: A mighty strike infused with holy magic, dealing 100 points of damage
-    to a single enemy.
+  description: Delivers a powerful holy strike to a selected villain, and casts confusion
+    on all enemies, disrupting their strategies.
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -54,8 +56,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 3
-    heroAbilityActionName: Divine Smite
-    heroAbilitydescription: 
+    heroAbilityActionName: Holy Avenger
+    heroAbilitydescription: Deals 100 damage to one villain
     hitChance: 1
     actionType: 0
     powerType: 0
@@ -64,5 +66,16 @@ MonoBehaviour:
     powerFormula: 
     heroAbilityActionTargetType: 4
     afflictionType: 5
+  - heroAbilityActionId: 28
+    heroAbilityActionName: Confuse Enemy
+    heroAbilitydescription: Applies confusion to all foes
+    hitChance: 0.5
+    actionType: 3
+    powerType: 0
+    power1: 30
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 8
+    afflictionType: 0
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1443531423890102, guid: 61047a7bdecb56c42bfdd3686f0d1890, type: 3}

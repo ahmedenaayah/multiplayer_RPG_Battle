@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 20
   m_EditorClassIdentifier: 
   displayName: Invisibility Elixir
-  description: An elixir that grants temporary invisibility when consumed.
+  description: A brew that makes the user invisible, aiding in self-healing and evasion,
+    while also creating decoys.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -55,6 +56,29 @@ MonoBehaviour:
     normalizedProcessTime: 1
     chance: 1
     power1: 40
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 0
+    targetType: 1
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
+  - action: 1
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 50
     power2: 0
     powerFormula: 
     special1: 0

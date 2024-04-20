@@ -23,6 +23,8 @@ public class Consumable_Item : ScriptableObject
     [SerializeField]
     public string itemName;
     [SerializeField]
+    public string itemNickName;
+    [SerializeField]
     public int price;
     [SerializeField]
     public int available;
@@ -30,6 +32,7 @@ public class Consumable_Item : ScriptableObject
     public Ares.ItemData itemData;
     [SerializeField]
     public string itemClass;
+    public ItemClass[] itemClasses;
     [SerializeField]
     public string itemType;
     [SerializeField]
@@ -37,27 +40,27 @@ public class Consumable_Item : ScriptableObject
     [SerializeField]
     public int healthBoost;
     [SerializeField]
-    public int strengthBoost;
+    [HideInInspector] public int strengthBoost;
     [SerializeField]
-    public int dexterityBoost;
+    [HideInInspector] public int dexterityBoost;
     [SerializeField]
-    public int intelligenceBoost;
+    [HideInInspector] public int intelligenceBoost;
     [SerializeField]
-    public int wisdomBoost;
+    [HideInInspector] public int wisdomBoost;
     [SerializeField]
-    public int charismaBoost;
+    [HideInInspector] public int charismaBoost;
     [SerializeField]
     public int defensePowerBoost;
     [SerializeField]
     public int speedBoost;
     [SerializeField]
-    public int magicPowerBoost;
+    [HideInInspector] public int magicPowerBoost;
     [SerializeField]
-    public float criticalHitChanceBoost;
+    [HideInInspector] public float criticalHitChanceBoost;
     [SerializeField]
-    public float criticalHitDamageBoost;
+    [HideInInspector] public float criticalHitDamageBoost;
     [SerializeField]
-    public int accuracyBoost;
+    [HideInInspector] public int accuracyBoost;
     [SerializeField]
     public int uniqueItemID;
     [TextArea]
@@ -65,20 +68,20 @@ public class Consumable_Item : ScriptableObject
     public string description;
 
     [SerializeField]
-    public string specialPowers;
+    [HideInInspector] public string specialPowers;
 
     [SerializeField]
 
-    public int areaOfEffectRadius;
+    [HideInInspector] public int areaOfEffectRadius;
     [SerializeField]
-    public int freezeDuration;
+    [HideInInspector] public int freezeDuration;
     [SerializeField]
-    public int poisonDuration;
+    [HideInInspector] public int poisonDuration;
     [SerializeField]
     public int healingAmount;
     public int damage;
-    public int areaOfEffect;
-    public int stunDuration;
+    [HideInInspector] public int areaOfEffect;
+    [HideInInspector] public int stunDuration;
 
     [HideInInspector] public ChainEvaluator.ActionType actionType;
     public string consumableItemDescription;
@@ -89,7 +92,6 @@ public class Consumable_Item : ScriptableObject
     [HideInInspector] public AbilityAction.AbilityActionTargetType itemActionTargetType;
     [HideInInspector] public AfflictionData.AfflictionType afflictionType;
     [HideInInspector] public float duration;
-
      public  Hero.HeroAbilityAction[] itemActions;
 
     public float AttackDuration = .5f;
@@ -122,9 +124,33 @@ public class Consumable_Item : ScriptableObject
 
     public enum ItemClass
     {
-        Blacksmith, Tanner, Pyromancer, Alchemist, Druid, Berserker, Shooter, Scifi, Bard, Archer, Knight, Soldier, Pirate, Paladin, Healer, Warrior, Wizard, Priest, Mage, Rogue, Thief, Chef, Warlock, None,
-        Enum
+        Healer, Warrior,  Mage
     }
+
+    public ItemClass[] GetItemClasses(string value)
+    {
+        string[] itemClasses = value.Split("|");
+        ItemClass[] itemClassArray = new ItemClass[itemClasses.Length];
+
+        for (int i = 0; i < itemClasses.Length; i++)
+        {
+            switch (itemClasses[i])
+            {
+                case "Healer":
+                    itemClassArray[i] = ItemClass.Healer;
+                    break;
+                case "Mage":
+                    itemClassArray[i] = ItemClass.Mage;
+                    break;
+                default:
+                    itemClassArray[i] = ItemClass.Warrior;
+                    break;
+            }
+        }
+
+        return itemClassArray;
+    }
+
     ///// <summary>
     ///// set chance of hit chance of action 
     ///// </summary>
@@ -281,6 +307,7 @@ public class Consumable_Item : ScriptableObject
 
     public void SetItemAbility(int itemID)
     {
+        Debug.Log(itemID);
         itemData.itemIcon = itemIcon;
         itemData.LaunchEffect = itemEffectGameObject;
         itemData.item_Id = itemID;

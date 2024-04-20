@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: holySpear
   m_EditorClassIdentifier: 
   itemName: Holy Spear
+  itemNickName: Mage|Warrior
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 161084d1bd48e4b8d8c7d133cd288e1c, type: 2}
   itemClass: Warrior
+  itemClasses: 0200000001000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: 31c28ced2e1142642986f8506859c95d, type: 3}
   healthBoost: 0
@@ -32,8 +34,7 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 15
-  description: A holy spear imbued with divine energy, dealing 75 points of damage
-    to enemies within a 5-unit radius.
+  description: Deals 75 holy damage to one villain
   specialPowers: 
   areaOfEffectRadius: 5
   freezeDuration: 0
@@ -54,8 +55,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 15
-    heroAbilityActionName: Holy Spear
-    heroAbilitydescription: 
+    heroAbilityActionName: Celestial Lance
+    heroAbilitydescription: Deals 75 holy damage to one villain
     hitChance: 1
     actionType: 0
     powerType: 0

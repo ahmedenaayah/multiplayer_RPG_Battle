@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: flamingBolts
   m_EditorClassIdentifier: 
   itemName: Flaming Bolts
+  itemNickName: Mage
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 4018ff10fe39646f9a6dc023c8326b16, type: 2}
   itemClass: Archer
+  itemClasses: 02000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: 5175e67246faf75498289cfde8f51298, type: 3}
   healthBoost: 0
@@ -32,8 +34,7 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 8
-  description: Bolts set ablaze with fire magic, dealing 25 points of damage over
-    a 5-second duration to enemies hit by them.
+  description: Arrows imbued with fire magic, hitting a random enemy for burn damage.
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -54,8 +55,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 8
-    heroAbilityActionName: Flaming Bolts
-    heroAbilitydescription: 
+    heroAbilityActionName: Fire Arrows
+    heroAbilitydescription: Burns random enemy for 25 damage
     hitChance: 1
     actionType: 0
     powerType: 0

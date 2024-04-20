@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 2
   m_EditorClassIdentifier: 
   displayName: Divine Intervention
-  description: A massive burst of divine energy, dealing 100 points of damage to
-    enemies within a 10-unit radius and potentially stunning them for a long duration.
+  description: Heals all heroes by 50% of their max health and inflicts minor burns
+    to a random enemy.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -63,6 +63,29 @@ MonoBehaviour:
     specialFormula: 
     breaksChainOnMiss: 0
     abilityActionTargetType: 7
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
+  - action: 0
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 20
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 2
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0

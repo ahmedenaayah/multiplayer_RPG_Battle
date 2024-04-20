@@ -13,10 +13,12 @@ MonoBehaviour:
   m_Name: explosiveBolts
   m_EditorClassIdentifier: 
   itemName: Explosive Bolts
+  itemNickName: Warrior|Mage
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 724033c280b7247cda0641ed630de7eb, type: 2}
   itemClass: Archer
+  itemClasses: 0100000002000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: 2cadca722d352ea4ab9f6abc0a3bb677, type: 3}
   healthBoost: 0
@@ -32,8 +34,7 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 4
-  description: Special bolts imbued with explosive magic, dealing 30 points of damage
-    to enemies within a 5-unit radius when shot from a crossbow.
+  description: Fires arrows that deal damage to all enemies simultaneously
   specialPowers: 
   areaOfEffectRadius: 5
   freezeDuration: 0
@@ -54,8 +55,8 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 4
-    heroAbilityActionName: Explosive Bolts
-    heroAbilitydescription: 
+    heroAbilityActionName: Blast Arrows
+    heroAbilitydescription: Deals 50 damage to all enemies
     hitChance: 1
     actionType: 0
     powerType: 0
