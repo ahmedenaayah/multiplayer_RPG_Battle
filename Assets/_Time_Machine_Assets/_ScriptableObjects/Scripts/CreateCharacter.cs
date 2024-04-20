@@ -18,10 +18,10 @@ public class CreateCharacter : MonoBehaviour
 
         SetData();
 
-#if UNITY_EDITOR
+//#if UNITY_EDITOR
 
-        EditorUtility.SetDirty(heroData);
-#endif
+//        EditorUtility.SetDirty(heroData);
+//#endif
     }
     public void createCharacters()
     {

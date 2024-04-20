@@ -14,14 +14,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   characterData:
   - villainId: 1
+    actorType: 1
     characterPrefab: {fileID: 1839772047184272, guid: 38209bb6e051c7d4a9e54ebc68332696, type: 3}
     icon: {fileID: 21300000, guid: 6133526295f084d4fa56006f4a59f691, type: 3}
     villainName: Morgane the Enchantress
+    villainNickName: The Dark Sorceress
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -33,6 +35,7 @@ MonoBehaviour:
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 150
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1374267004960804, guid: 10a196906512b5141bfd56285ee6c562, type: 3}
@@ -40,24 +43,25 @@ MonoBehaviour:
     age: 37
     era: medieval
     cost: 2500
-    villainClass: Sorceress
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 800
     mp: 50
     symbol: a crimson hat with a raven feather
     health: 6
-    strength: 3
+    strength: 90
     dexterity: 7
     intelligence: 9
     wisdom: 9
     charisma: 8
-    defensePower: 6
-    speed: 7
+    defensePower: 50
+    speed: 80
     magicPower: 10
     criticalHitChance: 4
     criticalHitDamage: 7
     accuracy: 9
     reugular_ability_id: 1
     special_Ability_id: 0
+    abilityDescription: Cast dark spells
     appearance: Morgane the Enchantress boasts an imposing presence with sharp, calculating
       eyes and an almost regal posture. Her attire is a blend of luxurious velvets
       and leathers, complemented by a wide-brimmed hat adorned with a raven feather,
@@ -107,14 +111,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 2
+    actorType: 2
     characterPrefab: {fileID: 107266, guid: 77583b79f48966b44bc141a814e51207, type: 3}
     icon: {fileID: 21300000, guid: 087105758baca8749af4129e94879426, type: 3}
     villainName: Branthar Doomhorn
+    villainNickName: The Fierce
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -126,6 +132,7 @@ MonoBehaviour:
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 250
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1846563170864394, guid: 3bbebb6123d7fdd4fa718a9ea192c837, type: 3}
@@ -133,24 +140,25 @@ MonoBehaviour:
     age: 53
     era: medieval
     cost: 3500
-    villainClass: Warlord
-    maxHP: 2000
+    villainClass: Warrior
+    maxHP: 1200
     mp: 50
     symbol: a pair of crossed axes behind a horned helmet
     health: 10
-    strength: 9
+    strength: 120
     dexterity: 5
     intelligence: 6
     wisdom: 5
     charisma: 7
-    defensePower: 8
-    speed: 4
+    defensePower: 100
+    speed: 60
     magicPower: 2
     criticalHitChance: 6
     criticalHitDamage: 8
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero
     appearance: Branthar Doomhorn is a towering figure, muscles like cords of steel,
       eyes ablaze with the fury of battle. His beard, as golden as the treasures
       he plunders, is braided in the style of his ancestors. Adorned in armor etched
@@ -198,25 +206,28 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 3
+    actorType: 0
     characterPrefab: {fileID: 132726, guid: a0285b189c83e4240874d46f667867e2, type: 3}
     icon: {fileID: 21300000, guid: d2e909d96d4ef1b49a4439f28ff4e005, type: 3}
     villainName: Grand Inquisitor Valtor
+    villainNickName: The Questioner
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+    - villainAbilityActionId: 7
+      villainAbilityActionName: Renewal
+      villainAbilitydescription: Heals self based on attack.
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
+      villainAbilityActionTargetType: 0
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 200
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1997882812359486, guid: 840f338b0237d3440b6d0de9ca9481f5, type: 3}
@@ -224,24 +235,25 @@ MonoBehaviour:
     age: 63
     era: renaissance
     cost: 2000
-    villainClass: Inquisitor
-    maxHP: 300
+    villainClass: Healer
+    maxHP: 700
     mp: 50
     symbol: an open eye with a teardrop
     health: 7
-    strength: 5
+    strength: 70
     dexterity: 5
     intelligence: 9
     wisdom: 8
     charisma: 8
-    defensePower: 6
-    speed: 4
+    defensePower: 80
+    speed: 70
     magicPower: 7
     criticalHitChance: 3
     criticalHitDamage: 6
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Heals self
     appearance: Grand Inquisitor Valtor is an intimidating presence, with a bald
       head, a long, meticulously groomed mustache, and piercing eyes that seem to
       look right through you. He is usually garbed in a heavy, adorned robe symbolizing
@@ -288,14 +300,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 4
+    actorType: 2
     characterPrefab: {fileID: 1497507383330918, guid: b6dd7aa0471525a4ba150a6dd06fc4b4, type: 3}
     icon: {fileID: 21300000, guid: 208b5b539d575e544a5fb79e3bd9d3ff, type: 3}
     villainName: Thornheart the Stone Sentinel
+    villainNickName: The Guardian
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -307,6 +321,7 @@ MonoBehaviour:
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 300
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 14160a901e83cfc43a147eee3b4315d8, type: 3}
@@ -314,24 +329,25 @@ MonoBehaviour:
     age: 1000
     era: ancient
     cost: 5000
-    villainClass: Elemental
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1500
     mp: 50
     symbol: entwined roots over a mountain
     health: 15
-    strength: 10
+    strength: 110
     dexterity: 2
     intelligence: 4
     wisdom: 6
     charisma: 3
-    defensePower: 10
-    speed: 2
+    defensePower: 150
+    speed: 40
     magicPower: 5
     criticalHitChance: 2
     criticalHitDamage: 10
     accuracy: 4
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero
     appearance: Thornheart appears as a colossal being composed of interlocking stones
       and vibrant foliage, blending into the forest yet towering above it. His eyes
       gleam with a deep green light, echoing the ancient woods he protects.
@@ -376,14 +392,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 5
+    actorType: 1
     characterPrefab: {fileID: 1666678542618180, guid: 02ac59dea0bf44d4d87bba04f0a6ca33, type: 3}
     icon: {fileID: 21300000, guid: c5db5477382d3264ab77a581e73a3631, type: 3}
     villainName: Emberon, the Ashen Overlord
+    villainNickName: Flame Warden
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -395,6 +413,7 @@ MonoBehaviour:
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 280
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 6255401877423121132, guid: cdffe5b92bc58524d89c9ce9531cae0a, type: 3}
@@ -402,24 +421,25 @@ MonoBehaviour:
     age: 1000
     era: mythic
     cost: 7500
-    villainClass: Dark Sovereign
-    maxHP: 2000
+    villainClass: Mage
+    maxHP: 900
     mp: 50
     symbol: a phoenix rising from flames
     health: 12
-    strength: 8
+    strength: 100
     dexterity: 6
     intelligence: 9
     wisdom: 7
     charisma: 10
-    defensePower: 9
-    speed: 6
+    defensePower: 60
+    speed: 75
     magicPower: 10
     criticalHitChance: 5
     criticalHitDamage: 9
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero
     appearance: Emberon wields an intimidating aura, encased in ornate armor that
       is as elegant as it is fearsome. The armor seems to be alive, with molten veins
       that glow with an inner fire. His eyes burn with a relentless ambition, and
@@ -468,14 +488,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 6
+    actorType: 2
     characterPrefab: {fileID: 114438, guid: 2ef59bc5d753ebe4490b708befe65999, type: 3}
     icon: {fileID: 21300000, guid: 3acd75ca4c7de494fbaa7d2993ae8b9e, type: 3}
     villainName: Ghrelk the Insidious
+    villainNickName: The Sly
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -487,6 +509,7 @@ MonoBehaviour:
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 220
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1989904040482234, guid: 378536ddb782b2a48a83584f41108fb4, type: 3}
@@ -494,24 +517,25 @@ MonoBehaviour:
     age: 127
     era: dark ages
     cost: 1500
-    villainClass: Goblin Chieftain
-    maxHP: 2000
+    villainClass: Warrior
+    maxHP: 850
     mp: 50
     symbol: a grinning goblin skull
     health: 4
-    strength: 3
+    strength: 95
     dexterity: 9
     intelligence: 7
     wisdom: 5
     charisma: 4
-    defensePower: 3
-    speed: 8
+    defensePower: 70
+    speed: 85
     magicPower: 6
     criticalHitChance: 8
     criticalHitDamage: 6
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero
     appearance: Ghrelk has a sly, menacing look with skin the color of murky swamp
       water. His red eyes glint with malevolence, and his sharp teeth are often bared
       in a wicked grin. Spiked armor adorns his small but wiry frame, rattling with
@@ -559,14 +583,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 7
+    actorType: 2
     characterPrefab: {fileID: 1885274332863988, guid: 9d49ce5feb2bfd245a9e7f8e7a33026f, type: 3}
     icon: {fileID: 21300000, guid: ad84de77389d9944093ae111e0c583f0, type: 3}
     villainName: Commander Vexor Stratos
+    villainNickName: The Tactician
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -578,6 +604,7 @@ MonoBehaviour:
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 270
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1746672929845058, guid: 6e49bc153d702e34dbb5dfe187524e3c, type: 3}
@@ -585,24 +612,25 @@ MonoBehaviour:
     age: 38
     era: futuristic
     cost: 4000
-    villainClass: Tactical Warlord
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1100
     mp: 50
     symbol: a falcon in flight over a digitized globe
     health: 7
-    strength: 6
+    strength: 115
     dexterity: 7
     intelligence: 10
     wisdom: 9
     charisma: 8
-    defensePower: 8
-    speed: 7
+    defensePower: 90
+    speed: 100
     magicPower: 0
     criticalHitChance: 5
     criticalHitDamage: 7
     accuracy: 9
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero
     appearance: Commander Stratos is imposing in his tactical combat suit, complete
       with a high-tech helmet that obscures his face. His gear is laden with gadgets
       and weaponry, optimized for both offense and strategic defense.
@@ -649,14 +677,27 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 8
+    actorType: 2
     characterPrefab: {fileID: 187164, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
     icon: {fileID: 21300000, guid: 300a5af1b1308594c8db549ed7629411, type: 3}
     villainName: Warlord Kazumi of the Crimson Mask
+    villainNickName: The Crimson Terror
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -668,6 +709,7 @@ MonoBehaviour:
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 260
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1746672929845058, guid: d914bf125c123ec4994f1988475d0aad, type: 3}
@@ -675,24 +717,25 @@ MonoBehaviour:
     age: 52
     era: feudal
     cost: 6000
-    villainClass: Samurai
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 950
     mp: 50
     symbol: a red oni mask
     health: 9
-    strength: 8
+    strength: 105
     dexterity: 7
     intelligence: 6
     wisdom: 5
     charisma: 7
-    defensePower: 8
-    speed: 6
+    defensePower: 85
+    speed: 90
     magicPower: 0
     criticalHitChance: 7
     criticalHitDamage: 9
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero
     appearance: Kazumi stands tall with a dignified, albeit menacing, posture. Her
       face is partially obscured by a fearsome crimson mask that is said to strike
       terror in the hearts of her enemies. Her armor is a traditional samurai yoroi,
@@ -741,14 +784,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 9
+    actorType: 1
     characterPrefab: {fileID: 194332, guid: 70ad07d06832dba42a3bb244ab822fd1, type: 3}
     icon: {fileID: 21300000, guid: 48c10de2545dd4e42af11296d7dd7b5f, type: 3}
     villainName: Bokrug, the Swamp King
+    villainNickName: Swamp Monarch
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -757,9 +802,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 240
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 95341da5607aee84a9d13bfbfc749b7e, type: 3}
@@ -767,24 +835,25 @@ MonoBehaviour:
     age: 1000
     era: mythical
     cost: 4500
-    villainClass: Shaman
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 850
     mp: 50
     symbol: a skull adorned with swamp reeds
     health: 7
-    strength: 6
+    strength: 80
     dexterity: 7
     intelligence: 8
     wisdom: 9
     charisma: 4
-    defensePower: 6
-    speed: 5
+    defensePower: 60
+    speed: 75
     magicPower: 10
     criticalHitChance: 6
     criticalHitDamage: 7
     accuracy: 6
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Random status
     appearance: Bokrug looms large, a grotesque figure with glowing yellow eyes and
       a maw filled with razor-sharp teeth. His crown is made of bones and moss, and
       his cloak is woven from the darkness of the swamps he rules.
@@ -832,14 +901,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 10
+    actorType: 1
     characterPrefab: {fileID: 145326, guid: 91a56ed4bbd7cea42b402e691f87d555, type: 3}
     icon: {fileID: 21300000, guid: 95d1e4784e57e5244aa2cf7c33c8dc39, type: 3}
     villainName: Mordukh, Veil of the Banished
+    villainNickName: The Banished
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -848,9 +919,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: Confuses a random hero.
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 230
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 95341da5607aee84a9d13bfbfc749b7e, type: 3}
@@ -858,24 +952,25 @@ MonoBehaviour:
     age: 1000
     era: gothic
     cost: 5000
-    villainClass: Necromancer
-    maxHP: 2000
+    villainClass: Mage
+    maxHP: 800
     mp: 50
     symbol: a crimson mask shrouded in shadows
     health: 7
-    strength: 4
+    strength: 85
     dexterity: 6
     intelligence: 10
     wisdom: 8
     charisma: 5
-    defensePower: 6
-    speed: 5
+    defensePower: 55
+    speed: 80
     magicPower: 10
     criticalHitChance: 6
     criticalHitDamage: 8
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Cast dark spells|Apply confusion status|Random status
     appearance: Mordukh is a figure cloaked in mystery, with only his glowing red
       eyes visible beneath the hood of his tattered crimson cloak. His armor is adorned
       with arcane symbols and carries the weight of forbidden knowledge.
@@ -921,14 +1016,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 11
+    actorType: 2
     characterPrefab: {fileID: 102810, guid: b0297681c8568974da8dc86f4cdc853c, type: 3}
     icon: {fileID: 21300000, guid: 1ccc484f01e0649419f166f08194b0a5, type: 3}
     villainName: Cerun the Forest Revenant
+    villainNickName: The Twilit
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -937,9 +1034,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 270
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1367524025346344, guid: 1e60a0b315c7f18409201a25ba58f7aa, type: 3}
@@ -947,24 +1067,26 @@ MonoBehaviour:
     age: 1000
     era: ancient
     cost: 3000
-    villainClass: Druidic Wraith
-    maxHP: 2000
+    villainClass: Warrior
+    maxHP: 1200
     mp: 50
     symbol: an entwined thorn and bone
     health: 5
-    strength: 4
+    strength: 110
     dexterity: 8
     intelligence: 7
     wisdom: 9
     charisma: 3
-    defensePower: 7
-    speed: 7
+    defensePower: 100
+    speed: 60
     magicPower: 10
     criticalHitChance: 6
     criticalHitDamage: 5
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Cerun manifests as a shrouded figure, cloaked in the essence of the
       forest. Its hands are gnarled like twisted branches, ending in talon-like claws.
       The cloak seems to be made of a living, breathing twilight mist.
@@ -1008,14 +1130,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 12
+    actorType: 2
     characterPrefab: {fileID: 173802, guid: 388fa61abd880a549864058f895c8045, type: 3}
     icon: {fileID: 21300000, guid: eed8550a4171a7d49ae5e6548550505e, type: 3}
     villainName: Gorok the Thunderfist
+    villainNickName: The Stormbringer
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1024,9 +1148,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 280
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1284132934340704, guid: 24e97b703cb6d074491ce5a703ae06d1, type: 3}
@@ -1034,24 +1181,26 @@ MonoBehaviour:
     age: 47
     era: high fantasy
     cost: 7000
-    villainClass: Orc Warlord
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1300
     mp: 50
     symbol: a clenched fist surrounded by lightning
     health: 12
-    strength: 10
+    strength: 125
     dexterity: 5
     intelligence: 6
     wisdom: 4
     charisma: 7
-    defensePower: 9
-    speed: 4
+    defensePower: 105
+    speed: 55
     magicPower: 3
     criticalHitChance: 7
     criticalHitDamage: 10
     accuracy: 6
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Gorok stands like a behemoth, his massive frame adorned with spikes
       and skulls. His skin is a vibrant green, and his eyes crackle with the same
       electricity that encircles his fists in battle. His armor is a patchwork of
@@ -1100,14 +1249,27 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 13
+    actorType: 2
     characterPrefab: {fileID: 171076, guid: 2ea27af6ead886c4d93bb53d28c6c25b, type: 3}
     icon: {fileID: 21300000, guid: 1a411b24335c59f43b33b2bfa871eb9e, type: 3}
     villainName: Sir Cadaverous, the Undying
+    villainNickName: The Eternal
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1119,6 +1281,7 @@ MonoBehaviour:
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 250
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1367524025346344, guid: 6cafdbfaf7721574da6e8085c467291c, type: 3}
@@ -1126,24 +1289,25 @@ MonoBehaviour:
     age: 1100
     era: medieval
     cost: 8000
-    villainClass: Undead Knight
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1100
     mp: 50
     symbol: a skull wearing a knight's helm
     health: 10
-    strength: 7
+    strength: 100
     dexterity: 5
     intelligence: 6
     wisdom: 7
     charisma: 2
-    defensePower: 9
-    speed: 4
+    defensePower: 90
+    speed: 50
     magicPower: 0
     criticalHitChance: 6
     criticalHitDamage: 8
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero
     appearance: Sir Cadaverous is a ghastly figure, encased in tattered remnants
       of his once-glorious armor. His hollow gaze pierces through the slits of his
       helm, and his every step is a silent testament to his cursed existence.
@@ -1189,14 +1353,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 14
+    actorType: 2
     characterPrefab: {fileID: 1942289980213182, guid: 085e53ee40ad24b40a83bd90705ad460, type: 3}
     icon: {fileID: 21300000, guid: eb18471124b55234e9fbce894b5344de, type: 3}
     villainName: Black Bart, the Silent Scourge
+    villainNickName: The Quiet Doom
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1205,9 +1371,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 260
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1823173409967616, guid: f261eef93809e0d4a8add87b46009ce2, type: 3}
@@ -1215,24 +1404,26 @@ MonoBehaviour:
     age: 34
     era: wild west
     cost: 2500
-    villainClass: Outlaw
-    maxHP: 2000
+    villainClass: Warrior
+    maxHP: 1150
     mp: 50
     symbol: a pair of crossed revolvers over a silent shroud
     health: 8
-    strength: 6
+    strength: 110
     dexterity: 8
     intelligence: 7
     wisdom: 5
     charisma: 6
-    defensePower: 5
-    speed: 7
+    defensePower: 95
+    speed: 90
     magicPower: 0
     criticalHitChance: 9
     criticalHitDamage: 7
     accuracy: 9
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Black Bart is a tall, rugged figure with piercing eyes and a thick
       mustache, obscured partly by a wide-brimmed hat. His long coat whips in the
       wind, and his spurs jingle ominously with each step he takes.
@@ -1274,14 +1465,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 15
+    actorType: 1
     characterPrefab: {fileID: 197842, guid: fe1cffe6ed7a7ff4798b18c00b0358e3, type: 3}
     icon: {fileID: 21300000, guid: 676705bb02bd62d418c8fc3ea4f575a8, type: 3}
     villainName: Skelethar, Guardian of the Crypt
+    villainNickName: The Crypt Keeper
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1290,9 +1483,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: Confuses a random hero.
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 240
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1146459598616756, guid: 75504f403010fd5478772f0c2031d6ed, type: 3}
@@ -1300,24 +1516,25 @@ MonoBehaviour:
     age: 1000
     era: timeless
     cost: 2000
-    villainClass: Skeletal Sentinel
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 850
     mp: 50
     symbol: a skeletal hand gripping the hilt of an ancient sword
     health: 6
-    strength: 5
+    strength: 85
     dexterity: 7
     intelligence: 3
     wisdom: 2
     charisma: 1
-    defensePower: 8
-    speed: 7
+    defensePower: 60
+    speed: 75
     magicPower: 0
     criticalHitChance: 4
     criticalHitDamage: 6
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Apply confusion status|Random status
     appearance: Skelethar stands as a grim reminder of mortality, its hollow eye
       sockets seeming to follow those who dare trespass. Its armor, though rusted
       and ancient, still offers formidable protection.
@@ -1361,14 +1578,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 16
+    actorType: 1
     characterPrefab: {fileID: 127002, guid: 99cdb7462838a6342bd2288456e75888, type: 3}
     icon: {fileID: 21300000, guid: 482ec9b5b1bea5648ba878e48a1b8bc1, type: 3}
     villainName: Sir Arcturus, the Azure Wraith
+    villainNickName: The Blue Specter
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1377,9 +1596,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: Confuses a random hero.
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 250
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: aa5a629ac38ea7e458e01f129df1437e, type: 3}
@@ -1387,24 +1629,25 @@ MonoBehaviour:
     age: 1000
     era: ancient
     cost: 5000
-    villainClass: Spectral Knight
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 900
     mp: 50
     symbol: a glowing blue crest featuring a ghostly sword
     health: 9
-    strength: 7
+    strength: 90
     dexterity: 8
     intelligence: 6
     wisdom: 7
     charisma: 3
-    defensePower: 8
-    speed: 7
+    defensePower: 65
+    speed: 80
     magicPower: 10
     criticalHitChance: 6
     criticalHitDamage: 8
     accuracy: 9
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Cast dark spells|Apply confusion status|Random status
     appearance: Sir Arcturus is clad in ornate armor that radiates with a haunting
       azure light. His visage is a skull shrouded in a wisp of blue mist, and his
       movements leave a trail of ethereal wisps.
@@ -1448,14 +1691,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 17
+    actorType: 2
     characterPrefab: {fileID: 143088, guid: 32a02de6a6cf2194798f0e6e0e1c82ea, type: 3}
     icon: {fileID: 21300000, guid: 8c8e6186803547e41a34b0f728df4680, type: 3}
     villainName: General Oni Kage
+    villainNickName: The Demon General
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1464,9 +1709,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 290
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 132410131150665497, guid: fc6b50d43916ce445a5214672a5dc13f, type: 3}
@@ -1474,24 +1742,26 @@ MonoBehaviour:
     age: 43
     era: sengoku
     cost: 7500
-    villainClass: Samurai Warlord
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1200
     mp: 50
     symbol: a golden oni mask on a field of crimson
     health: 9
-    strength: 8
+    strength: 120
     dexterity: 6
     intelligence: 7
     wisdom: 5
     charisma: 7
-    defensePower: 8
-    speed: 5
+    defensePower: 110
+    speed: 70
     magicPower: 0
     criticalHitChance: 6
     criticalHitDamage: 7
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Oni Kage cuts an imposing figure, his armor a mix of beauty and terror,
       reminiscent of a golden demon. His face is painted to match his oni mask, which
       he wears into battle as a symbol of his ferocity.
@@ -1540,14 +1810,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 18
+    actorType: 2
     characterPrefab: {fileID: 1473157611212552, guid: 2250a4a4fc528684c85ba955eb992ec6, type: 3}
     icon: {fileID: 21300000, guid: 467dd1b0e227d014391c2663c51fc74e, type: 3}
     villainName: Grumsh the Breaker
+    villainNickName: The Warbreaker
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1556,9 +1828,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 300
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 14160a901e83cfc43a147eee3b4315d8, type: 3}
@@ -1566,24 +1861,26 @@ MonoBehaviour:
     age: 35
     era: dark fantasy
     cost: 6500
-    villainClass: Orc Warlord
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1250
     mp: 50
     symbol: a shattered shield with two crossed tusks
     health: 12
-    strength: 10
+    strength: 130
     dexterity: 5
     intelligence: 4
     wisdom: 3
     charisma: 6
-    defensePower: 7
-    speed: 4
+    defensePower: 115
+    speed: 60
     magicPower: 1
     criticalHitChance: 6
     criticalHitDamage: 9
     accuracy: 5
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Grumsh is a towering orc, his physique imposing and his tusks large
       and menacing. His eyes hold a bloodthirsty glint, and his skin bears the scars
       of many battles.
@@ -1629,14 +1926,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 19
+    actorType: 1
     characterPrefab: {fileID: 1870912557112684, guid: fc469b2d4ae90f6408eedaaa707d812f, type: 3}
     icon: {fileID: 21300000, guid: 3f3f7a81d1f62da4fb7ed2e52a506a39, type: 3}
     villainName: Mortifer, The Bone Sovereign
+    villainNickName: The Necro King
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1645,9 +1944,21 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 270
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1439816204641800, guid: c0f2a2bdb8ff9534fb6d8a0f7ffb1816, type: 3}
@@ -1655,24 +1966,25 @@ MonoBehaviour:
     age: 1000
     era: ageless
     cost: 10000
-    villainClass: Necromantic Overlord
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 950
     mp: 50
     symbol: a horned skull with a crown of thorns
     health: 10
-    strength: 8
+    strength: 95
     dexterity: 5
     intelligence: 9
     wisdom: 8
     charisma: 4
-    defensePower: 9
-    speed: 6
+    defensePower: 75
+    speed: 85
     magicPower: 10
     criticalHitChance: 7
     criticalHitDamage: 9
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Random status
     appearance: Mortifer's visage is a terrifying spectacle, a horned skull exuding
       an aura of sheer terror. His long, dark mane and beard seem to absorb the light
       around them, and his skeletal hands are clad in ancient gauntlets of bone.
@@ -1718,14 +2030,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 20
+    actorType: 2
     characterPrefab: {fileID: 1293356793197548, guid: 0d42bc61d684259409d481c6f5dd5d5c, type: 3}
     icon: {fileID: 21300000, guid: d40ae8d7921e56f4cab9588bda983108, type: 3}
     villainName: Throk Ironfist
+    villainNickName: The Battle Hammer
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1734,9 +2048,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 260
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1881642356963322, guid: 9b02e19701753204883f1edc664b1c38, type: 3}
@@ -1744,24 +2081,26 @@ MonoBehaviour:
     age: 47
     era: tribal age
     cost: 7000
-    villainClass: Orc Chieftain
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1100
     mp: 50
     symbol: a clenched iron fist surrounded by chains
     health: 11
-    strength: 9
+    strength: 115
     dexterity: 6
     intelligence: 5
     wisdom: 4
     charisma: 7
-    defensePower: 8
-    speed: 5
+    defensePower: 100
+    speed: 65
     magicPower: 2
     criticalHitChance: 6
     criticalHitDamage: 8
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Throk Ironfist has the bearing of a seasoned warlord, with green
       skin and a visage that tells of many battles. His arms are adorned with trophies
       from fallen enemies, and his tusks are etched with runes of power.
@@ -1805,14 +2144,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 21
+    actorType: 1
     characterPrefab: {fileID: 1820919466449660, guid: 00df519327294ce4da5a577098c3ed4f, type: 3}
     icon: {fileID: 21300000, guid: fc1c7f07d19b5fc47a272acf153ae2b8, type: 3}
     villainName: Grimbolt the Gearmaster
+    villainNickName: The Mechanist
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1821,9 +2162,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: Confuses a random hero.
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 230
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: 95341da5607aee84a9d13bfbfc749b7e, type: 3}
@@ -1831,24 +2195,25 @@ MonoBehaviour:
     age: 139
     era: steampunk fantasy
     cost: 9000
-    villainClass: Tinkerer Overlord
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 800
     mp: 50
     symbol: a cog and anvil crossed over a gear-ridden heart
     health: 8
-    strength: 6
+    strength: 80
     dexterity: 7
     intelligence: 10
     wisdom: 9
     charisma: 5
-    defensePower: 7
-    speed: 5
+    defensePower: 55
+    speed: 90
     magicPower: 2
     criticalHitChance: 5
     criticalHitDamage: 7
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Apply confusion status|Random status
     appearance: Grimbolt stands stout and imposing, with a thick beard interwoven
       with wires and metal bits. His eyes gleam behind goggled lenses, and his attire
       is a mishmash of leather and brass.
@@ -1893,14 +2258,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 22
+    actorType: 2
     characterPrefab: {fileID: 1170732337855516, guid: 5aed7f791a03c2a4ba0040d2fa161639, type: 3}
     icon: {fileID: 21300000, guid: ba384400a290d084d9069c175fbbd1e6, type: 3}
     villainName: Titanus, The Iron Sentinel
+    villainNickName: The Steel Colossus
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1909,9 +2276,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 310
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1574669681271168, guid: 0aeba0c9771dc004ea7022b341e963fc, type: 3}
@@ -1919,24 +2309,26 @@ MonoBehaviour:
     age: 1000
     era: dystopian future
     cost: 1000
-    villainClass: Automaton Behemoth
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1400
     mp: 50
     symbol: A glowing core within a steel colossus
     health: 15
-    strength: 12
+    strength: 135
     dexterity: 3
     intelligence: 6
     wisdom: 4
     charisma: 1
-    defensePower: 10
-    speed: 4
+    defensePower: 120
+    speed: 50
     magicPower: 0
     criticalHitChance: 5
     criticalHitDamage: 10
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: A towering figure of dark metal, Titanus is a war machine from an
       age of conflict. Its eyes blaze with red light, and steam vents from its joints
       with each ponderous step.
@@ -1976,14 +2368,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 23
+    actorType: 1
     characterPrefab: {fileID: 1233347782355984, guid: e218b66930d51a741a5150ddb1bfeec0, type: 3}
     icon: {fileID: 21300000, guid: 0ab68886ba89452408cf0e86a0836f7f, type: 3}
     villainName: Sorceress Velyssra
+    villainNickName: The Arcane Hand
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1992,9 +2386,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: Confuses a random hero.
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 275
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1607489160101874, guid: 413b180ebab02d349a31789fab789ef6, type: 3}
@@ -2002,24 +2419,25 @@ MonoBehaviour:
     age: 217
     era: mythical
     cost: 12000
-    villainClass: Arcane Manipulator
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 950
     mp: 50
     symbol: a serpentine dragon coiled around a crystal orb
     health: 7
-    strength: 3
+    strength: 100
     dexterity: 8
     intelligence: 10
     wisdom: 9
     charisma: 8
-    defensePower: 6
-    speed: 6
+    defensePower: 65
+    speed: 85
     magicPower: 12
     criticalHitChance: 5
     criticalHitDamage: 8
     accuracy: 9
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Cast dark spells|Apply confusion status|Random status
     appearance: Velyssra's presence is as striking as it is formidable, with her
       multi-armed form often seen weaving complex magical sigils in the air. Her
       skin is an ethereal shade of blue, adorned with glowing arcane markings.
@@ -2065,14 +2483,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 24
+    actorType: 2
     characterPrefab: {fileID: 1334977650429898, guid: 93c0dd75ddc1c9f4dabe9f061ef19748, type: 3}
     icon: {fileID: 21300000, guid: 03f94202f4c3c474db275cf546da00bb, type: 3}
     villainName: Cairnwatcher Eldergrove
+    villainNickName: The Stone Watcher
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2081,9 +2501,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 320
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1989904040482234, guid: 378536ddb782b2a48a83584f41108fb4, type: 3}
@@ -2091,24 +2534,26 @@ MonoBehaviour:
     age: 1000
     era: primordial
     cost: 1000
-    villainClass: Elemental Colossus
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1450
     mp: 50
     symbol: A mountain with a heart of living wood
     health: 16
-    strength: 14
+    strength: 115
     dexterity: 2
     intelligence: 7
     wisdom: 12
     charisma: 4
-    defensePower: 10
-    speed: 3
+    defensePower: 155
+    speed: 35
     magicPower: 11
     criticalHitChance: 4
     criticalHitDamage: 10
     accuracy: 5
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Eldergrove is a behemoth composed of interwoven rock and ancient
       trees, its eyes glow with a deep amber light, and moss and flowers blanket
       its form.
@@ -2150,14 +2595,27 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 25
+    actorType: 2
     characterPrefab: {fileID: 1691206179217438, guid: fe16b94572a04254e9757241e9e92235, type: 3}
     icon: {fileID: 21300000, guid: 948c6fa7784d3374a8122dd6ddc4868f, type: 3}
     villainName: Grovewarden Thornheart
+    villainNickName: The Forest Sentinel
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2169,6 +2627,7 @@ MonoBehaviour:
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 300
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1574670682615188, guid: 3cc59fb4a810b70458a0b5f881b9877c, type: 3}
@@ -2176,24 +2635,25 @@ MonoBehaviour:
     age: 1000
     era: time immemorial
     cost: 1000
-    villainClass: Primordial Guardian
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1350
     mp: 50
     symbol: A heart of oak surrounded by a thicket of thorns
     health: 18
-    strength: 13
+    strength: 110
     dexterity: 3
     intelligence: 5
     wisdom: 11
     charisma: 6
-    defensePower: 11
-    speed: 2
+    defensePower: 145
+    speed: 40
     magicPower: 9
     criticalHitChance: 6
     criticalHitDamage: 10
     accuracy: 6
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero
     appearance: Thornheart stands like a sentinel crafted from stone and wood, with
       moss draping its shoulders like a mantle of office. Its eyes burn with the
       amber glow of the setting sun.
@@ -2237,14 +2697,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 26
+    actorType: 2
     characterPrefab: {fileID: 1652650793432430, guid: d9162a78a8deb714a9bddd8038021008, type: 3}
     icon: {fileID: 21300000, guid: bb3547cad035e0d4092684655ad97c9f, type: 3}
     villainName: Warlord Karrum, The Horned Fury
+    villainNickName: The Savage
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2253,9 +2715,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 290
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1625816069985526, guid: edbdd230ec8d0e4419712d746d5391d7, type: 3}
@@ -2263,24 +2748,26 @@ MonoBehaviour:
     age: 37
     era: The Age of Upheaval
     cost: 15000
-    villainClass: Barbarian Chieftain
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1300
     mp: 50
     symbol: A pair of crossed axes beneath a bull's skull
     health: 14
-    strength: 11
+    strength: 125
     dexterity: 7
     intelligence: 6
     wisdom: 5
     charisma: 7
-    defensePower: 9
-    speed: 6
+    defensePower: 110
+    speed: 60
     magicPower: 3
     criticalHitChance: 6
     criticalHitDamage: 8
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Karrum's towering figure is marked by bulging muscles and blue warpaint.
       His fearsome visage is crowned by a set of massive horns, taken from a beast
       he slew with his bare hands.
@@ -2320,14 +2807,27 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 27
+    actorType: 2
     characterPrefab: {fileID: 1909744818002174, guid: c7cebe2178705794aa9a9911f182d8c1, type: 3}
     icon: {fileID: 21300000, guid: f980c7843e7329942a570b50c099a7e2, type: 3}
     villainName: Anubrax, The Jackal of the Sands
+    villainNickName: The Desert Fang
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2339,6 +2839,7 @@ MonoBehaviour:
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 260
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1746672929845058, guid: 066d7c4cdca7a744fb9457e7b49580db, type: 3}
@@ -2346,24 +2847,25 @@ MonoBehaviour:
     age: 1000
     era: The Forgotten Dynasty
     cost: 1000
-    villainClass: Desert Deity
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1100
     mp: 50
     symbol: An ankh entwined with a jackal's silhouette
     health: 15
-    strength: 8
+    strength: 115
     dexterity: 9
     intelligence: 12
     wisdom: 12
     charisma: 10
-    defensePower: 10
-    speed: 7
+    defensePower: 90
+    speed: 100
     magicPower: 14
     criticalHitChance: 7
     criticalHitDamage: 9
     accuracy: 10
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero
     appearance: Anubrax stands tall, an imposing figure with the head of a jackal
       and the body of a warrior. Adorned in gold and lapis lazuli, he exudes both
       majesty and menace.
@@ -2406,14 +2908,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 28
+    actorType: 2
     characterPrefab: {fileID: 1967492678687660, guid: 57fc8dbaad512514aa9683fd9261d4a2, type: 3}
     icon: {fileID: 21300000, guid: a66a5adfad7aa254ebcb23f5867a943d, type: 3}
     villainName: Cyber-Lord Nexus
+    villainNickName: The Cybernetic Overlord
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2422,9 +2926,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 280
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1918213299677092, guid: 873de05f94fe82143a953b728cc25c58, type: 3}
@@ -2432,24 +2959,26 @@ MonoBehaviour:
     age: 1000
     era: Cybernetic Revolution
     cost: 1000
-    villainClass: Techno Warlord
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1200
     mp: 50
     symbol: A glowing circuit with a skull at its core
     health: 12
-    strength: 10
+    strength: 120
     dexterity: 8
     intelligence: 14
     wisdom: 9
     charisma: 6
-    defensePower: 11
-    speed: 7
+    defensePower: 95
+    speed: 105
     magicPower: 0
     criticalHitChance: 7
     criticalHitDamage: 9
     accuracy: 11
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Nexus stands as a towering figure of black and yellow armor, with
       a visor that glows with a fierce, piercing light. Its form is both menacing
       and majestic, a testament to the ruthless efficiency of its design.
@@ -2492,14 +3021,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 29
+    actorType: 2
     characterPrefab: {fileID: 1033247876357254, guid: b2739774a07ffdb459c1bd60e3ef4f10, type: 3}
     icon: {fileID: 21300000, guid: 856d7e3c0b0214e4c9ef903cdce3fc71, type: 3}
     villainName: Guardian Tormax, The Last Bastion
+    villainNickName: The Granite Guardian
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2508,9 +3039,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 330
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1183884577445174, guid: ec386360e54602942a4b9a4cc2f80d71, type: 3}
@@ -2518,24 +3072,26 @@ MonoBehaviour:
     age: 1000
     era: Era of Legends
     cost: 1000
-    villainClass: Animated Colossus
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1500
     mp: 50
     symbol: A shattered shield over a mountain peak
     health: 20
-    strength: 15
+    strength: 130
     dexterity: 3
     intelligence: 5
     wisdom: 4
     charisma: 1
-    defensePower: 14
-    speed: 2
+    defensePower: 160
+    speed: 30
     magicPower: 6
     criticalHitChance: 5
     criticalHitDamage: 10
     accuracy: 4
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Tormax stands as a monolithic figure, each movement echoing the grinding
       of stone. It is an awe-inspiring sight, a titan among the relics of the world.
     backstory: Carved from the heart of the mountains by a civilization that revered
@@ -2574,14 +3130,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 30
+    actorType: 1
     characterPrefab: {fileID: 1248874732774416, guid: 3c9c85e47d53d1f4aaa97330d98c0680, type: 3}
     icon: {fileID: 21300000, guid: 8381b1418c4f8614c903bb907d6233f0, type: 3}
     villainName: Moloch the Dread Sovereign
+    villainNickName: The Blazing Ruler
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2590,9 +3148,21 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 290
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1322074528313358, guid: e950bdf27a2421f4ba01cbe6490c3bb6, type: 3}
@@ -2600,24 +3170,25 @@ MonoBehaviour:
     age: 1000
     era: Before time was time
     cost: 1000
-    villainClass: Demon Lord
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 1000
     mp: 50
     symbol: A circle of fire enclosing a horned skull
     health: 20
-    strength: 18
+    strength: 105
     dexterity: 8
     intelligence: 12
     wisdom: 14
     charisma: 9
-    defensePower: 15
-    speed: 6
+    defensePower: 70
+    speed: 75
     magicPower: 16
     criticalHitChance: 7
     criticalHitDamage: 12
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Random status
     appearance: Moloch towers over all, a colossus with skin of smoldering red, eyes
       that burn like coals, and horns that scrape the heavens. He exudes a heat that
       blisters the soul.
@@ -2660,14 +3231,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 31
+    actorType: 2
     characterPrefab: {fileID: 1024577810811178, guid: a744caf4676601646ab2385371d1d140, type: 3}
     icon: {fileID: 21300000, guid: 705349357f0d8ce429045d4ac64ff63e, type: 3}
     villainName: Brogg the War-Tusk
+    villainNickName: The Marauder
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2676,9 +3249,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 270
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1962781636682716, guid: 9bb040fe3243da643857829e4cc68185, type: 3}
@@ -2686,24 +3282,26 @@ MonoBehaviour:
     age: 34
     era: The Savage Age
     cost: 6000
-    villainClass: Brutal Warlord
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1150
     mp: 50
     symbol: A tusk crossed with a broken blade
     health: 13
-    strength: 12
+    strength: 110
     dexterity: 7
     intelligence: 6
     wisdom: 5
     charisma: 8
-    defensePower: 10
-    speed: 5
+    defensePower: 95
+    speed: 95
     magicPower: 0
     criticalHitChance: 6
     criticalHitDamage: 9
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Brogg stands like a bulwark of flesh and muscle, his skin as rough
       as the leather he wears. His face, half-hidden behind his great tusks, wears
       a perpetual sneer.
@@ -2745,14 +3343,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 32
+    actorType: 2
     characterPrefab: {fileID: 1611041093240470, guid: c6817eb5530563147aad2cfd830512b9, type: 3}
     icon: {fileID: 21300000, guid: 65fdbecb34fe27a4fa8f2c41e3b660f6, type: 3}
     villainName: Skadia, the Shadow of the Wilds
+    villainNickName: The Stealth Huntress
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2761,9 +3361,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 300
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 6255401877423121132, guid: e46feb5f04c44d34fb8187f8a1c408d4, type: 3}
@@ -2771,24 +3394,26 @@ MonoBehaviour:
     age: 29
     era: Age of the Verdant Expanse
     cost: 4500
-    villainClass: Beastmaster
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1250
     mp: 50
     symbol: A paw print over a backdrop of crossed arrows
     health: 10
-    strength: 6
+    strength: 120
     dexterity: 12
     intelligence: 11
     wisdom: 9
     charisma: 7
-    defensePower: 8
-    speed: 11
+    defensePower: 100
+    speed: 110
     magicPower: 3
     criticalHitChance: 8
     criticalHitDamage: 7
     accuracy: 13
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Skadia stands with the poise of a born predator, her eyes sharp and
       calculating. Her attire blends with the forest shadows, and her head is adorned
       with a crown of antlers.
@@ -2830,14 +3455,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 33
+    actorType: 1
     characterPrefab: {fileID: 1520184032351820, guid: eda5ef8bfa1b36842be7b6d0ddc57616, type: 3}
     icon: {fileID: 21300000, guid: 967f18e4fe741a34b8add7360580cde5, type: 3}
     villainName: Velrak, Whisperer of the Forgotten
+    villainNickName: The Silent Voice
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2846,9 +3473,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: Confuses a random hero.
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 250
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1661707786246352, guid: 368464f8326873c46857bc476ac2b0a7, type: 3}
@@ -2856,24 +3506,25 @@ MonoBehaviour:
     age: 47
     era: The Dusk of Mysteries
     cost: 3000
-    villainClass: Dark Mystic
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 850
     mp: 50
     symbol: A rune-inscribed antler
     health: 9
-    strength: 4
+    strength: 85
     dexterity: 7
     intelligence: 14
     wisdom: 13
     charisma: 10
-    defensePower: 6
-    speed: 5
+    defensePower: 60
+    speed: 80
     magicPower: 15
     criticalHitChance: 6
     criticalHitDamage: 8
     accuracy: 12
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Apply confusion status|Random status
     appearance: Velrak is an unsettling presence, his form shrouded in cloaks and
       runes, antlers rising from his head, casting long shadows in the moonlight.
     backstory: Once a revered sage, Velrak delved too deeply into the abyss and emerged
@@ -2915,14 +3566,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 34
+    actorType: 2
     characterPrefab: {fileID: 1566049822020886, guid: 9d2d21ead9f817446aa6c299b76f7e89, type: 3}
     icon: {fileID: 21300000, guid: 45a4906226658224998fdcc0f8bb0d55, type: 3}
     villainName: Eldyra the Moonblade
+    villainNickName: The Lunar Warrior
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2931,9 +3584,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 310
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1678767144466112, guid: e2ba727a17e461d44b33e480e2f56d18, type: 3}
@@ -2941,24 +3617,26 @@ MonoBehaviour:
     age: 127
     era: The Silver Twilight
     cost: 7500
-    villainClass: Elven Warlord
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1300
     mp: 50
     symbol: A crescent blade with a drop of blood
     health: 14
-    strength: 10
+    strength: 125
     dexterity: 15
     intelligence: 13
     wisdom: 12
     charisma: 14
-    defensePower: 11
-    speed: 13
+    defensePower: 105
+    speed: 70
     magicPower: 9
     criticalHitChance: 10
     criticalHitDamage: 9
     accuracy: 14
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Eldyra stands with a regal bearing, her moonlit silver hair cascading
       over armor that seems to embrace her form. Her eyes, a piercing green, betray
       no emotion.
@@ -3000,14 +3678,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 35
+    actorType: 1
     characterPrefab: {fileID: 1891674185500050, guid: 333e5531d0814614f9738b8e0f3807cd, type: 3}
     icon: {fileID: 21300000, guid: bb8b32593df60b749bf3cb4ed5bf3f06, type: 3}
     villainName: Sylithra the Gorgon Queen
+    villainNickName: The Serpent Monarch
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3016,9 +3696,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: Confuses a random hero.
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 280
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1574669681271168, guid: 0aeba0c9771dc004ea7022b341e963fc, type: 3}
@@ -3026,24 +3729,25 @@ MonoBehaviour:
     age: 1000
     era: The Epoch of Legends
     cost: 1000
-    villainClass: Sorceress
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 900
     mp: 50
     symbol: An ouroboros encircling a crowned skull
     health: 16
-    strength: 7
+    strength: 90
     dexterity: 10
     intelligence: 18
     wisdom: 17
     charisma: 13
-    defensePower: 9
-    speed: 8
+    defensePower: 65
+    speed: 75
     magicPower: 20
     criticalHitChance: 12
     criticalHitDamage: 15
     accuracy: 11
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Cast dark spells|Apply confusion status|Random status
     appearance: Sylithra exudes a cold beauty, her gaze alone demanding allegiance.
       Her crown is a nest of serpents, each as deadly as her wrath.
     backstory: Betrayed by a covetous suitor, she was cursed to a fate worse than
@@ -3084,14 +3788,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 36
+    actorType: 2
     characterPrefab: {fileID: 1997296248483302, guid: 9984be23625843a48a44d88aae5669f2, type: 3}
     icon: {fileID: 21300000, guid: 5ce84a4c10533904f988031d76028669, type: 3}
     villainName: Malgorth the Blooded Horn
+    villainNickName: The Crimson Tyrant
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3100,9 +3806,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 290
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1367524025346344, guid: 217413ce35dd8034e9198a86f94f9171, type: 3}
@@ -3110,24 +3839,26 @@ MonoBehaviour:
     age: 1000
     era: Eon of Ashes
     cost: 1000
-    villainClass: Demon Overlord
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1200
     mp: 50
     symbol: A bloodied horn wreathed in flames
     health: 20
-    strength: 19
+    strength: 120
     dexterity: 14
     intelligence: 15
     wisdom: 13
     charisma: 12
-    defensePower: 18
-    speed: 9
+    defensePower: 100
+    speed: 65
     magicPower: 16
     criticalHitChance: 13
     criticalHitDamage: 17
     accuracy: 10
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: Malgorth looms large, a towering figure clad in blackened armor.
       His eyes burn with a hellish glow, horns crowned with the scars of countless
       battles.
@@ -3170,14 +3901,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 37
+    actorType: 1
     characterPrefab: {fileID: 1544180832531774, guid: f9f6be802bd0fe3448c68a8b6f205bce, type: 3}
     icon: {fileID: 21300000, guid: 9da0cafc89f73df49a2e720c2f88c0eb, type: 3}
     villainName: Throt the Blightspawn
+    villainNickName: The Plague Bringer
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3186,9 +3919,21 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 270
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1322074528313358, guid: fdb3d4eac55272d4e8646efeafef969e, type: 3}
@@ -3196,24 +3941,25 @@ MonoBehaviour:
     age: 1000
     era: Era of Decay
     cost: 1000
-    villainClass: Monstrosity
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 950
     mp: 50
     symbol: A field of withered crops surrounding a skull
     health: 25
-    strength: 20
+    strength: 95
     dexterity: 3
     intelligence: 4
     wisdom: 2
     charisma: 1
-    defensePower: 17
-    speed: 2
+    defensePower: 75
+    speed: 85
     magicPower: 0
     criticalHitChance: 5
     criticalHitDamage: 10
     accuracy: 3
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Random status
     appearance: A grotesque behemoth, Throt the Blightspawn is a mound of pulsating
       growths and oozing sores, its every step a testament to pestilence.
     backstory: Born from a blight that suffocated an ancient forest, Throt is the
@@ -3251,25 +3997,28 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 38
+    actorType: 1
     characterPrefab: {fileID: 142548, guid: 659981ab97d9bb64990767ef5f931f7c, type: 3}
     icon: {fileID: 21300000, guid: 5f00599808f85d44592609c0b8cbce6c, type: 3}
     villainName: Morgrath the Sightless Oracle
+    villainNickName: The Unseen Seer
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+    - villainAbilityActionId: 7
+      villainAbilityActionName: Renewal
+      villainAbilitydescription: Heals self based on attack.
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
+      villainAbilityActionTargetType: 0
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 200
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1157586579680520, guid: 9fd9fe497b38e1d40912e11d68783ee4, type: 3}
@@ -3277,24 +4026,25 @@ MonoBehaviour:
     age: 1000
     era: Epoch of Shadows
     cost: 1000
-    villainClass: Necromancer
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 700
     mp: 50
     symbol: A blind eye enclosed within a triangle
     health: 12
-    strength: 3
+    strength: 70
     dexterity: 5
     intelligence: 18
     wisdom: 17
     charisma: 8
-    defensePower: 6
-    speed: 4
+    defensePower: 80
+    speed: 70
     magicPower: 20
     criticalHitChance: 9
     criticalHitDamage: 14
     accuracy: 15
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Heals self
     appearance: A skeletal figure, cloaked in tatters, eyes glowing with a baleful
       light. He carries the weight of ancient secrets.
     backstory: Once a revered prophet, sought after by kings, Morgrath delved too
@@ -3337,14 +4087,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 39
+    actorType: 2
     characterPrefab: {fileID: 140808, guid: 10f9cee6cfdd7df43a5d805acd44763f, type: 3}
     icon: {fileID: 21300000, guid: ca6ca5918a6443049ab5021d494f5bf3, type: 3}
     villainName: Golgoth the Mountain Sentinel
+    villainNickName: The Stonebreaker
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3353,9 +4105,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 320
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1573301267260194, guid: ce6fd97c0bbeb2b45bcc5899a5b3e756, type: 3}
@@ -3363,24 +4138,26 @@ MonoBehaviour:
     age: 1000
     era: Eon of Stone
     cost: 1000
-    villainClass: Colossus
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1450
     mp: 50
     symbol: A mountain peak with glowing summit
     health: 30
-    strength: 25
+    strength: 135
     dexterity: 2
     intelligence: 6
     wisdom: 14
     charisma: 7
-    defensePower: 20
-    speed: 2
+    defensePower: 120
+    speed: 50
     magicPower: 0
     criticalHitChance: 3
     criticalHitDamage: 15
     accuracy: 4
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: A titanic figure carved of living stone, eyes aglow with the fires
       of the earth's core, standing sentinel over his domain.
     backstory: 'Golgoth was once part of the mountain itself until the earth''s magic
@@ -3419,14 +4196,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 40
+    actorType: 1
     characterPrefab: {fileID: 1199693883326640, guid: 9d6944272ca1ef448a6c08e77fec10f0, type: 3}
     icon: {fileID: 21300000, guid: e8e571598c4c98d41b6f14f5e994cc50, type: 3}
     villainName: Zytheria of the Void
+    villainNickName: The Voidwalker
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3435,9 +4214,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: Confuses a random hero.
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 260
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1336076067446332, guid: 7ee7524ba8a70764382087fd234fa0bf, type: 3}
@@ -3445,24 +4247,25 @@ MonoBehaviour:
     age: 1000
     era: Stellar Epoch
     cost: 1000
-    villainClass: Star Weaver
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 850
     mp: 50
     symbol: A spiral galaxy, its arms twisting around a dark center
     health: 12
-    strength: 5
+    strength: 85
     dexterity: 8
     intelligence: 18
     wisdom: 17
     charisma: 15
-    defensePower: 7
-    speed: 10
+    defensePower: 65
+    speed: 85
     magicPower: 20
     criticalHitChance: 7
     criticalHitDamage: 10
     accuracy: 14
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Apply confusion status|Random status
     appearance: A lithe figure, her skin a canvas of shifting nebulae, eyes glowing
       with starlight.
     backstory: Born from a cosmic anomaly, Zytheria is bound to the astral winds,
@@ -3499,14 +4302,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 41
+    actorType: 2
     characterPrefab: {fileID: 192428, guid: c26833473ce06df4ba5631fd7a4b98bc, type: 3}
     icon: {fileID: 21300000, guid: 92fa5d19bcfaffc439fcf874c3a13463, type: 3}
     villainName: Skull Lord of the Inferno
+    villainNickName: The Flame Skull
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3515,9 +4320,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 300
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1157586579680520, guid: c61b7f57d78b6f44da9001856fa188a5, type: 3}
@@ -3525,24 +4353,26 @@ MonoBehaviour:
     age: 1000
     era: Era of Ash
     cost: 1000
-    villainClass: Necroflame Sovereign
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1350
     mp: 50
     symbol: A skull engulfed in eternal flame
     health: 15
-    strength: 10
+    strength: 130
     dexterity: 3
     intelligence: 12
     wisdom: 14
     charisma: 7
-    defensePower: 9
-    speed: 4
+    defensePower: 110
+    speed: 55
     magicPower: 16
     criticalHitChance: 8
     criticalHitDamage: 12
     accuracy: 9
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: A skeletal behemoth, its bones charred black, eyes glowing with the
       malice of the abyss.
     backstory: Forged in the cataclysmic upheavals of the world's creation, it seeks
@@ -3580,14 +4410,27 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 42
+    actorType: 2
     characterPrefab: {fileID: 128260, guid: 616cc160fcb3b124b8e0fc587258594b, type: 3}
     icon: {fileID: 21300000, guid: 8d26552f04fc8a04596a814723390978, type: 3}
     villainName: The Hollow Monarch
+    villainNickName: The Empty King
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3599,6 +4442,7 @@ MonoBehaviour:
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 280
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1573301267260194, guid: 3dd7c8724212c584a8fd953339a8f3dc, type: 3}
@@ -3606,24 +4450,25 @@ MonoBehaviour:
     age: 1000
     era: Era of the Forsaken
     cost: 1000
-    villainClass: Sovereign of the Damned
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1200
     mp: 50
     symbol: A broken crown atop a hollow skull
     health: 13
-    strength: 8
+    strength: 115
     dexterity: 4
     intelligence: 11
     wisdom: 13
     charisma: 6
-    defensePower: 11
-    speed: 3
+    defensePower: 95
+    speed: 95
     magicPower: 14
     criticalHitChance: 7
     criticalHitDamage: 10
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero
     appearance: A regal skeleton clad in the rusted remnants of its royal armor.
     backstory: Once a proud ruler, now it commands from beyond the veil of death.
     personality: Regal and merciless, a tyrant bound to no flesh.
@@ -3656,14 +4501,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 43
+    actorType: 1
     characterPrefab: {fileID: 136988, guid: 5eb5272116a5d0548840121eb9bb813d, type: 3}
     icon: {fileID: 21300000, guid: 4a56ece327a771045805234070ca7d12, type: 3}
     villainName: The Crystal Warden
+    villainNickName: The Luminous Sentinel
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3672,9 +4519,21 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 270
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1189473170883990, guid: aa5a629ac38ea7e458e01f129df1437e, type: 3}
@@ -3682,24 +4541,25 @@ MonoBehaviour:
     age: 1000
     era: Epoch of the Shattered Veil
     cost: 1000
-    villainClass: Guardian of the Crystalline Expanse
-    maxHP: 300
+    villainClass: Mage
+    maxHP: 900
     mp: 50
     symbol: A shard of glowing crystal
     health: 16
-    strength: 9
+    strength: 90
     dexterity: 5
     intelligence: 12
     wisdom: 14
     charisma: 7
-    defensePower: 15
-    speed: 4
+    defensePower: 70
+    speed: 90
     magicPower: 18
     criticalHitChance: 5
     criticalHitDamage: 9
     accuracy: 10
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Random status
     appearance: A towering figure sculpted from luminous, blue-hued crystals.
     backstory: Emerged from the depths to defend the world's arcane secrets.
     personality: Stoic and enigmatic, it speaks rarely, and when it does, its voice
@@ -3732,14 +4592,16 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 44
+    actorType: 2
     characterPrefab: {fileID: 145884, guid: f725d918129d69848a395da5d3d992a3, type: 3}
     icon: {fileID: 21300000, guid: 3db51ea3a02e04f43bfb1e420b2aa85d, type: 3}
     villainName: Skeletar, the Marauder of the Mists
+    villainNickName: The Mist Walker
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3748,9 +4610,32 @@ MonoBehaviour:
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
       afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: Severe damage to one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: Hits all heroes in battle.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
+      afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 250
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1573301267260194, guid: cdb02af107e7b6e4199db5ddda10a0c7, type: 3}
@@ -3758,24 +4643,26 @@ MonoBehaviour:
     age: 1000
     era: The Cursed Century
     cost: 1000
-    villainClass: Phantom Pirate Lord
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 1100
     mp: 50
     symbol: A tattered flag emblazoned with a skull
     health: 12
-    strength: 7
+    strength: 115
     dexterity: 11
     intelligence: 15
     wisdom: 13
     charisma: 14
-    defensePower: 10
-    speed: 8
+    defensePower: 90
+    speed: 100
     magicPower: 17
     criticalHitChance: 6
     criticalHitDamage: 10
     accuracy: 13
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
+      heroes
     appearance: A fearsome skeletal figure, draped in tattered seafarer garb.
     backstory: Once a fearsome pirate, now a cursed phantom bound to the sea.
     personality: Ruthless and vengeful, forever seeking to reclaim his lost life.
@@ -3806,25 +4693,28 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 45
+    actorType: 2
     characterPrefab: {fileID: 110404, guid: cd3b4bf6d7e36af41b2bc986a4ab13c7, type: 3}
     icon: {fileID: 21300000, guid: 7573acaff3ec3f641890a8126dc9b913, type: 3}
     villainName: Captain Leoric Swiftgale
+    villainNickName: The Storm Captain
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
-      villainAbilitydescription: 
+    - villainAbilityActionId: 7
+      villainAbilityActionName: Renewal
+      villainAbilitydescription: Heals self based on attack.
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
+      villainAbilityActionTargetType: 0
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
+    reward_XP: 220
     AttackDuration: 0.5
     attackThrowPrefab: {fileID: 0}
     regularTargetHitEffectPrefab: {fileID: 1979048356021752, guid: d82846700d83cc34eb745126e8de58a6, type: 3}
@@ -3832,24 +4722,25 @@ MonoBehaviour:
     age: 1000
     era: Age of Eternal Tempests
     cost: 1000
-    villainClass: Pirate
-    maxHP: 300
+    villainClass: Warrior
+    maxHP: 800
     mp: 50
     symbol: A storm-wracked skull
     health: 20
-    strength: 15
+    strength: 85
     dexterity: 17
     intelligence: 16
     wisdom: 19
     charisma: 18
-    defensePower: 12
-    speed: 16
+    defensePower: 75
+    speed: 110
     magicPower: 50
     criticalHitChance: 10
     criticalHitDamage: 12
     accuracy: 20
     reugular_ability_id: 0
     special_Ability_id: 0
+    abilityDescription: Heals self
     appearance: A spectral terror, wreathed in the howling winds and crashing waves.
     backstory: Once a noble sailor, now a cursed revenant, thirsting for vengeance
       upon the living.
