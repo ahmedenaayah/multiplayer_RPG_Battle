@@ -54,15 +54,15 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 2
-    heroAbilityActionName: '100 points of damage to enemies '
+    heroAbilityActionName: Divine Intervention
     heroAbilitydescription: 
     hitChance: 1
-    actionType: 0
-    powerType: 0
-    power1: 100
+    actionType: 1
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
-    heroAbilityActionTargetType: 2
+    powerFormula: TARGET_MAX_HP/2
+    heroAbilityActionTargetType: 7
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1183884577445174, guid: 20808be4addbd9c4e9cc9d468a0e9a48, type: 3}

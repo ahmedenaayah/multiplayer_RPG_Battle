@@ -21,7 +21,7 @@ MonoBehaviour:
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -42,18 +42,18 @@ MonoBehaviour:
     era: medieval
     cost: 1000
     villainClass: Mage
-    maxHP: 300
+    maxHP: 800
     mp: 50
     symbol: a staff with a black crystal
     health: 8
-    strength: 40
+    strength: 90
     dexterity: 6
     intelligence: 10
     wisdom: 10
     charisma: 6
-    defensePower: 40
-    speed: 110
-    magicPower: 50
+    defensePower: 50
+    speed: 80
+    magicPower: 300
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -114,7 +114,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -135,18 +135,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 900
     villainClass: Grunt
-    maxHP: 2000
+    maxHP: 1200
     mp: 50
     symbol: a Grunt warrior
     health: 10
-    strength: 150
+    strength: 120
     dexterity: 8
     intelligence: 7
     wisdom: 6
     charisma: 4
-    defensePower: 70
-    speed: 120
-    magicPower: 50
+    defensePower: 100
+    speed: 60
+    magicPower: 100
     criticalHitChance: 5
     criticalHitDamage: 7
     accuracy: 5
@@ -182,16 +182,16 @@ MonoBehaviour:
     villainName: The Pirate
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 7
+      villainAbilityActionName: Renewal
       villainAbilitydescription: 
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
+      villainAbilityActionTargetType: 0
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -204,18 +204,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 900
     villainClass: Pirate
-    maxHP: 300
+    maxHP: 700
     mp: 50
     symbol: a pirate
     health: 10
-    strength: 40
+    strength: 70
     dexterity: 8
     intelligence: 6
     wisdom: 6
     charisma: 4
-    defensePower: 45
-    speed: 130
-    magicPower: 50
+    defensePower: 80
+    speed: 70
+    magicPower: 400
     criticalHitChance: 9
     criticalHitDamage: 7
     accuracy: 8
@@ -277,7 +277,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -298,18 +298,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 900
     villainClass: Ghillie
-    maxHP: 300
+    maxHP: 1500
     mp: 50
     symbol: a Ghillie suit
     health: 5
-    strength: 45
+    strength: 110
     dexterity: 8
     intelligence: 6
     wisdom: 6
     charisma: 4
-    defensePower: 40
-    speed: 90
-    magicPower: 50
+    defensePower: 150
+    speed: 40
+    magicPower: 200
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -345,17 +345,17 @@ MonoBehaviour:
     villainName: The Ancient Queen
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -367,18 +367,18 @@ MonoBehaviour:
     era: Viking
     cost: 1000
     villainClass: Ancient
-    maxHP: 2000
+    maxHP: 1
     mp: 50
     symbol: a golden crown
     health: 9
-    strength: 150
+    strength: 350
     dexterity: 8
     intelligence: 8
     wisdom: 8
     charisma: 10
-    defensePower: 20
-    speed: 120
-    magicPower: 50
+    defensePower: 100
+    speed: 60
+    magicPower: 900
     criticalHitChance: 5
     criticalHitDamage: 5
     accuracy: 8
@@ -441,7 +441,7 @@ MonoBehaviour:
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -462,18 +462,18 @@ MonoBehaviour:
     era: fantasy
     cost: 600
     villainClass: Goblin
-    maxHP: 2000
+    maxHP: 850
     mp: 50
     symbol: a sword with a red gemstone in the hilt
     health: 9
-    strength: 150
+    strength: 95
     dexterity: 10
     intelligence: 6
     wisdom: 7
     charisma: 6
     defensePower: 70
-    speed: 140
-    magicPower: 50
+    speed: 85
+    magicPower: 150
     criticalHitChance: 8
     criticalHitDamage: 35
     accuracy: 9
@@ -533,7 +533,7 @@ MonoBehaviour:
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -554,18 +554,18 @@ MonoBehaviour:
     era: Modern
     cost: 1000
     villainClass: Scientist
-    maxHP: 300
+    maxHP: 1100
     mp: 50
     symbol: a lab coat adorned with various scientific equipment
     health: 7
-    strength: 40
+    strength: 115
     dexterity: 6
     intelligence: 10
     wisdom: 8
     charisma: 6
-    defensePower: 40
-    speed: 110
-    magicPower: 50
+    defensePower: 90
+    speed: 100
+    magicPower: 100
     criticalHitChance: 5
     criticalHitDamage: 3
     accuracy: 8
@@ -634,7 +634,18 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -655,18 +666,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 1000
     villainClass: Demon
-    maxHP: 300
+    maxHP: 950
     mp: 50
     symbol: a spiked crown adorned with glowing red gems
     health: 10
-    strength: 25
+    strength: 105
     dexterity: 8
     intelligence: 10
     wisdom: 10
     charisma: 10
-    defensePower: 50
-    speed: 115
-    magicPower: 50
+    defensePower: 85
+    speed: 90
+    magicPower: 150
     criticalHitChance: 5
     criticalHitDamage: 5
     accuracy: 10
@@ -729,17 +740,17 @@ MonoBehaviour:
     villainName: Zok the Zealous
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -751,18 +762,18 @@ MonoBehaviour:
     era: fantasy
     cost: 700
     villainClass: Goblin
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: a double-headed axe dripping with blood
     health: 10
-    strength: 40
+    strength: 250
     dexterity: 8
     intelligence: 6
     wisdom: 8
     charisma: 6
-    defensePower: 60
-    speed: 120
-    magicPower: 50
+    defensePower: 80
+    speed: 60
+    magicPower: 850
     criticalHitChance: 10
     criticalHitDamage: 40
     accuracy: 8
@@ -820,17 +831,17 @@ MonoBehaviour:
     villainName: The Shadow Assassin
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -842,18 +853,18 @@ MonoBehaviour:
     era: Medieval Fantasy
     cost: 1000
     villainClass: Rogue
-    maxHP: 2000
+    maxHP: 1
     mp: 50
     symbol: a hooded cloak adorned with various poison vials and daggers
     health: 6
-    strength: 150
+    strength: 300
     dexterity: 10
     intelligence: 8
     wisdom: 8
     charisma: 6
-    defensePower: 50
-    speed: 100
-    magicPower: 50
+    defensePower: 85
+    speed: 55
+    magicPower: 800
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 10
@@ -919,7 +930,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -928,6 +939,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -940,18 +973,18 @@ MonoBehaviour:
     era: Medieval Fantasy
     cost: 1000
     villainClass: Sorcerer
-    maxHP: 2000
+    maxHP: 1200
     mp: 50
     symbol: a staff adorned with dark crystals and symbols
     health: 6
-    strength: 150
+    strength: 110
     dexterity: 8
     intelligence: 10
     wisdom: 10
     charisma: 6
-    defensePower: 50
-    speed: 100
-    magicPower: 50
+    defensePower: 100
+    speed: 60
+    magicPower: 100
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -1017,7 +1050,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -1026,6 +1059,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -1038,18 +1093,18 @@ MonoBehaviour:
     era: Medieval Fantasy
     cost: 1000
     villainClass: Goblin
-    maxHP: 300
+    maxHP: 1300
     mp: 50
     symbol: a crude crown made of bones and teeth
     health: 5
-    strength: 45
+    strength: 125
     dexterity: 8
     intelligence: 6
     wisdom: 6
     charisma: 4
-    defensePower: 60
-    speed: 110
-    magicPower: 50
+    defensePower: 105
+    speed: 55
+    magicPower: 100
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -1111,17 +1166,17 @@ MonoBehaviour:
     villainName: The Mummy
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -1133,18 +1188,18 @@ MonoBehaviour:
     era: Ancient Egypt
     cost: 1000
     villainClass: Mummy
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: an ancient Egyptian tombstone
     health: 10
-    strength: 50
+    strength: 100
     dexterity: 8
     intelligence: 6
     wisdom: 6
     charisma: 4
-    defensePower: 40
-    speed: 105
-    magicPower: 50
+    defensePower: 100
+    speed: 90
+    magicPower: 1100
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -1208,17 +1263,17 @@ MonoBehaviour:
     villainName: The Bad Guy
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -1230,18 +1285,18 @@ MonoBehaviour:
     era: Modern
     cost: 1000
     villainClass: Unknown
-    maxHP: 2000
+    maxHP: 1
     mp: 50
     symbol: a black mask with red eyes
     health: 10
-    strength: 150
+    strength: 100
     dexterity: 8
     intelligence: 8
     wisdom: 8
     charisma: 6
-    defensePower: 70
-    speed: 120
-    magicPower: 50
+    defensePower: 110
+    speed: 95
+    magicPower: 1150
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -1305,17 +1360,17 @@ MonoBehaviour:
     villainName: The Skeleton
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -1327,18 +1382,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 1000
     villainClass: Skeleton
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: a skull with glowing red eyes
     health: 10
-    strength: 60
+    strength: 250
     dexterity: 8
     intelligence: 6
     wisdom: 6
     charisma: 4
-    defensePower: 40
-    speed: 90
-    magicPower: 50
+    defensePower: 85
+    speed: 60
+    magicPower: 850
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -1401,17 +1456,17 @@ MonoBehaviour:
     villainName: The Ghost
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -1423,18 +1478,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 1500
     villainClass: Ghost
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: a glowing white specter with glowing red eyes
     health: 10
-    strength: 45
+    strength: 300
     dexterity: 10
     intelligence: 10
     wisdom: 10
     charisma: 8
-    defensePower: 60
-    speed: 90
-    magicPower: 50
+    defensePower: 90
+    speed: 65
+    magicPower: 900
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -1500,7 +1555,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -1509,6 +1564,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -1521,18 +1598,18 @@ MonoBehaviour:
     era: Horror
     cost: 1000
     villainClass: Zombie
-    maxHP: 300
+    maxHP: 1200
     mp: 50
     symbol: a rotting and decomposed human body
     health: 10
-    strength: 50
+    strength: 120
     dexterity: 8
     intelligence: 2
     wisdom: 2
     charisma: 7
-    defensePower: 40
-    speed: 120
-    magicPower: 50
+    defensePower: 110
+    speed: 70
+    magicPower: 100
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -1596,7 +1673,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -1605,6 +1682,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -1617,18 +1716,18 @@ MonoBehaviour:
     era: ancient
     cost: 10000
     villainClass: Berserker
-    maxHP: 300
+    maxHP: 1250
     mp: 50
     symbol: a giant battleaxe
     health: 9
-    strength: 50
+    strength: 130
     dexterity: 10
     intelligence: 6
     wisdom: 6
     charisma: 5
-    defensePower: 40
-    speed: 110
-    magicPower: 50
+    defensePower: 115
+    speed: 60
+    magicPower: 100
     criticalHitChance: 8
     criticalHitDamage: 6
     accuracy: 8
@@ -1701,17 +1800,17 @@ MonoBehaviour:
     villainName: Malphas the Demon Lord
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -1723,18 +1822,18 @@ MonoBehaviour:
     era: medieval
     cost: 3000
     villainClass: Demon Lord
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: a black pentagram
     health: 10
-    strength: 40
+    strength: 300
     dexterity: 8
     intelligence: 10
     wisdom: 10
     charisma: 8
-    defensePower: 50
-    speed: 100
-    magicPower: 50
+    defensePower: 95
+    speed: 75
+    magicPower: 950
     criticalHitChance: 10
     criticalHitDamage: 5
     accuracy: 10
@@ -1793,7 +1892,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -1802,6 +1901,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -1814,18 +1935,18 @@ MonoBehaviour:
     era: medieval
     cost: 800
     villainClass: Warrior
-    maxHP: 300
+    maxHP: 1100
     mp: 50
     symbol: a large battle axe
     health: 10
-    strength: 50
+    strength: 115
     dexterity: 6
     intelligence: 4
     wisdom: 4
     charisma: 2
-    defensePower: 55
-    speed: 120
-    magicPower: 50
+    defensePower: 100
+    speed: 65
+    magicPower: 100
     criticalHitChance: 10
     criticalHitDamage: 4
     accuracy: 5
@@ -1885,7 +2006,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -1893,6 +2014,28 @@ MonoBehaviour:
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: 
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
       villainAbilityActionTargetType: 1
       afflictionType: 5
     itemDropId: 0
@@ -1906,18 +2049,18 @@ MonoBehaviour:
     era: medieval
     cost: 1000
     villainClass: Warrior
-    maxHP: 300
+    maxHP: 800
     mp: 50
     symbol: a golden axe
     health: 9
-    strength: 30
+    strength: 80
     dexterity: 8
     intelligence: 6
     wisdom: 8
     charisma: 8
-    defensePower: 50
-    speed: 100
-    magicPower: 50
+    defensePower: 55
+    speed: 90
+    magicPower: 350
     criticalHitChance: 8
     criticalHitDamage: 5
     accuracy: 10
@@ -1976,17 +2119,17 @@ MonoBehaviour:
     villainName: Mechanical Golem
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -1998,18 +2141,18 @@ MonoBehaviour:
     era: Steampunk
     cost: 1500
     villainClass: Automaton
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: a gear
     health: 10
-    strength: 40
+    strength: 100
     dexterity: 4
     intelligence: 6
     wisdom: 4
     charisma: 2
-    defensePower: 40
-    speed: 110
-    magicPower: 50
+    defensePower: 135
+    speed: 120
+    magicPower: 1400
     criticalHitChance: 5
     criticalHitDamage: 3
     accuracy: 6
@@ -2066,7 +2209,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -2074,6 +2217,28 @@ MonoBehaviour:
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: 
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
       villainAbilityActionTargetType: 1
       afflictionType: 5
     itemDropId: 0
@@ -2087,18 +2252,18 @@ MonoBehaviour:
     era: medieval
     cost: 800
     villainClass: Mage
-    maxHP: 300
+    maxHP: 950
     mp: 50
     symbol: a dark orb
     health: 9
-    strength: 20
+    strength: 100
     dexterity: 8
     intelligence: 10
     wisdom: 8
     charisma: 5
-    defensePower: 60
-    speed: 120
-    magicPower: 50
+    defensePower: 65
+    speed: 85
+    magicPower: 400
     criticalHitChance: 8
     criticalHitDamage: 5
     accuracy: 9
@@ -2161,7 +2326,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -2170,6 +2335,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -2182,18 +2369,18 @@ MonoBehaviour:
     era: medieval
     cost: 2000
     villainClass: Elemental
-    maxHP: 300
+    maxHP: 1450
     mp: 50
     symbol: a glowing crystal
     health: 10
-    strength: 30
+    strength: 115
     dexterity: 5
     intelligence: 2
     wisdom: 2
     charisma: 3
-    defensePower: 50
-    speed: 100
-    magicPower: 50
+    defensePower: 155
+    speed: 35
+    magicPower: 150
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 6
@@ -2246,7 +2433,18 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -2267,18 +2465,18 @@ MonoBehaviour:
     era: medieval
     cost: 1500
     villainClass: Elemental
-    maxHP: 300
+    maxHP: 1350
     mp: 50
     symbol: a stone fist
     health: 10
-    strength: 40
+    strength: 110
     dexterity: 4
     intelligence: 2
     wisdom: 6
     charisma: 2
-    defensePower: 40
-    speed: 110
-    magicPower: 50
+    defensePower: 145
+    speed: 40
+    magicPower: 150
     criticalHitChance: 2
     criticalHitDamage: 6
     accuracy: 4
@@ -2334,17 +2532,17 @@ MonoBehaviour:
     villainName: Barbarian Giant
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -2356,18 +2554,18 @@ MonoBehaviour:
     era: medieval
     cost: 1500
     villainClass: Brute
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: a giant hammer
     health: 9
-    strength: 30
+    strength: 100
     dexterity: 10
     intelligence: 4
     wisdom: 8
     charisma: 6
-    defensePower: 50
-    speed: 100
-    magicPower: 50
+    defensePower: 125
+    speed: 110
+    magicPower: 1300
     criticalHitChance: 10
     criticalHitDamage: 5
     accuracy: 8
@@ -2424,17 +2622,17 @@ MonoBehaviour:
     villainName: Dog faced Dark King
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -2446,18 +2644,18 @@ MonoBehaviour:
     era: medieval
     cost: 2000
     villainClass: Warrior
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: a crown with a dog's head
     health: 10
-    strength: 50
+    strength: 100
     dexterity: 8
     intelligence: 6
     wisdom: 6
     charisma: 4
-    defensePower: 60
-    speed: 100
-    magicPower: 50
+    defensePower: 115
+    speed: 90
+    magicPower: 1100
     criticalHitChance: 9
     criticalHitDamage: 5
     accuracy: 8
@@ -2517,7 +2715,7 @@ MonoBehaviour:
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -2526,6 +2724,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -2538,18 +2758,18 @@ MonoBehaviour:
     era: modern
     cost: 1500
     villainClass: Scientist
-    maxHP: 300
+    maxHP: 1200
     mp: 50
     symbol: a beaker with a skull inside
     health: 8
-    strength: 40
+    strength: 120
     dexterity: 6
     intelligence: 10
     wisdom: 8
     charisma: 6
-    defensePower: 55
-    speed: 100
-    magicPower: 50
+    defensePower: 95
+    speed: 105
+    magicPower: 100
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -2609,17 +2829,17 @@ MonoBehaviour:
     villainName: Hero Slayer
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -2631,18 +2851,18 @@ MonoBehaviour:
     era: medieval
     cost: 2000
     villainClass: Assassin
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: a skull with two crossed blades
     health: 8
-    strength: 40
+    strength: 100
     dexterity: 10
     intelligence: 6
     wisdom: 6
     charisma: 4
-    defensePower: 45
-    speed: 105
-    magicPower: 50
+    defensePower: 130
+    speed: 160
+    magicPower: 1500
     criticalHitChance: 10
     criticalHitDamage: 5
     accuracy: 10
@@ -2702,7 +2922,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -2710,6 +2930,17 @@ MonoBehaviour:
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
       villainAbilityActionTargetType: 1
       afflictionType: 5
     itemDropId: 0
@@ -2723,18 +2954,18 @@ MonoBehaviour:
     era: medieval
     cost: 1500
     villainClass: Demon
-    maxHP: 300
+    maxHP: 1000
     mp: 50
     symbol: a red pentagram
     health: 10
-    strength: 30
+    strength: 105
     dexterity: 6
     intelligence: 6
     wisdom: 4
     charisma: 4
-    defensePower: 50
-    speed: 120
-    magicPower: 50
+    defensePower: 70
+    speed: 75
+    magicPower: 400
     criticalHitChance: 10
     criticalHitDamage: 5
     accuracy: 8
@@ -2796,7 +3027,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -2805,6 +3036,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -2817,18 +3070,18 @@ MonoBehaviour:
     era: Post-apocalyptic
     cost: 2000
     villainClass: Mutant monster
-    maxHP: 300
+    maxHP: 1150
     mp: 50
     symbol: bloody cleaver
     health: 9
-    strength: 35
+    strength: 110
     dexterity: 8
     intelligence: 2
     wisdom: 2
     charisma: 3
-    defensePower: 50
-    speed: 90
-    magicPower: 50
+    defensePower: 95
+    speed: 95
+    magicPower: 100
     criticalHitChance: 8
     criticalHitDamage: 5
     accuracy: 6
@@ -2878,17 +3131,17 @@ MonoBehaviour:
     villainName: Forest Witch
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -2900,18 +3153,18 @@ MonoBehaviour:
     era: medieval
     cost: 800
     villainClass: Witch
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: a cauldron with a green potion
     health: 7
-    strength: 150
+    strength: 100
     dexterity: 5
     intelligence: 10
     wisdom: 10
     charisma: 8
-    defensePower: 60
-    speed: 150
-    magicPower: 50
+    defensePower: 120
+    speed: 100
+    magicPower: 1250
     criticalHitChance: 7
     criticalHitDamage: 10
     accuracy: 8
@@ -2972,17 +3225,17 @@ MonoBehaviour:
     villainName: Evil Forest Guardian
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -2994,18 +3247,18 @@ MonoBehaviour:
     era: medieval
     cost: 1500
     villainClass: Feral Beast
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: a twisted tree
     health: 10
-    strength: 40
+    strength: 300
     dexterity: 8
     intelligence: 4
     wisdom: 6
     charisma: 2
-    defensePower: 50
-    speed: 105
-    magicPower: 50
+    defensePower: 85
+    speed: 60
+    magicPower: 850
     criticalHitChance: 10
     criticalHitDamage: 5
     accuracy: 8
@@ -3065,7 +3318,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -3074,6 +3327,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -3086,18 +3361,18 @@ MonoBehaviour:
     era: medieval
     cost: 800
     villainClass: Assassin
-    maxHP: 300
+    maxHP: 1300
     mp: 50
     symbol: a dark crystal arrow
     health: 6
-    strength: 35
+    strength: 125
     dexterity: 8
     intelligence: 8
     wisdom: 6
     charisma: 4
-    defensePower: 50
-    speed: 110
-    magicPower: 50
+    defensePower: 105
+    speed: 70
+    magicPower: 100
     criticalHitChance: 10
     criticalHitDamage: 3
     accuracy: 10
@@ -3157,7 +3432,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -3165,6 +3440,28 @@ MonoBehaviour:
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: 
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
       villainAbilityActionTargetType: 1
       afflictionType: 5
     itemDropId: 0
@@ -3178,18 +3475,18 @@ MonoBehaviour:
     era: ancient
     cost: 800
     villainClass: Monster
-    maxHP: 300
+    maxHP: 900
     mp: 50
     symbol: a serpentine head
     health: 9
-    strength: 50
+    strength: 90
     dexterity: 8
     intelligence: 6
     wisdom: 8
     charisma: 5
-    defensePower: 50
-    speed: 90
-    magicPower: 50
+    defensePower: 65
+    speed: 75
+    magicPower: 350
     criticalHitChance: 10
     criticalHitDamage: 3
     accuracy: 8
@@ -3244,7 +3541,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -3253,6 +3550,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -3265,18 +3584,18 @@ MonoBehaviour:
     era: Medieval
     cost: 1500
     villainClass: Demon
-    maxHP: 300
+    maxHP: 1200
     mp: 50
     symbol: A glowing red eye
     health: 10
-    strength: 45
+    strength: 120
     dexterity: 8
     intelligence: 8
     wisdom: 8
     charisma: 8
-    defensePower: 50
-    speed: 100
-    magicPower: 50
+    defensePower: 100
+    speed: 65
+    magicPower: 100
     criticalHitChance: 5
     criticalHitDamage: 5
     accuracy: 8
@@ -3334,7 +3653,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -3342,6 +3661,17 @@ MonoBehaviour:
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
       villainAbilityActionTargetType: 1
       afflictionType: 5
     itemDropId: 0
@@ -3355,18 +3685,18 @@ MonoBehaviour:
     era: modern
     cost: 800
     villainClass: Mutant
-    maxHP: 300
+    maxHP: 950
     mp: 50
     symbol: a twisted; mutated hand
     health: 10
-    strength: 40
+    strength: 95
     dexterity: 6
     intelligence: 6
     wisdom: 4
     charisma: 2
-    defensePower: 50
-    speed: 110
-    magicPower: 50
+    defensePower: 75
+    speed: 85
+    magicPower: 300
     criticalHitChance: 10
     criticalHitDamage: 5
     accuracy: 6
@@ -3421,16 +3751,16 @@ MonoBehaviour:
     villainName: The Skeleton Slave
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 7
+      villainAbilityActionName: Renewal
       villainAbilitydescription: 
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
+      villainAbilityActionTargetType: 0
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -3443,18 +3773,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 900
     villainClass: Skeleton
-    maxHP: 300
+    maxHP: 700
     mp: 50
     symbol: a knight armor
     health: 5
-    strength: 30
+    strength: 70
     dexterity: 8
     intelligence: 6
     wisdom: 6
     charisma: 4
-    defensePower: 50
-    speed: 95
-    magicPower: 50
+    defensePower: 80
+    speed: 70
+    magicPower: 400
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -3516,7 +3846,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -3525,6 +3855,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -3537,18 +3889,18 @@ MonoBehaviour:
     era: medieval
     cost: 1500
     villainClass: Rock
-    maxHP: 300
+    maxHP: 1450
     mp: 50
     symbol: a rock fist
     health: 10
-    strength: 25
+    strength: 135
     dexterity: 4
     intelligence: 4
     wisdom: 6
     charisma: 2
-    defensePower: 50
-    speed: 115
-    magicPower: 50
+    defensePower: 120
+    speed: 50
+    magicPower: 100
     criticalHitChance: 4
     criticalHitDamage: 6
     accuracy: 7
@@ -3605,7 +3957,7 @@ MonoBehaviour:
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -3613,6 +3965,28 @@ MonoBehaviour:
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: 
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 2
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
       villainAbilityActionTargetType: 1
       afflictionType: 5
     itemDropId: 0
@@ -3626,18 +4000,18 @@ MonoBehaviour:
     era: Cyber
     cost: 5000
     villainClass: Scifi
-    maxHP: 300
+    maxHP: 850
     mp: 50
     symbol: a cybernetic arm adorned with various weapons and gadgets
     health: 8
-    strength: 45
+    strength: 85
     dexterity: 10
     intelligence: 10
     wisdom: 7
     charisma: 6
-    defensePower: 50
-    speed: 130
-    magicPower: 50
+    defensePower: 65
+    speed: 85
+    magicPower: 350
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 10
@@ -3703,7 +4077,7 @@ MonoBehaviour:
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -3712,6 +4086,28 @@ MonoBehaviour:
       power2: 0
       powerFormula: CASTER_ATTACK
       villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 6
+      villainAbilityActionName: Omnidirectional Slam
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 7
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -3724,18 +4120,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 900
     villainClass: Skeleton
-    maxHP: 300
+    maxHP: 1350
     mp: 50
     symbol: a skull with glowing red eyes
     health: 10
-    strength: 40
+    strength: 130
     dexterity: 8
     intelligence: 6
     wisdom: 6
     charisma: 4
-    defensePower: 50
-    speed: 105
-    magicPower: 50
+    defensePower: 110
+    speed: 55
+    magicPower: 100
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -3797,7 +4193,18 @@ MonoBehaviour:
     isBoss: 0
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 5
+      villainAbilityActionName: Devastating Blow
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -3818,18 +4225,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 900
     villainClass: Skeleton
-    maxHP: 300
+    maxHP: 1200
     mp: 50
     symbol: a knight armor
     health: 10
-    strength: 40
+    strength: 115
     dexterity: 8
     intelligence: 6
     wisdom: 6
     charisma: 4
-    defensePower: 50
-    speed: 105
-    magicPower: 50
+    defensePower: 95
+    speed: 95
+    magicPower: 100
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -3891,7 +4298,7 @@ MonoBehaviour:
     isBoss: 1
     regularVillainAbilityActions:
     - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+      villainAbilityActionName: Precision Strike
       villainAbilitydescription: 
       hitChance: 1
       actionType: 0
@@ -3899,6 +4306,17 @@ MonoBehaviour:
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 5
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: 
+      hitChance: 1
+      actionType: 0
+      powerType: 0
+      power1: 30
+      power2: 0
+      powerFormula: 
       villainAbilityActionTargetType: 1
       afflictionType: 5
     itemDropId: 0
@@ -3912,18 +4330,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 1500
     villainClass: Ghost
-    maxHP: 300
+    maxHP: 900
     mp: 50
     symbol: a glowing white specter with glowing red eyes
     health: 10
-    strength: 40
+    strength: 90
     dexterity: 10
     intelligence: 10
     wisdom: 10
     charisma: 8
-    defensePower: 50
-    speed: 105
-    magicPower: 50
+    defensePower: 70
+    speed: 90
+    magicPower: 300
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -3987,17 +4405,17 @@ MonoBehaviour:
     villainName: The Pirate Skeleton
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 0
+      villainAbilityActionName: 
       villainAbilitydescription: 
-      hitChance: 1
+      hitChance: 0
       actionType: 0
-      powerType: 2
+      powerType: 0
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 5
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 0
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -4009,18 +4427,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 900
     villainClass: Pirate
-    maxHP: 300
+    maxHP: 1
     mp: 50
     symbol: a knight armor
     health: 5
-    strength: 40
+    strength: 100
     dexterity: 8
     intelligence: 6
     wisdom: 6
     charisma: 4
-    defensePower: 50
-    speed: 105
-    magicPower: 50
+    defensePower: 115
+    speed: 90
+    magicPower: 1100
     criticalHitChance: 5
     criticalHitDamage: 4
     accuracy: 8
@@ -4081,16 +4499,16 @@ MonoBehaviour:
     villainName: The Pirate Seaman
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Damage one Hero
+    - villainAbilityActionId: 7
+      villainAbilityActionName: Renewal
       villainAbilitydescription: 
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
+      villainAbilityActionTargetType: 0
       afflictionType: 5
     itemDropId: 0
     itemDropChance: 0
@@ -4103,18 +4521,18 @@ MonoBehaviour:
     era: Fantasy
     cost: 900
     villainClass: Pirate
-    maxHP: 300
+    maxHP: 800
     mp: 50
     symbol: a pirate eye patch
     health: 9
-    strength: 40
+    strength: 85
     dexterity: 8
     intelligence: 9
     wisdom: 6
     charisma: 6
-    defensePower: 50
-    speed: 105
-    magicPower: 50
+    defensePower: 75
+    speed: 110
+    magicPower: 100
     criticalHitChance: 7
     criticalHitDamage: 9
     accuracy: 8
