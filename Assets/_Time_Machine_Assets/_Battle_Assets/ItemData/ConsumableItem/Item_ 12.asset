@@ -34,9 +34,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 0
+  targetType: 3
   numberOfTargets: 1
-  validTargets: 3
+  validTargets: 2
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -44,8 +44,8 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 0
-    powerType: 0
+  - action: 1
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -55,18 +55,18 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 30
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: TARGET_MAX_HP
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 4
+    abilityActionTargetType: 7
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
-    useDefaultActionDelay: 0
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 
