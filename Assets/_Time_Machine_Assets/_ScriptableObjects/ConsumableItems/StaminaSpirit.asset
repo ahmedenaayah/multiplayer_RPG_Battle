@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
   m_Name: StaminaSpirit
   m_EditorClassIdentifier: 
-  itemName: Stamina Spirit
-  itemNickName: 
+  itemName: Cleansing Orb
+  itemNickName: Healer
   price: 0
   available: 0
-  itemData: {fileID: 0}
+  itemData: {fileID: 11400000, guid: fde9086c2fb8c44dab80bda75ffae40d, type: 2}
   itemClass: Healer
-  itemClasses: 
+  itemClasses: 00000000
   itemType: Energy Restorative
   itemIcon: {fileID: 21300000, guid: 2a187f1c59b6b304aaef353426a8cc52, type: 3}
   healthBoost: 0
@@ -33,8 +33,8 @@ MonoBehaviour:
   criticalHitChanceBoost: 0
   criticalHitDamageBoost: 0
   accuracyBoost: 0
-  uniqueItemID: 32
-  description: Removes exhaustion from all allies
+  uniqueItemID: 34
+  description: Removes all status effects from all allies
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -53,6 +53,17 @@ MonoBehaviour:
   itemActionTargetType: 0
   afflictionType: 0
   duration: 0
-  itemActions: []
+  itemActions:
+  - heroAbilityActionId: 34
+    heroAbilityActionName: General Antidote
+    heroAbilitydescription: Removes all status effects from all allies
+    hitChance: 1
+    actionType: 0
+    powerType: 0
+    power1: 0
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 7
+    afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}

@@ -12,10 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: WearyCurse
   m_EditorClassIdentifier: 
-  displayName: Spicy Stew
-  description: A steaming hot pot of spicy stew, capable of dealing 20 points of
-    damage to enemies within a 5-unit radius and causing them to become stunned for
-    a short period of time.
+  displayName: Area Confuse
+  description: Confuses all enemies, reducing attack precision
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -35,9 +33,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 0
+  targetType: 3
   numberOfTargets: 1
-  validTargets: 2
+  validTargets: 3
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -45,7 +43,7 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 1
+  - action: 3
     powerType: 0
     specialType: 0
     stat: {fileID: 0}
@@ -55,7 +53,7 @@ MonoBehaviour:
     isChildEffect: 0
     duration: 0.25
     normalizedProcessTime: 1
-    chance: 1
+    chance: 0.5
     power1: 20
     power2: 0
     powerFormula: 
@@ -63,7 +61,7 @@ MonoBehaviour:
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 2
+    abilityActionTargetType: 8
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
@@ -97,13 +95,13 @@ MonoBehaviour:
     playPosition: 0
     volume: 1
     delay: 0
-  item_Id: 28
-  itemIcon: {fileID: 21300000, guid: 5fd58e76c30e34767876e6f94f02ab98, type: 3}
+  item_Id: 36
+  itemIcon: {fileID: 21300000, guid: f05f8bad1daa04396a5bc9eae3ffc914, type: 3}
   increaseIg: 0
   reviveHero: 1
   halfReviveHero: 0
   Invisible: 0
-  LaunchEffect: {fileID: 1961964258596952, guid: eca1ff6741def5a468081e17839fc91e, type: 3}
+  LaunchEffect: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}
   consumableItemEffectManager: {fileID: 0}
   OnItemActionStart:
     m_PersistentCalls:

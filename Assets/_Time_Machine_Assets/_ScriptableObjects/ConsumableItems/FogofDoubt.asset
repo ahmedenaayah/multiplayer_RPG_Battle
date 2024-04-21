@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
   m_Name: FogofDoubt
   m_EditorClassIdentifier: 
-  itemName: Fog of Doubt
-  itemNickName: 
+  itemName: Energize
+  itemNickName: Healer
   price: 0
   available: 0
   itemData: {fileID: 11400000, guid: 764f9305b9d534546866321958ff94bd, type: 2}
   itemClass: Mage
-  itemClasses: 
+  itemClasses: 00000000
   itemType: Confusion Consumable
   itemIcon: {fileID: 21300000, guid: 422aa15488e1f43e0a591001b3751b74, type: 3}
   healthBoost: 0
@@ -33,8 +33,8 @@ MonoBehaviour:
   criticalHitChanceBoost: 0
   criticalHitDamageBoost: 0
   accuracyBoost: 0
-  uniqueItemID: 28
-  description: Applies confusion to all foes
+  uniqueItemID: 32
+  description: Removes exhaustion from all allies
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -53,6 +53,17 @@ MonoBehaviour:
   itemActionTargetType: 0
   afflictionType: 0
   duration: 0
-  itemActions: []
+  itemActions:
+  - heroAbilityActionId: 32
+    heroAbilityActionName: Energize
+    heroAbilitydescription: Removes exhaustion from all allies
+    hitChance: 1
+    actionType: 0
+    powerType: 0
+    power1: 0
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 7
+    afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}

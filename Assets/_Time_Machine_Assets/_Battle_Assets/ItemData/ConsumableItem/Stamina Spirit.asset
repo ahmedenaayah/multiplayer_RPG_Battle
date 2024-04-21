@@ -12,10 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: Stamina Spirit
   m_EditorClassIdentifier: 
-  displayName: Spicy Stew
-  description: A steaming hot pot of spicy stew, capable of dealing 20 points of
-    damage to enemies within a 5-unit radius and causing them to become stunned for
-    a short period of time.
+  displayName: Cleansing Orb
+  description: Removes all status effects from all allies
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -35,7 +33,7 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 0
+  targetType: 3
   numberOfTargets: 1
   validTargets: 2
   isTargetable: 1
@@ -45,7 +43,7 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 1
+  - action: 0
     powerType: 0
     specialType: 0
     stat: {fileID: 0}
@@ -56,18 +54,18 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 20
+    power1: 0
     power2: 0
     powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 2
+    abilityActionTargetType: 7
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
-    useDefaultActionDelay: 0
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 
@@ -97,13 +95,13 @@ MonoBehaviour:
     playPosition: 0
     volume: 1
     delay: 0
-  item_Id: 28
-  itemIcon: {fileID: 21300000, guid: 5fd58e76c30e34767876e6f94f02ab98, type: 3}
+  item_Id: 34
+  itemIcon: {fileID: 21300000, guid: 2a187f1c59b6b304aaef353426a8cc52, type: 3}
   increaseIg: 0
   reviveHero: 1
   halfReviveHero: 0
   Invisible: 0
-  LaunchEffect: {fileID: 1961964258596952, guid: eca1ff6741def5a468081e17839fc91e, type: 3}
+  LaunchEffect: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}
   consumableItemEffectManager: {fileID: 0}
   OnItemActionStart:
     m_PersistentCalls:

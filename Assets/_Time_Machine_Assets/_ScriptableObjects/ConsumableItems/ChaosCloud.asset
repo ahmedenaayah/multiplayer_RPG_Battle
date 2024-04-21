@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
   m_Name: ChaosCloud
   m_EditorClassIdentifier: 
-  itemName: Chaos Cloud
-  itemNickName: 
+  itemName: Exhaustion Hex
+  itemNickName: Mage
   price: 0
   available: 0
   itemData: {fileID: 11400000, guid: 743206c88a47541d9a52b2591e81130a, type: 2}
   itemClass: Mage
-  itemClasses: 
+  itemClasses: 02000000
   itemType: Confusion Consumable
   itemIcon: {fileID: 21300000, guid: ccf0b7275f23645b0b1b89d54c397f14, type: 3}
   healthBoost: 0
@@ -33,8 +33,8 @@ MonoBehaviour:
   criticalHitChanceBoost: 0
   criticalHitDamageBoost: 0
   accuracyBoost: 0
-  uniqueItemID: 36
-  description: Confuses all enemies, reducing attack precision
+  uniqueItemID: 29
+  description: Reduces energy of all enemies
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -53,6 +53,17 @@ MonoBehaviour:
   itemActionTargetType: 0
   afflictionType: 0
   duration: 0
-  itemActions: []
+  itemActions:
+  - heroAbilityActionId: 29
+    heroAbilityActionName: Exhaustion Hex
+    heroAbilitydescription: Reduces energy of all enemies
+    hitChance: 0.7
+    actionType: 3
+    powerType: 0
+    power1: 30
+    power2: 0
+    powerFormula: 
+    heroAbilityActionTargetType: 8
+    afflictionType: 2
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}
