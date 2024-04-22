@@ -178,7 +178,7 @@ namespace Ares.Examples
                 itemAbilityActions[i].heroAbilityActionName = row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionName];
                 itemAbilityActions[i].heroAbilitydescription = row[CSV_column_ids_for_ConsumableItems_Abiities.ShortDescription];
 
-                itemAbilityActions[i].SetAbilityActionType(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionType]);
+                itemAbilityActions[i].SetAbilityActionType(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionType],heroesData.afflictionsDictionary);
  
                 itemAbilityActions[i].SetPowerValueType(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemValueType], row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemValue]);
 
@@ -296,13 +296,14 @@ namespace Ares.Examples
                 heroAbilityActions[i] = new Hero.HeroAbilityAction();
                 heroAbilityActions[i].heroAbilityActionId = int.Parse(row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityActionID]);
                 heroAbilityActions[i].heroAbilityActionName = row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityActionName];
-                heroAbilityActions[i].SetAbilityActionType(row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityActionType]);
+                heroAbilityActions[i].SetAbilityActionType(row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityActionType],heroesData.afflictionsDictionary);
                 heroAbilityActions[i].heroAbilitydescription = row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityDescription];
                 heroAbilityActions[i].SetPowerValueType(row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityValueType], row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityValue]);
                 heroAbilityActions[i].SetHitChance(int.Parse(row[CSV_column_ids_for_HeroAbilityAction.InflictionChancesPercentage]));
                 heroAbilityActions[i].SetTargetType(row[CSV_column_ids_for_HeroAbilityAction.TargetType]);
+                //heroAbilityActions[i].SetAbilityAfflictionData(heroesData.afflictionsDictionary);
 
-                heroAbilityActions[i].afflictionType = AfflictionData.AfflictionType.None;
+                //     heroAbilityActions[i].afflictionType = AfflictionData.AfflictionType.None;
             }
 
             SetHeroes(heroAbilityActions);
@@ -443,7 +444,7 @@ namespace Ares.Examples
                 villainAbilityActions[i] = new Villain.VillainAbilityAction();
                 villainAbilityActions[i].villainAbilityActionId = int.Parse(row[CSV_column_ids_for_VillainAbility.VillainAbilityActionID]);
                 villainAbilityActions[i].villainAbilityActionName = row[CSV_column_ids_for_VillainAbility.VillainAbilityActionName];
-                villainAbilityActions[i].SetAbilityActionType(row[CSV_column_ids_for_VillainAbility.VillainAbilityActionType]);
+                villainAbilityActions[i].SetAbilityActionType(row[CSV_column_ids_for_VillainAbility.VillainAbilityActionType], villainsData.afflictionsDictionary);
                 villainAbilityActions[i].SetPowerValueType(row[CSV_column_ids_for_VillainAbility.VillainAbilityValueType], row[CSV_column_ids_for_VillainAbility.VillainAbilityValue]);
                 villainAbilityActions[i].SetHitChance(int.Parse(row[CSV_column_ids_for_VillainAbility.InflictionChancesPercentage]));
                 villainAbilityActions[i].SetTargetType(row[CSV_column_ids_for_VillainAbility.TargetType]);

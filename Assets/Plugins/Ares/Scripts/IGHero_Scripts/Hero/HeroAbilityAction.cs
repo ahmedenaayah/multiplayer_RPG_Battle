@@ -19,6 +19,8 @@ namespace Ares.Examples
 
             public float power1, power2;
             public string powerFormula;
+            public AfflictionData affliction;
+            public HeroesData.SerializableDictionary<AfflictionData.AfflictionType, AfflictionData> afflictionsDictionary;
 
             public AbilityAction.AbilityActionTargetType heroAbilityActionTargetType;
             public AfflictionData.AfflictionType afflictionType;
@@ -42,10 +44,10 @@ namespace Ares.Examples
             /// - Debuff
             /// - Affliction (with a specific affliction type)
             /// </remarks>
-            public void SetAbilityActionType(string value) // Get Ability Action  Type 
+            public void SetAbilityActionType(string value, HeroesData.SerializableDictionary<AfflictionData.AfflictionType, AfflictionData> afflictionsDictionary) // Get Ability Action  Type 
             {
                 afflictionType = AfflictionData.AfflictionType.None;
-
+                this.afflictionsDictionary = afflictionsDictionary;
                 if (value == "DAMAGE")
                 {
                     actionType = ChainEvaluator.ActionType.Damage;
@@ -66,22 +68,67 @@ namespace Ares.Examples
                 {
                     afflictionType = AfflictionData.AfflictionType.Tiredness;
                     actionType = ChainEvaluator.ActionType.Afflict;
-
+                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Tiredness, out affliction))
+                    {
+                        Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
+                    }
                 }
                 else if (value == "CONFUSION_STATUS_EFFECT")
                 {
                     afflictionType = AfflictionData.AfflictionType.Confusion;
                     actionType = ChainEvaluator.ActionType.Afflict;
+
+                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out affliction))
+                    {
+                        Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
+                    }
                 }
                 else if (value == "SLOWNESS_STATUS_EFFECT")
                 {
                     afflictionType = AfflictionData.AfflictionType.Slowness;
                     actionType = ChainEvaluator.ActionType.Afflict;
+                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out affliction))
+                    {
+                        Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
+                    }
                 }
                 else if (value == "RANDOM_STATUS_EFFECT")
                 {
                     afflictionType = AfflictionData.AfflictionType.Random;
                     actionType = ChainEvaluator.ActionType.Afflict;
+
+                    int tempRandom = UnityEngine.Random.Range(1, 3);
+                    if (tempRandom == 1)
+                    {
+                        afflictionType = AfflictionData.AfflictionType.Tiredness;
+                        actionType = ChainEvaluator.ActionType.Afflict;
+                        if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Tiredness, out affliction))
+                        {
+                            Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
+                        }
+                    }
+                    else if (tempRandom == 2)
+                    {
+                        afflictionType = AfflictionData.AfflictionType.Confusion;
+                        actionType = ChainEvaluator.ActionType.Afflict;
+
+                        if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out affliction))
+                        {
+                            Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
+                        }
+                    }
+                    else if (tempRandom == 3)
+                    {
+                        afflictionType = AfflictionData.AfflictionType.Slowness;
+                        actionType = ChainEvaluator.ActionType.Afflict;
+                        if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out affliction))
+                        {
+                            Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
+                        }
+                    }
+                    else {
+                        Debug.Log(" Affliction not Set in HeroesData in inspector");
+                    }
                 }
             }
 
@@ -155,6 +202,11 @@ namespace Ares.Examples
                 {
                     heroAbilityActionTargetType = AbilityAction.AbilityActionTargetType.AllVillains;
                 }
+            }
+
+            internal void SetAbilityAfflictionData(HeroesData.SerializableDictionary<AfflictionData.AfflictionType, AfflictionData> afflictionsDictionary)
+            {
+               
             }
         }
     }

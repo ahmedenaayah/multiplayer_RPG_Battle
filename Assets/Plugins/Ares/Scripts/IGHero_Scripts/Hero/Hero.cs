@@ -728,6 +728,13 @@ namespace Ares.Examples
             {
                 abilityData.Actions[actionNum].Affliction = afflictions[1];
             }
+            else
+            {
+                abilityData.Actions[actionNum].Affliction = afflictions[0];
+
+            }
+
+
             if (actionNum == 0)
             {
                 abilityData.Actions[actionNum].useDefaultActionDelay = false;

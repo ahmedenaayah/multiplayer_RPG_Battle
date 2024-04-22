@@ -48,12 +48,13 @@ namespace Ares.Examples
         #region public field
        // public Image actorTypeImage;
         public TextMeshProUGUI actorNameText;
+        public AfflictionData[] afflictions;
+
         public AbilityData[] abilites;
          public IGBar igBar;
         public HPBar hpBar;
         public Image actorProfileImage;
         #endregion public field
-
         public Actor actor;
         public BattleDelayElement battleDelayElement;
  
@@ -1158,12 +1159,60 @@ namespace Ares.Examples
             {
                 var abilityAction = new AbilityAction();
                 abilityAction.HitChance = heroAbilityAction[j].hitChance;
+                abilityAction.abilityActionTargetType = heroAbilityAction[j].heroAbilityActionTargetType;
                 abilityAction.Action = heroAbilityAction[j].actionType;
                 abilityAction.PowerMode = heroAbilityAction[j].powerType;
                 abilityAction.power1 = heroAbilityAction[j].power1;
                 abilityAction.power2 = heroAbilityAction[j].power2;
                 abilityAction.powerFormula = heroAbilityAction[j].powerFormula;
 
+
+                if (heroAbilityAction[j].afflictionType == AfflictionData.AfflictionType.Random)
+                {
+
+                    AfflictionData afflictionData = new AfflictionData();
+
+                    int tempRandom = UnityEngine.Random.Range(1, 3);
+                    if (tempRandom == 1)
+                    {
+
+                        if (!heroAbilityAction[j].afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Tiredness, out afflictionData))
+                        {
+                            Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
+                        }
+                    }
+                    else if (tempRandom == 2)
+                    {
+
+
+                        if (!heroAbilityAction[j].afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out afflictionData))
+                        {
+                            Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
+                        }
+                    }
+                    else if (tempRandom == 3)
+                    {
+
+                        if (!heroAbilityAction[j].afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out afflictionData))
+                        {
+                            Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
+                        }
+                    }
+                    else
+                    {
+                        Debug.Log(" Affliction not Set in HeroesData in inspector");
+                    }
+                    abilityAction.Affliction = afflictionData;
+
+                }
+                else {
+
+                    abilityAction.Affliction = heroAbilityAction[j].affliction;
+                }
+
+                //if(heroAbilityAction[j].actionType==ChainEvaluator.ActionType.Afflict)
+                //{
+                //}
                 heroAbilities[0].Actions.Add(abilityAction);
                 heroAbilities[0].Actions[j].Duration = heroCharacterData.AttackDuration;
 
@@ -1383,6 +1432,54 @@ namespace Ares.Examples
                 abilityAction.power1 = villainRegularAbilityAction[j].power1;
                 abilityAction.power2 = villainRegularAbilityAction[j].power2;
                 abilityAction.powerFormula = villainRegularAbilityAction[j].powerFormula;
+
+
+
+
+                if (villainRegularAbilityAction[j].afflictionType == AfflictionData.AfflictionType.Random)
+                {
+
+                    AfflictionData afflictionData = new AfflictionData();
+
+                    int tempRandom = UnityEngine.Random.Range(1, 3);
+                    if (tempRandom == 1)
+                    {
+
+                        if (!villainRegularAbilityAction[j].afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Tiredness, out afflictionData))
+                        {
+                            Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
+                        }
+                    }
+                    else if (tempRandom == 2)
+                    {
+
+
+                        if (!villainRegularAbilityAction[j].afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out afflictionData))
+                        {
+                            Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
+                        }
+                    }
+                    else if (tempRandom == 3)
+                    {
+
+                        if (!villainRegularAbilityAction[j].afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out afflictionData))
+                        {
+                            Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
+                        }
+                    }
+                    else
+                    {
+                        Debug.Log(" Affliction not Set in HeroesData in inspector");
+                    }
+                    abilityAction.Affliction = afflictionData;
+
+                }
+                else
+                {
+
+                    abilityAction.Affliction = villainRegularAbilityAction[j].affliction;
+                }
+
 
                 vilainAbilities[0].Actions.Add(abilityAction);
                 vilainAbilities[0].Actions[j].Duration = villainCharacterData.AttackDuration;

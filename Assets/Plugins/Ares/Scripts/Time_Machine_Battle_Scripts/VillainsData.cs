@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using System;
+using Ares;
 /// <summary>
 /// 
 /// </summary>
@@ -12,7 +13,65 @@ public class VillainsData : ScriptableObject
     [SerializeField] private List<VillainCharacter> characterData = new List<VillainCharacter>();
     public List<VillainCharacter> data => characterData;
 
+    public SerializableDictionary<AfflictionData.AfflictionType, AfflictionData> afflictionsDictionary;
 
+
+    void OnEnable()
+    {
+        if (afflictionsDictionary == null)
+            afflictionsDictionary = new SerializableDictionary<AfflictionData.AfflictionType, AfflictionData>();
+        if (afflictionsDictionary.dictionary == null || afflictionsDictionary.dictionary.Count == 0)
+            InitializeAfflictions();  // Initialize here only if necessary
+    }
+    private void InitializeAfflictions()
+    {
+        // Your existing initialization logic
+        if (afflictionsDictionary.dictionary.Count == 0) // Check if already initialized
+        {
+            AfflictionData defaultAfflictionData = ScriptableObject.CreateInstance<AfflictionData>(); // Correct instantiation
+            afflictionsDictionary.dictionary[AfflictionData.AfflictionType.None] = defaultAfflictionData;
+            AfflictionData defaultAfflictionData1 = ScriptableObject.CreateInstance<AfflictionData>(); // Correct instantiation
+            afflictionsDictionary.dictionary[AfflictionData.AfflictionType.None] = defaultAfflictionData;
+
+            AfflictionData defaultAfflictionData2 = ScriptableObject.CreateInstance<AfflictionData>(); // Correct instantiation
+            afflictionsDictionary.dictionary[AfflictionData.AfflictionType.None] = defaultAfflictionData;
+
+            // Initialize other types as needed
+        }
+    }
+
+    [Serializable]
+    public class SerializableDictionary<TKey, TValue> : ISerializationCallbackReceiver where TValue : UnityEngine.Object
+    {
+        [SerializeField] public List<TKey> keys = new List<TKey>();
+        [SerializeField] public List<TValue> values = new List<TValue>();
+
+        public Dictionary<TKey, TValue> dictionary = new Dictionary<TKey, TValue>();
+
+        public void OnBeforeSerialize()
+        {
+            keys.Clear();
+            values.Clear();
+            foreach (var pair in dictionary)
+            {
+                keys.Add(pair.Key);
+                values.Add(pair.Value);
+            }
+        }
+
+        public void OnAfterDeserialize()
+        {
+            dictionary.Clear();
+            for (int i = 0; i < Math.Min(keys.Count, values.Count); i++)
+            {
+                dictionary[keys[i]] = values[i];
+            }
+        }
+    }
+
+    public class SerializableDictionary<T1, T2, T3>
+    {
+    }
 }
 [Serializable]
 public class VillainCharacter
