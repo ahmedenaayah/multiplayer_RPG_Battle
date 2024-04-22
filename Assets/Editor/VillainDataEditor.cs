@@ -7,16 +7,16 @@ using UnityEngine;
 public class VillainDataEditor : Editor
 {
     SerializedProperty characterDataProp;
-    SerializedProperty itemsDataProp;
-    SerializedProperty consumableItemsProp;
+   // SerializedProperty itemsDataProp;
+  //  SerializedProperty consumableItemsProp;
     SerializedProperty afflictionsDictionaryProp; // Renamed from afflictionsDictionaryArrayProp
 
     void OnEnable()
     {
         // Bind the serialized properties
         characterDataProp = serializedObject.FindProperty("characterData");
-        itemsDataProp = serializedObject.FindProperty("itemsData");
-        consumableItemsProp = serializedObject.FindProperty("consumable_Items");
+//        itemsDataProp = serializedObject.FindProperty("itemsData");
+  //      consumableItemsProp = serializedObject.FindProperty("consumable_Items");
         afflictionsDictionaryProp = serializedObject.FindProperty("afflictionsDictionary");
     }
 
@@ -25,8 +25,8 @@ public class VillainDataEditor : Editor
         serializedObject.Update(); // Load the current values from the serialized object into the editor
 
         EditorGUILayout.PropertyField(characterDataProp, true);
-        EditorGUILayout.PropertyField(itemsDataProp, true);
-        EditorGUILayout.PropertyField(consumableItemsProp, true);
+      //  EditorGUILayout.PropertyField(itemsDataProp, true);
+//        EditorGUILayout.PropertyField(consumableItemsProp, true);
 
         // Managing the dictionary
         EditorGUILayout.Space();
