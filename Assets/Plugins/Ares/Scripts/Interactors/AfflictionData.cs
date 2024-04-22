@@ -134,7 +134,7 @@ namespace Ares
             Afflicter = afflicter;
             RoundInflicted = roundInflicted;
             this.stage = stage;
-
+            Debug.Log(afflictionData.DisplayName);
             roundsRemaining = afflictionData.CureCondition == AfflictionData.Cure.RandomChance ? -1 : afflictionData.GetCureDuration();
         }
 

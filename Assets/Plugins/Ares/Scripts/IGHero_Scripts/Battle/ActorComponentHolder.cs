@@ -415,7 +415,10 @@ namespace Ares.Examples
         private void SetStatusEffect(Affliction affliction)
         { 
             actor.afflictionOnThisActor = affliction.Data;
-            if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Confusion)
+
+
+           
+                if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Confusion)
             {
                 confusion_Status.SetActive(true);
                 tiredness_Status.SetActive(false);
@@ -447,6 +450,46 @@ namespace Ares.Examples
                 SpeedManager.Instance.ApplySlownessStatusEffect(actor);
 
                 actorAnimator.SetFloat("speed", .5f);
+            }
+
+            if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Random)
+            {
+                int i = Random.Range(1, 3);
+                if (i==1)
+                {
+                    confusion_Status.SetActive(true);
+                    tiredness_Status.SetActive(false);
+                    slowness_Status.SetActive(false);
+
+                    transform.localScale = new Vector2(-1, 1);
+                    actor.afflictionType = AfflictionData.AfflictionType.Confusion;
+
+                    // actor.Abilities[0].Data = confusionAbilities[0];
+                    // actor.Abilities[2].Data = confusionAbilities[1];
+                }
+                else if (i == 2)
+
+                {
+                    actor.actorInTirednessState = true;
+
+                    confusion_Status.SetActive(false);
+                    tiredness_Status.SetActive(true);
+                    slowness_Status.SetActive(false);
+                    actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
+
+                    actorAnimator.SetTrigger("Sleep");
+                }
+                else if (i == 3)
+
+                {
+                    confusion_Status.SetActive(false);
+                    tiredness_Status.SetActive(false);
+                    slowness_Status.SetActive(true);
+                    actor.afflictionType = AfflictionData.AfflictionType.Slowness;
+                    SpeedManager.Instance.ApplySlownessStatusEffect(actor);
+
+                    actorAnimator.SetFloat("speed", .5f);
+                }
             }
         }
 

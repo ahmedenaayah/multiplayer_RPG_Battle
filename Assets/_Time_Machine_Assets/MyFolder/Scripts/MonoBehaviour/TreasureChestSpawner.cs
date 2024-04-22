@@ -69,18 +69,18 @@ public class TreasureChestSpawner : MonoBehaviour
     public QuestItemHandler questItemHandler;
     private void Awake()
     {
-        //Currentworld = heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 1].world;
+        Currentworld = heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 1].world;
 
         //ADDING THE CONDITION FOR TEMPORARY PURPOSE, LATER REMOVE THE CONDITION AND UNCOMMENT THE ABOVE LINE
 
-        if (PlayerPrefsConfiguration.HasNewMapUnlocked())
-        {
-            Currentworld = heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 2].world;
-        }
-        else
-        {
-            Currentworld = heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 1].world;
-        }
+        //if (PlayerPrefsConfiguration.HasNewMapUnlocked())
+        //{
+        //    Currentworld = heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 2].world;
+        //}
+        //else
+        //{
+        //    Currentworld = heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 1].world;
+        //}
 
 
         PlayerSpawningManager();

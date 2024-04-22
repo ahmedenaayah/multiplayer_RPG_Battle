@@ -43,6 +43,10 @@ public class VillainCharacter
 
     public int reward_XP;
 
+
+    public int XP;
+    public int lvl;
+
     public float AttackDuration = .5f;
     public GameObject attackThrowPrefab;
     [Space]
@@ -65,9 +69,9 @@ public class VillainCharacter
     [HideInInspector]
     public string symbol;
     [SerializeField]
-    public float health;
+    public int health;
     [SerializeField]
-    public float strength;
+    public int strength;
     [SerializeField]
     public float dexterity;
     [SerializeField]
@@ -77,9 +81,9 @@ public class VillainCharacter
     [SerializeField]
     public float charisma;
     [SerializeField]
-    public float defensePower;
+    public int defensePower;
     [SerializeField]
-    public float speed;
+    public int speed;
     [SerializeField]
     public float magicPower;
     [SerializeField]

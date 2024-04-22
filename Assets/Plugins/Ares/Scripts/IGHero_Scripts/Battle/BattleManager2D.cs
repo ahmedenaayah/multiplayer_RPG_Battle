@@ -2175,6 +2175,8 @@ namespace Ares.Examples
                         }
                     }
                     targetButtons[i].name = target.DisplayName + " SelectTarget";
+
+
                     if (itemAction)
                     {
                         if (itemSelected.Data.Actions[0].Action == ChainEvaluator.ActionType.Cure)
@@ -2232,19 +2234,31 @@ namespace Ares.Examples
                     }
                     //targetButtons[i].SetAppearance(abilityButtonTargetColors.Evaluate((float)target.HP / target.MaxHP), target.DisplayName);
 
-                    var targetInfo = targetButtons[i].GetComponent<TargetSelectProfile>();
-
+                    var villainCard = targetButtons[i].GetComponent<VillainCard>();
+                   
                     if (target.actorComponentHolder.heroDefend == null)
                     {
-                        targetInfo.image.sprite = target.actorComponentHolder.villainCharacterData.icon;
+                        villainCard.villainImage.sprite = target.actorComponentHolder.villainCharacterData.icon;
 
                     }
                     else
                     {
-                        targetInfo.image.sprite = target.actorComponentHolder.heroCharacterData.icon;
+                        villainCard.villainImage.sprite = target.actorComponentHolder.heroCharacterData.icon;
                     }
 
-                    targetInfo.nameText.text = target.DisplayName;
+                    villainCard.villainName = target.actorComponentHolder.villainCharacterData.villainNickName;
+                    villainCard.description = target.actorComponentHolder.villainCharacterData.abilityDescription;
+                    villainCard.speed = target.actorComponentHolder.villainCharacterData.speed;
+                    villainCard.attackStrength = target.actorComponentHolder.villainCharacterData.strength;
+                    villainCard.defendStrength =  target.actorComponentHolder.villainCharacterData.defensePower;
+                    villainCard.lvl = target.actorComponentHolder.villainCharacterData.lvl;
+                    villainCard.health = target.actorComponentHolder.villainCharacterData.health;
+                    villainCard.maxHealth = target.actorComponentHolder.villainCharacterData.maxHP;
+                    villainCard.xp = target.actorComponentHolder.villainCharacterData.XP;
+                    villainCard.xpDrop = target.actorComponentHolder.villainCharacterData.reward_XP;
+                    villainCard.isBoss = target.actorComponentHolder.villainCharacterData.isBoss;
+                 
+
                     //Debug.LogError(target.DisplayName+" Setting this For Item Acction");
                     targetButtons[i].interactable = true;
 

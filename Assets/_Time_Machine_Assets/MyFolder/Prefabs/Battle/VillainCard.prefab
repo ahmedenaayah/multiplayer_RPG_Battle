@@ -1078,7 +1078,6 @@ GameObject:
   - component: {fileID: 6005385217875763931}
   - component: {fileID: 3780649623719233591}
   - component: {fileID: 4148069396400443888}
-  - component: {fileID: 8423727221125339037}
   m_Layer: 5
   m_Name: VillainCard
   m_TagString: Untagged
@@ -1186,44 +1185,35 @@ MonoBehaviour:
   actorImageFrame: {fileID: 1573107047271835174}
   bgImage: {fileID: 1150219090886714460}
   frame: {fileID: 7921920554244165890}
-  name: Morgane
-  attackDescription: Attack description
+  nameText: {fileID: 4657212618686645756}
+  descriptionText: {fileID: 8970426469616750525}
+  lvlText: {fileID: 4590129773574072108}
+  classText: {fileID: 2744713220161507560}
+  attackStrengthText: {fileID: 7681177601592553822}
+  defendStrengthText: {fileID: 4942535751505642284}
+  speedText: {fileID: 1363922823352263960}
+  healthText: {fileID: 3278174129343384551}
+  xpText: {fileID: 1986198343072749619}
+  previousXpThresholdText: {fileID: 1198989312224938614}
+  nextXpThresholdText: {fileID: 3872376149910272729}
+  healthBarSlider: {fileID: 216208112549755819}
+  xpSlider: {fileID: 3710725060723717188}
+  villainName: 
+  description: 
   speed: 0
   attackStrength: 0
   defendStrength: 0
   lvl: 0
   health: 0
-  healthBarSlider: {fileID: 216208112549755819}
-  classIcon: {fileID: 7385734643828174178}
-  className: 
+  maxHealth: 100
   xp: 0
   previousXpThreshold: 0
   nextXpThreshold: 0
-  xpSlider: {fileID: 3710725060723717188}
   isBoss: 0
   xpDrop: 0
   baseXP: 100
   levelFactor: 1.5
   animationDuration: 1.5
-  healerSprite: {fileID: 21300000, guid: 81af0d1fa477a41639f60f832775b93e, type: 3}
-  mageSprite: {fileID: 21300000, guid: 0f1e1bbb7808e490da8e850a4389b4ad, type: 3}
-  warriorSprite: {fileID: 21300000, guid: 543e1b077616f474c8dbbf73d59a97ea, type: 3}
---- !u!114 &8423727221125339037
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3938966468879093043}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56cfcf7f57a5c420093e77c5f3fa1e7d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  button: {fileID: 3780649623719233591}
-  image: {fileID: 2988895146820593078}
-  nameText: {fileID: 4657212618686645756}
-  id: 0
 --- !u!1 &4132917983232334165
 GameObject:
   m_ObjectHideFlags: 0
@@ -1415,6 +1405,142 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &5571289976165096043
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5510483831605033529}
+  - component: {fileID: 2259047174311902829}
+  - component: {fileID: 2744713220161507560}
+  m_Layer: 5
+  m_Name: ClassText (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &5510483831605033529
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5571289976165096043}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5243559845557312318}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 58.65822, y: -119.1}
+  m_SizeDelta: {x: 157.5297, y: 35.5}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &2259047174311902829
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5571289976165096043}
+  m_CullTransparentMesh: 1
+--- !u!114 &2744713220161507560
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5571289976165096043}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: LVL-32
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: d70f485aa27dc43f79a8fd168f58435c, type: 2}
+  m_sharedMaterial: {fileID: -4171563015097924827, guid: d70f485aa27dc43f79a8fd168f58435c, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4278234879
+  m_fontColor: {r: 1, g: 0.68235296, b: 0, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 4
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &6455391455741371476
 GameObject:
   m_ObjectHideFlags: 0
@@ -1463,7 +1589,7 @@ GameObject:
   - component: {fileID: 8466647140301994671}
   - component: {fileID: 3278174129343384551}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: HP Text (TMP)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2055,6 +2181,7 @@ RectTransform:
   m_Children:
   - {fileID: 2736451312708689444}
   - {fileID: 1227388444876470104}
+  - {fileID: 5510483831605033529}
   - {fileID: 2733106342008623267}
   m_Father: {fileID: 8583832310763046847}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
