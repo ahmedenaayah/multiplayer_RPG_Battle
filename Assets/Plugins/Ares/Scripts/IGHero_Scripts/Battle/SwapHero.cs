@@ -9,31 +9,49 @@ namespace Ares.Examples
     /// </summary>
     public class SwapHero : MonoBehaviour
     {
-        [SerializeField] public Image actorTypeImage;
-        [SerializeField] public Image healerImage;
+        public TMP_Text heroName;
+        public Image heroImage;
 
-        [SerializeField] private GameObject barBackground;
-        [SerializeField] private GameObject hpImage;
-        [SerializeField] private GameObject igImage;
-        public GameObject highLightImage;
-        [SerializeField] private Button swapHeroProfileButton;
-        public RawImage image;
-        public TextMeshProUGUI text;
         [Space]
-        public GameObject alreadyInBattle;
-        public GameObject notAvailable;
-        public GameObject noHealth;
-        public Material noHealth_Material;
-        [Space]
-        public Image hpBar;
-        public Image igBar;
 
-        public bool hasNoHealth;
-        public bool isHeroAvailable;
+        public Slider hpSlider;
+        public TMP_Text hpText;
+
+        public TMP_Text heroDescription;
+
+        [Space]
+
+        public TMP_Text attack;
+        public TMP_Text defence;
+        public TMP_Text speed;
+
+        [Space]
+
         public int heroId;
         public int index;
 
+        [SerializeField] private Button swapHeroProfileButton;
         public Button SwapHeroProfileButton => swapHeroProfileButton;
+
+        //[SerializeField] public Image actorTypeImage;
+        //[SerializeField] public Image healerImage;
+
+        //[SerializeField] private GameObject barBackground;
+        //[SerializeField] private GameObject hpImage;
+        //[SerializeField] private GameObject igImage;
+        //public GameObject highLightImage;
+
+        //public GameObject alreadyInBattle;
+        //public GameObject notAvailable;
+        //public GameObject noHealth;
+        //public Material noHealth_Material;
+
+        //public Image hpBar;
+        //public Image igBar;
+
+        //public bool hasNoHealth;
+        public bool isHeroAvailable;
+
 
 
 
@@ -49,15 +67,15 @@ namespace Ares.Examples
 
             if (health <= 0)
             {
-                alreadyInBattle.SetActive(false);
-                noHealth.SetActive(true);
+                //alreadyInBattle.SetActive(false);
+                //noHealth.SetActive(true);
                 gameObject.SetActive(false);
                 print("actor idied in battle");
 
             }
             else
             {
-                noHealth.SetActive(false);
+                //noHealth.SetActive(false);
             }
         }
 
@@ -72,7 +90,8 @@ namespace Ares.Examples
 
            // print(heroId+" id " +health+ "  hp  "+maxHP);
             var t = (float)health / maxHP;
-            hpBar.fillAmount = t;
+            hpSlider.value = t;
+            hpText.text = (int)health + "/" + maxHP;
 
             //float ig = PlayerPrefsConfiguration.GetIgPowerOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId, true);
             //var time = (float)ig / PlayerPrefsConfiguration.GetMaxIgOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId);
@@ -83,15 +102,15 @@ namespace Ares.Examples
         /// <param name="enable">True to enable the images and background, false to disable them.</param>
         public void HpIgImageEnable(bool enable)
         {
-            hpImage.SetActive(enable);
-            igImage.SetActive(false);
+            //hpImage.SetActive(enable);
+            //igImage.SetActive(false);
 
-            barBackground.SetActive(enable);
+            //barBackground.SetActive(enable);
 
-            if (enable)
-            {
-                SetHpIgBarProgress();
-            }
+            //if (enable)
+            //{
+            //    SetHpIgBarProgress();
+            //}
         }
 
        

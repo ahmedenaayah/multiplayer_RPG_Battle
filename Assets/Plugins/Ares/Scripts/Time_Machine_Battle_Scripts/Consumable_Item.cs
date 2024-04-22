@@ -32,7 +32,7 @@ public class Consumable_Item : ScriptableObject
     public Ares.ItemData itemData;
     [SerializeField]
     public string itemClass;
-    public ItemClass[] itemClasses;
+    public ActorTypeMap.ActorType[] itemClasses;
     [SerializeField]
     public string itemType;
     [SerializeField]
@@ -122,28 +122,23 @@ public class Consumable_Item : ScriptableObject
 
     }
 
-    public enum ItemClass
-    {
-        Healer, Warrior,  Mage
-    }
-
-    public ItemClass[] GetItemClasses(string value)
+    public ActorTypeMap.ActorType[] GetItemClasses(string value)
     {
         string[] itemClasses = value.Split("|");
-        ItemClass[] itemClassArray = new ItemClass[itemClasses.Length];
+        ActorTypeMap.ActorType[] itemClassArray = new ActorTypeMap.ActorType[itemClasses.Length];
 
         for (int i = 0; i < itemClasses.Length; i++)
         {
             switch (itemClasses[i])
             {
                 case "Healer":
-                    itemClassArray[i] = ItemClass.Healer;
+                    itemClassArray[i] = ActorTypeMap.ActorType.Healer;
                     break;
                 case "Mage":
-                    itemClassArray[i] = ItemClass.Mage;
+                    itemClassArray[i] = ActorTypeMap.ActorType.Mage;
                     break;
                 default:
-                    itemClassArray[i] = ItemClass.Warrior;
+                    itemClassArray[i] = ActorTypeMap.ActorType.Warrior;
                     break;
             }
         }

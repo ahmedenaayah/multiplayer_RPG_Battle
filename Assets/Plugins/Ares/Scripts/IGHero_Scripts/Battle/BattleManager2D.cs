@@ -332,8 +332,8 @@ namespace Ares.Examples
                 var hero = Instantiate(swapHeroPrefab, parent).GetComponent<SwapHero>();
 
                 var HeroScript = GameManager.Instance.heroesData.data[unlockedHereosIds[i] -1];
-                hero.image.texture = HeroScript.icon.texture;
-                hero.text.text = HeroScript.characterName;// teamCompositionData.TeamDatas[i];
+                hero.heroImage.sprite = HeroScript.icon;
+                hero.heroName.text = HeroScript.characterName;// teamCompositionData.TeamDatas[i];
                 swapHeroProfiles[i] = hero;
                 hero.heroId = HeroScript.heroId;
                 hero.index = i;
@@ -341,13 +341,13 @@ namespace Ares.Examples
                 hero.isHeroAvailable = PlayerPrefsConfiguration.IsHeroAvailable(hero.heroId);
 
                 hero.gameObject.SetActive(hero.isHeroAvailable);
-                hero.alreadyInBattle.SetActive(false);
-                hero.noHealth.SetActive(false);
+                //hero.alreadyInBattle.SetActive(false);
+                //hero.noHealth.SetActive(false);
 
                 //hero.actorTypeImage.sprite = GameManager.Instance.actorTypeMap.GetActorTypeIcon(HeroScript.actorType);
 
               //  print(HeroScript.characterClass+"  hlr  "+HeroScript.characterName );
-                hero.healerImage.gameObject.SetActive(HeroScript.characterClass == CharacterClass.Healer);
+                //hero.healerImage.gameObject.SetActive(HeroScript.characterClass == CharacterClass.Healer);
 
             }
             SwapHeroProfiles = swapHeroProfiles;
@@ -1608,8 +1608,8 @@ namespace Ares.Examples
                 var id = swapHeroProfiles[i].heroId;
                 swapHeroProfiles[i].gameObject.SetActive(PlayerPrefsConfiguration.IsHeroAvailable(id));
                 swapHeroProfiles[i].HpIgImageEnable(true);
-                swapHeroProfiles[i].hpBar.gameObject.SetActive(true);
-                swapHeroProfiles[i].igBar.gameObject.SetActive(true);
+                //swapHeroProfiles[i].hpBar.gameObject.SetActive(true);
+                //swapHeroProfiles[i].igBar.gameObject.SetActive(true);
 
                 swapHeroProfiles[i].SwapHeroProfileButton.onClick.RemoveAllListeners();
                 swapHeroProfiles[i].SwapHeroProfileButton.onClick.AddListener(() => SwapDefeatHero(actor, id));
@@ -1729,67 +1729,76 @@ namespace Ares.Examples
 
             for (var i = 0; i < items.Length; i++)
             {
-                var item = items[i].Item;
-                itemButtons[i] = Instantiate(itemButtonPrefab, itemButtonParent).GetComponent<ItemProfile>();
-               
-                itemButtons[i].SetItemButtonData(items[i].Item.Data, items[i]);
-                itemButtons[i].consumableItemEffectManager.InitReferences(item.Data.LaunchEffect);
+                print(i +  " " + actor.Hero.characterName);
+                var isApplicableOnActor = false;
 
-                itemButtons[i].itemButton.interactable = items[i].GetFilteredAmount(Inventory.Filter.ExcludePending) > 0;
-                itemButtons[i].itemButton.onClick.RemoveAllListeners();
-                var itemProfile = itemButtons[i];
-                itemButtons[i].itemButton.onClick.AddListener(() =>
+                var itemClassesArray = GameManager.Instance.heroesData.consumable_Items[i].itemClasses;
+
+                for (int j = 0; j < itemClassesArray.Length; i++)
                 {
-                    SelectItem(actor, item, actionInput.ItemSelectCallback);
-
-                   
-                    //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_12_mono_OneShot, 0f);
-                });
-
-                var itemValidTargets = CheckItemValidTargets(item);
-                print(i+"   "+!itemValidTargets+" checker item valid targets");
-                itemButtons[i].noValidTarget.SetActive(!itemValidTargets);
-
-                //if (!itemButtons[i].noValidTarget.activeSelf)
-                //{
-                //    itemButtons[i].noValidTarget.SetActive(!itemButtons[i].itemButton.interactable);
-                //}
-
-                itemButtons[i].itemButton.interactable = !itemButtons[i].noValidTarget.activeSelf;
-
-                if(PlayerPrefsConfiguration.HasConsumableItemUnlocked(item.Data.item_Id) == false)
-                {
-                    itemButtons[i].LockConsumableItem();
-                }
-                else
-                {
-                    itemButtons[i].UnLockConsumableItem();
-                }
-                var itemAmount = PlayerPrefsConfiguration.GetConsumableItemAmount(item.Data.item_Id);
-                if(itemAmount<=0)
-                {
-                    itemButtons[i].noValidTarget.SetActive(true);
-                    itemButtons[i].itemButton.interactable = false;
+                    if (actor.Hero.actor_Type == itemClassesArray[j])
+                    {
+                        isApplicableOnActor = true;
+                        j = itemClassesArray.Length;
+                    }
                 }
 
+                if (isApplicableOnActor)
+                {
+                    var item = items[i].Item;
+                    itemButtons[i] = Instantiate(itemButtonPrefab, itemButtonParent).GetComponent<ItemProfile>();
 
+                    itemButtons[i].SetItemButtonData(items[i].Item.Data, items[i]);
+                    itemButtons[i].consumableItemEffectManager.InitReferences(item.Data.LaunchEffect);
+
+                    itemButtons[i].itemButton.interactable = items[i].GetFilteredAmount(Inventory.Filter.ExcludePending) > 0;
+                    itemButtons[i].itemButton.onClick.RemoveAllListeners();
+                    var itemProfile = itemButtons[i];
+                    itemButtons[i].itemButton.onClick.AddListener(() =>
+                    {
+                        SelectItem(actor, item, actionInput.ItemSelectCallback);
+
+
+                        //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_12_mono_OneShot, 0f);
+                    });
+
+                    var itemValidTargets = CheckItemValidTargets(item);
+                    print(i + "   " + !itemValidTargets + " checker item valid targets");
+                    //itemButtons[i].noValidTarget.SetActive(!itemValidTargets);
+
+                    //if (!itemButtons[i].noValidTarget.activeSelf)
+                    //{
+                    //    itemButtons[i].noValidTarget.SetActive(!itemButtons[i].itemButton.interactable);
+                    //}
+
+                    //itemButtons[i].itemButton.interactable = !itemButtons[i].noValidTarget.activeSelf;
+
+
+                    var itemAmount = PlayerPrefsConfiguration.GetConsumableItemAmount(item.Data.item_Id);
+                    if (itemAmount <= 0)
+                    {
+                        //itemButtons[i].noValidTarget.SetActive(true);
+                        itemButtons[i].itemButton.interactable = false;
+                    }
+
+                }
             }
             if (TutorialManager.tutorialInProgress)
             {
                 for (var i = 0; i < items.Length; i++)
                 {
-                    itemButtons[i].noValidTarget.SetActive(true);
+                    //itemButtons[i].noValidTarget.SetActive(true);
 
                     var currentTutorialItems = TutorialManager.GetCurrentTutorialItemsId();
                     for (var j = 0; j < currentTutorialItems.Length; j++)
                     {
                         if (currentTutorialItems[j] == items[i].Item.Data.item_Id)
                         {
-                            itemButtons[i].noValidTarget.SetActive(false);
+                            //itemButtons[i].noValidTarget.SetActive(false);
 
                         }
                     }
-                    itemButtons[i].itemButton.enabled = !itemButtons[i].noValidTarget.activeSelf;
+                    //itemButtons[i].itemButton.enabled = !itemButtons[i].noValidTarget.activeSelf;
 
                 }
             }
@@ -1884,9 +1893,9 @@ namespace Ares.Examples
 
                     swapHeroProfiles[i].HpIgImageEnable(true);
 
-                    swapHeroProfiles[i].noHealth.SetActive(false);
-                    swapHeroProfiles[i].alreadyInBattle.SetActive(false);
-                    swapHeroProfiles[i].noHealth.SetActive(false);
+                    //swapHeroProfiles[i].noHealth.SetActive(false);
+                    //swapHeroProfiles[i].alreadyInBattle.SetActive(false);
+                    //swapHeroProfiles[i].noHealth.SetActive(false);
 
                     swapHeroProfiles[i].SwapHeroProfileButton.onClick.RemoveAllListeners();
                     swapHeroProfiles[i].SwapHeroProfileButton.onClick.AddListener(delegate
@@ -2748,7 +2757,7 @@ namespace Ares.Examples
                 ;
                 int maxHP = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId);
 
-                heroActor.Init(heroCharacterData.characterName, 300, 300, 100, 100,
+                heroActor.Init(heroCharacterData.characterName,heroCharacterData, 300, 300, 100, 100,
              heroStats, heroAbilities, null, null, null);
             }
             else
@@ -2782,7 +2791,7 @@ namespace Ares.Examples
                 //else
                 {
 
-                    heroActor.Init(heroCharacterData.characterName,
+                    heroActor.Init(heroCharacterData.characterName, heroCharacterData,
                 PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId, true), PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId),
                 PlayerPrefsConfiguration.GetIgPowerOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId, true), heroCharacterData.IG,
                  heroStats, heroAbilities, null, null, null);
@@ -3272,7 +3281,7 @@ namespace Ares.Examples
                 //Debug.LogError(data.herolist.hero[0].heroName+"     ");
                 //erebusAbilityData[0].Actions.Add();
 
-                villainActor.Init(launchBossMiniVillains ? villain.name : villainCharacterData.villainName,
+                villainActor.Init(launchBossMiniVillains ? villain.name : villainCharacterData.villainName, null,
                     (int)currHp, (int)currHp,
                   (int) villainCharacterData.magicPower, (int)villainCharacterData.magicPower,
                     villainStats, vilainAbilities, null, null, null);

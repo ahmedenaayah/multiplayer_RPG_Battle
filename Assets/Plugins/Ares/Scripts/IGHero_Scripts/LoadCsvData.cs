@@ -302,7 +302,7 @@ namespace Ares.Examples
                 heroAbilityActions[i].SetHitChance(int.Parse(row[CSV_column_ids_for_HeroAbilityAction.InflictionChancesPercentage]));
                 heroAbilityActions[i].SetTargetType(row[CSV_column_ids_for_HeroAbilityAction.TargetType]);
 
-                heroAbilityActions[i].afflictionType = AfflictionData.AfflictionType.None;
+                heroAbilityActions[i].afflictionType = AfflictionData.AfflictionType.Confusion;
             }
 
             SetHeroes(heroAbilityActions);
