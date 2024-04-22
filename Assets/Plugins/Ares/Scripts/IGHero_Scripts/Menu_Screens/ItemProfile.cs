@@ -13,28 +13,23 @@ namespace Ares.Examples
 
     public class ItemProfile : MonoBehaviour
     {
-        [SerializeField] private GameObject consumableItemLock;
-        [SerializeField] private Text XpAmountText;
-        [SerializeField] private GameObject XpParent;
+        [SerializeField] private TMP_Text itemName;
+        [SerializeField] private Image itemImage;
+
         [Space]
-        [SerializeField] private Image itemIconImage;
-        [SerializeField] private TextMeshProUGUI nameLabel;
-        [SerializeField] private Text description;
-        [SerializeField] private TextMeshProUGUI amountText;
+
+        [SerializeField] private TMP_Text itemDescription;
+        [SerializeField] private TMP_Text availableCount;
         [SerializeField] public Button itemButton;
-        [SerializeField] public GameObject noValidTarget;
+
+        //[SerializeField] private GameObject consumableItemLock;
+        //[SerializeField] private Text XpAmountText;
+        //[SerializeField] private GameObject XpParent;
+        //[Space]
+        
+        //[SerializeField] public GameObject noValidTarget;
         public ConsumableItemEffectManager consumableItemEffectManager;
 
-        public void LockConsumableItem()
-        {
-            consumableItemLock.SetActive(true);
-            itemButton.interactable = false;
-        }
-        public void UnLockConsumableItem()
-        {
-            consumableItemLock.SetActive(false);
-            itemButton.interactable = true;
-        }
 
         /// <summary>Sets the data of an item button.</summary>
         /// <param name="itemData">The data of the item to be displayed.</param>
@@ -50,23 +45,23 @@ namespace Ares.Examples
 
             if (itemData != null)
             {
-                itemIconImage.sprite = itemData.itemIcon;
-                nameLabel.text = itemData.DisplayName.ToUpper();
+                itemImage.sprite = itemData.itemIcon;
+                itemName.text = itemData.DisplayName.ToUpper();
 
-                description.text = itemData.Description;
+                itemDescription.text = itemData.Description;
 
                 if (item != null)
                 {
-                    amountText.text = "x" + item.GetFilteredAmount(Inventory.Filter.All).ToString();
+                    availableCount.text = "X" + item.GetFilteredAmount(Inventory.Filter.All).ToString();
                 }
             }
             else
             {
-                amountText.text = amountText.text = "x0";
+                availableCount.text = availableCount.text = "X0";
             }
 
-            XpAmountText.gameObject.SetActive(false);
-            XpParent.SetActive(false);
+            //XpAmountText.gameObject.SetActive(false);
+            //XpParent.SetActive(false);
         }
         
 
@@ -74,12 +69,12 @@ namespace Ares.Examples
         /// <remarks>Hides the amount text and item icon image, and shows the XP amount text and XP parent object.</remarks>
         public void SetXPItem()
         {
-            amountText.gameObject.SetActive(false);
-            itemIconImage.gameObject.SetActive(false);
+            //amountText.gameObject.SetActive(false);
+            //itemIconImage.gameObject.SetActive(false);
 
-            XpAmountText.gameObject.SetActive(true);
-            XpAmountText.text = GameManager.Instance.xpToRewardAtTheEndOfBattle.ToString();
-            XpParent.SetActive(true);
+            //XpAmountText.gameObject.SetActive(true);
+            //XpAmountText.text = GameManager.Instance.xpToRewardAtTheEndOfBattle.ToString();
+            //XpParent.SetActive(true);
 
         }
 
@@ -87,7 +82,7 @@ namespace Ares.Examples
         /// <param name="amount">The amount to display.</param>
         public void SetAmountText(int amount)
         {
-            amountText.text = "X" + amount.ToString();
+            availableCount.text = "X" + amount.ToString();
         }
 
         //Battle Item Popup>>>

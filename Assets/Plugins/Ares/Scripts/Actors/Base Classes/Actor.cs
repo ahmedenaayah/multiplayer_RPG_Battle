@@ -66,6 +66,7 @@ namespace Ares
 
         //Getters for serialized fields (to keep Editor UI functionality)
         public string DisplayName { get { return displayName; } }
+        public Character Hero { get { return hero; } }
         public int MaxHP { get { return maxHP; } }
         public int MaxIG { get { return maxIG; } }      //IG_Hero Change
         public Ability[] Abilities { get { return abilities; } }
@@ -145,6 +146,7 @@ namespace Ares
 
         //Actual fields for Editor UI
         [SerializeField] private string displayName = "Actor Name";
+        [SerializeField] private Character hero;
         public AfflictionData.AfflictionType afflictionType = AfflictionData.AfflictionType.None;
         [SerializeField] private int ig; //IG_Hero Change
         [SerializeField] private int maxIG;//IG_Hero Change
@@ -336,11 +338,15 @@ namespace Ares
             }
         }
         #region IG_Hero Change - > IG fields added
-        public void Init(string displayName, int hp, int maxHP, int ig, int maxIG, Dictionary<string, int> stats, Ability[] abilities,
+      
+        public void Init(string displayName, Character hero, int hp, int maxHP, int ig, int maxIG, Dictionary<string, int> stats, Ability[] abilities,
                          Ability fallbackAbility, HashSet<Affliction> afflictions, Inventory inventory)
         {
             this.displayName = displayName;
-
+            if (hero != null)
+            {
+                this.hero = hero;
+            }
             this.hp = hp;
             this.maxHP = maxHP;
 
