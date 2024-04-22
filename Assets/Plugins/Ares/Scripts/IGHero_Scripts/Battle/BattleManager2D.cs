@@ -1729,21 +1729,20 @@ namespace Ares.Examples
 
             for (var i = 0; i < items.Length; i++)
             {
-                print(i +  " " + actor.Hero.characterName);
-                var isApplicableOnActor = false;
+                //var isApplicableOnActor = false;
 
-                var itemClassesArray = GameManager.Instance.heroesData.consumable_Items[i].itemClasses;
+                //var itemClassesArray = GameManager.Instance.heroesData.consumable_Items[i].itemClasses;
 
-                for (int j = 0; j < itemClassesArray.Length; i++)
-                {
-                    if (actor.Hero.actor_Type == itemClassesArray[j])
-                    {
-                        isApplicableOnActor = true;
-                        j = itemClassesArray.Length;
-                    }
-                }
+                //for (int j = 0; j < itemClassesArray.Length; i++)
+                //{
+                //    if (actor.Hero.actor_Type == itemClassesArray[j])
+                //    {
+                //        isApplicableOnActor = true;
+                //        j = itemClassesArray.Length;
+                //    }
+                //}
 
-                if (isApplicableOnActor)
+                //if (isApplicableOnActor)
                 {
                     var item = items[i].Item;
                     itemButtons[i] = Instantiate(itemButtonPrefab, itemButtonParent).GetComponent<ItemProfile>();
