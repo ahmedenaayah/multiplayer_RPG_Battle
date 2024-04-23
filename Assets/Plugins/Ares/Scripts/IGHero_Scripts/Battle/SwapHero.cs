@@ -49,7 +49,7 @@ namespace Ares.Examples
 
         public void SetHpBarProgress()
         {
-            float health = PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId, true);
+            float health = PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId);
             int maxHP = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId);
 
             var t = (float)health / maxHP;
