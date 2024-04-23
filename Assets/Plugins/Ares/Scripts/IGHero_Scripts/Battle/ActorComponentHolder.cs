@@ -1172,7 +1172,7 @@ namespace Ares.Examples
 
                     AfflictionData afflictionData = new AfflictionData();
 
-                    int tempRandom = UnityEngine.Random.Range(1, 3);
+                    int tempRandom = UnityEngine.Random.Range(1, 4);
                     if (tempRandom == 1)
                     {
 
@@ -1200,7 +1200,10 @@ namespace Ares.Examples
                     }
                     else
                     {
-                        Debug.Log(" Affliction not Set in HeroesData in inspector");
+                        if (!heroAbilityAction[j].afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out afflictionData))
+                        {
+                            Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
+                        }
                     }
                     abilityAction.Affliction = afflictionData;
 
@@ -1441,7 +1444,7 @@ namespace Ares.Examples
 
                     AfflictionData afflictionData = new AfflictionData();
 
-                    int tempRandom = UnityEngine.Random.Range(1, 3);
+                    int tempRandom = UnityEngine.Random.Range(1, 4);
                     if (tempRandom == 1)
                     {
 
@@ -1469,7 +1472,10 @@ namespace Ares.Examples
                     }
                     else
                     {
-                        Debug.Log(" Affliction not Set in HeroesData in inspector");
+                        if (!villainRegularAbilityAction[j].afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out afflictionData))
+                        {
+                            Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
+                        }
                     }
                     abilityAction.Affliction = afflictionData;
 
