@@ -282,7 +282,7 @@ namespace Ares.Examples
             actor = actorRef;
 
             SetActorHpBar(swapedHero);
-            SetActorReference();
+            SetActorReference(true);
         }
         public void InitVillainReferences(Actor actorRef, VillainCharacter character )
         {
@@ -296,7 +296,7 @@ namespace Ares.Examples
 
 
             SetActorHpBar(false);
-            SetActorReference();
+            SetActorReference(false);
         }
         public void SetActorComponents(Animator anim)
         {
@@ -307,7 +307,7 @@ namespace Ares.Examples
             //   heroAnimator.SetFloat("speed", 1);
         }
 
-        private void SetActorReference()
+        private void SetActorReference(bool spawnShield)
         {
             heroInBattle = true;
 
@@ -338,14 +338,16 @@ namespace Ares.Examples
                 }
             });
 
+            if (spawnShield)
+            {
+                heroShield = Instantiate(GameManager.Instance.shieldDomeEffect);
 
-            heroShield = Instantiate(GameManager.Instance.shieldDomeEffect);
 
+                heroShield.transform.position = GameManager.Instance.shieldSpawningTransform.position;
+                heroShield.transform.localScale = GameManager.Instance.shieldSpawningTransform.localScale;
 
-            heroShield.transform.position = GameManager.Instance.shieldSpawningTransform.position;
-            heroShield.transform.localScale = GameManager.Instance.shieldSpawningTransform.localScale;
-
-            heroShield.SetActive(GameManager.Instance.hasShieldActivated);
+                heroShield.SetActive(GameManager.Instance.hasShieldActivated);
+            }
         }
 
         /// <summary>Removes the status effect from the actor.</summary>
