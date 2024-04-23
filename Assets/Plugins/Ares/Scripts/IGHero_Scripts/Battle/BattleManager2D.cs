@@ -332,14 +332,10 @@ namespace Ares.Examples
                 var hero = Instantiate(swapHeroPrefab, parent).GetComponent<SwapHero>();
 
                 var HeroScript = GameManager.Instance.heroesData.data[unlockedHereosIds[i] -1];
-                hero.heroImage.sprite = HeroScript.icon;
-                hero.heroName.text = HeroScript.characterName;// teamCompositionData.TeamDatas[i];
-                hero.heroDescription.text = HeroScript.abilitiesDescription;
+                hero.SetHeroData(HeroScript);
                 swapHeroProfiles[i] = hero;
-                hero.heroId = HeroScript.heroId;
-                hero.index = i;
 
-                hero.isHeroAvailable = PlayerPrefsConfiguration.IsHeroAvailable(hero.heroId);
+                hero.isHeroAvailable = PlayerPrefsConfiguration.IsHeroAvailable(HeroScript.heroId);
 
                 hero.gameObject.SetActive(hero.isHeroAvailable);
                 //hero.alreadyInBattle.SetActive(false);
@@ -1517,17 +1513,15 @@ namespace Ares.Examples
            // print(actorsAvailableToSwap.Count + " befre  availbe heroes");
             for (var i = 0; i < swapHeroProfiles.Length; i++)
             {
-                float health = PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, swapHeroProfiles[i].heroId, true);
+                float health = PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, swapHeroProfiles[i].HeroId, true);
                 swapHeroProfiles[i].gameObject.SetActive(true);
 
                 if (health > 0)
-                {
-                    swapHeroProfiles[i].SetHpIgBarProgress();
-                   
+                {                   
                     swapHeroProfiles[i].SwapHeroProfileButton.interactable = true;
                     for (var k = 0; k < friendlyActors.Count; k++)
                     { 
-                        if (friendlyActors[k].ActorID == swapHeroProfiles[i].heroId)
+                        if (friendlyActors[k].ActorID == swapHeroProfiles[i].HeroId)
                         {
                             //print("heroesi n battle lock");
                             swapHeroProfiles[i].gameObject.SetActive(false);
@@ -1571,7 +1565,7 @@ namespace Ares.Examples
             GetSwapHeroSelectionStatus();
             for (var i = 0; i < swapHeroProfiles.Length; i++)
             {
-                var id = swapHeroProfiles[i].heroId;
+                var id = swapHeroProfiles[i].HeroId;
 
                 //swapHeroProfiles[i].HpIgImageEnable(true);
 
@@ -1609,12 +1603,9 @@ namespace Ares.Examples
             GetSwapHeroSelectionStatus();
             for (var i = 0; i < swapHeroProfiles.Length; i++)
             {
-                var id = swapHeroProfiles[i].heroId;
+                var id = swapHeroProfiles[i].HeroId;
                 swapHeroProfiles[i].gameObject.SetActive(PlayerPrefsConfiguration.IsHeroAvailable(id));
-                swapHeroProfiles[i].HpIgImageEnable(true);
-                //swapHeroProfiles[i].hpBar.gameObject.SetActive(true);
-                //swapHeroProfiles[i].igBar.gameObject.SetActive(true);
-
+                
                 swapHeroProfiles[i].SwapHeroProfileButton.onClick.RemoveAllListeners();
                 swapHeroProfiles[i].SwapHeroProfileButton.onClick.AddListener(() => SwapDefeatHero(actor, id));
             }
@@ -1890,7 +1881,7 @@ namespace Ares.Examples
         {
             for (int hero = 0; hero < swapHeroProfiles.Length; hero++)
             {
-                var target = swapHeroProfiles[hero].heroId;// GameManager.Instance.gameTeam.heroes[swapHeroProfiles[hero].heroId - 1];
+                var target = swapHeroProfiles[hero].HeroId;// GameManager.Instance.gameTeam.heroes[swapHeroProfiles[hero].heroId - 1];
 
                 if (PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target, true) <= 0
                     && PlayerPrefsConfiguration.IsHeroAvailable(target))
@@ -1898,8 +1889,6 @@ namespace Ares.Examples
                     var i = hero;
 
                     swapHeroProfiles[i].SwapHeroProfileButton.interactable = true;
-
-                    swapHeroProfiles[i].HpIgImageEnable(true);
 
                     //swapHeroProfiles[i].noHealth.SetActive(false);
                     //swapHeroProfiles[i].alreadyInBattle.SetActive(false);
