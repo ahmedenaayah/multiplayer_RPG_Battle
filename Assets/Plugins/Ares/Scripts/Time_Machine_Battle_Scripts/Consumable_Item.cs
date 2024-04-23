@@ -372,7 +372,7 @@ public class Consumable_Item : ScriptableObject
         itemData.Actions.Clear();
 
         itemData.DisplayName = itemName;
-        itemData.Description = description; 
+        itemData.Description = itemDescriptionForBattle; 
        
          for (var j = 0; j < itemActions.Length; j++)
         {
