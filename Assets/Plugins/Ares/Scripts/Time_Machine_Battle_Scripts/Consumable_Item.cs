@@ -68,6 +68,9 @@ public class Consumable_Item : ScriptableObject
     public string description;
 
     [SerializeField]
+    public string itemDescriptionForBattle;
+
+    [SerializeField]
     [HideInInspector] public string specialPowers;
 
     [SerializeField]

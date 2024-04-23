@@ -95,7 +95,7 @@ namespace Ares.Examples
         public const int ConsumableItemActionsIDs = 2; // Consumable Item Actions ID
         public const int ConsumableItemDescription = 3; // Consumable Item Description
         public const int ConsumableItemClasses = 4; // Consumable Item Classes
-        public const int ConsumableItemNickName = 4; //nick_name
+        public const int ConsumableItemNickName = 5; //nick_name
     }
 
     [CreateAssetMenu(fileName = "CSVData", menuName = "IGHero/CSVData")]
@@ -173,16 +173,16 @@ namespace Ares.Examples
             {
                 List<string> row = parsedRows[i + 1];
                 
-                heroesData.consumable_Items[i].uniqueItemID = int.Parse(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionID]);
-                heroesData.consumable_Items[i].itemName = row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionName];
-                heroesData.consumable_Items[i].description = row[CSV_column_ids_for_ConsumableItems_Abiities.ShortDescription];
+            //    heroesData.consumable_Items[i].uniqueItemID = int.Parse(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionID]);
+            //    heroesData.consumable_Items[i].itemName = row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionName];
+            ////    heroesData.consumable_Items[i].description = row[CSV_column_ids_for_ConsumableItems_Abiities.ShortDescription];
 
-                heroesData.consumable_Items[i].SetAbilityActionType(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionType],heroesData.afflictionsDictionary);
+            //    heroesData.consumable_Items[i].SetAbilityActionType(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemActionType],heroesData.afflictionsDictionary);
 
-                heroesData.consumable_Items[i].SetPowerValueType(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemValueType], row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemValue]);
+            //    heroesData.consumable_Items[i].SetPowerValueType(row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemValueType], row[CSV_column_ids_for_ConsumableItems_Abiities.ConsumableItemValue]);
 
-                heroesData.consumable_Items[i].SetHitChance(int.Parse(row[CSV_column_ids_for_ConsumableItems_Abiities.InflictionChancesPercentage]));
-                heroesData.consumable_Items[i].SetTargetType(row[CSV_column_ids_for_ConsumableItems_Abiities.TargetType]);
+            //    heroesData.consumable_Items[i].SetHitChance(int.Parse(row[CSV_column_ids_for_ConsumableItems_Abiities.InflictionChancesPercentage]));
+            //    heroesData.consumable_Items[i].SetTargetType(row[CSV_column_ids_for_ConsumableItems_Abiities.TargetType]);
 
 
 
@@ -204,7 +204,7 @@ namespace Ares.Examples
         /// <summary>Sets the data for consumable items from a CSV file.</summary>
         /// <remarks>The CSV file should be located at Application.dataPath/CSVs/ConsumableItem.csv.</remarks>
         /// <remarks>If the file doesn't exist, this method does nothing.</remarks>
-        private void SetConsumableItemData(List<Consumable_Item> consumable_Items, Hero.HeroAbilityAction[] heroAbilityActions)
+        private void SetConsumableItemData(List<Consumable_Item> consumable_Items, Hero.HeroAbilityAction[] allAbilitiesInConsumableItems)
         {
 
             var path = $"{Application.dataPath}/CSVs/ConsumableItem.csv";
@@ -244,22 +244,26 @@ namespace Ares.Examples
                 {
                     int[] abilityActionIds = Array.ConvertAll(itemActionIdsString.Split('|'), int.Parse);
                     heroesData.consumable_Items[i].itemActions = new Hero.HeroAbilityAction[abilityActionIds.Length];
-                    Debug.Log("heroAbilityActions.Length" + heroAbilityActions.Length);
-                    for (var action = 0; action < heroAbilityActions.Length; action++)
+                    Debug.Log("heroAbilityActions.Length" + allAbilitiesInConsumableItems.Length);
+                    heroesData.consumable_Items[i].itemDescriptionForBattle = "";
+                    for (var action = 0; action < allAbilitiesInConsumableItems.Length; action++)
                     {
                         for (var j = 0; j < abilityActionIds.Length; j++)
                         {
                           
-                            if (abilityActionIds[j] == heroAbilityActions[action].heroAbilityActionId)
+                            if (abilityActionIds[j] == allAbilitiesInConsumableItems[action].heroAbilityActionId)
                             {
-                                Debug.Log("" + row[CSV_column_ids_for_Consumable_Items.ItemName]);
-                                Debug.Log("" + row[CSV_column_ids_for_Consumable_Items.ItemID]);
-                                Debug.Log("itemActionIdsString" + itemActionIdsString);
-
-                                heroesData.consumable_Items[i].itemActions[j] = heroAbilityActions[action];
+                
+                                heroesData.consumable_Items[i].itemDescriptionForBattle = heroesData.consumable_Items[i].itemDescriptionForBattle  + allAbilitiesInConsumableItems[i].heroAbilitydescription + "\n";
+                                heroesData.consumable_Items[i].itemActions[j] = allAbilitiesInConsumableItems[action];
                             }
+
+
                         }
+
                     }
+                    Debug.Log("ConsumableItem Name:" + heroesData.consumable_Items[i].itemNickName + "    itemDescriptionForBattle" + heroesData.consumable_Items[i].itemDescriptionForBattle);
+
                 }
 
                 if (row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityActionType] == "REMOVE_CONFUSION_STATUS_EFFECT")
