@@ -17,7 +17,7 @@ MonoBehaviour:
     them into disarray with a confusion effect.
   abilityType: 0
   useDefaultActionDelay: 0
-  hasRandomTarget: 0
+  hasRandomTarget: 1
   specialHealTargets: 0
   baseDuration: 0
   preparation:
@@ -67,7 +67,7 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
-  - action: 3
+  - action: 0
     powerType: 0
     specialType: 0
     stat: {fileID: 0}
@@ -75,20 +75,20 @@ MonoBehaviour:
     environmentVariableSetType: 0
     affliction: {fileID: 0}
     isChildEffect: 0
-    duration: 0.375
+    duration: 0.25
     normalizedProcessTime: 1
-    chance: 0.5
-    power1: 20
+    chance: 1
+    power1: 60
     power2: 0
     powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 8
+    abilityActionTargetType: 2
     targetType: 0
-    hasDifferentTargets: 1
-    specialHealTargets: 1
+    hasDifferentTargets: 0
+    specialHealTargets: 0
     useDefaultActionDelay: 1
   animation:
     enabled: 0

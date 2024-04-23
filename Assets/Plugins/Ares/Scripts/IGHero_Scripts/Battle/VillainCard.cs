@@ -6,40 +6,38 @@ using TMPro; // Include the TextMeshPro namespace
 
 public class VillainCard : MonoBehaviour
 {
-    public Image villainImage;
-    public Image actorImageFrame;
-    public Image bgImage;
-    public Image frame;
-    public TextMeshProUGUI nameText;
-    public TextMeshProUGUI descriptionText;
-    public TextMeshProUGUI lvlText;
-    public TextMeshProUGUI classText;
-    public TextMeshProUGUI attackStrengthText;
-    public TextMeshProUGUI defendStrengthText;
-    public TextMeshProUGUI speedText;
-    public TextMeshProUGUI healthText;
-    public TextMeshProUGUI xpText;
-    public TextMeshProUGUI previousXpThresholdText;
-    public TextMeshProUGUI nextXpThresholdText;
+    public Image ActorImage;
+    public TMP_Text ActorName;
+    public TMP_Text actorDescription;
+
     public Slider healthBarSlider;
+    public TMP_Text healthText;
+
+    public TMP_Text attackStrengthText;
+    public TMP_Text defendStrengthText;
+    public TMP_Text speedText;
+
+    public TMP_Text xpText;
+    public TMP_Text previousXpThresholdText;
+    public TMP_Text nextXpThresholdText;
     public Slider xpSlider;
-    public string villainName;
-    public string description;
-    public int speed;
-    public int attackStrength;
-    public int defendStrength;
-    public int lvl;
-    public int health;
-    public int maxHealth = 100; // Assuming a max health value for normalization
-    public int xp;
-    public int previousXpThreshold;
-    public int nextXpThreshold;
-    public bool isBoss;
-    public int xpDrop;
-    public int baseXP = 100;
-    public float levelFactor = 1.5f;
-    public float animationDuration = 1.5f;
-    private string className;
+
+    [HideInInspector]public string villainName;
+    [HideInInspector]public string description;
+    [HideInInspector]public int speed;
+    [HideInInspector]public int attackStrength;
+    [HideInInspector]public int defendStrength;
+    [HideInInspector]public int lvl;
+    [HideInInspector]public int health;
+    [HideInInspector]public int maxHealth = 100; // Assuming a max health value for normalization
+    [HideInInspector]public int xp;
+    [HideInInspector]public int previousXpThreshold;
+    [HideInInspector]public int nextXpThreshold;
+    [HideInInspector]public bool isBoss;
+    [HideInInspector]public int xpDrop;
+    [HideInInspector]public int baseXP = 100;
+    [HideInInspector]public float levelFactor = 1.5f;
+    [HideInInspector]public float animationDuration = 1.5f;
 
     void OnEnable()
     {
@@ -50,10 +48,8 @@ public class VillainCard : MonoBehaviour
 
     void UpdateTextFields()
     {
-        nameText.text = villainName;
-        descriptionText.text = description;
-        lvlText.text = lvl.ToString();
-        classText.text = className;
+        ActorName.text = villainName;
+        actorDescription.text = description;
         attackStrengthText.text = attackStrength.ToString();
         defendStrengthText.text = defendStrength.ToString();
         speedText.text = speed.ToString("F2");

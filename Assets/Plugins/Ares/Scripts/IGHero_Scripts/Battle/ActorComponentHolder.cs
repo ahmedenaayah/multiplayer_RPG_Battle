@@ -340,7 +340,10 @@ namespace Ares.Examples
 
 
             heroShield = Instantiate(GameManager.Instance.shieldDomeEffect);
-            heroShield.transform.position = transform.position;
+
+
+            heroShield.transform.position = GameManager.Instance.shieldSpawningTransform.position;
+            heroShield.transform.localScale = GameManager.Instance.shieldSpawningTransform.localScale;
 
             heroShield.SetActive(GameManager.Instance.hasShieldActivated);
         }

@@ -17,6 +17,8 @@ namespace Ares.Examples
         public SpriteRenderer battleBackground;
 
         public GameObject shieldDomeEffect;
+        public Transform shieldSpawningTransform;
+
         public int shieldActiveInRoundCount = 1;
         public int currentShieldRoundCount = 0;
         public bool hasShieldActivated;

@@ -334,6 +334,7 @@ namespace Ares.Examples
                 var HeroScript = GameManager.Instance.heroesData.data[unlockedHereosIds[i] -1];
                 hero.heroImage.sprite = HeroScript.icon;
                 hero.heroName.text = HeroScript.characterName;// teamCompositionData.TeamDatas[i];
+                hero.heroDescription.text = HeroScript.abilitiesDescription;
                 swapHeroProfiles[i] = hero;
                 hero.heroId = HeroScript.heroId;
                 hero.index = i;
@@ -814,10 +815,13 @@ namespace Ares.Examples
             GameManager.Instance.hasShieldActivated = true;
             GameManager.Instance.currentShieldRoundCount = 0;
 
-            for (int i = 0; i < friendlyActors.Count; i++)
-            {
-                friendlyActors[i].actorComponentHolder.heroShield.SetActive(true);
-            }
+            //for (int i = 0; i < friendlyActors.Count; i++)
+            //{
+            //    friendlyActors[i].actorComponentHolder.heroShield.SetActive(true);
+            //}
+
+            actor.actorComponentHolder.heroShield.SetActive(true);
+
             StartCoroutine(CRTweenImageFill(abilitiesMask, 1f, 0f, 0.2f));
             Invoke(nameof(DelayEndTurn), 1);
         }
@@ -2251,26 +2255,29 @@ namespace Ares.Examples
                    
                     if (target.actorComponentHolder.heroDefend == null)
                     {
-                        villainCard.villainImage.sprite = target.actorComponentHolder.villainCharacterData.icon;
+                        var villainData = target.actorComponentHolder.villainCharacterData;
 
+                        villainCard.ActorImage.sprite = villainData.icon;
+                        villainCard.villainName = villainData.villainNickName;
+                        villainCard.description = villainData.abilityDescription;
+                        villainCard.speed = villainData.speed;
+                        villainCard.attackStrength = villainData.strength;
+                        villainCard.defendStrength = villainData.defensePower;
+                        villainCard.lvl = villainData.lvl;
+                        villainCard.health = villainData.health;
+                        villainCard.maxHealth = villainData.maxHP;
+                        villainCard.xp = villainData.XP;
+                        villainCard.xpDrop = villainData.reward_XP;
+                        villainCard.isBoss = villainData.isBoss;
                     }
                     else
                     {
-                        villainCard.villainImage.sprite = target.actorComponentHolder.heroCharacterData.icon;
-                    }
+                        var heroData = target.actorComponentHolder.heroCharacterData;
 
-                    villainCard.villainName = target.actorComponentHolder.villainCharacterData.villainNickName;
-                    villainCard.description = target.actorComponentHolder.villainCharacterData.abilityDescription;
-                    villainCard.speed = target.actorComponentHolder.villainCharacterData.speed;
-                    villainCard.attackStrength = target.actorComponentHolder.villainCharacterData.strength;
-                    villainCard.defendStrength =  target.actorComponentHolder.villainCharacterData.defensePower;
-                    villainCard.lvl = target.actorComponentHolder.villainCharacterData.lvl;
-                    villainCard.health = target.actorComponentHolder.villainCharacterData.health;
-                    villainCard.maxHealth = target.actorComponentHolder.villainCharacterData.maxHP;
-                    villainCard.xp = target.actorComponentHolder.villainCharacterData.XP;
-                    villainCard.xpDrop = target.actorComponentHolder.villainCharacterData.reward_XP;
-                    villainCard.isBoss = target.actorComponentHolder.villainCharacterData.isBoss;
-                 
+                        villainCard.ActorImage.sprite = heroData.icon;
+                        villainCard.villainName = heroData.characterName;
+                        villainCard.description = heroData.abilitiesDescription;
+                    }
 
                     //Debug.LogError(target.DisplayName+" Setting this For Item Acction");
                     targetButtons[i].interactable = true;
