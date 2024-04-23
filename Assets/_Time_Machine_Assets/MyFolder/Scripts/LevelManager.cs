@@ -44,19 +44,21 @@ public class LevelManager : MonoBehaviour
                 PlayerPrefsConfiguration.SetUserCoins(300);
                 PlayerPrefsConfiguration.SetUserGems(300);
 
-                for (int i = 1; i <= 27; i++)
+                for (int i = 1; i <= heroesData.consumable_Items.Count; i++)
                 {
-                    if (i <= 3)
-                    {
-                        PlayerPrefsConfiguration.SetConsumableItemAvailablity(i, true);
-                        PlayerPrefsConfiguration.SetConsumableItemAmount(i, 1);
-                    }
-                    else
-                    {
-                        PlayerPrefsConfiguration.SetConsumableItemAvailablity(i, false);
-                    }
+                    //temporary change for testing
+
+                    //if (i <= 3)
+                    //{
+                    PlayerPrefsConfiguration.SetConsumableItemAvailablity(i, true);
+                    PlayerPrefsConfiguration.SetConsumableItemAmount(i, 5);
+                    //}
+                    //else
+                    //{
+                    //    PlayerPrefsConfiguration.SetConsumableItemAvailablity(i, false);
+                    //}
                 }
-                for (int i = 1; i <= 148; i++)
+                for (int i = 1; i <= heroesData.itemsData.Count; i++)
                 {
                     if (i <= 3)
                     {

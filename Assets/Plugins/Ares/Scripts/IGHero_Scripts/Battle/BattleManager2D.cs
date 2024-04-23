@@ -83,7 +83,7 @@ namespace Ares.Examples
         [SerializeField] private TMPro.TextMeshProUGUI regularAttackGestureButtonText;
 
 
-        [SerializeField] private ItemProfile[] itemButtons;
+        [SerializeField] private List<ItemProfile> itemButtons;
         [SerializeField] private TargetButton[] targetButtons;
         [SerializeField] private Button swapButton;
         [SerializeField] private Button itemButton;
@@ -1456,7 +1456,7 @@ namespace Ares.Examples
 
             }
 
-            for (var i = 0; i < itemButtons.Length; i++)
+            for (var i = 0; i < itemButtons.Count; i++)
 
             {
 
@@ -1468,7 +1468,7 @@ namespace Ares.Examples
 
             }
 
-            itemButtons = new ItemProfile[0];
+            itemButtons = new List<ItemProfile>(0);
 
 
 
@@ -1725,35 +1725,40 @@ namespace Ares.Examples
         private void ShowItemInput(Actor actor, StackedItem[] items, ActionInput actionInput)
         {
             //Ares.VerboseLogger.Log(string.Format("[Manager] Showing item input for {0}", actor));
-            itemButtons = new ItemProfile[items.Length];
+            itemButtons = new List<ItemProfile>();
+
+            var actorClass = actor.Hero.actor_Type;
+            var consumableItems = GameManager.Instance.heroesData.consumable_Items;
 
             for (var i = 0; i < items.Length; i++)
             {
-                //var isApplicableOnActor = false;
+                var isApplicableOnActor = false;
 
-                //var itemClassesArray = GameManager.Instance.heroesData.consumable_Items[i].itemClasses;
+                if (i < consumableItems.Count)
+                {
+                    var itemClassesArray = consumableItems[i].itemClasses;
+                    foreach(var Class in itemClassesArray)
+                    {
+                        if (actor.Hero.actor_Type == Class)
+                        {
+                            isApplicableOnActor = true;
+                            break;
+                        }
+                    }
+                }
 
-                //for (int j = 0; j < itemClassesArray.Length; i++)
-                //{
-                //    if (actor.Hero.actor_Type == itemClassesArray[j])
-                //    {
-                //        isApplicableOnActor = true;
-                //        j = itemClassesArray.Length;
-                //    }
-                //}
-
-                //if (isApplicableOnActor)
+                if (isApplicableOnActor)
                 {
                     var item = items[i].Item;
-                    itemButtons[i] = Instantiate(itemButtonPrefab, itemButtonParent).GetComponent<ItemProfile>();
+                    var itemCard = Instantiate(itemButtonPrefab, itemButtonParent).GetComponent<ItemProfile>();
 
-                    itemButtons[i].SetItemButtonData(items[i].Item.Data, items[i]);
-                    itemButtons[i].consumableItemEffectManager.InitReferences(item.Data.LaunchEffect);
+                    itemCard.SetItemButtonData(items[i].Item.Data, items[i]);
+                    itemCard.consumableItemEffectManager.InitReferences(item.Data.LaunchEffect);
 
-                    itemButtons[i].itemButton.interactable = items[i].GetFilteredAmount(Inventory.Filter.ExcludePending) > 0;
-                    itemButtons[i].itemButton.onClick.RemoveAllListeners();
-                    var itemProfile = itemButtons[i];
-                    itemButtons[i].itemButton.onClick.AddListener(() =>
+                    itemCard.itemButton.interactable = items[i].GetFilteredAmount(Inventory.Filter.ExcludePending) > 0;
+                    itemCard.itemButton.onClick.RemoveAllListeners();
+                    var itemProfile = itemCard;
+                    itemCard.itemButton.onClick.AddListener(() =>
                     {
                         SelectItem(actor, item, actionInput.ItemSelectCallback);
 
@@ -1762,24 +1767,24 @@ namespace Ares.Examples
                     });
 
                     var itemValidTargets = CheckItemValidTargets(item);
-                    print(i + "   " + !itemValidTargets + " checker item valid targets");
-                    //itemButtons[i].noValidTarget.SetActive(!itemValidTargets);
+                    //print(i + "   " + !itemValidTargets + " checker item valid targets");
+                    //itemCard.noValidTarget.SetActive(!itemValidTargets);
 
-                    //if (!itemButtons[i].noValidTarget.activeSelf)
+                    //if (!itemCard.noValidTarget.activeSelf)
                     //{
-                    //    itemButtons[i].noValidTarget.SetActive(!itemButtons[i].itemButton.interactable);
+                    //    itemCard.noValidTarget.SetActive(!itemCard.itemButton.interactable);
                     //}
 
-                    //itemButtons[i].itemButton.interactable = !itemButtons[i].noValidTarget.activeSelf;
+                    //itemCard.itemButton.interactable = !itemCard.noValidTarget.activeSelf;
 
 
                     var itemAmount = PlayerPrefsConfiguration.GetConsumableItemAmount(item.Data.item_Id);
                     if (itemAmount <= 0)
                     {
-                        //itemButtons[i].noValidTarget.SetActive(true);
-                        itemButtons[i].itemButton.interactable = false;
+                        //itemCard.noValidTarget.SetActive(true);
+                        itemCard.itemButton.interactable = false;
                     }
-
+                    itemButtons.Add(itemCard);
                 }
             }
             if (TutorialManager.tutorialInProgress)
@@ -2564,7 +2569,7 @@ namespace Ares.Examples
 
                 itemSelected = item;
 
-                for (var i = 0; i < itemButtons.Length; i++)
+                for (var i = 0; i < itemButtons.Count; i++)
                 {
                     itemButtons[i].itemButton.enabled = false;
                 }

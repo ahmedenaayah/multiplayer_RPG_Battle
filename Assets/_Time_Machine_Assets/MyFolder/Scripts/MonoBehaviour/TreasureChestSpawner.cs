@@ -86,7 +86,17 @@ public class TreasureChestSpawner : MonoBehaviour
         PlayerSpawningManager();
         SpawnPlayerAndItems_();
         questItemHandler.GetReferenceToManagerScript(this);
+
+#if UNITY_EDITOR
+        Invoke(nameof(EnableKeyBoardInput), 1);
+#endif
     }
+
+    private void EnableKeyBoardInput()
+    {
+        PlayerGameObject.GetComponent<MalbersAnimations.MalbersInput>().enabled = true;
+    }
+
     private void PlayerSpawningManager()
     {
         var currentQuestItemId = PlayerPrefsConfiguration.GetCurrentBattleQuestItemID() - 1;
