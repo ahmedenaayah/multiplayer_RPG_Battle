@@ -8,7 +8,7 @@ namespace Ares
     public class AfflictionData : PowerData
     {
 
-        public enum AfflictionType { Confusion, Slowness, Tiredness, ReduceHP, Random, None }// IG_HERO CHANGE
+        public enum AfflictionType { Confusion, Slowness, Tiredness, Cure_Confusion, Cure_Slowness, Cure_Tiredness, ReduceHP, Random, None }// IG_HERO CHANGE
         public enum Cure { ConstantNumberOfTurns, RandomNumberOfTurns, RandomChance }
         public enum ProcessingMoment { Never, StartOfRound, EndOfRound, StartOfAfflictedActorTurn, EndOfAfflictedActorTurn }//, OnCure
 
