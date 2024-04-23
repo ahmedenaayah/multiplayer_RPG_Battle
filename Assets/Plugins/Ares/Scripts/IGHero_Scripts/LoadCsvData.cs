@@ -254,7 +254,7 @@ namespace Ares.Examples
                             if (abilityActionIds[j] == allAbilitiesInConsumableItems[action].heroAbilityActionId)
                             {
                 
-                                heroesData.consumable_Items[i].itemDescriptionForBattle = heroesData.consumable_Items[i].itemDescriptionForBattle  + allAbilitiesInConsumableItems[j].heroAbilitydescription + "\n";
+                                heroesData.consumable_Items[i].itemDescriptionForBattle = heroesData.consumable_Items[i].itemDescriptionForBattle  + allAbilitiesInConsumableItems[action].heroAbilitydescription + "\n";
                                 heroesData.consumable_Items[i].itemActions[j] = allAbilitiesInConsumableItems[action];
                             }
 

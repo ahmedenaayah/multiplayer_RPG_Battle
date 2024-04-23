@@ -104,7 +104,7 @@ namespace Ares.Examples
 //itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Confusion;
 
 
-                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out affliction))
+                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Cure_Confusion, out affliction))
                     {
                         Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
                     }
@@ -115,7 +115,7 @@ namespace Ares.Examples
                     actionType = ChainEvaluator.ActionType.Cure;
                 //    itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Slowness;
 
-                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out affliction))
+                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Cure_Slowness, out affliction))
                     {
                         Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
                     }
@@ -125,7 +125,7 @@ namespace Ares.Examples
                     actionType = ChainEvaluator.ActionType.Cure;
                  //   itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Tiredness;
 
-                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Tiredness, out affliction))
+                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Cure_Tiredness, out affliction))
                     {
                         Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
                     }
