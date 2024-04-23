@@ -384,7 +384,7 @@ public class Consumable_Item : ScriptableObject
             abilityAction.power1 = itemActions[j].power1;
             abilityAction.power2 = itemActions[j].power2;
             abilityAction.powerFormula = itemActions[j].powerFormula;
-            abilityAction.Affliction = affliction;
+            abilityAction.Affliction = itemActions[j].affliction;
             abilityAction.abilityActionTargetType = itemActions[j].heroAbilityActionTargetType;
 
 
