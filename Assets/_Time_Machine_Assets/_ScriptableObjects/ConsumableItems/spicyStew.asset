@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: spicyStew
   m_EditorClassIdentifier: 
   itemName: Spicy Stew
-  itemNickName: Warrior|Mage
+  itemNickName: Divine Wrath
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: e9f78ce1e471a49c7835b97d124b56f1, type: 2}
@@ -34,8 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 27
-  description: A fiery stew that causes minor burn damage to a random enemy while
-    confusing all foes with a mist of disarray.
+  description: Deals holy damage with a burst light to all enemies, ideal for large-scale
+    engagements.
+  itemDescriptionForBattle: 'Adds 30 to attack for damage.
+
+'
   specialPowers: 
   areaOfEffectRadius: 5
   freezeDuration: 0
@@ -50,20 +53,20 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 2
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 27
-    heroAbilityActionName: Hot Mess
-    heroAbilitydescription: Burns random enemy for 20 damage
+  - heroAbilityActionId: 14
+    heroAbilityActionName: Energizing Brew
+    heroAbilitydescription: Heals for an amount equal to caster's attack.
     hitChance: 1
-    actionType: 0
-    powerType: 0
-    power1: 20
+    actionType: 1
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -71,25 +74,11 @@ MonoBehaviour:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 2
+    heroAbilityActionTargetType: 7
     afflictionType: 5
-  - heroAbilityActionId: 28
-    heroAbilityActionName: Confuse Enemy
-    heroAbilitydescription: Applies confusion to all foes
-    hitChance: 0.5
-    actionType: 3
-    powerType: 0
-    power1: 30
-    power2: 0
-    powerFormula: 
-    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
-    afflictionsDictionary:
-      keys: 000000000100000002000000
-      values:
-      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
-      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 8
-    afflictionType: 0
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1961964258596952, guid: eca1ff6741def5a468081e17839fc91e, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

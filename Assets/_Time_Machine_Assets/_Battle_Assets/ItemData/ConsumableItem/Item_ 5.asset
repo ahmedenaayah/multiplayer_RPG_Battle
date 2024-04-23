@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 5
   m_EditorClassIdentifier: 
   displayName: Explosive Pie
-  description: A deceptively dangerous dessert that hits a random enemy for significant
-    damage, and envelops another in shadow.
+  description: Deals attack plus 20 for damage and reduces enemy speed by halving
+    the caster's speed.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -45,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 0
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -55,9 +55,9 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 40
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK + 10
     special1: 0
     special2: 0
     specialFormula: 
@@ -67,28 +67,28 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
-  - action: 0
-    powerType: 0
+  - action: 3
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
     affliction: {fileID: 0}
     isChildEffect: 0
-    duration: 0.25
+    duration: 0.375
     normalizedProcessTime: 1
     chance: 1
-    power1: 40
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_SPEED / 1.5
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 2
+    abilityActionTargetType: 8
     targetType: 0
-    hasDifferentTargets: 0
-    specialHealTargets: 0
+    hasDifferentTargets: 1
+    specialHealTargets: 1
     useDefaultActionDelay: 1
   animation:
     enabled: 0

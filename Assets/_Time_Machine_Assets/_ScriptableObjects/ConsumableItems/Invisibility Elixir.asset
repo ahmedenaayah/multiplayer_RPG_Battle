@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Invisibility Elixir
   m_EditorClassIdentifier: 
   itemName: Invisibility Elixir
-  itemNickName: Healer
+  itemNickName: Veiled Chaos
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: d7a883647b34b4899a82166b39d83058, type: 2}
@@ -34,8 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 19
-  description: A brew that makes the user invisible, aiding in self-healing and evasion,
-    while also creating decoys.
+  description: Confuses all enemies, disrupting their ability to fight effectively
+    while cloaking the user.
+  itemDescriptionForBattle: 'Eliminates tiredness from all heroes.
+
+'
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 5
@@ -44,26 +47,26 @@ MonoBehaviour:
   damage: 30
   areaOfEffect: 0
   stunDuration: 0
-  actionType: 0
+  actionType: 1
   consumableItemDescription: 
   powerType: 0
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
+  hitChance: 1
   itemActionTargetType: 0
-  afflictionType: 0
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 19
-    heroAbilityActionName: Vanish Brew
-    heroAbilitydescription: Heals one self 100%
+  - heroAbilityActionId: 2
+    heroAbilityActionName: Basic Heal
+    heroAbilitydescription: Heals hero for 10% of Max Health.
     hitChance: 1
     actionType: 1
-    powerType: 0
-    power1: 40
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: TARGET_MAX_HP / 10
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -71,25 +74,11 @@ MonoBehaviour:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 0
-    afflictionType: 5
-  - heroAbilityActionId: 26
-    heroAbilityActionName: Doppelganger
-    heroAbilitydescription: Creates decoys for user
-    hitChance: 1
-    actionType: 1
-    powerType: 0
-    power1: 50
-    power2: 0
-    powerFormula: 
-    affliction: {fileID: 0}
-    afflictionsDictionary:
-      keys: 000000000100000002000000
-      values:
-      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
-      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 0
+    heroAbilityActionTargetType: 5
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1860375860738744, guid: 276ab3ffb8ec1034e95169be39eb630a, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

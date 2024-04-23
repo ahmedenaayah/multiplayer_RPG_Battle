@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 16
   m_EditorClassIdentifier: 
   displayName: Ice Blast
-  description: Unleashes a frost explosion combined with a chilling spike, freezing
-    and damaging all enemies.
+  description: Clears confusion and slowness from all allies, enhancing their responsiveness
+    and clarity.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -34,7 +34,7 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
   validTargets: 3
   isTargetable: 1
@@ -45,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 0
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -55,39 +55,39 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 50
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK * 2.5
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 8
+    abilityActionTargetType: 4
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
-  - action: 0
-    powerType: 0
+  - action: 1
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
     affliction: {fileID: 0}
     isChildEffect: 0
-    duration: 0.25
+    duration: 0.375
     normalizedProcessTime: 1
     chance: 1
-    power1: 50
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_DEFENSE * 2
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 2
+    abilityActionTargetType: 7
     targetType: 0
-    hasDifferentTargets: 0
+    hasDifferentTargets: 1
     specialHealTargets: 0
     useDefaultActionDelay: 1
   animation:

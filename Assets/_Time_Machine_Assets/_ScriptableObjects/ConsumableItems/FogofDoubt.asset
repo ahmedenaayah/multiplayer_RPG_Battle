@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: FogofDoubt
   m_EditorClassIdentifier: 
   itemName: Energize
-  itemNickName: Healer
+  itemNickName: Starter Shock
   price: 0
   available: 0
   itemData: {fileID: 11400000, guid: 764f9305b9d534546866321958ff94bd, type: 2}
@@ -34,7 +34,14 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 32
-  description: Removes exhaustion from all allies
+  description: Starts with a basic attack and escalates to a powerful electrical
+    assault, offering both healing and damage.
+  itemDescriptionForBattle: 'Increases attack by 50 for damage.
+
+    Increases attack
+    by 50 for damage.
+
+'
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -43,26 +50,44 @@ MonoBehaviour:
   damage: 0
   areaOfEffect: 0
   stunDuration: 0
-  actionType: 0
+  actionType: 4
   consumableItemDescription: 
   powerType: 0
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 7
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 32
-    heroAbilityActionName: Energize
-    heroAbilitydescription: Removes exhaustion from all allies
+  - heroAbilityActionId: 1
+    heroAbilityActionName: Simple Strike
+    heroAbilitydescription: Deals attack damage.
     hitChance: 1
     actionType: 0
-    powerType: 0
+    powerType: 2
     power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK
+    affliction: {fileID: 0}
+    afflictionsDictionary:
+      keys: 000000000100000002000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    heroAbilityActionTargetType: 2
+    afflictionType: 5
+  - heroAbilityActionId: 21
+    heroAbilityActionName: Radiant Shield
+    heroAbilitydescription: Heals for 1.5 times defense.
+    hitChance: 1
+    actionType: 1
+    powerType: 2
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_DEFENSE * 1.5
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -74,3 +99,7 @@ MonoBehaviour:
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}
+  affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+  afflictionsDictionary:
+    keys: 
+    values: []

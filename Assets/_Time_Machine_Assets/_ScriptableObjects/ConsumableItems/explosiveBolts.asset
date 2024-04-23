@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: explosiveBolts
   m_EditorClassIdentifier: 
   itemName: Explosive Bolts
-  itemNickName: Warrior|Mage
+  itemNickName: Shielded Barrage
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 724033c280b7247cda0641ed630de7eb, type: 2}
@@ -34,7 +34,14 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 4
-  description: Fires arrows that deal damage to all enemies simultaneously
+  description: Heals allies for 1.5 times caster's defense and attacks all enemies
+    with added damage.
+  itemDescriptionForBattle: 'Deals a quarter of attack damage.
+
+    Deals a quarter
+    of attack damage.
+
+'
   specialPowers: 
   areaOfEffectRadius: 5
   freezeDuration: 0
@@ -49,20 +56,38 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 8
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 4
-    heroAbilityActionName: Blast Arrows
-    heroAbilitydescription: Deals 50 damage to all enemies
+  - heroAbilityActionId: 6
+    heroAbilityActionName: Spark Clarity
+    heroAbilitydescription: Removes confusion from one hero.
     hitChance: 1
-    actionType: 0
+    actionType: 4
     powerType: 0
-    power1: 50
+    power1: 0
     power2: 0
     powerFormula: 
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+    afflictionsDictionary:
+      keys: 000000000100000002000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    heroAbilityActionTargetType: 5
+    afflictionType: 5
+  - heroAbilityActionId: 11
+    heroAbilityActionName: Soothing Light
+    heroAbilitydescription: Heals hero for 25% of Max Health.
+    hitChance: 1
+    actionType: 1
+    powerType: 2
+    power1: 0
+    power2: 0
+    powerFormula: TARGET_MAX_HP / 4
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -70,7 +95,11 @@ MonoBehaviour:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 8
+    heroAbilityActionTargetType: 5
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1136050290210760, guid: 1ffb4163de809e8478e8896ee971f8c8, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

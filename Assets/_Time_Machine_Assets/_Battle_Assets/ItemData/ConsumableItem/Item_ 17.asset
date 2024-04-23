@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 17
   m_EditorClassIdentifier: 
   displayName: Ice Shard
-  description: Hurls a spike of ice at a random enemy, dealing chill damage.
+  description: Speeds up all allies by removing slowness, ensuring swifter actions
+    in battle.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -44,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 0
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -54,9 +55,9 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 50
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK + 50
     special1: 0
     special2: 0
     specialFormula: 

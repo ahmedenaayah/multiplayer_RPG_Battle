@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 28
   m_EditorClassIdentifier: 
   displayName: Shadow Bolt
-  description: Casts a bolt of shadow magic at a random enemy, enveloping them in
-    darkness, combined with creating decoys.
+  description: Heals allies for 20% of their Max Health and delivers a moderate attack
+    to random enemies.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -34,7 +34,7 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 0
+  targetType: 3
   numberOfTargets: 1
   validTargets: 3
   isTargetable: 1
@@ -45,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 0
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -55,41 +55,18 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 40
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK / 5
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 2
+    abilityActionTargetType: 8
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
-  - action: 1
-    powerType: 0
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 0}
-    isChildEffect: 0
-    duration: 0.25
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 50
-    power2: 0
-    powerFormula: 
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 0
-    targetType: 1
-    hasDifferentTargets: 0
-    specialHealTargets: 0
-    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

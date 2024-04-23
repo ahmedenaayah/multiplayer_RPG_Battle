@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: StaminaSpirit
   m_EditorClassIdentifier: 
   itemName: Cleansing Orb
-  itemNickName: Healer
+  itemNickName: Slow Heal
   price: 0
   available: 0
   itemData: {fileID: 11400000, guid: fde9086c2fb8c44dab80bda75ffae40d, type: 2}
@@ -34,7 +34,16 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 34
-  description: Removes all status effects from all allies
+  description: Employs advanced tactics to slow enemies while rapidly healing allies
+    for tactical superiority.
+  itemDescriptionForBattle: 'Heals hero for 150% of their Max Health.
+
+    Heals
+    hero for 150% of their Max Health.
+
+    Heals hero for 150% of their Max Health.
+
+'
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -49,15 +58,15 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 4
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 34
-    heroAbilityActionName: General Antidote
-    heroAbilitydescription: Removes all status effects from all allies
-    hitChance: 1
+  - heroAbilityActionId: 7
+    heroAbilityActionName: Refresh
+    heroAbilitydescription: ALL_HEROES_IN_BATTLE
+    hitChance: 0
     actionType: 0
     powerType: 0
     power1: 0
@@ -70,7 +79,47 @@ MonoBehaviour:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 7
+    heroAbilityActionTargetType: 0
+    afflictionType: 5
+  - heroAbilityActionId: 8
+    heroAbilityActionName: Quick Heal
+    heroAbilitydescription: Heals hero for 20% of Max Health.
+    hitChance: 1
+    actionType: 1
+    powerType: 2
+    power1: 0
+    power2: 0
+    powerFormula: TARGET_MAX_HP / 5
+    affliction: {fileID: 0}
+    afflictionsDictionary:
+      keys: 000000000100000002000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    heroAbilityActionTargetType: 5
+    afflictionType: 5
+  - heroAbilityActionId: 9
+    heroAbilityActionName: Sharp Strike
+    heroAbilitydescription: Adds 10 to attack for damage.
+    hitChance: 1
+    actionType: 0
+    powerType: 2
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_ATTACK + 10
+    affliction: {fileID: 0}
+    afflictionsDictionary:
+      keys: 000000000100000002000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    heroAbilityActionTargetType: 2
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

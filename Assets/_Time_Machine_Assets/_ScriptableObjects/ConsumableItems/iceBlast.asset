@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: iceBlast
   m_EditorClassIdentifier: 
   itemName: Ice Blast
-  itemNickName: Mage
+  itemNickName: Clarity Chill
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: f0eaee80aa92a4c50878b9be7708aab5, type: 2}
@@ -34,8 +34,14 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 16
-  description: Unleashes a frost explosion combined with a chilling spike, freezing
-    and damaging all enemies.
+  description: Clears confusion and slowness from all allies, enhancing their responsiveness
+    and clarity.
+  itemDescriptionForBattle: 'Deals a third of attack damage.
+
+    Deals a third of
+    attack damage.
+
+'
   specialPowers: 
   areaOfEffectRadius: 10
   freezeDuration: 0
@@ -50,20 +56,20 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 8
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 16
-    heroAbilityActionName: Frost Explosion
-    heroAbilitydescription: Freezes all enemies for 50 damage
+  - heroAbilityActionId: 30
+    heroAbilityActionName: Final Blow
+    heroAbilitydescription: Deals 2.5 times attack as damage.
     hitChance: 1
     actionType: 0
-    powerType: 0
-    power1: 50
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK * 2.5
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -71,17 +77,17 @@ MonoBehaviour:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 8
+    heroAbilityActionTargetType: 4
     afflictionType: 5
-  - heroAbilityActionId: 17
-    heroAbilityActionName: Chill Spike
-    heroAbilitydescription: Hits random enemy for 50 ice damage
+  - heroAbilityActionId: 31
+    heroAbilityActionName: Grand Shield
+    heroAbilitydescription: Heals for twice defense.
     hitChance: 1
-    actionType: 0
-    powerType: 0
-    power1: 50
+    actionType: 1
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_DEFENSE * 2
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -89,7 +95,11 @@ MonoBehaviour:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 2
+    heroAbilityActionTargetType: 7
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1322074528313358, guid: 0dd81973d86e7db419b92f59d7ed2d3a, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: flamingBolts
   m_EditorClassIdentifier: 
   itemName: Flaming Bolts
-  itemNickName: Mage
+  itemNickName: Solo Scorcher
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 4018ff10fe39646f9a6dc023c8326b16, type: 2}
@@ -34,7 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 8
-  description: Arrows imbued with fire magic, hitting a random enemy for burn damage.
+  description: Delivers a concentrated attack to a selected villain using the caster's
+    full attack.
+  itemDescriptionForBattle: 'Heals hero for 20% of Max Health.
+
+'
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -49,20 +53,20 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 2
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 8
-    heroAbilityActionName: Fire Arrows
-    heroAbilitydescription: Burns random enemy for 25 damage
+  - heroAbilityActionId: 18
+    heroAbilityActionName: Strong Strike
+    heroAbilitydescription: Increases attack by 20 for damage.
     hitChance: 1
     actionType: 0
-    powerType: 0
-    power1: 25
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK + 20
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -74,3 +78,7 @@ MonoBehaviour:
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 6754771895784527841, guid: 60dc7f202fd5146409b95a839ce5aa81, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

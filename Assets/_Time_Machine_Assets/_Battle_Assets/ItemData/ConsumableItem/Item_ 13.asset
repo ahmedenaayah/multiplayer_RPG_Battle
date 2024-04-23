@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 13
   m_EditorClassIdentifier: 
   displayName: Holy Nova
-  description: Casts a protective shield on all allies while healing them.
+  description: Damages all enemies while simultaneously healing all allies, managing
+    both offense and support.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -35,7 +36,7 @@ MonoBehaviour:
     interrupt: 0
   targetType: 3
   numberOfTargets: 1
-  validTargets: 2
+  validTargets: 3
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -43,8 +44,8 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 1
-    powerType: 0
+  - action: 3
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -56,12 +57,35 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_SPEED
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 7
+    abilityActionTargetType: 8
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 0
+  - action: 1
+    powerType: 2
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 0
+    power2: 0
+    powerFormula: TARGET_MAX_HP
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 5
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0

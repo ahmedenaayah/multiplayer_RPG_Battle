@@ -13,10 +13,11 @@ MonoBehaviour:
   m_Name: Item_ 14
   m_EditorClassIdentifier: 
   displayName: Holy Smite
-  description: Smashes all enemies with a burst of holy light causing damage.
+  description: Applies a potent damage boost and reduces energy of all enemies by
+    the caster's attack minus 20.
   abilityType: 0
   useDefaultActionDelay: 0
-  hasRandomTarget: 0
+  hasRandomTarget: 1
   specialHealTargets: 0
   baseDuration: 0
   preparation:
@@ -33,7 +34,7 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
   validTargets: 3
   isTargetable: 1
@@ -44,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 0
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -54,18 +55,41 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 50
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK + 30
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 8
+    abilityActionTargetType: 2
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
+  - action: 1
+    powerType: 2
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.375
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 0
+    power2: 0
+    powerFormula: TARGET_MAX_HP / 1.5
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 7
+    targetType: 0
+    hasDifferentTargets: 1
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

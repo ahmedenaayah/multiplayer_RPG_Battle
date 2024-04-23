@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: acidSpray
   m_EditorClassIdentifier: 
   itemName: Acid Spray
-  itemNickName: Mage|Healer
+  itemNickName: Sizzle Slowdown
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 7d417666675bf46cdad63ad8fbaa59f9, type: 2}
@@ -34,8 +34,16 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 1
-  description: Combines a caustic attack against a random enemy with a divine shield
-    that protects all allies.
+  description: Deals 2.5 times attack damage, saps 75% of attack as enemy energy,
+    and reduces enemy speed to two-thirds.
+  itemDescriptionForBattle: 'Deals attack damage.
+
+    Deals attack damage.
+
+    Deals
+    attack damage.
+
+'
   specialPowers: 
   areaOfEffectRadius: 10
   freezeDuration: 0
@@ -50,20 +58,20 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 2
+  afflictionType: 5
   duration: 0
   itemActions:
   - heroAbilityActionId: 1
-    heroAbilityActionName: Acidic Assault
-    heroAbilitydescription: Hits random enemy for 50 damage
+    heroAbilityActionName: Simple Strike
+    heroAbilitydescription: Deals attack damage.
     hitChance: 1
     actionType: 0
-    powerType: 0
-    power1: 50
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -73,11 +81,29 @@ MonoBehaviour:
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
     heroAbilityActionTargetType: 2
     afflictionType: 5
-  - heroAbilityActionId: 13
-    heroAbilityActionName: Divine Shield
-    heroAbilitydescription: Heals and protects all allies
+  - heroAbilityActionId: 3
+    heroAbilityActionName: Minor Slow
+    heroAbilitydescription: Reduces enemy speed by half of caster's speed.
     hitChance: 1
-    actionType: 1
+    actionType: 3
+    powerType: 2
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_SPEED / 2
+    affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+    afflictionsDictionary:
+      keys: 000000000100000002000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    heroAbilityActionTargetType: 2
+    afflictionType: 1
+  - heroAbilityActionId: 7
+    heroAbilityActionName: Refresh
+    heroAbilitydescription: ALL_HEROES_IN_BATTLE
+    hitChance: 0
+    actionType: 0
     powerType: 0
     power1: 0
     power2: 0
@@ -89,7 +115,11 @@ MonoBehaviour:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 7
+    heroAbilityActionTargetType: 0
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

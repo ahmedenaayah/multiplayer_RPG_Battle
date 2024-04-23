@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 21
   m_EditorClassIdentifier: 
   displayName: Lightning Bolt
-  description: Strikes a selected villain with a powerful bolt of lightning, followed
-    by another electrifying spear attack.
+  description: Protects all allies with a defensive shield while delivering a moderate
+    healing effect.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -34,9 +34,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 0
+  targetType: 3
   numberOfTargets: 1
-  validTargets: 3
+  validTargets: 2
   isTargetable: 1
   validTargetGroups: 1
   validTargetStates: 0
@@ -44,7 +44,7 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 0
+  - action: 4
     powerType: 0
     specialType: 0
     stat: {fileID: 0}
@@ -55,37 +55,14 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 40
+    power1: 0
     power2: 0
     powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 4
-    targetType: 0
-    hasDifferentTargets: 0
-    specialHealTargets: 0
-    useDefaultActionDelay: 0
-  - action: 0
-    powerType: 0
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 0}
-    isChildEffect: 0
-    duration: 0.25
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 50
-    power2: 0
-    powerFormula: 
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 4
+    abilityActionTargetType: 7
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0

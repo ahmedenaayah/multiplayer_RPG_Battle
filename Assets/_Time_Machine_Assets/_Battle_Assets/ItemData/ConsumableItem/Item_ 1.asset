@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 1
   m_EditorClassIdentifier: 
   displayName: Acid Spray
-  description: Combines a caustic attack against a random enemy with a divine shield
-    that protects all allies.
+  description: Deals 2.5 times attack damage, saps 75% of attack as enemy energy,
+    and reduces enemy speed to two-thirds.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -45,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 0
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -55,9 +55,9 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 50
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK
     special1: 0
     special2: 0
     specialFormula: 
@@ -67,7 +67,30 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
-  - action: 1
+  - action: 3
+    powerType: 2
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_SPEED / 2
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 2
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
+  - action: 0
     powerType: 0
     specialType: 0
     stat: {fileID: 0}
@@ -75,9 +98,9 @@ MonoBehaviour:
     environmentVariableSetType: 0
     affliction: {fileID: 0}
     isChildEffect: 0
-    duration: 0.375
+    duration: 0.25
     normalizedProcessTime: 1
-    chance: 1
+    chance: 0
     power1: 0
     power2: 0
     powerFormula: 
@@ -85,9 +108,9 @@ MonoBehaviour:
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 7
-    targetType: 0
-    hasDifferentTargets: 1
+    abilityActionTargetType: 0
+    targetType: 1
+    hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 1
   animation:

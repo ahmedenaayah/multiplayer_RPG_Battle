@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: BreezeAmulet
   m_EditorClassIdentifier: 
   displayName: Confuse Enemy
-  description: Applies confusion to all foes
+  description: Focuses on single-target high damage, perfect for taking down formidable
+    opponents.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -44,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 3
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -53,10 +54,10 @@ MonoBehaviour:
     isChildEffect: 0
     duration: 0.25
     normalizedProcessTime: 1
-    chance: 0.5
-    power1: 30
+    chance: 1
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_SPEED / 1.5
     special1: 0
     special2: 0
     specialFormula: 

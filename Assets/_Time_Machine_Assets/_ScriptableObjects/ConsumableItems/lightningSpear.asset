@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: lightningSpear
   m_EditorClassIdentifier: 
   itemName: Lightning Spear
-  itemNickName: Warrior|Mage
+  itemNickName: Electro Pulse
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 3d8e13c5092564ed6a248f0ed296df21, type: 2}
@@ -34,8 +34,16 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 21
-  description: A spear charged with electrical energy, targeting a single villain
-    for electrocution.
+  description: Combines straightforward damage with healing, making it a versatile
+    tool for combat.
+  itemDescriptionForBattle: 'Heals for 1.5 times defense.
+
+    Heals for 1.5 times
+    defense.
+
+    Heals for 1.5 times defense.
+
+'
   specialPowers: 
   areaOfEffectRadius: 8
   freezeDuration: 0
@@ -50,20 +58,20 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 4
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 21
-    heroAbilityActionName: Storm Spear
-    heroAbilitydescription: Electrocutes one villain for 50 damage
+  - heroAbilityActionId: 1
+    heroAbilityActionName: Simple Strike
+    heroAbilitydescription: Deals attack damage.
     hitChance: 1
     actionType: 0
-    powerType: 0
-    power1: 50
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -71,7 +79,47 @@ MonoBehaviour:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 4
+    heroAbilityActionTargetType: 2
     afflictionType: 5
+  - heroAbilityActionId: 2
+    heroAbilityActionName: Basic Heal
+    heroAbilitydescription: Heals hero for 10% of Max Health.
+    hitChance: 1
+    actionType: 1
+    powerType: 2
+    power1: 0
+    power2: 0
+    powerFormula: TARGET_MAX_HP / 10
+    affliction: {fileID: 0}
+    afflictionsDictionary:
+      keys: 000000000100000002000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    heroAbilityActionTargetType: 5
+    afflictionType: 5
+  - heroAbilityActionId: 3
+    heroAbilityActionName: Minor Slow
+    heroAbilitydescription: Reduces enemy speed by half of caster's speed.
+    hitChance: 1
+    actionType: 3
+    powerType: 2
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_SPEED / 2
+    affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+    afflictionsDictionary:
+      keys: 000000000100000002000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    heroAbilityActionTargetType: 2
+    afflictionType: 1
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1183884577445174, guid: ec386360e54602942a4b9a4cc2f80d71, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

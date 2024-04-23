@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 15
   m_EditorClassIdentifier: 
   displayName: Holy Spear
-  description: Deals 75 holy damage to one villain
+  description: Spreads confusion among all enemies, effectively disrupting their
+    tactics.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -33,7 +34,7 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 0
+  targetType: 3
   numberOfTargets: 1
   validTargets: 3
   isTargetable: 1
@@ -44,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 0
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -54,14 +55,14 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 75
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 4
+    abilityActionTargetType: 8
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0

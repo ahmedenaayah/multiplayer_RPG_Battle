@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 30
   m_EditorClassIdentifier: 
   displayName: Spicy Stew
-  description: A fiery stew that causes minor burn damage to a random enemy while
-    confusing all foes with a mist of disarray.
+  description: Deals holy damage with a burst light to all enemies, ideal for large-scale
+    engagements.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -34,9 +34,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 0
+  targetType: 3
   numberOfTargets: 1
-  validTargets: 3
+  validTargets: 2
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -44,8 +44,8 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 0
-    powerType: 0
+  - action: 1
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -55,40 +55,17 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 20
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 2
+    abilityActionTargetType: 7
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
-    useDefaultActionDelay: 0
-  - action: 3
-    powerType: 0
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 0}
-    isChildEffect: 0
-    duration: 0.375
-    normalizedProcessTime: 1
-    chance: 0.5
-    power1: 30
-    power2: 0
-    powerFormula: 
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 8
-    targetType: 0
-    hasDifferentTargets: 1
-    specialHealTargets: 1
     useDefaultActionDelay: 1
   animation:
     enabled: 0

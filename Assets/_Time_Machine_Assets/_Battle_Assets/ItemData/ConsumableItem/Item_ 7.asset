@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 7
   m_EditorClassIdentifier: 
   displayName: Flame Thrower
-  description: A weapon that spews fire, burning all enemies in battle, and throws
-    them into disarray with a confusion effect.
+  description: Freezes and deals ice damage to all enemies, significantly impairing
+    their abilities.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -45,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 0
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -55,9 +55,9 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 35
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK / 3
     special1: 0
     special2: 0
     specialFormula: 
@@ -67,27 +67,27 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
-  - action: 0
-    powerType: 0
+  - action: 1
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
     affliction: {fileID: 0}
     isChildEffect: 0
-    duration: 0.25
+    duration: 0.375
     normalizedProcessTime: 1
     chance: 1
-    power1: 60
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: TARGET_MAX_HP / 3
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 2
+    abilityActionTargetType: 7
     targetType: 0
-    hasDifferentTargets: 0
+    hasDifferentTargets: 1
     specialHealTargets: 0
     useDefaultActionDelay: 1
   animation:

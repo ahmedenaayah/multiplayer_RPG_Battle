@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 10
   m_EditorClassIdentifier: 
   displayName: Healing Potion
-  description: A magical potion that restores half of a hero's maximum health.
+  description: Restores half of a hero's max HP and follows up with a strong electrical
+    attack on a selected villain.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -35,7 +36,7 @@ MonoBehaviour:
     interrupt: 0
   targetType: 0
   numberOfTargets: 1
-  validTargets: 5
+  validTargets: 3
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -43,7 +44,7 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 1
+  - action: 0
     powerType: 2
     specialType: 0
     stat: {fileID: 0}
@@ -56,16 +57,16 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: TARGET_MAX_HP/2
+    powerFormula: CASTER_ATTACK * 2
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 5
+    abilityActionTargetType: 4
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
-    useDefaultActionDelay: 1
+    useDefaultActionDelay: 0
   animation:
     enabled: 0
     parameterName: 

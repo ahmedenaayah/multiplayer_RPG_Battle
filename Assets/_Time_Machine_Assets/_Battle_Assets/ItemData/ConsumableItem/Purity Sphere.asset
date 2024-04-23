@@ -13,10 +13,11 @@ MonoBehaviour:
   m_Name: Purity Sphere
   m_EditorClassIdentifier: 
   displayName: Speed Mend
-  description: Removes slowness from all allies
+  description: Combines healing with an attack for dual effectiveness in critical
+    situations.
   abilityType: 0
   useDefaultActionDelay: 0
-  hasRandomTarget: 0
+  hasRandomTarget: 1
   specialHealTargets: 0
   baseDuration: 0
   preparation:
@@ -33,9 +34,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
-  validTargets: 2
+  validTargets: 3
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -43,6 +44,52 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
+  - action: 0
+    powerType: 2
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_ATTACK / 4
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 2
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 0
+  - action: 1
+    powerType: 2
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_DEFENSE
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 5
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
   - action: 4
     powerType: 0
     specialType: 0
@@ -61,7 +108,7 @@ MonoBehaviour:
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 7
+    abilityActionTargetType: 5
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0

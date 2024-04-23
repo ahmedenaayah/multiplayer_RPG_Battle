@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 20
   m_EditorClassIdentifier: 
   displayName: Invisibility Elixir
-  description: A brew that makes the user invisible, aiding in self-healing and evasion,
-    while also creating decoys.
+  description: Confuses all enemies, disrupting their ability to fight effectively
+    while cloaking the user.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -36,7 +36,7 @@ MonoBehaviour:
     interrupt: 0
   targetType: 0
   numberOfTargets: 1
-  validTargets: 1
+  validTargets: 5
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -45,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 1
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -55,38 +55,15 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 40
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: TARGET_MAX_HP / 10
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 0
-    targetType: 1
-    hasDifferentTargets: 0
-    specialHealTargets: 0
-    useDefaultActionDelay: 1
-  - action: 1
-    powerType: 0
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 0}
-    isChildEffect: 0
-    duration: 0.25
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 50
-    power2: 0
-    powerFormula: 
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 0
-    targetType: 1
+    abilityActionTargetType: 5
+    targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 1

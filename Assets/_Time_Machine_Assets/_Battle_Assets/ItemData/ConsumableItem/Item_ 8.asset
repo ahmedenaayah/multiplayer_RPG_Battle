@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 8
   m_EditorClassIdentifier: 
   displayName: Flaming Bolts
-  description: Arrows imbued with fire magic, hitting a random enemy for burn damage.
+  description: Delivers a concentrated attack to a selected villain using the caster's
+    full attack.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -44,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 0
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -54,9 +55,9 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 25
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK + 20
     special1: 0
     special2: 0
     specialFormula: 

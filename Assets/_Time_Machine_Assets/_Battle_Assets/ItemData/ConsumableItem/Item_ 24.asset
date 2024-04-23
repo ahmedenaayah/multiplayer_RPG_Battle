@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 24
   m_EditorClassIdentifier: 
   displayName: Poison Cake
-  description: An enticing cake that delivers a potent poison to a random enemy when
-    consumed.
+  description: Deals damage equivalent to half the caster's attack and further slows
+    all enemies by using the caster's speed.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -36,7 +36,7 @@ MonoBehaviour:
     interrupt: 0
   targetType: 0
   numberOfTargets: 1
-  validTargets: 3
+  validTargets: 5
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -44,7 +44,7 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 0
+  - action: 4
     powerType: 0
     specialType: 0
     stat: {fileID: 0}
@@ -55,18 +55,41 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 60
+    power1: 0
     power2: 0
     powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 2
+    abilityActionTargetType: 5
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
-    useDefaultActionDelay: 0
+    useDefaultActionDelay: 1
+  - action: 0
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 0
+    power1: 0
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 0
+    targetType: 1
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

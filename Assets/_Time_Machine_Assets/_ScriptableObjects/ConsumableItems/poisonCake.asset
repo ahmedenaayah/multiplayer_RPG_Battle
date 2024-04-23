@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: poisonCake
   m_EditorClassIdentifier: 
   itemName: Poison Cake
-  itemNickName: Warrior|Mage
+  itemNickName: Scorching Snare
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: ab6bb89f0f95f4e12b5d28f6a1e370d5, type: 2}
@@ -34,8 +34,14 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 23
-  description: An enticing cake that delivers a potent poison to a random enemy when
-    consumed.
+  description: Deals damage equivalent to half the caster's attack and further slows
+    all enemies by using the caster's speed.
+  itemDescriptionForBattle: 'Deals 1.75 times attack as damage.
+
+    Deals 1.75 times
+    attack as damage.
+
+'
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 0
@@ -50,18 +56,36 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 2
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 23
-    heroAbilityActionName: Venom Delight
-    heroAbilitydescription: Poisons random enemy for 60 damage
+  - heroAbilityActionId: 6
+    heroAbilityActionName: Spark Clarity
+    heroAbilitydescription: Removes confusion from one hero.
     hitChance: 1
+    actionType: 4
+    powerType: 0
+    power1: 0
+    power2: 0
+    powerFormula: 
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+    afflictionsDictionary:
+      keys: 000000000100000002000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    heroAbilityActionTargetType: 5
+    afflictionType: 5
+  - heroAbilityActionId: 7
+    heroAbilityActionName: Refresh
+    heroAbilitydescription: ALL_HEROES_IN_BATTLE
+    hitChance: 0
     actionType: 0
     powerType: 0
-    power1: 60
+    power1: 0
     power2: 0
     powerFormula: 
     affliction: {fileID: 0}
@@ -71,7 +95,11 @@ MonoBehaviour:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 2
+    heroAbilityActionTargetType: 0
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

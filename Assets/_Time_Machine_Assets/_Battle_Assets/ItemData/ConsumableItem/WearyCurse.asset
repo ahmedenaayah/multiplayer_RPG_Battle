@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: WearyCurse
   m_EditorClassIdentifier: 
   displayName: Area Confuse
-  description: Confuses all enemies, reducing attack precision
+  description: Provides comprehensive battlefield control by shielding, healing,
+    and damaging enemies.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -33,9 +34,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 0
+  targetType: 3
   numberOfTargets: 1
-  validTargets: 3
+  validTargets: 2
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -43,29 +44,75 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 0
+  - action: 4
     powerType: 0
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 0}
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
     isChildEffect: 0
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 60
+    power1: 0
     power2: 0
     powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 2
+    abilityActionTargetType: 7
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
-    useDefaultActionDelay: 0
+    useDefaultActionDelay: 1
+  - action: 1
+    powerType: 2
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+    isChildEffect: 0
+    duration: 0.375
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_ATTACK
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 7
+    targetType: 0
+    hasDifferentTargets: 1
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
+  - action: 3
+    powerType: 2
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+    isChildEffect: 0
+    duration: 0.375
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_SPEED / 1.5
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 8
+    targetType: 0
+    hasDifferentTargets: 1
+    specialHealTargets: 1
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

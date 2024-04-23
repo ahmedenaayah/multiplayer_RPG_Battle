@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: explosivePie
   m_EditorClassIdentifier: 
   itemName: Explosive Pie
-  itemNickName: Warrior
+  itemNickName: Slow Blast
   price: 100
   available: 2
   itemData: {fileID: 11400000, guid: fffb7dc48dd5049c2ac108702a7395fe, type: 2}
@@ -34,8 +34,14 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 5
-  description: A deceptively dangerous dessert that hits a random enemy for significant
-    damage, and envelops another in shadow.
+  description: Deals attack plus 20 for damage and reduces enemy speed by halving
+    the caster's speed.
+  itemDescriptionForBattle: 'Heals for an amount equal to caster''s defense.
+
+    Heals
+    for an amount equal to caster''s defense.
+
+'
   specialPowers: 
   areaOfEffectRadius: 10
   freezeDuration: 0
@@ -50,20 +56,20 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 2
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 5
-    heroAbilityActionName: Boom Pie
-    heroAbilitydescription: Hits random enemy for 40 damage
+  - heroAbilityActionId: 9
+    heroAbilityActionName: Sharp Strike
+    heroAbilitydescription: Adds 10 to attack for damage.
     hitChance: 1
     actionType: 0
-    powerType: 0
-    power1: 40
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK + 10
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -73,23 +79,27 @@ MonoBehaviour:
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
     heroAbilityActionTargetType: 2
     afflictionType: 5
-  - heroAbilityActionId: 25
-    heroAbilityActionName: Darkness Bolt
-    heroAbilitydescription: Hits random enemy with shadow for 40 damage
+  - heroAbilityActionId: 15
+    heroAbilityActionName: Debilitating Fog
+    heroAbilitydescription: Reduces enemy speed to two-thirds of caster's speed.
     hitChance: 1
-    actionType: 0
-    powerType: 0
-    power1: 40
+    actionType: 3
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
-    affliction: {fileID: 0}
+    powerFormula: CASTER_SPEED / 1.5
+    affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
     afflictionsDictionary:
       keys: 000000000100000002000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 2
-    afflictionType: 5
+    heroAbilityActionTargetType: 8
+    afflictionType: 1
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1525271030208878, guid: cb4d2eaa5e94f1440acd7ddde98cae48, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

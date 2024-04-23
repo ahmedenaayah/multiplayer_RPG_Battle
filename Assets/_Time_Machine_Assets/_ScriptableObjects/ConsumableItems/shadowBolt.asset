@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: shadowBolt
   m_EditorClassIdentifier: 
   itemName: Shadow Bolt
-  itemNickName: Mage|Warrior
+  itemNickName: Shadow Salve
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 8327002edd361413eb9890eb81bba225, type: 2}
@@ -34,8 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 25
-  description: Casts a bolt of shadow magic at a random enemy, enveloping them in
-    darkness, combined with creating decoys.
+  description: Heals allies for 20% of their Max Health and delivers a moderate attack
+    to random enemies.
+  itemDescriptionForBattle: 'Reduces all enemy speeds to caster''s speed.
+
+'
   specialPowers: 
   areaOfEffectRadius: 10
   freezeDuration: 0
@@ -50,20 +53,20 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 2
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 25
-    heroAbilityActionName: Darkness Bolt
-    heroAbilitydescription: Hits random enemy with shadow for 40 damage
+  - heroAbilityActionId: 10
+    heroAbilityActionName: Mild Poison
+    heroAbilitydescription: Deals a fifth of attack damage.
     hitChance: 1
     actionType: 0
-    powerType: 0
-    power1: 40
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK / 5
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -71,25 +74,11 @@ MonoBehaviour:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 2
-    afflictionType: 5
-  - heroAbilityActionId: 26
-    heroAbilityActionName: Doppelganger
-    heroAbilitydescription: Creates decoys for user
-    hitChance: 1
-    actionType: 1
-    powerType: 0
-    power1: 50
-    power2: 0
-    powerFormula: 
-    affliction: {fileID: 0}
-    afflictionsDictionary:
-      keys: 000000000100000002000000
-      values:
-      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
-      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 0
+    heroAbilityActionTargetType: 8
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1367524025346344, guid: 6cafdbfaf7721574da6e8085c467291c, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

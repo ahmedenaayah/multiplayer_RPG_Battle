@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Item_ 23
   m_EditorClassIdentifier: 
   displayName: Poison Bolts
-  description: Launches arrows coated with toxin, affecting all enemies with poison
-    damage, followed by a poisoned cake to a random enemy.
+  description: Heals the caster for an amount equal to their attack while dealing
+    a quarter of this as damage to enemies.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -34,7 +34,7 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
   validTargets: 3
   isTargetable: 1
@@ -45,7 +45,7 @@ MonoBehaviour:
   actionTokens: []
   actions:
   - action: 0
-    powerType: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -55,37 +55,37 @@ MonoBehaviour:
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
-    power1: 20
+    power1: 0
     power2: 0
-    powerFormula: 
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 8
-    targetType: 0
-    hasDifferentTargets: 0
-    specialHealTargets: 0
-    useDefaultActionDelay: 0
-  - action: 0
-    powerType: 0
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 0}
-    isChildEffect: 0
-    duration: 0.25
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 60
-    power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK / 4
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
     abilityActionTargetType: 2
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 0
+  - action: 1
+    powerType: 2
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_DEFENSE
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 5
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0

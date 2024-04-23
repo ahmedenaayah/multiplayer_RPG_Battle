@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: ClarityChant
   m_EditorClassIdentifier: 
   displayName: Slow Trap
-  description: Decreases speed of all enemies
+  description: Delivers intense ice damage to a selected villain, freezing and damaging
+    them severely.
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 1
@@ -33,7 +34,7 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
   validTargets: 3
   isTargetable: 1
@@ -43,8 +44,8 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 3
-    powerType: 0
+  - action: 0
+    powerType: 2
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
@@ -53,15 +54,15 @@ MonoBehaviour:
     isChildEffect: 0
     duration: 0.25
     normalizedProcessTime: 1
-    chance: 0.25
-    power1: 30
+    chance: 1
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK + 20
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 8
+    abilityActionTargetType: 2
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0

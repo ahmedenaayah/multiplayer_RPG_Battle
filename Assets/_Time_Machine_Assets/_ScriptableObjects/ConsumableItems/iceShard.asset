@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: iceShard
   m_EditorClassIdentifier: 
   itemName: Ice Shard
-  itemNickName: Warrior|Mage
+  itemNickName: Speed Spike
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 9d166a27f306a43d6914e165950feac5, type: 2}
@@ -34,7 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 17
-  description: Hurls a spike of ice at a random enemy, dealing chill damage.
+  description: Speeds up all allies by removing slowness, ensuring swifter actions
+    in battle.
+  itemDescriptionForBattle: 'Heals all heroes for 33% of Max Health.
+
+'
   specialPowers: 
   areaOfEffectRadius: 0
   freezeDuration: 5
@@ -49,20 +53,20 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 2
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 17
-    heroAbilityActionName: Chill Spike
-    heroAbilitydescription: Hits random enemy for 50 ice damage
+  - heroAbilityActionId: 32
+    heroAbilityActionName: Devastating Strike
+    heroAbilitydescription: Increases attack by 50 for damage.
     hitChance: 1
     actionType: 0
-    powerType: 0
-    power1: 50
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_ATTACK + 50
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -74,3 +78,7 @@ MonoBehaviour:
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []

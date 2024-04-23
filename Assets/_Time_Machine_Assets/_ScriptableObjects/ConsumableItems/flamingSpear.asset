@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: flamingSpear
   m_EditorClassIdentifier: 
   itemName: Flaming Spear
-  itemNickName: Warrior|Mage
+  itemNickName: Storm Stealth
   price: 100
   available: 0
   itemData: {fileID: 11400000, guid: 5e8c23eb1f67a4dec9af9ca13a28268b, type: 2}
@@ -34,8 +34,14 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 9
-  description: A spear that carries the wrath of fire, targeting a single villain
-    for high burn damage, followed by a thunderous electrocution.
+  description: Grants the user invisibility while electrocuting a selected villain
+    with high damage.
+  itemDescriptionForBattle: 'Adds 10 to attack for damage.
+
+    Adds 10 to attack
+    for damage.
+
+'
   specialPowers: 
   areaOfEffectRadius: 6
   freezeDuration: 0
@@ -50,38 +56,38 @@ MonoBehaviour:
   power1: 0
   power2: 0
   powerFormula: 
-  hitChance: 0
-  itemActionTargetType: 0
-  afflictionType: 0
+  hitChance: 1
+  itemActionTargetType: 4
+  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 9
-    heroAbilityActionName: Pyro Spear
-    heroAbilitydescription: Burns one villain for 60 damage
+  - heroAbilityActionId: 19
+    heroAbilityActionName: Vital Spark
+    heroAbilitydescription: Eliminates tiredness from all heroes.
     hitChance: 1
-    actionType: 0
+    actionType: 4
     powerType: 0
-    power1: 60
+    power1: 0
     power2: 0
     powerFormula: 
-    affliction: {fileID: 0}
+    affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
     afflictionsDictionary:
       keys: 000000000100000002000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 4
+    heroAbilityActionTargetType: 7
     afflictionType: 5
   - heroAbilityActionId: 21
-    heroAbilityActionName: Storm Spear
-    heroAbilitydescription: Electrocutes one villain for 50 damage
+    heroAbilityActionName: Radiant Shield
+    heroAbilitydescription: Heals for 1.5 times defense.
     hitChance: 1
-    actionType: 0
-    powerType: 0
-    power1: 50
+    actionType: 1
+    powerType: 2
+    power1: 0
     power2: 0
-    powerFormula: 
+    powerFormula: CASTER_DEFENSE * 1.5
     affliction: {fileID: 0}
     afflictionsDictionary:
       keys: 000000000100000002000000
@@ -89,7 +95,11 @@ MonoBehaviour:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 4
+    heroAbilityActionTargetType: 7
     afflictionType: 5
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1367524025346344, guid: 77d9da3534c9d554e8bbc2da9da3f062, type: 3}
+  affliction: {fileID: 0}
+  afflictionsDictionary:
+    keys: 
+    values: []
