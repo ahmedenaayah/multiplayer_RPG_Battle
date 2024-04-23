@@ -97,39 +97,62 @@ namespace Ares.Examples
                     afflictionType = AfflictionData.AfflictionType.Random;
                     actionType = ChainEvaluator.ActionType.Afflict;
 
-                    //int tempRandom = UnityEngine.Random.Range(1, 3);
-                    //if (tempRandom == 1)
-                    //{
-                    //    afflictionType = AfflictionData.AfflictionType.Tiredness;
-                    //    actionType = ChainEvaluator.ActionType.Afflict;
-                    //    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Tiredness, out affliction))
-                    //    {
-                    //        Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
-                    //    }
-                    //}
-                    //else if (tempRandom == 2)
-                    //{
-                    //    afflictionType = AfflictionData.AfflictionType.Confusion;
-                    //    actionType = ChainEvaluator.ActionType.Afflict;
-
-                    //    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out affliction))
-                    //    {
-                    //        Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
-                    //    }
-                    //}
-                    //else if (tempRandom == 3)
-                    //{
-                    //    afflictionType = AfflictionData.AfflictionType.Slowness;
-                    //    actionType = ChainEvaluator.ActionType.Afflict;
-                    //    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out affliction))
-                    //    {
-                    //        Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
-                    //    }
-                    //}
-                    //else {
-                    //    Debug.Log(" Affliction not Set in HeroesData in inspector");
-                    //}
                 }
+                else if (value == "REMOVE_CONFUSION_STATUS_EFFECT")
+                {
+                    actionType = ChainEvaluator.ActionType.Cure;
+//itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Confusion;
+
+
+                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out affliction))
+                    {
+                        Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
+                    }
+
+                }
+                else if (value == "REMOVE_SLOWNESS_STATUS_EFFECT")
+                {
+                    actionType = ChainEvaluator.ActionType.Cure;
+                //    itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Slowness;
+
+                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out affliction))
+                    {
+                        Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
+                    }
+                }
+                else if (value == "REMOVE_TIREDNESS_STATUS_EFFECT")
+                {
+                    actionType = ChainEvaluator.ActionType.Cure;
+                 //   itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Tiredness;
+
+                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Tiredness, out affliction))
+                    {
+                        Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
+                    }
+                }
+                else if (value == "INCREASE_IG")
+                {
+                    actionType = ChainEvaluator.ActionType.Heal;
+                //    itemData.increaseIg = true;
+                }
+                else if (value == "REVIVE")
+                {
+                    actionType = ChainEvaluator.ActionType.Heal;
+               //     itemData.reviveHero = true;
+
+                }
+                else if (value == "HALF_REVIVE")
+                {
+                    actionType = ChainEvaluator.ActionType.Heal;
+               //     itemData.halfReviveHero = true;
+                }
+                else if (value == "INVISIBLE")
+                {
+                    actionType = ChainEvaluator.ActionType.Invisible;
+                //    itemData.Invisible = true;
+                    Debug.Log("Invisible Work");
+                }
+
             }
 
 

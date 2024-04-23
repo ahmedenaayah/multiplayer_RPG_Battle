@@ -97,6 +97,10 @@ public class Consumable_Item : ScriptableObject
     public float AttackDuration = .5f;
     public GameObject itemEffectGameObject;
 
+    public AfflictionData affliction;
+    public HeroesData.SerializableDictionary<AfflictionData.AfflictionType, AfflictionData> afflictionsDictionary;
+
+
     public Consumable_Item(string name, Sprite icon, int healthBoost, int strengthBoost, int dexterityBoost, int intelligenceBoost, int wisdomBoost, int charismaBoost, int defensePowerBoost, int speedBoost, int magicPowerBoost, float criticalHitChanceBoost, float criticalHitDamageBoost, int accuracyBoost, int uniqueItemID, string description)
     {
         itemName = name;
@@ -119,7 +123,7 @@ public class Consumable_Item : ScriptableObject
 
     public Consumable_Item()
     {
-
+       
     }
 
     public ActorTypeMap.ActorType[] GetItemClasses(string value)
@@ -159,7 +163,7 @@ public class Consumable_Item : ScriptableObject
     /////  sets item ability action type 
     ///// </summary>
     ///// <param name="value"></param>
-    public void SetAbilityActionType(string value) // Get Ability Action  Type 
+    public void SetAbilityActionType(string value, HeroesData.SerializableDictionary<AfflictionData.AfflictionType, AfflictionData> afflictionsDictionary) // Get Ability Action  Type 
     {
         afflictionType = AfflictionData.AfflictionType.None;
         itemData.increaseIg = false;
@@ -184,16 +188,33 @@ public class Consumable_Item : ScriptableObject
         {
             actionType = ChainEvaluator.ActionType.Cure;
             itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Confusion;
+
+
+            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out affliction))
+            {
+                Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
+            }
+
         }
         else if (value == "REMOVE_SLOWNESS_STATUS_EFFECT")
         {
             actionType = ChainEvaluator.ActionType.Cure;
             itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Slowness;
+
+            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out affliction))
+            {
+                Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
+            }
         }
         else if (value == "REMOVE_TIREDNESS_STATUS_EFFECT")
         {
             actionType = ChainEvaluator.ActionType.Cure;
             itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Tiredness;
+
+            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Tiredness, out affliction))
+            {
+                Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
+            }
         }
         else if (value == "INCREASE_IG")
         {
@@ -216,6 +237,40 @@ public class Consumable_Item : ScriptableObject
             actionType = ChainEvaluator.ActionType.Invisible;
             itemData.Invisible = true;
             Debug.Log("Invisible Work");
+        }
+        else if (value == "TIREDNESS_STATUS_EFFECT")
+        {
+            afflictionType = AfflictionData.AfflictionType.Tiredness;
+            actionType = ChainEvaluator.ActionType.Afflict;
+            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Tiredness, out affliction))
+            {
+                Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
+            }
+        }
+        else if (value == "CONFUSION_STATUS_EFFECT")
+        {
+            afflictionType = AfflictionData.AfflictionType.Confusion;
+            actionType = ChainEvaluator.ActionType.Afflict;
+
+            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out affliction))
+            {
+                Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
+            }
+        }
+        else if (value == "SLOWNESS_STATUS_EFFECT")
+        {
+            afflictionType = AfflictionData.AfflictionType.Slowness;
+            actionType = ChainEvaluator.ActionType.Afflict;
+            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out affliction))
+            {
+                Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
+            }
+        }
+        else if (value == "RANDOM_STATUS_EFFECT")
+        {
+            afflictionType = AfflictionData.AfflictionType.Random;
+            actionType = ChainEvaluator.ActionType.Afflict;
+
         }
 
     }
@@ -306,6 +361,7 @@ public class Consumable_Item : ScriptableObject
         itemData.itemIcon = itemIcon;
         itemData.LaunchEffect = itemEffectGameObject;
         itemData.item_Id = itemID;
+        
         for (var k = itemData.Actions.Count - 1; k >= 0; k--)
         {
             itemData.Actions.RemoveAt(k);
@@ -318,14 +374,14 @@ public class Consumable_Item : ScriptableObject
          for (var j = 0; j < itemActions.Length; j++)
         {
             var abilityAction = new ItemAction();
-           // Debug.Log(itemName+"  ..  "+abilityAction+" ////  "+ itemActions[j]);
+            Debug.Log(itemName+"  ..  "+abilityAction+" ////  "+ itemActions[j]);
             abilityAction.HitChance = itemActions[j].hitChance;
             abilityAction.Action = itemActions[j].actionType;
             abilityAction.PowerMode = itemActions[j].powerType;
             abilityAction.power1 = itemActions[j].power1;
             abilityAction.power2 = itemActions[j].power2;
             abilityAction.powerFormula = itemActions[j].powerFormula;
-
+            abilityAction.Affliction = affliction;
             abilityAction.abilityActionTargetType = itemActions[j].heroAbilityActionTargetType;
 
 
