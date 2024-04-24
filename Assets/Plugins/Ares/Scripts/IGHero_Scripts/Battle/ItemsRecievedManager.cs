@@ -71,8 +71,6 @@ namespace Ares.Examples
             //            Debug.LogError("ITem count " + itemCount);
             itemsRecievedPosition[itemCount].gameObject.SetActive(true);
             itemsRecievedPosition[itemCount].SetXPItem();
-
-
         }
 
         [System.Serializable]

@@ -21,20 +21,9 @@ namespace Ares.Examples
         [SerializeField] private TMP_Text itemDescription;
         [SerializeField] private TMP_Text availableCount;
         [SerializeField] public Button itemButton;
-
-        //[SerializeField] private GameObject consumableItemLock;
-        //[SerializeField] private Text XpAmountText;
-        //[SerializeField] private GameObject XpParent;
-        //[Space]
-        
-        //[SerializeField] public GameObject noValidTarget;
+                
         public ConsumableItemEffectManager consumableItemEffectManager;
 
-
-        /// <summary>Sets the data of an item button.</summary>
-        /// <param name="itemData">The data of the item to be displayed.</param>
-        /// <param name="item">The stacked item to be displayed.</param>
-        /// <remarks>If itemData is null, the item button will display as empty.</remarks>
         public void SetItemButtonData(ItemData itemData, StackedItem item = null)
         {
             consumableItemEffectManager = GetComponent<ConsumableItemEffectManager>();
@@ -84,21 +73,5 @@ namespace Ares.Examples
         {
             availableCount.text = "X" + amount.ToString();
         }
-
-        //Battle Item Popup>>>
-        public void item_Button()
-        {
-            //battleManager2D = GameObject.FindGameObjectWithTag("Battle").GetComponent<BattleManager2D>();
-            //battleManager2D.Item_Info();
-            //battleManager2D.popUpDescription.text = description.text;
-            //battleManager2D.popupImage.texture = itemIconImage.texture;
-        }
-
-        public void item_Popup_Hide()
-        {
-            //battleManager2D = GameObject.FindGameObjectWithTag("Battle").GetComponent<BattleManager2D>();
-            //battleManager2D.item_Info_Hide();
-        }
-        //<<<
     }
 }

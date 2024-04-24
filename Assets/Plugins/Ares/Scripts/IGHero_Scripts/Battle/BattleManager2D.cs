@@ -92,7 +92,6 @@ namespace Ares.Examples
         [SerializeField] private Image targetsMask;
         [SerializeField] private Image itemsMask;
         [SerializeField] private Image swapHeroMask;
-        [SerializeField] private RectTransform actorNamePanel;
         [SerializeField] private Image endBattleOverlay;
         [SerializeField] private Text endBattleText;
         [SerializeField, Header("UI Controls")] private float eventTextScrollSpeed;
@@ -112,7 +111,7 @@ namespace Ares.Examples
         private int currentEventText;
         private int currentEventTextMargin;
         private int currentEventTextsActive;
-        private Text actorNameText;
+        //private Text actorNameText;
         private bool switchFromBackButton = false;
         private bool isRotatingNamePanel = false;
         private ActionInput actionInputSpecialAttackRef;
@@ -206,7 +205,6 @@ namespace Ares.Examples
                 eventText.rectTransform.offsetMax = new Vector2(eventText.rectTransform.offsetMax.x, textOffsetBottom);
             }
 
-            actorNameText = actorNamePanel.GetComponentInChildren<Text>();
             wonUI.SetActive(false);
             itemsRecievedUI.SetActive(false);
             gameLooseUI.SetActive(false);
@@ -887,10 +885,6 @@ namespace Ares.Examples
 
             //Ares.VerboseLogger.Log(string.Format("[Manager] Showing action input for {0}", actor));
 
-
-
-            StartCoroutine(CRShowActorNamePanel(""));
-
             actionInputSpecialAttackRef = actionInput;
 
 
@@ -1327,15 +1321,7 @@ namespace Ares.Examples
             gestureSwapButton.onClick.AddListener(() =>
 
             {
-
-
-
-                StartCoroutine(CRShowActorNamePanel(""));
-
                 ShowSwapHeroesSelection(actor, actionInput);
-
-
-
                 //BattleSoundManager.Instance.PlayOneShotBattleButtonClick();
 
             });
@@ -1345,21 +1331,12 @@ namespace Ares.Examples
             swapButton.onClick.RemoveAllListeners();
 
             swapButton.onClick.AddListener(() =>
-
             {
-
                 actor.actorComponentHolder.actorsGestureColliders[1].collider.enabled = false;
 
                 //AudioManager.Instance.PlaySfx(AudioClipId.BUTTON_Clean_with_Tail_mono_OneShot, 0f);
-
-                StartCoroutine(CRShowActorNamePanel(""));
-
                 ShowSwapHeroesSelection(actor, actionInput);
-
-
-
                 //BattleSoundManager.Instance.PlayOneShotBattleButtonClick();
-
             });
 
             actor.actorComponentHolder.gestureControlData.swapAbilityEvent.RemoveAllListeners();
@@ -1367,17 +1344,8 @@ namespace Ares.Examples
             actor.actorComponentHolder.gestureControlData.swapAbilityEvent.AddListener(() =>
 
             {
-
-
-
-                StartCoroutine(CRShowActorNamePanel(""));
-
                 ShowSwapHeroesSelection(actor, actionInput);
-
-
-
                 //BattleSoundManager.Instance.PlayOneShotBattleButtonClick();
-
             });
 
 
@@ -1444,17 +1412,6 @@ namespace Ares.Examples
 
             StartCoroutine(CRTweenImageFill(abilitiesMask, 0f, 1f, 0.2f));
 
-
-
-            if (!switchFromBackButton)
-
-            {
-
-
-
-                StartCoroutine(CRRotateRectTransformY(actorNamePanel, 0f, 0.2f));
-
-            }
 
             for (var i = 0; i < itemButtons.Count; i++)
 
@@ -2601,7 +2558,6 @@ namespace Ares.Examples
             StartCoroutine(CRTweenImageFill(swapHeroMask, 1f, 0f, 0));
 
             StartCoroutine(CRRotateRectTransformY(backButton.transform as RectTransform, 90f, 0, 0));
-            StartCoroutine(CRRotateRectTransformY(actorNamePanel, -90f, 0));
 
             bool isHeroSwapped = false;
             int currHeroId = actor.actorComponentHolder.actorID;
@@ -3511,29 +3467,13 @@ namespace Ares.Examples
             StartCoroutine(CRTweenImageFill(abilitiesMask, abilitiesMask.fillAmount, 0f, 0.2f));
             StartCoroutine(CRTweenImageFill(targetsMask, targetsMask.fillAmount, 0f, 0.2f));
 
-            yield return StartCoroutine(CRRotateRectTransformY(actorNamePanel, -90f, 0.2f));
+            yield return new WaitForSeconds(0.2f);
 
-            actorNameText.text = "";
         }
 
         /// <summary>Coroutine that shows the actor name panel with the given text.</summary>
         /// <param name="text">The text to display in the actor name panel.</param>
         /// <returns>An IEnumerator that can be used with StartCoroutine.</returns>
-        private IEnumerator CRShowActorNamePanel(string text)
-        {
-            while (isRotatingNamePanel)
-            {
-                yield return null;
-            }
-
-            isRotatingNamePanel = true;
-            actorNameText.text = text;
-
-            yield return StartCoroutine(CRRotateRectTransformY(actorNamePanel, 0f, 0.2f));
-
-            isRotatingNamePanel = false;
-
-        }
 
         /// <summary>Switches to the target input mode.</summary>
         /// <returns>An IEnumerator that can be used to wait for the switch to complete.</returns>
