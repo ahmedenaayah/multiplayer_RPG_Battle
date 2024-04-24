@@ -10,6 +10,13 @@ public class VillainCard : MonoBehaviour
    
 
     public Image ActorImage;
+    public Image ActorClassImage;
+
+
+    public Sprite ActorClassImageForHealer;
+    public Sprite ActorClassImageForMage;
+    public Sprite ActorClassImageForWarrior;
+
 
     public Image OuterFrameOutline;
     public Image OuterFrameOutlineOuterMost;
@@ -31,6 +38,8 @@ public class VillainCard : MonoBehaviour
     public TMP_Text attackStrengthText;
     public TMP_Text defendStrengthText;
     public TMP_Text speedText;
+
+    public TMP_Text lvlText;
 
     public TMP_Text xpText;
     public TMP_Text previousXpThresholdText;
@@ -99,6 +108,7 @@ public class VillainCard : MonoBehaviour
         xpText.text = xp.ToString();
         previousXpThresholdText.text =  previousXpThreshold.ToString();
         nextXpThresholdText.text =  nextXpThreshold.ToString();
+        lvlText.text = ""+lvl;
     }
 
     void UpdateSlidersInstantly()
@@ -138,6 +148,8 @@ public class VillainCard : MonoBehaviour
             colorsForActorImageOutlines1= healerColorsForActorImageOutlines1;
             colorsForActorImageOutlines2= healerColorsForActorImageOutlines2;
             colorsForActorImageOutlines3= healerColorsForActorImageOutlines3;
+            ActorClassImage.sprite = ActorClassImageForHealer;
+
         }
         if (actorClass == ActorTypeMap.ActorType.Mage)
         {
@@ -146,6 +158,7 @@ public class VillainCard : MonoBehaviour
             colorsForActorImageOutlines1 = mageColorsForActorImageOutlines1;
             colorsForActorImageOutlines2 = mageColorsForActorImageOutlines2;
             colorsForActorImageOutlines3 = mageColorsForActorImageOutlines3;
+            ActorClassImage.sprite = ActorClassImageForMage;
         }
         if (actorClass == ActorTypeMap.ActorType.Warrior)
         {
@@ -154,6 +167,7 @@ public class VillainCard : MonoBehaviour
             colorsForActorImageOutlines1 = warriorColorsForActorImageOutlines1;
             colorsForActorImageOutlines2 = warriorColorsForActorImageOutlines2;
             colorsForActorImageOutlines3 = warriorColorsForActorImageOutlines3;
+            ActorClassImage.sprite = ActorClassImageForWarrior;
         }
 
         if (ColorUtility.TryParseHtmlString(colorsForOuterOutlines1.ToHexString(), out colorsForOuterOutlines1))
