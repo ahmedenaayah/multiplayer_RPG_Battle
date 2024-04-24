@@ -36,10 +36,10 @@ MonoBehaviour:
   uniqueItemID: 11
   description: Electrocutes a selected villain with 1.5 times attack and delivers
     poison damage to all enemies.
-  itemDescriptionForBattle: 'Heals hero for 25% of Max Health.
+  itemDescriptionForBattle: 'Heals for 1.5 times defense.
 
-    Heals hero for
-    25% of Max Health.
+    Deals half of attack
+    damage.
 
 '
   specialPowers: 
@@ -57,8 +57,6 @@ MonoBehaviour:
   power2: 0
   powerFormula: 
   hitChance: 1
-  itemActionTargetType: 8
-  afflictionType: 5
   duration: 0
   itemActions:
   - heroAbilityActionId: 21
@@ -72,13 +70,16 @@ MonoBehaviour:
     powerFormula: CASTER_DEFENSE * 1.5
     affliction: {fileID: 0}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 000000000100000002000000030000000400000005000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
     heroAbilityActionTargetType: 7
-    afflictionType: 5
+    afflictionType: 8
   - heroAbilityActionId: 22
     heroAbilityActionName: Intense Poison
     heroAbilitydescription: Deals half of attack damage.
@@ -90,16 +91,16 @@ MonoBehaviour:
     powerFormula: CASTER_ATTACK / 2
     affliction: {fileID: 0}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 000000000100000002000000030000000400000005000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
     heroAbilityActionTargetType: 8
-    afflictionType: 5
+    afflictionType: 8
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1635929141316648, guid: 15921147cf9a2b84091518f0a6d7c2b4, type: 3}
   affliction: {fileID: 0}
-  afflictionsDictionary:
-    keys: 
-    values: []

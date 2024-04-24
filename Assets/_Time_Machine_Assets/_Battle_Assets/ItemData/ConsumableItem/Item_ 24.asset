@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Item_ 24
   m_EditorClassIdentifier: 
   displayName: Poison Cake
-  description: 'Deals attack damage.
+  description: 'Removes confusion from one hero.
 
-    Heals hero for 10% of Max Health.
+    Removes slowness from all heroes.
 
 '
   abilityType: 0
@@ -53,7 +53,7 @@ MonoBehaviour:
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+    affliction: {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
     isChildEffect: 0
     duration: 0.25
     normalizedProcessTime: 1
@@ -70,17 +70,17 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 1
-  - action: 0
+  - action: 4
     powerType: 0
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 0}
+    affliction: {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
     isChildEffect: 0
-    duration: 0.25
+    duration: 0.375
     normalizedProcessTime: 1
-    chance: 0
+    chance: 1
     power1: 0
     power2: 0
     powerFormula: 
@@ -88,9 +88,9 @@ MonoBehaviour:
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 0
-    targetType: 1
-    hasDifferentTargets: 0
+    abilityActionTargetType: 7
+    targetType: 0
+    hasDifferentTargets: 1
     specialHealTargets: 0
     useDefaultActionDelay: 1
   animation:
