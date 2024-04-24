@@ -2196,6 +2196,8 @@ namespace Ares.Examples
                         villainCard.xp = villainData.XP;
                         villainCard.xpDrop = villainData.reward_XP;
                         villainCard.isBoss = villainData.isBoss;
+                        villainCard.actorClass = villainData.actor_Type;
+
                     }
                     else
                     {
