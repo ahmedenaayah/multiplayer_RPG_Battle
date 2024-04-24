@@ -13,12 +13,12 @@ MonoBehaviour:
   m_Name: Stamina Spirit
   m_EditorClassIdentifier: 
   displayName: Cleansing Orb
-  description: 'Deals attack damage.
+  description: 'Removes slowness from all heroes.
 
-    Heals hero for 10% of Max Health.
+    Heals hero for 20% of Max
+    Health.
 
-    Reduces
-    enemy speed by half of caster''s speed.
+    Adds 10 to attack for damage.
 
 '
   abilityType: 0
@@ -40,9 +40,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 0
+  targetType: 3
   numberOfTargets: 1
-  validTargets: 1
+  validTargets: 2
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -50,17 +50,17 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 0
+  - action: 4
     powerType: 0
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 0}
+    affliction: {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
     isChildEffect: 0
     duration: 0.25
     normalizedProcessTime: 1
-    chance: 0
+    chance: 1
     power1: 0
     power2: 0
     powerFormula: 
@@ -68,8 +68,8 @@ MonoBehaviour:
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 0
-    targetType: 1
+    abilityActionTargetType: 7
+    targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 1

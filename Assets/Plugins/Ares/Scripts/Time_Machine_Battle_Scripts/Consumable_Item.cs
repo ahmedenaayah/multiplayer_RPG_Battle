@@ -92,8 +92,6 @@ public class Consumable_Item : ScriptableObject
     [HideInInspector] public float power1, power2;
     [HideInInspector] public string powerFormula;
     [HideInInspector] public float hitChance;
-    [HideInInspector] public AbilityAction.AbilityActionTargetType itemActionTargetType;
-    [HideInInspector] public AfflictionData.AfflictionType afflictionType;
     [HideInInspector] public float duration;
      public  Hero.HeroAbilityAction[] itemActions;
 
@@ -101,9 +99,7 @@ public class Consumable_Item : ScriptableObject
     public GameObject itemEffectGameObject;
 
     public AfflictionData affliction;
-    public HeroesData.SerializableDictionary<AfflictionData.AfflictionType, AfflictionData> afflictionsDictionary;
-
-
+  
     public Consumable_Item(string name, Sprite icon, int healthBoost, int strengthBoost, int dexterityBoost, int intelligenceBoost, int wisdomBoost, int charismaBoost, int defensePowerBoost, int speedBoost, int magicPowerBoost, float criticalHitChanceBoost, float criticalHitDamageBoost, int accuracyBoost, int uniqueItemID, string description)
     {
         itemName = name;
@@ -166,117 +162,7 @@ public class Consumable_Item : ScriptableObject
     /////  sets item ability action type 
     ///// </summary>
     ///// <param name="value"></param>
-    public void SetAbilityActionType(string value, HeroesData.SerializableDictionary<AfflictionData.AfflictionType, AfflictionData> afflictionsDictionary) // Get Ability Action  Type 
-    {
-        afflictionType = AfflictionData.AfflictionType.None;
-        itemData.increaseIg = false;
-        itemData.Invisible = false;
-        if (value == "DAMAGE")
-        {
-            actionType = ChainEvaluator.ActionType.Damage;
-        }
-        else if (value == "HEAL")
-        {
-            actionType = ChainEvaluator.ActionType.Heal;
-        }
-        else if (value == "BUFF")
-        {
-            actionType = ChainEvaluator.ActionType.Buff;
-        }
-        else if (value == "DEBUFF")
-        {
-            actionType = ChainEvaluator.ActionType.Buff;
-        }
-        else if (value == "REMOVE_CONFUSION_STATUS_EFFECT")
-        {
-            actionType = ChainEvaluator.ActionType.Cure;
-            itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Confusion;
-
-
-            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out affliction))
-            {
-                Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
-            }
-
-        }
-        else if (value == "REMOVE_SLOWNESS_STATUS_EFFECT")
-        {
-            actionType = ChainEvaluator.ActionType.Cure;
-            itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Slowness;
-
-            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out affliction))
-            {
-                Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
-            }
-        }
-        else if (value == "REMOVE_TIREDNESS_STATUS_EFFECT")
-        {
-            actionType = ChainEvaluator.ActionType.Cure;
-            itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Tiredness;
-
-            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Tiredness, out affliction))
-            {
-                Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
-            }
-        }
-        else if (value == "INCREASE_IG")
-        {
-            actionType = ChainEvaluator.ActionType.Heal;
-            itemData.increaseIg = true;
-        }
-        else if (value == "REVIVE")
-        {
-            actionType = ChainEvaluator.ActionType.Heal;
-            itemData.reviveHero = true;
-
-        }
-        else if (value == "HALF_REVIVE")
-        {
-            actionType = ChainEvaluator.ActionType.Heal;
-            itemData.halfReviveHero = true;
-        }
-        else if (value == "INVISIBLE")
-        {
-            actionType = ChainEvaluator.ActionType.Invisible;
-            itemData.Invisible = true;
-            Debug.Log("Invisible Work");
-        }
-        else if (value == "TIREDNESS_STATUS_EFFECT")
-        {
-            afflictionType = AfflictionData.AfflictionType.Tiredness;
-            actionType = ChainEvaluator.ActionType.Afflict;
-            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Tiredness, out affliction))
-            {
-                Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
-            }
-        }
-        else if (value == "CONFUSION_STATUS_EFFECT")
-        {
-            afflictionType = AfflictionData.AfflictionType.Confusion;
-            actionType = ChainEvaluator.ActionType.Afflict;
-
-            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out affliction))
-            {
-                Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
-            }
-        }
-        else if (value == "SLOWNESS_STATUS_EFFECT")
-        {
-            afflictionType = AfflictionData.AfflictionType.Slowness;
-            actionType = ChainEvaluator.ActionType.Afflict;
-            if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out affliction))
-            {
-                Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
-            }
-        }
-        else if (value == "RANDOM_STATUS_EFFECT")
-        {
-            afflictionType = AfflictionData.AfflictionType.Random;
-            actionType = ChainEvaluator.ActionType.Afflict;
-
-        }
-
-    }
+  
 
     /// <summary>
     /// set action power type 
@@ -322,41 +208,7 @@ public class Consumable_Item : ScriptableObject
     /// set target type of aciton
     /// </summary>
     /// <param name="value"></param>
-    public void SetTargetType(string value)                // Get Target Type    
-    {
-        if (value == "SELF")
-        {
-            itemActionTargetType = AbilityAction.AbilityActionTargetType.Self;
-        }
-        else if (value == "RANDOM_ENEMY")
-        {
-            itemActionTargetType = AbilityAction.AbilityActionTargetType.RandomEnemy;
-        }
-        else if (value == "RANDOM_ALLY")
-        {
-            itemActionTargetType = AbilityAction.AbilityActionTargetType.RandomAlly;
-        }
-        else if (value == "SELECTED_HERO")
-        {
-            itemActionTargetType = AbilityAction.AbilityActionTargetType.SelectedHero;
-        }
-        else if (value == "SELECTED_VILLAIN")
-        {
-            itemActionTargetType = AbilityAction.AbilityActionTargetType.SelectedVillain;
-        }
-        else if (value == "RANDOM_ACTOR")
-        {
-            itemActionTargetType = AbilityAction.AbilityActionTargetType.RandomActor;
-        }
-        else if (value == "ALL_HEROES_IN_BATTLE")
-        {
-            itemActionTargetType = AbilityAction.AbilityActionTargetType.AllHeroes;
-        }
-        else if (value == "ALL_VILLAINS_IN_BATTLE")
-        {
-            itemActionTargetType = AbilityAction.AbilityActionTargetType.AllVillains;
-        }
-    }
+  
 
     public void SetItemAbility(int itemID)
     {
