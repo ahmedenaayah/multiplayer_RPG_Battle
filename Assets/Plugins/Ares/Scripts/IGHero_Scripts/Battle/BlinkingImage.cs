@@ -20,28 +20,28 @@ public class BlinkingImage : MonoBehaviour
     private void Awake()
     {
         image = GetComponent<Graphic>();
-        transparent = new Color(image.color.r, image.color.g, image.color.b, 0f);
+        transparent = new Color(image.color.r, image.color.g, image.color.b, 0.2f);
         opaque = new Color(image.color.r, image.color.g, image.color.b, 1f);
     }
 
     /// <summary>Enables the blinking effect.</summary>
     /// <remarks>Starts the blinking effect.</remarks>
-    private void OnEnable()
-    {
-        StartBlinking();
-    }
+    //private void OnEnable()
+    //{
+    //    StartBlinking();
+    //}
 
     /// <summary>Stops the blinking effect when the script is disabled.</summary>
-    private void OnDisable()
-    {
-        StopBlinking();
-    }
+    //private void OnDisable()
+    //{
+    //    StopBlinking();
+    //}
 
     /// <summary>Starts the blinking coroutine.</summary>
     /// <remarks>
     /// If the coroutine is already running, this method does nothing.
     /// </remarks>
-    private void StartBlinking()
+    public void StartBlinking()
     {
         if (!isBlinking)
         {
@@ -54,7 +54,7 @@ public class BlinkingImage : MonoBehaviour
     /// <remarks>
     /// If the image is currently blinking, this method will stop the blinking animation and set the image's color to opaque.
     /// </remarks>
-    private void StopBlinking()
+    public void StopBlinking()
     {
         if (isBlinking)
         {
@@ -95,8 +95,4 @@ public class BlinkingImage : MonoBehaviour
     }
 
     /// <summary>Stops the blinking of an object.</summary>
-    public void Stop()
-    {
-        StopBlinking();
-    }
 }

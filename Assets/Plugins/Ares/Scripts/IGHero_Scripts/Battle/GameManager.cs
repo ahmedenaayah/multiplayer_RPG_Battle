@@ -13,7 +13,6 @@ namespace Ares.Examples
     /// </summary>
     public class GameManager : MonoBehaviour
     {
-        public GameObject tutorialCompleteUI;
         public SpriteRenderer battleBackground;
 
         public GameObject shieldDomeEffect;
@@ -55,9 +54,6 @@ namespace Ares.Examples
         public Transform itemDropPosition;
         public List<int> recievedItemsIds = new List<int>();
         public GameObject finalWonBackground;
-        public GameObject replayButton;
-        public GameObject nextLevelButton;
-        public GameObject mainMenuButton;
 
         public GameObject hintButton;
         public GameObject mapButton;
@@ -181,15 +177,7 @@ namespace Ares.Examples
             hasHeroExittedInLastTurn = false;
             PlayerPrefsConfiguration.SetPlayerInCodexScene(false);
 
-            replayButton.SetActive(false);
-            mainMenuButton.SetActive(false);
-            nextLevelButton.SetActive(false);
             heroCodexPanel.gameObject.SetActive(false);
-
-            tutorialCompleteUI.SetActive(false);
- 
-
-
         }
         
         /// <summary>Executes when the application is about to quit.</summary>

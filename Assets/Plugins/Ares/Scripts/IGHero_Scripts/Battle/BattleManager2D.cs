@@ -54,9 +54,7 @@ namespace Ares.Examples
         [SerializeField] private GameObject continueButton;
 
         [SerializeField] private SpeedManager speedManager;
-        [SerializeField] private GameObject wonUI;
-        [SerializeField] private GameObject gameLooseUI;
-        [SerializeField] private GameObject itemsRecievedUI;
+        
         [SerializeField] private int[] heroId;
         [SerializeField] public GameObject battleUIBars;
         [SerializeField] private GameObject itemButtonPrefab;
@@ -73,7 +71,6 @@ namespace Ares.Examples
         [SerializeField] public List<Actor> friendlyActors;
         [SerializeField] public List<Actor> enemyActors;
         [SerializeField] private BattleDelayElement[] battleDelayElements;
-        [SerializeField, Header("UI References")] private Text[] eventTexts;
         [SerializeField] private AbilityButton[] abilityButtons;
         [SerializeField] private TextMeshProUGUI regularButtonText;
 
@@ -193,22 +190,6 @@ namespace Ares.Examples
             enableEndPartTutorial = tutorialBattle;
             battleUIBars.SetActive(false);
             swapHeroMask.gameObject.SetActive(false);
-
-            var textHeight = eventTexts[0].GetPixelAdjustedRect().height;
-            textOffsetBottom = -Camera.main.pixelHeight - textHeight;
-            textOffsetDisplay = eventTexts[0].rectTransform.anchorMin.y;
-            textOffsetTop = textHeight + (1f - textOffsetDisplay) * Camera.main.pixelHeight;
-
-            foreach (var eventText in eventTexts)
-            {
-                eventText.rectTransform.offsetMin = new Vector2(eventText.rectTransform.offsetMin.x, textOffsetBottom);
-                eventText.rectTransform.offsetMax = new Vector2(eventText.rectTransform.offsetMax.x, textOffsetBottom);
-            }
-
-            wonUI.SetActive(false);
-            itemsRecievedUI.SetActive(false);
-            gameLooseUI.SetActive(false);
-
         }
 
         /// <summary>Enables or disables the accessibility of the gesture buttons.</summary>
@@ -3679,7 +3660,7 @@ namespace Ares.Examples
             //var count = 0;
             if (PlayerPrefsConfiguration.isTutorialEnabled() == true)
             {
-                GameManager.Instance.tutorialCompleteUI.SetActive(true);
+                //GameManager.Instance.tutorialCompleteUI.SetActive(true);
 
             }
             else if (playerWon)
@@ -3972,14 +3953,7 @@ namespace Ares.Examples
         /// <remarks>
         /// This method sets the next level button, main menu button, and final won background to active, allowing the user to proceed to the next level or return to the main menu.
         /// </remarks>
-        public void ShowFinalWonScreen()
-        {
-            GameManager.Instance.nextLevelButton.SetActive(true);
-            GameManager.Instance.mainMenuButton.SetActive(true);
-            GameManager.Instance.finalWonBackground.SetActive(true);
-
-        }
-
+        
         /// <summary>Sets up event callbacks for displaying status text.</summary>
         /// <param name="actor">The actor to set up the callbacks for.</param>
         /// <remarks>
@@ -4061,7 +4035,7 @@ namespace Ares.Examples
         private void ShowEventText(string text)
         {
             text = "";
-            StartCoroutine(CRShowEventText(text));
+            //StartCoroutine(CRShowEventText(text));
         }
 
         /// <summary>Coroutine that shows event text.</summary>
@@ -4070,55 +4044,55 @@ namespace Ares.Examples
         /// <remarks>
         /// This coroutine displays the given text in a scrolling fashion, moving it from the bottom of the screen to the top.
         /// </remarks>
-        private IEnumerator CRShowEventText(string text)
-        {
-            Text eventText = eventTexts[currentEventText];
-            float goalOffset = textOffsetDisplay - eventText.GetPixelAdjustedRect().height * 1.2f * currentEventTextMargin;
-            float offset;
-            float speedMultiplier;
+        //private IEnumerator CRShowEventText(string text)
+        //{
+        //    Text eventText = eventTexts[currentEventText];
+        //    float goalOffset = textOffsetDisplay - eventText.GetPixelAdjustedRect().height * 1.2f * currentEventTextMargin;
+        //    float offset;
+        //    float speedMultiplier;
 
-            eventText.text = text;
-            eventText.rectTransform.offsetMin = new Vector2(eventText.rectTransform.offsetMin.x, textOffsetBottom);
-            eventText.rectTransform.offsetMax = new Vector2(eventText.rectTransform.offsetMax.x, textOffsetBottom);
+        //    eventText.text = text;
+        //    eventText.rectTransform.offsetMin = new Vector2(eventText.rectTransform.offsetMin.x, textOffsetBottom);
+        //    eventText.rectTransform.offsetMax = new Vector2(eventText.rectTransform.offsetMax.x, textOffsetBottom);
 
-            currentEventText = (currentEventText + 1) % eventTexts.Length;
-            currentEventTextMargin++;
-            currentEventTextsActive++;
+        //    currentEventText = (currentEventText + 1) % eventTexts.Length;
+        //    currentEventTextMargin++;
+        //    currentEventTextsActive++;
 
-            while (goalOffset - eventText.rectTransform.offsetMin.y > .02f)
-            {
-                speedMultiplier = Mathf.Lerp(.03f, 1f, Mathf.Pow(Mathf.Min(0f, eventText.rectTransform.offsetMin.y - goalOffset) / textOffsetBottom, .7f));
-                // ReSharper disable once PossibleNullReferenceException
-                // ReSharper disable once Unity.PerformanceCriticalCodeCameraMain
-                offset = Mathf.MoveTowards(eventText.rectTransform.offsetMin.y, goalOffset, eventTextScrollSpeed * Camera.main.pixelHeight * speedMultiplier * Time.deltaTime);
+        //    while (goalOffset - eventText.rectTransform.offsetMin.y > .02f)
+        //    {
+        //        speedMultiplier = Mathf.Lerp(.03f, 1f, Mathf.Pow(Mathf.Min(0f, eventText.rectTransform.offsetMin.y - goalOffset) / textOffsetBottom, .7f));
+        //        // ReSharper disable once PossibleNullReferenceException
+        //        // ReSharper disable once Unity.PerformanceCriticalCodeCameraMain
+        //        offset = Mathf.MoveTowards(eventText.rectTransform.offsetMin.y, goalOffset, eventTextScrollSpeed * Camera.main.pixelHeight * speedMultiplier * Time.deltaTime);
 
-                eventText.rectTransform.offsetMin = new Vector2(eventText.rectTransform.offsetMin.x, offset);
-                eventText.rectTransform.offsetMax = new Vector2(eventText.rectTransform.offsetMax.x, offset);
+        //        eventText.rectTransform.offsetMin = new Vector2(eventText.rectTransform.offsetMin.x, offset);
+        //        eventText.rectTransform.offsetMax = new Vector2(eventText.rectTransform.offsetMax.x, offset);
 
-                yield return null;
-            }
+        //        yield return null;
+        //    }
 
-            yield return new WaitForSeconds(eventTextHoldTime);
+        //    yield return new WaitForSeconds(eventTextHoldTime);
 
-            currentEventTextsActive--;
+        //    currentEventTextsActive--;
 
-            if (currentEventTextsActive == 0)
-            {
-                currentEventTextMargin = 0;
-            }
+        //    if (currentEventTextsActive == 0)
+        //    {
+        //        currentEventTextMargin = 0;
+        //    }
 
-            while (textOffsetTop - eventText.rectTransform.offsetMin.y > .02f)
-            {
-                speedMultiplier = Mathf.Lerp(.03f, 1f, Mathf.Pow(Mathf.Min(0f, eventText.rectTransform.offsetMin.y - textOffsetTop) / textOffsetBottom, .7f));
-                // ReSharper disable once PossibleNullReferenceException
-                // ReSharper disable once Unity.PerformanceCriticalCodeCameraMain
-                offset = Mathf.MoveTowards(eventText.rectTransform.offsetMin.y, textOffsetTop, eventTextScrollSpeed * Camera.main.pixelHeight * speedMultiplier * Time.deltaTime);
-                eventText.rectTransform.offsetMin = new Vector2(eventText.rectTransform.offsetMin.x, offset);
-                eventText.rectTransform.offsetMax = new Vector2(eventText.rectTransform.offsetMax.x, offset);
+        //    while (textOffsetTop - eventText.rectTransform.offsetMin.y > .02f)
+        //    {
+        //        speedMultiplier = Mathf.Lerp(.03f, 1f, Mathf.Pow(Mathf.Min(0f, eventText.rectTransform.offsetMin.y - textOffsetTop) / textOffsetBottom, .7f));
+        //        // ReSharper disable once PossibleNullReferenceException
+        //        // ReSharper disable once Unity.PerformanceCriticalCodeCameraMain
+        //        offset = Mathf.MoveTowards(eventText.rectTransform.offsetMin.y, textOffsetTop, eventTextScrollSpeed * Camera.main.pixelHeight * speedMultiplier * Time.deltaTime);
+        //        eventText.rectTransform.offsetMin = new Vector2(eventText.rectTransform.offsetMin.x, offset);
+        //        eventText.rectTransform.offsetMax = new Vector2(eventText.rectTransform.offsetMax.x, offset);
 
-                yield return null;
-            }
-        }
+        //        yield return null;
+        //    }
+        //}
 
         //Utility methods
         private string AsPossessive(string name)

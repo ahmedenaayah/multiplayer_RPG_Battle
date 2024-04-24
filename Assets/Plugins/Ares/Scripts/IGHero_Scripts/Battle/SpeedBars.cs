@@ -52,14 +52,16 @@ namespace Ares.Examples
             for (int i = 0; i < nextRoundSpeedIconTransforms.Count; i++)
             {
                 Speed speed = nextRoundSpeedIconTransforms[i].GetComponent<Speed>();
-                speed.highlightObject.SetActive(false);
+                //speed.highlightObject.SetActive(false);
+                speed.blinkingImage.StopBlinking();
                 if (nextRoundSpeedIconTransforms[i].gameObject.activeInHierarchy)
                 {
                     if (speed.actor)
                     {
                         if (hasCurrentActorInBars == false && speed.actor == battleManager2D.battle.GetCurrentActor())
                         {
-                            speed.highlightObject.SetActive(true);
+                            //speed.highlightObject.SetActive(true);
+                            speed.blinkingImage.StartBlinking();
                             hasCurrentActorInBars = true;
                         }
                     }
