@@ -14,6 +14,12 @@ namespace Ares.Examples
 
         [Space]
 
+        public Sprite ActorClassImageForHealer;
+        public Sprite ActorClassImageForMage;
+        public Sprite ActorClassImageForWarrior;
+
+        [Space]
+
         public Image OuterFrameOutline;
         public Image OuterFrameOutlineOuterMost;
         public Image ActorImageOutline;
@@ -36,13 +42,6 @@ namespace Ares.Examples
         [SerializeField] private TMP_Text attack;
         [SerializeField] private TMP_Text defence;
         [SerializeField] private TMP_Text speed;
-
-        [Space]
-
-        public TMP_Text xpText;
-        public TMP_Text previousXpThresholdText;
-        public TMP_Text nextXpThresholdText;
-        public Slider xpSlider;
 
         [Space]
 
@@ -84,6 +83,7 @@ namespace Ares.Examples
             heroImage.sprite = hero.icon;
             heroClass = hero.actor_Type;
             SetHpBarProgress();
+            UpdateOutlines();
             heroDescription.text = hero.abilitiesDescription;
 
             attack.text = PlayerPrefsConfiguration.GetAttackStrengthOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId).ToString();
