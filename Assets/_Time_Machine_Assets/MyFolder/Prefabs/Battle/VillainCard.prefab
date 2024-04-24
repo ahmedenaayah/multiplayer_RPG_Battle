@@ -331,7 +331,7 @@ GameObject:
   - component: {fileID: 1150219090886714460}
   - component: {fileID: 3616968998736939169}
   m_Layer: 5
-  m_Name: Background
+  m_Name: BGImageBackground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -559,7 +559,7 @@ GameObject:
   - component: {fileID: 1494966060293448988}
   - component: {fileID: 6332186256139346211}
   m_Layer: 5
-  m_Name: ActorFrame (1)
+  m_Name: ActorImageOutline1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1284,7 +1284,7 @@ GameObject:
   - component: {fileID: 8400821759551742776}
   - component: {fileID: 885953062402073137}
   m_Layer: 5
-  m_Name: ActorFrame (2)
+  m_Name: ActorImageOutline2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1306,7 +1306,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -0.07002258, y: -0.5349884}
+  m_AnchoredPosition: {x: -0.07003784, y: -0.5349884}
   m_SizeDelta: {x: -16.139954, y: -17.429981}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8971726410947707945
@@ -1579,7 +1579,7 @@ GameObject:
   - component: {fileID: 8401177388708024597}
   - component: {fileID: 2849986352830395171}
   m_Layer: 5
-  m_Name: Background (1)
+  m_Name: BGImage
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1738,7 +1738,7 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_NormalColor: {r: 1, g: 0.23113209, b: 0.23113209, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -1775,6 +1775,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   ActorImage: {fileID: 2988895146820593078}
+  OuterFrameOutline: {fileID: 7921920554244165890}
+  OuterFrameOutlineOuterMost: {fileID: 2658437545142810176}
+  ActorImageOutline: {fileID: 1573107047271835174}
+  ActorImageOutline1: {fileID: 1494966060293448988}
+  ActorImageOutline2: {fileID: 8400821759551742776}
+  ActorClassOutline: {fileID: 1573107047271835174}
+  LevelOutline1: {fileID: 1236717287089114072}
+  BGImage: {fileID: 8401177388708024597}
+  BGImageBackground: {fileID: 1150219090886714460}
   ActorName: {fileID: 4657212618686645756}
   actorDescription: {fileID: 8970426469616750525}
   healthBarSlider: {fileID: 216208112549755819}
@@ -1786,6 +1795,7 @@ MonoBehaviour:
   previousXpThresholdText: {fileID: 1198989312224938614}
   nextXpThresholdText: {fileID: 3872376149910272729}
   xpSlider: {fileID: 3710725060723717188}
+  actorClass: 0
   villainName: 
   description: 
   speed: 0
@@ -1802,6 +1812,21 @@ MonoBehaviour:
   baseXP: 100
   levelFactor: 1.5
   animationDuration: 1.5
+  healerColorsForOuterOutlines1: {r: 0.15895532, g: 0.5943396, b: 0.14297791, a: 0}
+  healerColorsForOuterOutlines2: {r: 0.21960786, g: 0.83921576, b: 0.29411766, a: 0}
+  healerColorsForActorImageOutlines1: {r: 0.10588236, g: 0.4901961, b: 0.050980397, a: 0}
+  healerColorsForActorImageOutlines2: {r: 0.227451, g: 0.8862746, b: 0.09411766, a: 0}
+  healerColorsForActorImageOutlines3: {r: 0, g: 0, b: 0, a: 0}
+  mageColorsForOuterOutlines1: {r: 0.09233712, g: 0.45091265, b: 0.7830189, a: 0}
+  mageColorsForOuterOutlines2: {r: 0.18427375, g: 0.6968612, b: 0.9528302, a: 0}
+  mageColorsForActorImageOutlines1: {r: 0.19215688, g: 0.45098042, b: 0.7843138, a: 0}
+  mageColorsForActorImageOutlines2: {r: 0.26666668, g: 0.69803923, b: 0.95294124, a: 0}
+  mageColorsForActorImageOutlines3: {r: 0, g: 0, b: 0, a: 0}
+  warriorColorsForOuterOutlines1: {r: 0.6698113, g: 0.10426309, b: 0.10426309, a: 0}
+  warriorColorsForOuterOutlines2: {r: 0.9339623, g: 0.18943575, b: 0.18943575, a: 0}
+  warriorColorsForActorImageOutlines1: {r: 0.67058825, g: 0.10980393, b: 0.10588236, a: 0}
+  warriorColorsForActorImageOutlines2: {r: 0.9333334, g: 0.18431373, b: 0.19215688, a: 0}
+  warriorColorsForActorImageOutlines3: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1 &4132917983232334165
 GameObject:
   m_ObjectHideFlags: 0
@@ -1931,7 +1956,7 @@ GameObject:
   - component: {fileID: 1236717287089114072}
   - component: {fileID: 8600403984860447038}
   m_Layer: 5
-  m_Name: ActorLevel
+  m_Name: LevelOutline1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2272,7 +2297,7 @@ GameObject:
   - component: {fileID: 2658437545142810176}
   - component: {fileID: 4011470514168114371}
   m_Layer: 5
-  m_Name: frame (1)
+  m_Name: OuterFrameOutlineOuterMost
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2294,7 +2319,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.15000916, y: -42.0997}
+  m_AnchoredPosition: {x: 0.1499939, y: -42.0997}
   m_SizeDelta: {x: 24.5, y: 113.0007}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3785166642371805976
@@ -2649,7 +2674,7 @@ GameObject:
   - component: {fileID: 7921920554244165890}
   - component: {fileID: 2611838231688631409}
   m_Layer: 5
-  m_Name: frame
+  m_Name: OuterFrameOutline
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3120,7 +3145,7 @@ GameObject:
   - component: {fileID: 1573107047271835174}
   - component: {fileID: 5594659498351326111}
   m_Layer: 5
-  m_Name: ActorFrame
+  m_Name: ActorImageOutline
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4186,7 +4211,7 @@ GameObject:
   - component: {fileID: 5063124572598980431}
   - component: {fileID: 1556925795550431917}
   m_Layer: 5
-  m_Name: ActorClass (1)
+  m_Name: ActorClassOutline
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
