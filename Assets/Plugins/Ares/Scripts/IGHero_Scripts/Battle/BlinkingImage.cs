@@ -26,16 +26,16 @@ public class BlinkingImage : MonoBehaviour
 
     /// <summary>Enables the blinking effect.</summary>
     /// <remarks>Starts the blinking effect.</remarks>
-    //private void OnEnable()
-    //{
-    //    StartBlinking();
-    //}
+    private void OnEnable()
+    {
+        StartBlinking();
+    }
 
     /// <summary>Stops the blinking effect when the script is disabled.</summary>
-    //private void OnDisable()
-    //{
-    //    StopBlinking();
-    //}
+    private void OnDisable()
+    {
+        StopBlinking();
+    }
 
     /// <summary>Starts the blinking coroutine.</summary>
     /// <remarks>

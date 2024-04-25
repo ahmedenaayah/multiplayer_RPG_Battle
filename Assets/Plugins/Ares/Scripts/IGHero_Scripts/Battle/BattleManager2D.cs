@@ -131,8 +131,6 @@ namespace Ares.Examples
         private bool reviveHeroAvailble = false;
 
         private List<int> bossMiniVillainParentsIndexes = new List<int>();
-
-
      
         /// <summary>Initializes the battle scene.</summary>
         /// <remarks>
