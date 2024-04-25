@@ -831,8 +831,8 @@ public class MainMenu_UI_Manager : MonoBehaviour
         for (int i = 0; i < heroesData.data.Count; i++)
         {
             levelWindowPrefabsArray[i] = Instantiate(levelWindowPrefab, UI_Fields.LevelWindowsParentObject);
-
-            var button = levelWindowPrefabsArray[i].GetComponentInChildren<Image>().gameObject.GetComponent<Button>();
+            LevelWindow levelWindow = levelWindowPrefabsArray[i].GetComponent<LevelWindow>();
+            var button = levelWindow.selectButton;
             button.onClick.AddListener(delegate { ShowScreen(UI_Fields.WorldDescriptionPanel); });
             button.onClick.AddListener(delegate { HideScreen(UI_Fields.WorldSelectionPanel); });
 
@@ -846,27 +846,110 @@ public class MainMenu_UI_Manager : MonoBehaviour
             });
 
             var windowImage = levelWindowPrefabsArray[i].GetComponentInChildren<Image>();
-            windowImage.sprite = heroesData.data[i].icon;
+            levelWindow.levelImage.sprite = heroesData.data[i].icon;
 
             var levelText = levelWindowPrefabsArray[i].GetComponentInChildren<TMP_Text>();
             levelText.text = "Level " + (i + 1).ToString();//worldData.worlds[i].level.ToString();
 
             var detailsParent = levelWindowPrefabsArray[i].GetComponentInChildren<ReferenceHolder>().gameObject;
 
-            var worldTitleText = detailsParent.transform.GetChild(1).GetComponent<TMP_Text>();
-            worldTitleText.text = heroesData.data[i].world.worldTitle;
+         //   var worldTitleText = detailsParent.transform.GetChild(1).GetComponent<TMP_Text>();
+            levelWindow.levelName.text = heroesData.data[i].world.worldTitle;
 
-            var heroNameText = detailsParent.transform.GetChild(2).GetComponent<TMP_Text>();
-            heroNameText.text = heroesData.data[i].characterName;
-
-            var lockImageObject = levelWindowPrefabsArray[i].transform.Find("Lock").gameObject;
-            var frame = levelWindowPrefabsArray[i].transform.Find("CharacterBgFrame").gameObject.GetComponent<Image>();
+           // var heroNameText = detailsParent.transform.GetChild(2).GetComponent<TMP_Text>();
+            levelWindow.heroName.text = heroesData.data[i].characterName;
+            
+            var lockImageObject = levelWindow.lockImage.transform.parent.gameObject;
+            var frame =levelWindow.OuterMostFrameOutline;
             var particleEffect = levelWindowPrefabsArray[i].GetComponentInChildren<ParticleSystem>();
-            var accomplishedObject = levelWindowPrefabsArray[i].transform.Find("Tik").gameObject;
+            var accomplishedObject = levelWindow.levelAccomplishedImage.transform.parent.gameObject;
             MapMaintainer.MapReference mapReference = new MapMaintainer.MapReference(i + 1/*worldData.worlds[i].level*/, button, lockImageObject, windowImage, frame,
-                UnlockedLevelWindowFrame, particleEffect.gameObject, GrayScaledMaterial, accomplishedObject);
+                UnlockedLevelWindowFrame, levelWindow.particleEffect, GrayScaledMaterial, accomplishedObject);
 
             mapMaintainer.mapReferences[i] = mapReference;
+
+            switch (heroesData.data[i].actor_Type)
+            {
+                case ActorTypeMap.ActorType.Healer:
+                   
+                    levelWindow.classImage.sprite = levelWindow.classIconSpriteForHealer;
+                    levelWindow.lockImage.sprite = levelWindow.lockSpriteForHealer;
+                    levelWindow.levelAccomplishedImage.sprite = levelWindow.unlockedSpriteForHealer;
+
+                    Color darkColorHealer;
+                    Color lightColorHealer;
+                    ColorUtility.TryParseHtmlString(levelWindow.classColorDarkHealer.ToHexString(), out darkColorHealer);
+                    if (darkColorHealer != null)
+                    {
+                        levelWindow.OuterMostFrameOutline.color = darkColorHealer;
+                        levelWindow.textBGImage.color = darkColorHealer;
+                        levelWindow.outerFrameOutline1.color = darkColorHealer;
+
+                    }
+
+                    ColorUtility.TryParseHtmlString(levelWindow.classColorLightHealer.ToHexString(), out lightColorHealer);
+                    if (lightColorHealer != null)
+                    {
+                        levelWindow.outerFrameOutline.color = lightColorHealer;
+                        levelWindow.classFrameOutline.color = lightColorHealer;
+
+
+                    }
+                    break;
+
+                case ActorTypeMap.ActorType.Mage:
+                                       levelWindow.classImage.sprite = levelWindow.classIconSpriteForMage;
+                    levelWindow.lockImage.sprite = levelWindow.lockSpriteForMage;
+                    levelWindow.levelAccomplishedImage.sprite = levelWindow.unlockedSpriteForMage;
+
+                    Color darkColorMage;
+                    Color lightColorMage;
+                    ColorUtility.TryParseHtmlString(levelWindow.classColorDarkMage.ToHexString(), out darkColorMage);
+                    if (darkColorMage != null)
+                    {
+                        levelWindow.OuterMostFrameOutline.color = darkColorMage;
+                        levelWindow.textBGImage.color = darkColorMage;
+                        levelWindow.outerFrameOutline1.color = darkColorMage;
+
+                    }
+
+                    ColorUtility.TryParseHtmlString(levelWindow.classColorLightMage.ToHexString(), out lightColorMage);
+                    if (lightColorMage != null)
+                    {
+                        levelWindow.outerFrameOutline.color = lightColorMage;
+                        levelWindow.classFrameOutline.color = lightColorMage;
+
+                    }
+
+                    break;
+
+                case ActorTypeMap.ActorType.Warrior:
+                 
+                    levelWindow.classImage.sprite = levelWindow.classIconSpriteForWarrior;
+                    levelWindow.lockImage.sprite = levelWindow.lockSpriteForWarrior;
+                    levelWindow.levelAccomplishedImage.sprite = levelWindow.unlockedSpriteForWarrior;
+
+                    Color darkColorWarrior;
+                    Color lightColorWarrior;
+                    ColorUtility.TryParseHtmlString(levelWindow.classColorDarkWarrior.ToHexString(), out darkColorWarrior);
+                    if (darkColorWarrior != null)
+                    {
+                        levelWindow.OuterMostFrameOutline.color = darkColorWarrior;
+                        levelWindow.textBGImage.color = darkColorWarrior;
+                        levelWindow.outerFrameOutline1.color = darkColorWarrior;
+
+                    }
+
+                    ColorUtility.TryParseHtmlString(levelWindow.classColorLightWarrior.ToHexString(), out lightColorWarrior);
+                    if (lightColorWarrior != null)
+                    {
+                        levelWindow.outerFrameOutline.color = lightColorWarrior;
+                        levelWindow.classFrameOutline.color = lightColorWarrior;
+
+                    }
+                    break;
+            }
+
         }
         mapMaintainer.SetMapStatus();
     }

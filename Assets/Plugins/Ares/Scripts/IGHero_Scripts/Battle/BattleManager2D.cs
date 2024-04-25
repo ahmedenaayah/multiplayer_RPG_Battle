@@ -8,7 +8,7 @@ using static TeamCompositionData;
 using static UnityEngine.GraphicsBuffer;
 using TMPro;
 using log4net.Core;
-using System.Security.Policy;
+//using System.Security.Policy;
 using UnityEditor.Graphs;
 
 namespace Ares.Examples
