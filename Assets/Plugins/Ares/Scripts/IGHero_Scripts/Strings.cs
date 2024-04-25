@@ -27,13 +27,13 @@ public class Strings
 
     public static string CREDITS_SCREEN = "Credits_Scene";
 
-    public static string TUTORIAL_BATTLE_SCENE = "Play_Ground_Level";
+    public static string TUTORIAL_BATTLE_SCENE = "BattleScene";
 
-    public static string BUS_STOP_LEVEL = "Play_Ground_Level";
-    public static string LUNCH_ROOM_LEVEL = "Play_Ground_Level";
-    public static string WATER_PARK_LEVEL = "Play_Ground_Level";
-    public static string PLAY_GROUND_LEVEL = "Play_Ground_Level";
-    public static string BATTLE_SCENE = "Play_Ground_Level";
+    public static string BUS_STOP_LEVEL = "BattleScene";
+    public static string LUNCH_ROOM_LEVEL = "BattleScene";
+    public static string WATER_PARK_LEVEL = "BattleScene";
+    public static string PLAY_GROUND_LEVEL = "BattleScene";
+    public static string BATTLE_SCENE = "BattleScene";
 
     // Prefs
 
