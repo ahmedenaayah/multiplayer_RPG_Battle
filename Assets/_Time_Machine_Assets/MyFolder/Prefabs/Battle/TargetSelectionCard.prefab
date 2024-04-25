@@ -354,8 +354,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: -42.307404}
+  m_SizeDelta: {x: 0, y: 84.6148}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4148879783280228329
 CanvasRenderer:
@@ -408,7 +408,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   r: {x: 70, y: 70, z: 70, w: 70}
-  rect2props: {x: 0.000030517578, y: -0.000061035156, z: 406.58643, w: 406.58643}
+  rect2props: {x: 0.000030517578, y: -0.000061035156, z: 436.5023, w: 436.5023}
   image: {fileID: 1150219090886714460}
 --- !u!1 &789788383961517451
 GameObject:
@@ -1655,7 +1655,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   r: {x: 70, y: 70, z: 70, w: 70}
-  rect2props: {x: 0.000030517578, y: -0.000061035156, z: 406.58643, w: 406.58643}
+  rect2props: {x: 0.000030517578, y: -0.000061035156, z: 436.5023, w: 436.5023}
   image: {fileID: 8401177388708024597}
 --- !u!1 &3938966468879093043
 GameObject:
@@ -1670,7 +1670,7 @@ GameObject:
   - component: {fileID: 3780649623719233591}
   - component: {fileID: 4148069396400443888}
   m_Layer: 5
-  m_Name: VillainCard
+  m_Name: TargetSelectionCard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1774,11 +1774,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b1a0b4803069480a99598cf16702500, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  isHero: 0
   ActorImage: {fileID: 2988895146820593078}
   ActorClassImage: {fileID: 7385734643828174178}
-  ActorClassImageForHealer: {fileID: 21300000, guid: 81af0d1fa477a41639f60f832775b93e, type: 3}
-  ActorClassImageForMage: {fileID: 21300000, guid: 0f1e1bbb7808e490da8e850a4389b4ad, type: 3}
-  ActorClassImageForWarrior: {fileID: 21300000, guid: 543e1b077616f474c8dbbf73d59a97ea, type: 3}
+  ActorClassImageForHealer: {fileID: 21300000, guid: 47dba39ecf25d4c62a42e4c0baded42e, type: 3}
+  ActorClassImageForMage: {fileID: 21300000, guid: a127442b46ffb4feea68cd6c808e7066, type: 3}
+  ActorClassImageForWarrior: {fileID: 21300000, guid: bb0967d54fdb94141a52e79e6d84b1ba, type: 3}
+  ActorClassBGImageForHealer: {fileID: 21300000, guid: 73843c178e96e4c399de98e6c4502134, type: 3}
+  ActorClassBGImageForMage: {fileID: 21300000, guid: aca37fc38a95747cbbc4b9fba39582fa, type: 3}
+  ActorClassBGImageForWarrior: {fileID: 21300000, guid: 6135b5d4a2c784b7caca97f37e37788f, type: 3}
+  heroActorClassImageForHealer: {fileID: 21300000, guid: fc5d34419bd764db782a31aa85471001, type: 3}
+  heroActorClassImageForMage: {fileID: 21300000, guid: b6b07f08be75c4210b22c437fede2cd7, type: 3}
+  heroActorClassImageForWarrior: {fileID: 21300000, guid: d8f5629a67c2e4c4b818cc060cb2a48e, type: 3}
+  heroActorClassBGImageForHealer: {fileID: 21300000, guid: 9ad9535d1f9eb4678b476ef3f2754b75, type: 3}
+  heroActorClassBGImageForMage: {fileID: 21300000, guid: 0138bdf427d4944c1a5c0c6777daea65, type: 3}
+  heroActorClassBGImageForWarrior: {fileID: 21300000, guid: d2cf034f6759e4d1684ab7008011bb6d, type: 3}
   OuterFrameOutline: {fileID: 7921920554244165890}
   OuterFrameOutlineOuterMost: {fileID: 2658437545142810176}
   ActorImageOutline: {fileID: 1573107047271835174}
@@ -3610,6 +3620,97 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!1 &7795871304773450384
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 513395019216995241}
+  - component: {fileID: 3080675346835866645}
+  - component: {fileID: 2018603317922066983}
+  - component: {fileID: 7478329833783310748}
+  m_Layer: 5
+  m_Name: ActorClass (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &513395019216995241
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7795871304773450384}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5771069245842402571}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0.1223, y: 0.1527}
+  m_SizeDelta: {x: 82.8032, y: 84.7935}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &3080675346835866645
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7795871304773450384}
+  m_CullTransparentMesh: 1
+--- !u!114 &2018603317922066983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7795871304773450384}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!114 &7478329833783310748
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7795871304773450384}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 109c41f08973846429af681aea0a30c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  r: {x: -13.9, y: 39, z: 0, w: 39.8}
+  rect2props: {x: -3.274994, y: 3.6749935, z: 64.16878, w: 31.394377}
+  image: {fileID: 2018603317922066983}
 --- !u!1 &7928862054405232772
 GameObject:
   m_ObjectHideFlags: 0
@@ -4234,6 +4335,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 513395019216995241}
   - {fileID: 2733106342008623267}
   m_Father: {fileID: 5243559845557312318}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

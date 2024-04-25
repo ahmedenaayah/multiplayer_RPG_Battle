@@ -1684,12 +1684,14 @@ namespace Ares.Examples
                 {
                     var item = items[i].Item;
                     var itemCard = Instantiate(itemButtonPrefab, itemButtonParent).GetComponent<ItemProfile>();
+                    itemCard.ItemClass = actor.Hero.actor_Type;
 
                     itemCard.SetItemButtonData(items[i].Item.Data, items[i]);
                     itemCard.consumableItemEffectManager.InitReferences(item.Data.LaunchEffect);
 
                     itemCard.itemButton.interactable = items[i].GetFilteredAmount(Inventory.Filter.ExcludePending) > 0;
                     itemCard.itemButton.onClick.RemoveAllListeners();
+                    Debug.Log(" actor.Hero.actor_Type=" + actor.Hero.actor_Type);
                     var itemProfile = itemCard;
                     itemCard.itemButton.onClick.AddListener(() =>
                     {
@@ -2178,34 +2180,47 @@ namespace Ares.Examples
                     }
                     //targetButtons[i].SetAppearance(abilityButtonTargetColors.Evaluate((float)target.HP / target.MaxHP), target.DisplayName);
 
-                    var villainCard = targetButtons[i].GetComponent<VillainCard>();
+                    var targetSelectionCard = targetButtons[i].GetComponent<TargetSelectionCard>();
                    
                     if (target.actorComponentHolder.heroDefend == null)
                     {
                         var villainData = target.actorComponentHolder.villainCharacterData;
-
-                        villainCard.ActorImage.sprite = villainData.icon;
-                        villainCard.villainName = villainData.villainNickName;
-                        villainCard.description = villainData.abilityDescription;
-                        villainCard.speed = villainData.speed;
-                        villainCard.attackStrength = villainData.strength;
-                        villainCard.defendStrength = villainData.defensePower;
-                        villainCard.lvl = villainData.lvl;
-                        villainCard.health = villainData.health;
-                        villainCard.maxHealth = villainData.maxHP;
-                        villainCard.xp = villainData.XP;
-                        villainCard.xpDrop = villainData.reward_XP;
-                        villainCard.isBoss = villainData.isBoss;
-                        villainCard.actorClass = villainData.actor_Type;
+                        targetSelectionCard.isHero = false;
+                       targetSelectionCard.ActorImage.sprite = villainData.icon;
+                        targetSelectionCard.villainName = villainData.villainNickName;
+                        targetSelectionCard.description = villainData.abilityDescription;
+                        targetSelectionCard.speed = villainData.speed;
+                        targetSelectionCard.attackStrength = villainData.strength;
+                        targetSelectionCard.defendStrength = villainData.defensePower;
+                        targetSelectionCard.lvl = villainData.lvl;
+                        targetSelectionCard.health = villainData.health;
+                        targetSelectionCard.maxHealth = villainData.maxHP;
+                        targetSelectionCard.xp = villainData.XP;
+                        targetSelectionCard.xpDrop = villainData.reward_XP;
+                        targetSelectionCard.isBoss = villainData.isBoss;
+                        targetSelectionCard.actorClass = villainData.actor_Type;
 
                     }
                     else
                     {
                         var heroData = target.actorComponentHolder.heroCharacterData;
+                        targetSelectionCard.isHero = true;
+                        targetSelectionCard.ActorImage.sprite = heroData.icon;
+                        targetSelectionCard.villainName = heroData.characterName;
+                        targetSelectionCard.description = heroData.abilitiesDescription;
 
-                        villainCard.ActorImage.sprite = heroData.icon;
-                        villainCard.villainName = heroData.characterName;
-                        villainCard.description = heroData.abilitiesDescription;
+
+                       
+                        targetSelectionCard.speed = (int)heroData.speed;
+                        targetSelectionCard.attackStrength = (int)heroData.strength;
+                        targetSelectionCard.defendStrength = (int)heroData.defensePower;
+                       // targetSelectionCard.lvl = (int)heroData.lvl;
+                        targetSelectionCard.health = (int)heroData.health;
+                        targetSelectionCard.maxHealth = heroData.maxHP;
+                        targetSelectionCard.xp = (int)heroData.heroXp;
+                       // targetSelectionCard.xpDrop = heroData.r;
+                       // targetSelectionCard.isBoss = heroData.isBoss;
+                        targetSelectionCard.actorClass = heroData.actor_Type;
                     }
 
                     //Debug.LogError(target.DisplayName+" Setting this For Item Acction");

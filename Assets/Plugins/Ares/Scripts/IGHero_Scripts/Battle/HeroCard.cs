@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro; // Include the TextMeshPro namespace
 
-public class VillainCard : MonoBehaviour
+public class HeroCard : MonoBehaviour
 {
 
    
@@ -17,6 +17,10 @@ public class VillainCard : MonoBehaviour
     public Sprite ActorClassImageForMage;
     public Sprite ActorClassImageForWarrior;
 
+
+    public Sprite ActorClassBGImageForHealer;
+    public Sprite ActorClassBGImageForMage;
+    public Sprite ActorClassBGImageForWarrior;
 
     public Image OuterFrameOutline;
     public Image OuterFrameOutlineOuterMost;
@@ -143,12 +147,15 @@ public class VillainCard : MonoBehaviour
 
         if (actorClass == ActorTypeMap.ActorType.Healer)
         {
-            colorsForOuterOutlines1=healerColorsForOuterOutlines1;
-            colorsForOuterOutlines2= healerColorsForOuterOutlines2;
-            colorsForActorImageOutlines1= healerColorsForActorImageOutlines1;
-            colorsForActorImageOutlines2= healerColorsForActorImageOutlines2;
-            colorsForActorImageOutlines3= healerColorsForActorImageOutlines3;
+            colorsForOuterOutlines1 = healerColorsForOuterOutlines1;
+            colorsForOuterOutlines2 = healerColorsForOuterOutlines2;
+            colorsForActorImageOutlines1 = healerColorsForActorImageOutlines1;
+            colorsForActorImageOutlines2 = healerColorsForActorImageOutlines2;
+            colorsForActorImageOutlines3 = healerColorsForActorImageOutlines3;
             ActorClassImage.sprite = ActorClassImageForHealer;
+
+            BGImage.sprite = ActorClassImageForHealer;
+          
 
         }
         if (actorClass == ActorTypeMap.ActorType.Mage)
@@ -159,6 +166,9 @@ public class VillainCard : MonoBehaviour
             colorsForActorImageOutlines2 = mageColorsForActorImageOutlines2;
             colorsForActorImageOutlines3 = mageColorsForActorImageOutlines3;
             ActorClassImage.sprite = ActorClassImageForMage;
+
+            BGImage.sprite = ActorClassBGImageForMage;
+
         }
         if (actorClass == ActorTypeMap.ActorType.Warrior)
         {
@@ -168,6 +178,9 @@ public class VillainCard : MonoBehaviour
             colorsForActorImageOutlines2 = warriorColorsForActorImageOutlines2;
             colorsForActorImageOutlines3 = warriorColorsForActorImageOutlines3;
             ActorClassImage.sprite = ActorClassImageForWarrior;
+            BGImage.sprite = ActorClassBGImageForWarrior;
+
+
         }
 
         if (ColorUtility.TryParseHtmlString(colorsForOuterOutlines1.ToHexString(), out colorsForOuterOutlines1))
