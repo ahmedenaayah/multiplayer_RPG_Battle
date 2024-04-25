@@ -1774,21 +1774,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b1a0b4803069480a99598cf16702500, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  isHero: 0
+  ActorName: {fileID: 4657212618686645756}
   ActorImage: {fileID: 2988895146820593078}
+  actorClass: 0
   ActorClassImage: {fileID: 7385734643828174178}
-  ActorClassImageForHealer: {fileID: 21300000, guid: 47dba39ecf25d4c62a42e4c0baded42e, type: 3}
-  ActorClassImageForMage: {fileID: 21300000, guid: a127442b46ffb4feea68cd6c808e7066, type: 3}
-  ActorClassImageForWarrior: {fileID: 21300000, guid: bb0967d54fdb94141a52e79e6d84b1ba, type: 3}
-  ActorClassBGImageForHealer: {fileID: 21300000, guid: 73843c178e96e4c399de98e6c4502134, type: 3}
-  ActorClassBGImageForMage: {fileID: 21300000, guid: aca37fc38a95747cbbc4b9fba39582fa, type: 3}
-  ActorClassBGImageForWarrior: {fileID: 21300000, guid: 6135b5d4a2c784b7caca97f37e37788f, type: 3}
-  heroActorClassImageForHealer: {fileID: 21300000, guid: fc5d34419bd764db782a31aa85471001, type: 3}
-  heroActorClassImageForMage: {fileID: 21300000, guid: b6b07f08be75c4210b22c437fede2cd7, type: 3}
-  heroActorClassImageForWarrior: {fileID: 21300000, guid: d8f5629a67c2e4c4b818cc060cb2a48e, type: 3}
-  heroActorClassBGImageForHealer: {fileID: 21300000, guid: 9ad9535d1f9eb4678b476ef3f2754b75, type: 3}
-  heroActorClassBGImageForMage: {fileID: 21300000, guid: 0138bdf427d4944c1a5c0c6777daea65, type: 3}
-  heroActorClassBGImageForWarrior: {fileID: 21300000, guid: d2cf034f6759e4d1684ab7008011bb6d, type: 3}
+  healthBarSlider: {fileID: 216208112549755819}
+  healthSliderText: {fileID: 3278174129343384551}
+  actorDescription: {fileID: 8970426469616750525}
+  attackStrengthText: {fileID: 7681177601592553822}
+  defendStrengthText: {fileID: 4942535751505642284}
+  speedText: {fileID: 1363922823352263960}
   OuterFrameOutline: {fileID: 7921920554244165890}
   OuterFrameOutlineOuterMost: {fileID: 2658437545142810176}
   ActorImageOutline: {fileID: 1573107047271835174}
@@ -1798,19 +1793,39 @@ MonoBehaviour:
   LevelOutline1: {fileID: 1236717287089114072}
   BGImage: {fileID: 8401177388708024597}
   BGImageBackground: {fileID: 1150219090886714460}
-  ActorName: {fileID: 4657212618686645756}
-  actorDescription: {fileID: 8970426469616750525}
-  healthBarSlider: {fileID: 216208112549755819}
-  healthText: {fileID: 3278174129343384551}
-  attackStrengthText: {fileID: 7681177601592553822}
-  defendStrengthText: {fileID: 4942535751505642284}
-  speedText: {fileID: 1363922823352263960}
+  healerColorsForOuterOutlines1: {r: 0.15895532, g: 0.5943396, b: 0.14297791, a: 0}
+  healerColorsForOuterOutlines2: {r: 0.21960786, g: 0.83921576, b: 0.29411766, a: 0}
+  healerColorsForActorImageOutlines1: {r: 0.10588236, g: 0.4901961, b: 0.050980397, a: 0}
+  healerColorsForActorImageOutlines2: {r: 0.227451, g: 0.8862746, b: 0.09411766, a: 0}
+  healerColorsForActorImageOutlines3: {r: 0, g: 0, b: 0, a: 0}
+  mageColorsForOuterOutlines1: {r: 0.09233712, g: 0.45091265, b: 0.7830189, a: 0}
+  mageColorsForOuterOutlines2: {r: 0.18427375, g: 0.6968612, b: 0.9528302, a: 0}
+  mageColorsForActorImageOutlines1: {r: 0.19215688, g: 0.45098042, b: 0.7843138, a: 0}
+  mageColorsForActorImageOutlines2: {r: 0.26666668, g: 0.69803923, b: 0.95294124, a: 0}
+  mageColorsForActorImageOutlines3: {r: 0, g: 0, b: 0, a: 0}
+  warriorColorsForOuterOutlines1: {r: 0.6698113, g: 0.10426309, b: 0.10426309, a: 0}
+  warriorColorsForOuterOutlines2: {r: 0.9339623, g: 0.18943575, b: 0.18943575, a: 0}
+  warriorColorsForActorImageOutlines1: {r: 0.67058825, g: 0.10980393, b: 0.10588236, a: 0}
+  warriorColorsForActorImageOutlines2: {r: 0.9333334, g: 0.18431373, b: 0.19215688, a: 0}
+  warriorColorsForActorImageOutlines3: {r: 0, g: 0, b: 0, a: 0}
+  villainHealerIcon: {fileID: 21300000, guid: 47dba39ecf25d4c62a42e4c0baded42e, type: 3}
+  villainHealerBG: {fileID: 21300000, guid: 73843c178e96e4c399de98e6c4502134, type: 3}
+  villainMageIcon: {fileID: 21300000, guid: a127442b46ffb4feea68cd6c808e7066, type: 3}
+  villainMageBG: {fileID: 21300000, guid: aca37fc38a95747cbbc4b9fba39582fa, type: 3}
+  villainWarriorIcon: {fileID: 21300000, guid: bb0967d54fdb94141a52e79e6d84b1ba, type: 3}
+  villainWarriorBG: {fileID: 21300000, guid: 6135b5d4a2c784b7caca97f37e37788f, type: 3}
+  heroHealerIcon: {fileID: 21300000, guid: fc5d34419bd764db782a31aa85471001, type: 3}
+  heroHealerBG: {fileID: 21300000, guid: 9ad9535d1f9eb4678b476ef3f2754b75, type: 3}
+  heroMageIcon: {fileID: 21300000, guid: b6b07f08be75c4210b22c437fede2cd7, type: 3}
+  heroMageBG: {fileID: 21300000, guid: 0138bdf427d4944c1a5c0c6777daea65, type: 3}
+  heroWarriorIcon: {fileID: 21300000, guid: d8f5629a67c2e4c4b818cc060cb2a48e, type: 3}
+  heroWarriorBG: {fileID: 21300000, guid: d2cf034f6759e4d1684ab7008011bb6d, type: 3}
+  isHero: 0
   lvlText: {fileID: 4590129773574072108}
   xpText: {fileID: 1986198343072749619}
   previousXpThresholdText: {fileID: 1198989312224938614}
   nextXpThresholdText: {fileID: 3872376149910272729}
   xpSlider: {fileID: 3710725060723717188}
-  actorClass: 0
   villainName: 
   description: 
   speed: 0
@@ -1827,21 +1842,6 @@ MonoBehaviour:
   baseXP: 100
   levelFactor: 1.5
   animationDuration: 1.5
-  healerColorsForOuterOutlines1: {r: 0.15895532, g: 0.5943396, b: 0.14297791, a: 0}
-  healerColorsForOuterOutlines2: {r: 0.21960786, g: 0.83921576, b: 0.29411766, a: 0}
-  healerColorsForActorImageOutlines1: {r: 0.10588236, g: 0.4901961, b: 0.050980397, a: 0}
-  healerColorsForActorImageOutlines2: {r: 0.227451, g: 0.8862746, b: 0.09411766, a: 0}
-  healerColorsForActorImageOutlines3: {r: 0, g: 0, b: 0, a: 0}
-  mageColorsForOuterOutlines1: {r: 0.09233712, g: 0.45091265, b: 0.7830189, a: 0}
-  mageColorsForOuterOutlines2: {r: 0.18427375, g: 0.6968612, b: 0.9528302, a: 0}
-  mageColorsForActorImageOutlines1: {r: 0.19215688, g: 0.45098042, b: 0.7843138, a: 0}
-  mageColorsForActorImageOutlines2: {r: 0.26666668, g: 0.69803923, b: 0.95294124, a: 0}
-  mageColorsForActorImageOutlines3: {r: 0, g: 0, b: 0, a: 0}
-  warriorColorsForOuterOutlines1: {r: 0.6698113, g: 0.10426309, b: 0.10426309, a: 0}
-  warriorColorsForOuterOutlines2: {r: 0.9339623, g: 0.18943575, b: 0.18943575, a: 0}
-  warriorColorsForActorImageOutlines1: {r: 0.67058825, g: 0.10980393, b: 0.10588236, a: 0}
-  warriorColorsForActorImageOutlines2: {r: 0.9333334, g: 0.18431373, b: 0.19215688, a: 0}
-  warriorColorsForActorImageOutlines3: {r: 0, g: 0, b: 0, a: 0}
 --- !u!1 &4132917983232334165
 GameObject:
   m_ObjectHideFlags: 0

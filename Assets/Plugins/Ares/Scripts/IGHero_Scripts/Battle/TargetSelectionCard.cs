@@ -3,35 +3,23 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro; // Include the TextMeshPro namespace
+using Ares.Examples;
 
 public class TargetSelectionCard : MonoBehaviour
 {
-
-
-    public bool isHero=false;
-
+    [Header("Common Fields For Both Hero And Villain")]
+    public TMP_Text ActorName;
     public Image ActorImage;
+    public ActorTypeMap.ActorType actorClass;
     public Image ActorClassImage;
+    public Slider healthBarSlider;
+    public TMP_Text healthSliderText;
+    public TMP_Text actorDescription;
+    public TMP_Text attackStrengthText;
+    public TMP_Text defendStrengthText;
+    public TMP_Text speedText;
 
-
-    public Sprite ActorClassImageForHealer;
-    public Sprite ActorClassImageForMage;
-    public Sprite ActorClassImageForWarrior;
-
-
-    public Sprite ActorClassBGImageForHealer;
-    public Sprite ActorClassBGImageForMage;
-    public Sprite ActorClassBGImageForWarrior;
-
-
-    public Sprite heroActorClassImageForHealer;
-    public Sprite heroActorClassImageForMage;
-    public Sprite heroActorClassImageForWarrior;
-
-
-    public Sprite heroActorClassBGImageForHealer;
-    public Sprite heroActorClassBGImageForMage;
-    public Sprite heroActorClassBGImageForWarrior;
+    [Space]
 
     public Image OuterFrameOutline;
     public Image OuterFrameOutlineOuterMost;
@@ -43,43 +31,8 @@ public class TargetSelectionCard : MonoBehaviour
     public Image BGImage;
     public Image BGImageBackground;
 
+    [Space]
 
-    public TMP_Text ActorName;
-    public TMP_Text actorDescription;
-
-    public Slider healthBarSlider;
-    public TMP_Text healthText;
-
-    public TMP_Text attackStrengthText;
-    public TMP_Text defendStrengthText;
-    public TMP_Text speedText;
-
-    public TMP_Text lvlText;
-    
-    public TMP_Text xpText;
-    public TMP_Text previousXpThresholdText;
-    public TMP_Text nextXpThresholdText;
-    public Slider xpSlider;
-
-    public ActorTypeMap.ActorType actorClass;
-
-
-    [HideInInspector]public string villainName;
-    [HideInInspector]public string description;
-    [HideInInspector]public int speed;
-    [HideInInspector]public int attackStrength;
-    [HideInInspector]public int defendStrength;
-    [HideInInspector]public int lvl;
-    [HideInInspector]public int health;
-    [HideInInspector]public int maxHealth = 100; // Assuming a max health value for normalization
-    [HideInInspector]public int xp;
-    [HideInInspector]public int previousXpThreshold;
-    [HideInInspector]public int nextXpThreshold;
-    [HideInInspector]public bool isBoss;
-    [HideInInspector]public int xpDrop;
-    [HideInInspector]public int baseXP = 100;
-    [HideInInspector]public float levelFactor = 1.5f;
-    [HideInInspector]public float animationDuration = 1.5f;
     public Color healerColorsForOuterOutlines1;
     public Color healerColorsForOuterOutlines2;
     public Color healerColorsForActorImageOutlines1;
@@ -97,40 +50,143 @@ public class TargetSelectionCard : MonoBehaviour
     public Color warriorColorsForActorImageOutlines1;
     public Color warriorColorsForActorImageOutlines2;
     public Color warriorColorsForActorImageOutlines3;
-     Color colorsForOuterOutlines1;
-     Color colorsForOuterOutlines2;
-     Color colorsForActorImageOutlines1;
-     Color colorsForActorImageOutlines2;
-     Color colorsForActorImageOutlines3;
+    Color colorsForOuterOutlines1;
+    Color colorsForOuterOutlines2;
+    Color colorsForActorImageOutlines1;
+    Color colorsForActorImageOutlines2;
+    Color colorsForActorImageOutlines3;
+
+
+    [Space]
+
+    [Header("Sprites For Villain")]
+    public Sprite villainHealerIcon;
+    public Sprite villainHealerBG;
+
+    public Sprite villainMageIcon;
+    public Sprite villainMageBG;
+
+    public Sprite villainWarriorIcon;
+    public Sprite villainWarriorBG;
+
+    [Space]
+
+    [Header("Sprites For Hero")]
+    public Sprite heroHealerIcon;
+    public Sprite heroHealerBG;
+
+    public Sprite heroMageIcon;
+    public Sprite heroMageBG;
+
+    public Sprite heroWarriorIcon;
+    public Sprite heroWarriorBG;
+
+    [Header("Checks if Actor is Hero or not")]
+    public bool isHero = false;
+
+
+    [Header("Hero Specific Fields")]
+    public TMP_Text lvlText;
+    public TMP_Text xpText;
+    public TMP_Text previousXpThresholdText;
+    public TMP_Text nextXpThresholdText;
+    public Slider xpSlider;
+
+
+
+    private int health;
+    private int maxHealth = 100;
+    private int xp;
+    private int previousXpThreshold;
+    private int nextXpThreshold;
+    private float animationDuration = 1.5f;
+    
     void OnEnable()
     {
-        UpdateTextFields();
-        UpdateSlidersInstantly();
-        StartSliderAnimations();
+        //UpdateTextFields();
+        //UpdateSlidersInstantly();
+        //StartSliderAnimations();
         UpdateOutlines();
     }
- 
- 
 
-    void UpdateTextFields()
+    public void SetDataForVillain(VillainCharacter villain)
     {
-        ActorName.text = villainName;
-        actorDescription.text = description;
-        attackStrengthText.text = attackStrength.ToString();
-        defendStrengthText.text = defendStrength.ToString();
-        speedText.text = speed.ToString("F2");
-        healthText.text = health.ToString();
-        xpText.text = xp.ToString();
-        previousXpThresholdText.text =  previousXpThreshold.ToString();
-        nextXpThresholdText.text =  nextXpThreshold.ToString();
-        lvlText.text = ""+lvl;
+        ActorName.text = villain.villainNickName;
+        ActorImage.sprite = villain.icon;
+        actorClass = villain.actor_Type;
+        actorDescription.text = villain.abilityDescription;
+
+        var commonParameter = PlayerPrefsConfiguration.currentPlayerId;
+        attackStrengthText.text = PlayerPrefsConfiguration.GetCurrentHpOfEnemy(commonParameter, villain.villainId).ToString();
+        defendStrengthText.text = PlayerPrefsConfiguration.GetDefenceStrengthOfEnemy(commonParameter, villain.villainId).ToString();
+        speedText.text = PlayerPrefsConfiguration.GetCurrentSpeedOfEnemy(commonParameter, villain.villainId).ToString();
+
+        health = PlayerPrefsConfiguration.GetCurrentHpOfEnemy(commonParameter, villain.villainId);
+        maxHealth = PlayerPrefsConfiguration.GetCurrentMaxHpOfEnemy(commonParameter, villain.villainId);
+        maxHealth = (maxHealth != 0) ? maxHealth : maxHealth + 1;
+        healthBarSlider.value = health / maxHealth;
+        healthSliderText.text = health + "/" + maxHealth;
+
+        isHero = false;
+
+        xpSlider.transform.parent.gameObject.SetActive(false);
+        LevelOutline1.gameObject.SetActive(false);
+        MakeDarker(colorsForOuterOutlines1, 1);
+        MakeDarker(colorsForOuterOutlines2, 1);
+        MakeDarker(colorsForActorImageOutlines1, 1);
+        MakeDarker(colorsForActorImageOutlines2, 1);
+        MakeDarker(colorsForActorImageOutlines3, 1);
+    }
+    public void SetDataForHero(Character hero)
+    {
+        print("ffffffffff");
+
+        ActorName.text = hero.characterName;
+        ActorImage.sprite = hero.icon;
+        actorClass = hero.actor_Type;
+        actorDescription.text = hero.abilitiesDescription;
+
+        var commonParameter = PlayerPrefsConfiguration.currentPlayerId;
+        attackStrengthText.text = PlayerPrefsConfiguration.GetAttackStrengthOfHero(commonParameter, hero.heroId).ToString();
+        defendStrengthText.text = PlayerPrefsConfiguration.GetDefenceStrengthOfHero(commonParameter, hero.heroId).ToString();
+        speedText.text = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(commonParameter, hero.heroId).ToString();
+
+        health = PlayerPrefsConfiguration.GetCurrentHpOfHero(commonParameter, hero.heroId);
+        maxHealth = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(commonParameter, hero.heroId);
+        maxHealth = (maxHealth != 0) ? maxHealth : maxHealth + 1;
+        healthBarSlider.value = health / maxHealth;
+        healthSliderText.text = health + "/" + maxHealth;
+
+        isHero = true;
+
+        xpSlider.transform.parent.gameObject.SetActive(true);
+        xpText.text = PlayerPrefsConfiguration.GetCurrentXpOfHero(commonParameter, hero.heroId).ToString();
+        previousXpThresholdText.text = "0";
+        nextXpThresholdText.text = "0";
+        xpSlider.value = 0.5f;//(xp - previousXpThreshold) / (nextXpThreshold - previousXpThreshold);
+
+        lvlText.text = "0";
     }
 
-    void UpdateSlidersInstantly()
-    {
-        healthBarSlider.value = (float)health / maxHealth;
-        xpSlider.value = (float)(xp - previousXpThreshold) / (nextXpThreshold - previousXpThreshold);
-    }
+    //void UpdateTextFields()
+    //{
+    //    ActorName.text = villainName;
+    //    actorDescription.text = description;
+    //    attackStrengthText.text = attackStrength.ToString();
+    //    defendStrengthText.text = defendStrength.ToString();
+    //    speedText.text = speed.ToString("F2");
+    //    healthText.text = health.ToString();
+    //    xpText.text = xp.ToString();
+    //    previousXpThresholdText.text =  previousXpThreshold.ToString();
+    //    nextXpThresholdText.text =  nextXpThreshold.ToString();
+    //    lvlText.text = ""+lvl;
+    //}
+
+    //void UpdateSlidersInstantly()
+    //{
+    //    healthBarSlider.value = (float)health / maxHealth;
+    //    xpSlider.value = (float)(xp - previousXpThreshold) / (nextXpThreshold - previousXpThreshold);
+    //}
 
     void StartSliderAnimations()
     {
@@ -152,10 +208,6 @@ public class TargetSelectionCard : MonoBehaviour
     }
     void UpdateOutlines()
     {
-        // colorsForOuterOutlines1 = new Color(198E1C);  // Red
-
-  
-
         if (actorClass == ActorTypeMap.ActorType.Healer)
         {
             colorsForOuterOutlines1 = healerColorsForOuterOutlines1;
@@ -163,23 +215,12 @@ public class TargetSelectionCard : MonoBehaviour
             colorsForActorImageOutlines1 = healerColorsForActorImageOutlines1;
             colorsForActorImageOutlines2 = healerColorsForActorImageOutlines2;
             colorsForActorImageOutlines3 = healerColorsForActorImageOutlines3;
-            
-            if (isHero)
-            {
 
-                ActorClassImage.sprite = heroActorClassImageForHealer;
-                BGImage.sprite = heroActorClassBGImageForHealer;
+            var actorClassSprite = isHero ? heroHealerIcon : villainHealerIcon;
+            var BgSprite = isHero ? heroHealerBG : villainHealerBG;
 
-
-            }
-            else
-            {
-                ActorClassImage.sprite = ActorClassImageForHealer;
-                BGImage.sprite = ActorClassBGImageForHealer;
-            }
-
-
-
+            ActorClassImage.sprite = actorClassSprite;
+            BGImage.sprite = BgSprite;
         }
         if (actorClass == ActorTypeMap.ActorType.Mage)
         {
@@ -188,21 +229,12 @@ public class TargetSelectionCard : MonoBehaviour
             colorsForActorImageOutlines1 = mageColorsForActorImageOutlines1;
             colorsForActorImageOutlines2 = mageColorsForActorImageOutlines2;
             colorsForActorImageOutlines3 = mageColorsForActorImageOutlines3;
-            if (isHero)
-            {
 
-                ActorClassImage.sprite = heroActorClassImageForMage;
-                BGImage.sprite = heroActorClassBGImageForMage;
+            var actorClassSprite = isHero ? heroMageIcon : villainMageIcon;
+            var BgSprite = isHero ? heroMageBG : villainMageBG;
 
-
-            }
-            else
-            {
-                ActorClassImage.sprite = ActorClassImageForMage;
-                BGImage.sprite = ActorClassBGImageForMage;
-            }
-
-
+            ActorClassImage.sprite = actorClassSprite;
+            BGImage.sprite = BgSprite;
         }
         if (actorClass == ActorTypeMap.ActorType.Warrior)
         {
@@ -211,46 +243,15 @@ public class TargetSelectionCard : MonoBehaviour
             colorsForActorImageOutlines1 = warriorColorsForActorImageOutlines1;
             colorsForActorImageOutlines2 = warriorColorsForActorImageOutlines2;
             colorsForActorImageOutlines3 = warriorColorsForActorImageOutlines3;
-            if (isHero)
-            {
 
-                ActorClassImage.sprite = heroActorClassImageForWarrior;
-                BGImage.sprite = heroActorClassBGImageForWarrior;
+            var actorClassSprite = isHero ? heroWarriorIcon : villainWarriorIcon;
+            var BgSprite = isHero ? heroWarriorBG : villainWarriorBG;
 
-
-            }
-            else {
-                ActorClassImage.sprite = ActorClassImageForWarrior;
-                BGImage.sprite = ActorClassBGImageForWarrior;
-            }
-
-
+            ActorClassImage.sprite = actorClassSprite;
+            BGImage.sprite = BgSprite;
         }
 
-        if (!isHero)
-        {
-            xpSlider.transform.parent.gameObject.SetActive(false);
-
-            LevelOutline1.gameObject.SetActive(false);
-            MakeDarker(colorsForOuterOutlines1, 1);
-            MakeDarker(colorsForOuterOutlines2, 1);
-            MakeDarker(colorsForActorImageOutlines1, 1);
-            MakeDarker(colorsForActorImageOutlines2, 1);
-            MakeDarker(colorsForActorImageOutlines3, 1);
-        }
-        else
-        {
-
-            xpSlider.transform.parent.gameObject.SetActive(true);
-
-            //LevelOutline1.gameObject.SetActive(false);
-            //MakeDarker(colorsForOuterOutlines1, 1);
-            //MakeDarker(colorsForOuterOutlines2, 1);
-            //MakeDarker(colorsForActorImageOutlines1, 1);
-            //MakeDarker(colorsForActorImageOutlines2, 1);
-            //MakeDarker(colorsForActorImageOutlines3, 1);
-        }
-
+        
         if (ColorUtility.TryParseHtmlString(colorsForOuterOutlines1.ToHexString(), out colorsForOuterOutlines1))
         {
             Debug.Log("Color parsed successfully!");

@@ -7,6 +7,9 @@ using UnityEngine.UI;
 using static TeamCompositionData;
 using static UnityEngine.GraphicsBuffer;
 using TMPro;
+using log4net.Core;
+using System.Security.Policy;
+using UnityEditor.Graphs;
 
 namespace Ares.Examples
 {
@@ -2185,42 +2188,12 @@ namespace Ares.Examples
                     if (target.actorComponentHolder.heroDefend == null)
                     {
                         var villainData = target.actorComponentHolder.villainCharacterData;
-                        targetSelectionCard.isHero = false;
-                       targetSelectionCard.ActorImage.sprite = villainData.icon;
-                        targetSelectionCard.villainName = villainData.villainNickName;
-                        targetSelectionCard.description = villainData.abilityDescription;
-                        targetSelectionCard.speed = villainData.speed;
-                        targetSelectionCard.attackStrength = villainData.strength;
-                        targetSelectionCard.defendStrength = villainData.defensePower;
-                        targetSelectionCard.lvl = villainData.lvl;
-                        targetSelectionCard.health = villainData.health;
-                        targetSelectionCard.maxHealth = villainData.maxHP;
-                        targetSelectionCard.xp = villainData.XP;
-                        targetSelectionCard.xpDrop = villainData.reward_XP;
-                        targetSelectionCard.isBoss = villainData.isBoss;
-                        targetSelectionCard.actorClass = villainData.actor_Type;
-
+                        targetSelectionCard.SetDataForVillain(villainData);
                     }
                     else
                     {
                         var heroData = target.actorComponentHolder.heroCharacterData;
-                        targetSelectionCard.isHero = true;
-                        targetSelectionCard.ActorImage.sprite = heroData.icon;
-                        targetSelectionCard.villainName = heroData.characterName;
-                        targetSelectionCard.description = heroData.abilitiesDescription;
-
-
-                       
-                        targetSelectionCard.speed = (int)heroData.speed;
-                        targetSelectionCard.attackStrength = (int)heroData.strength;
-                        targetSelectionCard.defendStrength = (int)heroData.defensePower;
-                       // targetSelectionCard.lvl = (int)heroData.lvl;
-                        targetSelectionCard.health = (int)heroData.health;
-                        targetSelectionCard.maxHealth = heroData.maxHP;
-                        targetSelectionCard.xp = (int)heroData.heroXp;
-                       // targetSelectionCard.xpDrop = heroData.r;
-                       // targetSelectionCard.isBoss = heroData.isBoss;
-                        targetSelectionCard.actorClass = heroData.actor_Type;
+                        targetSelectionCard.SetDataForHero(heroData);
                     }
 
                     //Debug.LogError(target.DisplayName+" Setting this For Item Acction");
