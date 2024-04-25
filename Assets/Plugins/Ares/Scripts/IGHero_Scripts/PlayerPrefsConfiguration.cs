@@ -700,7 +700,6 @@ public class PlayerPrefsConfiguration : MonoBehaviour
         if (useBattleLocalPlayerPref)
         {
             PlayerPrefs.SetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_hp + PlayerPrefsConfiguration.use_battle_local_player_prefs, currentHp);
-
         }
         else
         {

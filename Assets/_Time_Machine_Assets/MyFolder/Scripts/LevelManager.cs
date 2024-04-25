@@ -70,12 +70,18 @@ public class LevelManager : MonoBehaviour
                         PlayerPrefsConfiguration.SetStatItemAvailablity(i, false);
                     }
                 }
+
+                //TEMPORARY UNLOCKING ALL HEROES
+                foreach (var hero in heroesData.data)
+                {
+                    PlayerPrefsConfiguration.UnlockHero(hero.heroId);
+                }
             }
             else
             {
                 curentWorld = heroesData.data[currentWorldIndex].world;
 
-                var unlockHeroID = curentWorld.HeroToUnlock.GetComponent<Ares.Examples.ThrowAttack>().actorID;
+                var unlockHeroID = heroesData.data[currentWorldIndex].heroId;
                 PlayerPrefsConfiguration.UnlockHero(unlockHeroID);
             }
 

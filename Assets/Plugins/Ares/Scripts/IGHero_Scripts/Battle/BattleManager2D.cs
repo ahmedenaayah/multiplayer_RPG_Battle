@@ -315,9 +315,9 @@ namespace Ares.Examples
                 hero.SetHeroData(HeroScript);
                 swapHeroProfiles[i] = hero;
 
-                hero.isHeroAvailable = PlayerPrefsConfiguration.IsHeroAvailable(HeroScript.heroId);
+                //hero.isHeroAvailable = PlayerPrefsConfiguration.IsHeroAvailable(HeroScript.heroId);
+                //hero.gameObject.SetActive(hero.isHeroAvailable);
 
-                hero.gameObject.SetActive(hero.isHeroAvailable);
                 //hero.alreadyInBattle.SetActive(false);
                 //hero.noHealth.SetActive(false);
 
@@ -380,7 +380,8 @@ namespace Ares.Examples
                 PlayerPrefsConfiguration.SetSelectedHero3(playerID, hero3, false, true);
             }
 
-            for (int i = 1; i <= 11; i++)
+            //Recharging local HP of all heroes before starting the battle
+            for (int i = 1; i <= GameManager.Instance.heroesData.data.Count; i++) 
             {
                 var heroId = i;
                 if (setLocal)
@@ -404,6 +405,7 @@ namespace Ares.Examples
                 }
                 else
                 {
+
                     // PlayerPrefsConfiguration.GetHeroUpgradeLevel(playerID, hero.heroId, true),
                     // heroXp = PlayerPrefsConfiguration.GetCurrentXpOfHero(playerID, hero.heroId, true),
                     var currentHP = PlayerPrefsConfiguration.GetCurrentHpOfHero(playerID, heroId, true);
@@ -1473,7 +1475,8 @@ namespace Ares.Examples
                 else
                 {
                     print("health away");
-                    swapHeroProfiles[i].gameObject.SetActive(false);
+                    //Temporary
+                    //swapHeroProfiles[i].gameObject.SetActive(false);
                     actorsAvailableToSwap.Remove(0);
                 }
             }
