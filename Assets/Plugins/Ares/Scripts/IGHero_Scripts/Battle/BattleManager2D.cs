@@ -131,6 +131,8 @@ namespace Ares.Examples
         private bool reviveHeroAvailble = false;
 
         private List<int> bossMiniVillainParentsIndexes = new List<int>();
+
+        [SerializeField] private BattleBackgroundManager battleBackgroundManager;
      
         /// <summary>Initializes the battle scene.</summary>
         /// <remarks>
@@ -188,6 +190,7 @@ namespace Ares.Examples
                 }
             }
 
+            battleBackgroundManager.SetRandomBackground();
             enableEndPartTutorial = tutorialBattle;
             battleUIBars.SetActive(false);
             swapHeroMask.gameObject.SetActive(false);
@@ -2600,9 +2603,16 @@ namespace Ares.Examples
             actorComponentHolder.LaunchEntryExitEffect(true);
             actorComponentHolder.battleManager = this;
 
-          //  print(heroIndex+" .. "+ heroCharacterData.charaterPrefab.name);
+            //  print(heroIndex+" .. "+ heroCharacterData.charaterPrefab.name);
 
-            var hero = Instantiate(heroCharacterData.charaterPrefab, heroesParent[swappingHeroActor ? swappingHeroActor.actorComponentHolder.parentIndex : parentIndex]);
+            var index = swappingHeroActor ? swappingHeroActor.actorComponentHolder.parentIndex : parentIndex;
+            var parent = heroesParent[index];
+            var hero = Instantiate(heroCharacterData.charaterPrefab, parent);
+
+            var actorAnchor = parent.GetComponent<AnchorGameObject>();
+            actorAnchor.anchorOffset = battleBackgroundManager.GetHeroNewPosition(index);
+            battleBackgroundManager.heroAnchor[index] = actorAnchor;
+
             // Resources.UnloadAsset(heroPrefab);
 
             actorComponentHolder.actorSpriteRenderer = hero.GetComponent<SpriteRenderer>();
@@ -3007,7 +3017,9 @@ namespace Ares.Examples
 
                     actorComponentHolder.isboss = false;
 
-                    
+                    var actorAnchor = villainsParent[i].GetComponent<AnchorGameObject>();
+                    actorAnchor.anchorOffset = battleBackgroundManager.GetVillainNewPosition(i);
+                    battleBackgroundManager.villainAnchor[i] = actorAnchor;
                 }
                 else if (launchBossMiniVillains)
                 {

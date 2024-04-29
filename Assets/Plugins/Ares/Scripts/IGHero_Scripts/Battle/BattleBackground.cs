@@ -5,15 +5,7 @@ using UnityEngine.UI;
 
 public class BattleBackground : MonoBehaviour
 {
-    public Image image;
-
-    //public Transform[] heroSpawningTransforms;
-
-    //public Transform[] villainSpawningTransforms;
-
-    //public Transform villainBossPosition1;
-    //public Transform villainMinionPosition2;
-    //public Transform villainMinionPosition3;
+    public Image background;
 
     public Vector3 heroPosition1;
     public Vector3 heroPosition2;
