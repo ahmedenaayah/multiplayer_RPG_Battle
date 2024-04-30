@@ -53,6 +53,7 @@ namespace Ares.Examples
         public AbilityData[] abilites;
          public IGBar igBar;
         public HPBar hpBar;
+        public Transform hpBarTransform;
         public Image actorProfileImage;
         #endregion public field
         public Actor actor;
@@ -235,30 +236,30 @@ namespace Ares.Examples
         {
             hpBar.gameObject.SetActive(false);
             hpBar.transform.position = Vector3.zero;
-            var yOffset = (hero && swappedHero==false) ? 2: 0;
+            var yOffset = (hero && swappedHero == false) ? 2 : 0;
 
             // Get the character's mesh renderer
-            var childerenCharacterMeshRenderer =actor.transform.GetComponentsInChildren<SkinnedMeshRenderer>( );
+            var childerenCharacterMeshRenderer = actor.transform.GetComponentsInChildren<SkinnedMeshRenderer>();
             SkinnedMeshRenderer characterMeshRenderer = null;
 
             foreach (var child in childerenCharacterMeshRenderer)
             {
-                if(child.gameObject.activeSelf)
+                if (child.gameObject.activeSelf)
                 {
                     characterMeshRenderer = child.GetComponent<SkinnedMeshRenderer>();
                     break;
                 }
             }
 
-           // if (characterMeshRenderer != null)
+            // if (characterMeshRenderer != null)
             {
                 // Calculate the character's size
                 Vector3 characterSize = characterMeshRenderer.bounds.size;
                 // Position the UI image above the character
                 Vector3 imagePosition = characterMeshRenderer.transform.position + Vector3.up * (characterSize.y + yOffset);
 
-                print(imagePosition+"  swap hero mesh " + characterMeshRenderer.name+" offsegt "+ yOffset
-                    + characterMeshRenderer.transform.position+" mesh pos "+" size up "+ characterSize.y + " multiplier "+(characterSize.y + yOffset));
+                print(imagePosition + "  swap hero mesh " + characterMeshRenderer.name + " offsegt " + yOffset
+                    + characterMeshRenderer.transform.position + " mesh pos " + " size up " + characterSize.y + " multiplier " + (characterSize.y + yOffset));
 
 
                 Vector3 characterHeadScreenPosition = Camera.main.WorldToScreenPoint(imagePosition);
@@ -267,9 +268,8 @@ namespace Ares.Examples
                 hpBar.gameObject.SetActive(true);
 
                 characterOutline = characterMeshRenderer.gameObject.AddComponent<OutlineActor>();
-               // characterOutline.OutlineWidth = 5;
+                // characterOutline.OutlineWidth = 5;
             }
-           
         }
         public void InitReferences(Actor actorRef, Character character,bool swapedHero )
         {
