@@ -75,6 +75,8 @@ namespace Ares.Examples
         [SerializeField] public List<Actor> enemyActors;
         [SerializeField] private BattleDelayElement[] battleDelayElements;
         [SerializeField] private AbilityButton[] abilityButtons;
+        [SerializeField] private Sprite attackButtomSprite;
+        [SerializeField] private Sprite healButtonSprite;
         [SerializeField] private TextMeshProUGUI regularButtonText;
 
         [SerializeField] private Button shieldButton;
@@ -903,6 +905,7 @@ namespace Ares.Examples
             healGestureButton.SetActive(hasHealer);
 
             regularButtonText.text = hasHealer ? "HEAL" : "ATTACK";
+            abilityButtons[0].GetComponent<Image>().sprite = hasHealer ? healButtonSprite : attackButtomSprite;
 
 
             regularAttackGestureButtonText.text = hasHealer ? "HEAL" : "ATTACK";
