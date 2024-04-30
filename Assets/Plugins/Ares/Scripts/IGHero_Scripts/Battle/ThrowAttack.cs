@@ -8,7 +8,7 @@ namespace Ares.Examples
     /// </summary>
     public class ThrowAttack : BattleDelayElement
     {
-        public int actorID;
+        //public int actorID;
         [Space]
         public EffectPosition effectLaunchPosition;
         public EffectPosition effectHitPosition;
