@@ -8,22 +8,26 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Water PlayGround
-  m_Shader: {fileID: 4800000, guid: 4ae65d730db1a154c9c3f1d2bda81cd1, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: 02c51bbb44295274f87bc75642326b9f, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
-  m_InvalidKeywords:
-  - _ALPHAPREMULTIPLY_ON
-  - _DETAIL_MULX2
-  - _EMISSION
-  - _NORMALMAP
+  m_InvalidKeywords: []
   m_LightmapFlags: 1
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
   stringTagMap: {}
-  disabledShaderPasses: []
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - Texture2D_CFD6D642:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _BumpMap:
         m_Texture: {fileID: 2800000, guid: 9208831ffb1fd9340ab25826a5f30e66, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -41,6 +45,10 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Foam_Texture:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
@@ -84,6 +92,10 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_65bdf33da96f7189aea056d97a11186e_Out_0_Texture2D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _WaterNormal:
         m_Texture: {fileID: 2800000, guid: 9208831ffb1fd9340ab25826a5f30e66, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -106,6 +118,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
+    - Vector1_989A1C37: 0.5
     - _Alpha: 0.8
     - _AlphaCutoff: 0.5
     - _BumpScale: 1
@@ -115,6 +128,9 @@ Material:
     - _DstBlend: 10
     - _EdgeDistance: 0.05
     - _EdgeStrength: 1
+    - _FoamDepth: 0
+    - _FoamFalloff: 0
+    - _FoamSmoothness: 0
     - _GlossMapScale: 1
     - _Glossiness: 0.44
     - _GlossyReflections: 1
@@ -127,17 +143,32 @@ Material:
     - _QueueOffset: 0
     - _ReflDistort: 0.82
     - _RefrDistort: 0.76
+    - _RimGlow: 1
+    - _RimWidth: 3
     - _Smoothness: 0.87
     - _SmoothnessTextureChannel: 0
     - _Specular: 0.11
     - _SpecularHighlights: 1
     - _SrcBlend: 1
     - _UVSec: 0
+    - _WaterDepth: 0
+    - _WaterFalloff: 0
+    - _WaterOpacity: 0
+    - _WaterReflection: 0
+    - _WaterScale: 0
+    - _WaterSmoothness: 0
+    - _WaterSpecular: 0
+    - _WaterSpeed: 0
     - _Wave1Tile: 0.1
     - _Wave2Tile: 0.05
     - _WaveScale: 0.15
     - _ZWrite: 0
     - __dirty: 0
+    - _edgeFoamAmount: 5
+    - _edgeFoamCutoff: 4.8
+    - _fakeSpecular: 0.3
+    - _waterDepth: 9.91
+    - _waterSmoothness: 0
     m_Colors:
     - WaveSpeed: {r: 9.77, g: 7.69, b: -24.04, a: 5.51}
     - _BumpMap_ST: {r: 1, g: 1, b: 0, a: 0}
@@ -146,14 +177,35 @@ Material:
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _Fresnel_ST: {r: 1, g: 1, b: 0, a: 0}
     - _HorizonColor: {r: 0.18823531, g: 0.27450982, b: 0.31764707, a: 0}
+    - _InnerColor: {r: 1, g: 1, b: 1, a: 1}
     - _MainTex_ST: {r: 1, g: 1, b: 0, a: 0}
     - _ReflectionTex_ST: {r: 1, g: 1, b: 0, a: 0}
     - _ReflectiveColorCube_ST: {r: 1, g: 1, b: 0, a: 0}
     - _ReflectiveColor_ST: {r: 1, g: 1, b: 0, a: 0}
     - _RefrColor: {r: 0.29925388, g: 0.6483413, b: 0.99264705, a: 1}
     - _RefractionTex_ST: {r: 1, g: 1, b: 0, a: 0}
+    - _RimColor: {r: 0.25999996, g: 0.18999997, b: 0.15999997, a: 0}
     - _WaterColor: {r: 0.4773941, g: 0.53626746, b: 0.6792453, a: 1}
+    - _WaterDeepColor: {r: 1, g: 1, b: 1, a: 0}
+    - _WaterShallowColor: {r: 0, g: 0, b: 0, a: 0}
+    - _deepColor: {r: 0.01938236, g: 0.06480328, b: 0.07036011, a: 1}
+    - _edgeFoamColor: {r: 0.7454045, g: 0.7454045, b: 0.7454045, a: 1}
+    - _shallowColor: {r: 0.07421358, g: 0.1529262, b: 0.1470273, a: 1}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1002 &2100001
 EditorExtensionImpl:
   serializedVersion: 6
+--- !u!114 &6717838308316289677
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 9
