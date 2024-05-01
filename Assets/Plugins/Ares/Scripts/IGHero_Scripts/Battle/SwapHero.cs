@@ -9,14 +9,20 @@ namespace Ares.Examples
         [SerializeField] private int heroId;
         [SerializeField] private TMP_Text heroName;
         [SerializeField] private Image heroImage;
+        [SerializeField] private Image heroClassImage;
 
         public ActorTypeMap.ActorType heroClass;
 
         [Space]
 
-        public Sprite ActorClassImageForHealer;
-        public Sprite ActorClassImageForMage;
-        public Sprite ActorClassImageForWarrior;
+        public Sprite HealerIcon;
+        public Sprite HealerBG;
+
+        public Sprite MageIcon;
+        public Sprite MageBG;
+
+        public Sprite WarriorIcon;
+        public Sprite WarriorBG;
 
         [Space]
 
@@ -116,6 +122,9 @@ namespace Ares.Examples
                 colorsForActorImageOutlines1 = healerColorsForActorImageOutlines1;
                 colorsForActorImageOutlines2 = healerColorsForActorImageOutlines2;
                 colorsForActorImageOutlines3 = healerColorsForActorImageOutlines3;
+
+                heroClassImage.sprite = HealerIcon;
+                BGImage.sprite = HealerBG;
             }
             if (heroClass == ActorTypeMap.ActorType.Mage)
             {
@@ -124,6 +133,9 @@ namespace Ares.Examples
                 colorsForActorImageOutlines1 = mageColorsForActorImageOutlines1;
                 colorsForActorImageOutlines2 = mageColorsForActorImageOutlines2;
                 colorsForActorImageOutlines3 = mageColorsForActorImageOutlines3;
+
+                heroClassImage.sprite = MageIcon;
+                BGImage.sprite = MageBG;
             }
             if (heroClass == ActorTypeMap.ActorType.Warrior)
             {
@@ -132,6 +144,9 @@ namespace Ares.Examples
                 colorsForActorImageOutlines1 = warriorColorsForActorImageOutlines1;
                 colorsForActorImageOutlines2 = warriorColorsForActorImageOutlines2;
                 colorsForActorImageOutlines3 = warriorColorsForActorImageOutlines3;
+
+                heroClassImage.sprite = WarriorIcon;
+                BGImage.sprite = WarriorBG;
             }
 
             if (ColorUtility.TryParseHtmlString(colorsForOuterOutlines1.ToHexString(), out colorsForOuterOutlines1))
