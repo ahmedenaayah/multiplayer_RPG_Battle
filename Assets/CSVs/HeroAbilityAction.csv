@@ -1,18 +1,18 @@
 hero_ability_action_id,hero_ability_action_name,hero_ability_action_type,hero_ability_description,hero_ability_value_type,hero_ability_value,infliction_chances_percentage,target_type
-1,Targeted Strike,DAMAGE,"Strikes a selected villain",Formula,CASTER_ATTACK,100,SELECTED_VILLAIN
-2,Random Shot,DAMAGE,"Hits a random enemy",Formula,CASTER_ATTACK,100,RANDOM_ENEMY
-3,Area Assault,DAMAGE,"Attacks all enemies",Formula,CASTER_ATTACK,100,ALL_VILLAINS_IN_BATTLE
-4,Solace,HEAL,"Heals self fully",Formula,CASTER_ATTACK,100,SELF
-5,Precision Jab,DAMAGE,"Small fixed damage hit",Constant,20,100,SELECTED_VILLAIN
-6,Mass Healing,HEAL,"Restores health to all heroes",Formula,CASTER_MAX_HP,100,ALL_HEROES_IN_BATTLE
-7,Single Heal,HEAL,"Heals one selected hero",Formula,CASTER_MAX_HP,100,SELECTED_HERO
-8,Heroes' Wrath,DAMAGE,"Damages all heroes",Formula,CASTER_ATTACK,100,ALL_HEROES_IN_BATTLE
-9,Venomous Strike,DAMAGE,"Releases a venomous attack",Formula,CASTER_ATTACK,100,RANDOM_ENEMY
-10,Erosion Wave,DAMAGE,"Erodes enemy defenses",Formula,CASTER_ATTACK,100,ALL_VILLAINS_IN_BATTLE
-11,Shockwave Blast,DAMAGE,"Unleashes a shockwave",Formula,CASTER_ATTACK,100,ALL_VILLAINS_IN_BATTLE
-12,Confuse Enemy,CONFUSION_STATUS_EFFECT,"Applies confusion to foe",Constant,30,50,SELECTED_VILLAIN
-13,Exhaustion Hex,TIREDNESS_STATUS_EFFECT,"Reduces enemy's energy",Constant,30,70,SELECTED_VILLAIN
-14,Slow Trap,SLOWNESS_STATUS_EFFECT,"Decreases enemy speed",Constant,30,25,SELECTED_VILLAIN
-15,Chaos Orb,RANDOM_STATUS_EFFECT,"Casts random status effect",Constant,30,100,SELECTED_VILLAIN
-16,Mighty Blow,DAMAGE,"Delivers significant damage",Formula,CASTER_ATTACK,100,RANDOM_ENEMY
-17,Mighty Blow,DAMAGE,"Delivers significant damage",Formula,CASTER_ATTACK,100,RANDOM_ENEMY
+1,"Targeted Strike","DAMAGE","Damage based on attack to a selected villain","Formula","CASTER_ATTACK",100,"SELECTED_VILLAIN"
+2,"Random Shot","DAMAGE","Damage based on attack to a random enemy","Formula","CASTER_ATTACK",100,"RANDOM_ENEMY"
+3,"Area Assault","DAMAGE","Damage based on attack to all enemies","Formula","CASTER_ATTACK",100,"ALL_VILLAINS_IN_BATTLE"
+4,"Mass Healing","HEAL","Restores 50% max HP to all heroes","Formula","CASTER_MAX_HP/2",100,"ALL_HEROES_IN_BATTLE"
+5,"Single Heal","HEAL","Restores 50% max HP to one hero","Constant","CASTER_MAX_HP",100,"SELECTED_HERO"
+6,"Heroes' Wrath","DAMAGE","Damages all enemies based on attack","Formula","CASTER_ATTACK",100,"ALL_VILLAINS_IN_BATTLE"
+7,"Venomous Strike","DAMAGE","1.5x attack damage to a random enemy","Formula","CASTER_ATTACK*1.5",100,"RANDOM_ENEMY"
+8,"Erosion Wave","DAMAGE","Half attack damage to all enemies","Formula","CASTER_ATTACK/2",100,"ALL_VILLAINS_IN_BATTLE"
+9,"Confuse Enemy","CONFUSION_STATUS_EFFECT","30% confusion to a selected villain","Constant",30,100,"SELECTED_VILLAIN"
+10,"Exhaustion Hex","TIREDNESS_STATUS_EFFECT","30% tiredness to a selected villain","Constant",30,100,"SELECTED_VILLAIN"
+11,"Slow Trap","SLOWNESS_STATUS_EFFECT","30% slowness to a selected villain","Constant",30,100,"SELECTED_VILLAIN"
+12,"Chaos Orb","RANDOM_STATUS_EFFECT","Random effect with 30% impact to a selected villain","Constant",30,100,"SELECTED_VILLAIN"
+13,"Mighty Blow","DAMAGE","Double attack damage to a random enemy","Formula","CASTER_ATTACK*2",100,"RANDOM_ENEMY"
+14,"Shockwave Blast","DAMAGE","Half attack damage to all enemies","Formula","CASTER_ATTACK/2",100,"ALL_VILLAINS_IN_BATTLE"
+15,"Mighty Blow","DAMAGE","Triple attack damage to a random enemy","Formula","CASTER_ATTACK*3",100,"RANDOM_ENEMY"
+16,"Single Heal Full","HEAL","Restores full HP to one hero","Formula","CASTER_MAX_HP",100,"SELECTED_HERO"
+17,"Mass Healing Full","HEAL","Restores full HP to all heroes","Formula","CASTER_MAX_HP",100,"ALL_HEROES_IN_BATTLE"
