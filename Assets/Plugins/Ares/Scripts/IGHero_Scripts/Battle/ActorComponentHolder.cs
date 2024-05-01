@@ -361,29 +361,35 @@ namespace Ares.Examples
                 return;
             }
 
-            confusion_Status.SetActive(false);
-            tiredness_Status.SetActive(false);
-            slowness_Status.SetActive(false);
+            //confusion_Status.SetActive(false);
+            //tiredness_Status.SetActive(false);
+            //slowness_Status.SetActive(false);
 
             if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)
             {
                 //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
-
-                transform.localScale = new Vector2(1, 1);
+                actorAnimator.SetBool("isConfused", false);
+            //    confusion_Status.SetActive(false);
+              
+                //  transform.localScale = new Vector2(1, 1);
                 actor.Abilities[0].Data = abilites[0];
-                actor.Abilities[2].Data = abilites[2];
+            //    actor.Abilities[2].Data = abilites[2];
             }
             else if (actor.afflictionType == AfflictionData.AfflictionType.Slowness)
             {
                 //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
-
+               
+              //  slowness_Status.SetActive(false);
                 actor.nextRoundSpeed = actor.Stats["speed"].baseValue;
                 actorAnimator.SetFloat("speed", 1);
                 SpeedManager.Instance.nextRoundSpeedBars.sortObjects();
             }
             else if (actor.afflictionType == AfflictionData.AfflictionType.Tiredness)
             {
+             //   tiredness_Status.SetActive(false);
+                
                 //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
+                actorAnimator.SetBool("isTired", false);
 
                 actorAnimator.SetTrigger("Idle");
                 if (actor.HP > 0)
@@ -426,11 +432,12 @@ namespace Ares.Examples
            
                 if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Confusion)
             {
-                confusion_Status.SetActive(true);
-                tiredness_Status.SetActive(false);
-                slowness_Status.SetActive(false);
+                //confusion_Status.SetActive(true);
+                //tiredness_Status.SetActive(false);
+                //slowness_Status.SetActive(false);
+                actorAnimator.SetBool("isConfused", true);
 
-                transform.localScale = new Vector2(-1, 1);
+                //transform.localRotation = new Quaternion(1, 1,-1,1);
                 actor.afflictionType = AfflictionData.AfflictionType.Confusion;
 
                // actor.Abilities[0].Data = confusionAbilities[0];
@@ -440,18 +447,18 @@ namespace Ares.Examples
             {
                 actor.actorInTirednessState = true;
 
-                confusion_Status.SetActive(false);
-                tiredness_Status.SetActive(true);
-                slowness_Status.SetActive(false);
+                //confusion_Status.SetActive(false);
+                //tiredness_Status.SetActive(true);
+                //slowness_Status.SetActive(false);
                 actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
 
-                actorAnimator.SetTrigger("Sleep");
+                actorAnimator.SetBool("isTired",true);
             }
             else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Slowness)
             {
-                confusion_Status.SetActive(false);
-                tiredness_Status.SetActive(false);
-                slowness_Status.SetActive(true);
+                //confusion_Status.SetActive(false);
+                //tiredness_Status.SetActive(false);
+                //slowness_Status.SetActive(true);
                 actor.afflictionType = AfflictionData.AfflictionType.Slowness;
                 SpeedManager.Instance.ApplySlownessStatusEffect(actor);
 
@@ -463,12 +470,13 @@ namespace Ares.Examples
                 int i = Random.Range(1, 3);
                 if (i==1)
                 {
-                    confusion_Status.SetActive(true);
-                    tiredness_Status.SetActive(false);
-                    slowness_Status.SetActive(false);
+                    //confusion_Status.SetActive(true);
+                    //tiredness_Status.SetActive(false);
+                    //slowness_Status.SetActive(false);
 
                     transform.localScale = new Vector2(-1, 1);
                     actor.afflictionType = AfflictionData.AfflictionType.Confusion;
+                    actorAnimator.SetBool("isConfused", true);
 
                     // actor.Abilities[0].Data = confusionAbilities[0];
                     // actor.Abilities[2].Data = confusionAbilities[1];
@@ -478,19 +486,19 @@ namespace Ares.Examples
                 {
                     actor.actorInTirednessState = true;
 
-                    confusion_Status.SetActive(false);
-                    tiredness_Status.SetActive(true);
-                    slowness_Status.SetActive(false);
+                    //confusion_Status.SetActive(false);
+                    //tiredness_Status.SetActive(true);
+                    //slowness_Status.SetActive(false);
                     actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
 
-                    actorAnimator.SetTrigger("Sleep");
+                    actorAnimator.SetBool("isTired", true);
                 }
                 else if (i == 3)
 
                 {
-                    confusion_Status.SetActive(false);
-                    tiredness_Status.SetActive(false);
-                    slowness_Status.SetActive(true);
+                    //confusion_Status.SetActive(false);
+                    //tiredness_Status.SetActive(false);
+                    //slowness_Status.SetActive(true);
                     actor.afflictionType = AfflictionData.AfflictionType.Slowness;
                     SpeedManager.Instance.ApplySlownessStatusEffect(actor);
 
