@@ -40,7 +40,7 @@ MonoBehaviour:
     powerType: 0
     specialType: 0
     stat: {fileID: 11400000, guid: 1f2819566448247ca973859fdd738a80, type: 2}
-    environmentVariable: {fileID: 11400000, guid: d8117ffac9dff4758942f91abde9bd99, type: 2}
+    environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
     affliction: {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
     isChildEffect: 0
@@ -58,7 +58,7 @@ MonoBehaviour:
   obtainAnimation:
     enabled: 1
     parameterName: isTired
-    parameterType: 9
+    parameterType: 4
     valueBool: 1
     valueFloat: 1
     delayType: 0
@@ -101,8 +101,8 @@ MonoBehaviour:
     delayTime: 0
     delayAnimationLayer: 0
   obtainInstantiation:
-    enabled: 1
-    effect: {fileID: 4437711870072427557, guid: b51b85f541cd1874bbfcdb4c6ab8e80f, type: 3}
+    enabled: 0
+    effect: {fileID: -1462137477777054474, guid: 6ef07ae14700ee140a8cef65d3b87357, type: 3}
     launchOnTargetHit: 0
     targetMode: 2
     targetActor: 1
@@ -110,9 +110,9 @@ MonoBehaviour:
     targetTransform: {fileID: 0}
     parentToTarget: 0
     inheritParentScale: 0
-    offset: {x: 0, y: 5, z: 0}
+    offset: {x: 0, y: -0.59, z: 0}
     rotation: {x: 0, y: 0, z: 0}
-    scale: {x: 4, y: 4, z: 0}
+    scale: {x: 1, y: 1, z: 0}
     delay: 1
   triggerInstantiation:
     enabled: 0

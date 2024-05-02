@@ -21,17 +21,17 @@ MonoBehaviour:
     villainNickName: The Dark Sorceress
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: 
       villainAbilityActionTargetType: 1
-      afflictionType: 8
+      afflictionType: 7
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000
@@ -70,7 +70,7 @@ MonoBehaviour:
     accuracy: 9
     reugular_ability_id: 1
     special_Ability_id: 0
-    abilityDescription: Cast dark spells
+    abilityDescription: Applies random status
     appearance: Morgane the Enchantress boasts an imposing presence with sharp, calculating
       eyes and an almost regal posture. Her attire is a blend of luxurious velvets
       and leathers, complemented by a wide-brimmed hat adorned with a raven feather,
@@ -176,7 +176,7 @@ MonoBehaviour:
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero
+    abilityDescription: High-damage strike on one hero
     appearance: Branthar Doomhorn is a towering figure, muscles like cords of steel,
       eyes ablaze with the fury of battle. His beard, as golden as the treasures
       he plunders, is braided in the style of his ancestors. Adorned in armor etched
@@ -280,7 +280,7 @@ MonoBehaviour:
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Heals self
+    abilityDescription: Heals self based on attack
     appearance: Grand Inquisitor Valtor is an intimidating presence, with a bald
       head, a long, meticulously groomed mustache, and piercing eyes that seem to
       look right through you. He is usually garbed in a heavy, adorned robe symbolizing
@@ -383,7 +383,7 @@ MonoBehaviour:
     accuracy: 4
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero
+    abilityDescription: High-damage strike on one hero
     appearance: Thornheart appears as a colossal being composed of interlocking stones
       and vibrant foliage, blending into the forest yet towering above it. His eyes
       gleam with a deep green light, echoing the ancient woods he protects.
@@ -435,17 +435,17 @@ MonoBehaviour:
     villainNickName: Flame Warden
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: 
       villainAbilityActionTargetType: 1
-      afflictionType: 8
+      afflictionType: 7
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000
@@ -484,7 +484,7 @@ MonoBehaviour:
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero
+    abilityDescription: Applies random status
     appearance: Emberon wields an intimidating aura, encased in ornate armor that
       is as elegant as it is fearsome. The armor seems to be alive, with molten veins
       that glow with an inner fire. His eyes burn with a relentless ambition, and
@@ -589,7 +589,7 @@ MonoBehaviour:
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero
+    abilityDescription: High-damage strike on one hero
     appearance: Ghrelk has a sly, menacing look with skin the color of murky swamp
       water. His red eyes glint with malevolence, and his sharp teeth are often bared
       in a wicked grin. Spiked armor adorns his small but wiry frame, rattling with
@@ -693,7 +693,7 @@ MonoBehaviour:
     accuracy: 9
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero
+    abilityDescription: High-damage strike on one hero
     appearance: Commander Stratos is imposing in his tactical combat suit, complete
       with a high-tech helmet that obscures his face. His gear is laden with gadgets
       and weaponry, optimized for both offense and strategic defense.
@@ -747,24 +747,6 @@ MonoBehaviour:
     villainNickName: The Crimson Terror
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 5
       villainAbilityActionName: Devastating Blow
       villainAbilitydescription: Severe damage to one hero.
@@ -814,7 +796,7 @@ MonoBehaviour:
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero
+    abilityDescription: Severe damage to one hero
     appearance: Kazumi stands tall with a dignified, albeit menacing, posture. Her
       face is partially obscured by a fearsome crimson mask that is said to strike
       terror in the hearts of her enemies. Her armor is a traditional samurai yoroi,
@@ -870,42 +852,6 @@ MonoBehaviour:
     villainNickName: Swamp Monarch
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -955,7 +901,7 @@ MonoBehaviour:
     accuracy: 6
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Random status
+    abilityDescription: Applies random status
     appearance: Bokrug looms large, a grotesque figure with glowing yellow eyes and
       a maw filled with razor-sharp teeth. His crown is made of bones and moss, and
       his cloak is woven from the darkness of the swamps he rules.
@@ -1010,42 +956,6 @@ MonoBehaviour:
     villainNickName: The Banished
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 2
-      villainAbilityActionName: Confusion Hex
-      villainAbilitydescription: Confuses a random hero.
-      hitChance: 0.3
-      actionType: 3
-      powerType: 0
-      power1: 2
-      power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 0
-      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -1095,7 +1005,7 @@ MonoBehaviour:
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Cast dark spells|Apply confusion status|Random status
+    abilityDescription: Applies random status
     appearance: Mordukh is a figure cloaked in mystery, with only his glowing red
       eyes visible beneath the hood of his tattered crimson cloak. His armor is adorned
       with arcane symbols and carries the weight of forbidden knowledge.
@@ -1166,42 +1076,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -1233,8 +1107,7 @@ MonoBehaviour:
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Cerun manifests as a shrouded figure, cloaked in the essence of the
       forest. Its hands are gnarled like twisted branches, ending in talon-like claws.
       The cloak seems to be made of a living, breathing twilight mist.
@@ -1303,42 +1176,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -1370,8 +1207,7 @@ MonoBehaviour:
     accuracy: 6
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Gorok stands like a behemoth, his massive frame adorned with spikes
       and skulls. His skin is a vibrant green, and his eyes crackle with the same
       electricity that encircles his fists in battle. His armor is a patchwork of
@@ -1445,24 +1281,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -1494,7 +1312,7 @@ MonoBehaviour:
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero
+    abilityDescription: High-damage strike on one hero
     appearance: Sir Cadaverous is a ghastly figure, encased in tattered remnants
       of his once-glorious armor. His hollow gaze pierces through the slits of his
       helm, and his every step is a silent testament to his cursed existence.
@@ -1565,42 +1383,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -1632,8 +1414,7 @@ MonoBehaviour:
     accuracy: 9
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Black Bart is a tall, rugged figure with piercing eyes and a thick
       mustache, obscured partly by a wide-brimmed hat. His long coat whips in the
       wind, and his spurs jingle ominously with each step he takes.
@@ -1682,42 +1463,6 @@ MonoBehaviour:
     villainNickName: The Crypt Keeper
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 2
-      villainAbilityActionName: Confusion Hex
-      villainAbilitydescription: Confuses a random hero.
-      hitChance: 0.3
-      actionType: 3
-      powerType: 0
-      power1: 2
-      power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 0
-      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -1767,7 +1512,7 @@ MonoBehaviour:
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Apply confusion status|Random status
+    abilityDescription: Applies random status
     appearance: Skelethar stands as a grim reminder of mortality, its hollow eye
       sockets seeming to follow those who dare trespass. Its armor, though rusted
       and ancient, still offers formidable protection.
@@ -1818,42 +1563,6 @@ MonoBehaviour:
     villainNickName: The Blue Specter
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 2
-      villainAbilityActionName: Confusion Hex
-      villainAbilitydescription: Confuses a random hero.
-      hitChance: 0.3
-      actionType: 3
-      powerType: 0
-      power1: 2
-      power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 0
-      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -1903,7 +1612,7 @@ MonoBehaviour:
     accuracy: 9
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Cast dark spells|Apply confusion status|Random status
+    abilityDescription: Applies random status
     appearance: Sir Arcturus is clad in ornate armor that radiates with a haunting
       azure light. His visage is a skull shrouded in a wisp of blue mist, and his
       movements leave a trail of ethereal wisps.
@@ -1972,42 +1681,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -2039,8 +1712,7 @@ MonoBehaviour:
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Oni Kage cuts an imposing figure, his armor a mix of beauty and terror,
       reminiscent of a golden demon. His face is painted to match his oni mask, which
       he wears into battle as a symbol of his ferocity.
@@ -2114,42 +1786,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -2181,8 +1817,7 @@ MonoBehaviour:
     accuracy: 5
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Grumsh is a towering orc, his physique imposing and his tusks large
       and menacing. His eyes hold a bloodthirsty glint, and his skin bears the scars
       of many battles.
@@ -2235,24 +1870,6 @@ MonoBehaviour:
     villainNickName: The Necro King
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -2302,7 +1919,7 @@ MonoBehaviour:
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Random status
+    abilityDescription: Applies random status
     appearance: Mortifer's visage is a terrifying spectacle, a horned skull exuding
       an aura of sheer terror. His long, dark mane and beard seem to absorb the light
       around them, and his skeletal hands are clad in ancient gauntlets of bone.
@@ -2373,42 +1990,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -2440,8 +2021,7 @@ MonoBehaviour:
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Throk Ironfist has the bearing of a seasoned warlord, with green
       skin and a visage that tells of many battles. His arms are adorned with trophies
       from fallen enemies, and his tusks are etched with runes of power.
@@ -2492,42 +2072,6 @@ MonoBehaviour:
     villainNickName: The Mechanist
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 2
-      villainAbilityActionName: Confusion Hex
-      villainAbilitydescription: Confuses a random hero.
-      hitChance: 0.3
-      actionType: 3
-      powerType: 0
-      power1: 2
-      power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 0
-      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -2577,7 +2121,7 @@ MonoBehaviour:
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Apply confusion status|Random status
+    abilityDescription: Applies random status
     appearance: Grimbolt stands stout and imposing, with a thick beard interwoven
       with wires and metal bits. His eyes gleam behind goggled lenses, and his attire
       is a mishmash of leather and brass.
@@ -2647,42 +2191,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -2714,8 +2222,7 @@ MonoBehaviour:
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: A towering figure of dark metal, Titanus is a war machine from an
       age of conflict. Its eyes blaze with red light, and steam vents from its joints
       with each ponderous step.
@@ -2762,42 +2269,6 @@ MonoBehaviour:
     villainNickName: The Arcane Hand
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 2
-      villainAbilityActionName: Confusion Hex
-      villainAbilitydescription: Confuses a random hero.
-      hitChance: 0.3
-      actionType: 3
-      powerType: 0
-      power1: 2
-      power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 0
-      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -2847,7 +2318,7 @@ MonoBehaviour:
     accuracy: 9
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Cast dark spells|Apply confusion status|Random status
+    abilityDescription: Applies random status
     appearance: Velyssra's presence is as striking as it is formidable, with her
       multi-armed form often seen weaving complex magical sigils in the air. Her
       skin is an ethereal shade of blue, adorned with glowing arcane markings.
@@ -2918,42 +2389,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -2985,8 +2420,7 @@ MonoBehaviour:
     accuracy: 5
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Eldergrove is a behemoth composed of interwoven rock and ancient
       trees, its eyes glow with a deep amber light, and moss and flowers blanket
       its form.
@@ -3053,24 +2487,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -3102,7 +2518,7 @@ MonoBehaviour:
     accuracy: 6
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero
+    abilityDescription: High-damage strike on one hero
     appearance: Thornheart stands like a sentinel crafted from stone and wood, with
       moss draping its shoulders like a mantle of office. Its eyes burn with the
       amber glow of the setting sun.
@@ -3171,42 +2587,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -3238,8 +2618,7 @@ MonoBehaviour:
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Karrum's towering figure is marked by bulging muscles and blue warpaint.
       His fearsome visage is crowned by a set of massive horns, taken from a beast
       he slew with his bare hands.
@@ -3304,24 +2683,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -3353,7 +2714,7 @@ MonoBehaviour:
     accuracy: 10
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero
+    abilityDescription: High-damage strike on one hero
     appearance: Anubrax stands tall, an imposing figure with the head of a jackal
       and the body of a warrior. Adorned in gold and lapis lazuli, he exudes both
       majesty and menace.
@@ -3421,42 +2782,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -3488,8 +2813,7 @@ MonoBehaviour:
     accuracy: 11
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Nexus stands as a towering figure of black and yellow armor, with
       a visor that glows with a fierce, piercing light. Its form is both menacing
       and majestic, a testament to the ruthless efficiency of its design.
@@ -3557,42 +2881,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -3624,8 +2912,7 @@ MonoBehaviour:
     accuracy: 4
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Tormax stands as a monolithic figure, each movement echoing the grinding
       of stone. It is an awe-inspiring sight, a titan among the relics of the world.
     backstory: Carved from the heart of the mountains by a civilization that revered
@@ -3671,24 +2958,6 @@ MonoBehaviour:
     villainNickName: The Blazing Ruler
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -3738,7 +3007,7 @@ MonoBehaviour:
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Random status
+    abilityDescription: Applies random status
     appearance: Moloch towers over all, a colossus with skin of smoldering red, eyes
       that burn like coals, and horns that scrape the heavens. He exudes a heat that
       blisters the soul.
@@ -3806,42 +3075,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -3873,8 +3106,7 @@ MonoBehaviour:
     accuracy: 7
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Brogg stands like a bulwark of flesh and muscle, his skin as rough
       as the leather he wears. His face, half-hidden behind his great tusks, wears
       a perpetual sneer.
@@ -3941,42 +3173,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -4008,8 +3204,7 @@ MonoBehaviour:
     accuracy: 13
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Skadia stands with the poise of a born predator, her eyes sharp and
       calculating. Her attire blends with the forest shadows, and her head is adorned
       with a crown of antlers.
@@ -4058,42 +3253,6 @@ MonoBehaviour:
     villainNickName: The Silent Voice
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 2
-      villainAbilityActionName: Confusion Hex
-      villainAbilitydescription: Confuses a random hero.
-      hitChance: 0.3
-      actionType: 3
-      powerType: 0
-      power1: 2
-      power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 0
-      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -4143,7 +3302,7 @@ MonoBehaviour:
     accuracy: 12
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Apply confusion status|Random status
+    abilityDescription: Applies random status
     appearance: Velrak is an unsettling presence, his form shrouded in cloaks and
       runes, antlers rising from his head, casting long shadows in the moonlight.
     backstory: Once a revered sage, Velrak delved too deeply into the abyss and emerged
@@ -4210,42 +3369,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -4277,8 +3400,7 @@ MonoBehaviour:
     accuracy: 14
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Eldyra stands with a regal bearing, her moonlit silver hair cascading
       over armor that seems to embrace her form. Her eyes, a piercing green, betray
       no emotion.
@@ -4327,42 +3449,6 @@ MonoBehaviour:
     villainNickName: The Serpent Monarch
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 2
-      villainAbilityActionName: Confusion Hex
-      villainAbilitydescription: Confuses a random hero.
-      hitChance: 0.3
-      actionType: 3
-      powerType: 0
-      power1: 2
-      power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 0
-      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -4412,7 +3498,7 @@ MonoBehaviour:
     accuracy: 11
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Cast dark spells|Apply confusion status|Random status
+    abilityDescription: Applies random status
     appearance: Sylithra exudes a cold beauty, her gaze alone demanding allegiance.
       Her crown is a nest of serpents, each as deadly as her wrath.
     backstory: Betrayed by a covetous suitor, she was cursed to a fate worse than
@@ -4478,42 +3564,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -4545,8 +3595,7 @@ MonoBehaviour:
     accuracy: 10
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: Malgorth looms large, a towering figure clad in blackened armor.
       His eyes burn with a hellish glow, horns crowned with the scars of countless
       battles.
@@ -4596,24 +3645,6 @@ MonoBehaviour:
     villainNickName: The Plague Bringer
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -4663,7 +3694,7 @@ MonoBehaviour:
     accuracy: 3
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Random status
+    abilityDescription: Applies random status
     appearance: A grotesque behemoth, Throt the Blightspawn is a mound of pulsating
       growths and oozing sores, its every step a testament to pestilence.
     backstory: Born from a blight that suffocated an ancient forest, Throt is the
@@ -4708,17 +3739,17 @@ MonoBehaviour:
     villainNickName: The Unseen Seer
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 7
-      villainAbilityActionName: Renewal
-      villainAbilitydescription: Heals self based on attack.
+    - villainAbilityActionId: 11
+      villainAbilityActionName: Mystic Flux
+      villainAbilitydescription: Applies random status.
       hitChance: 1
-      actionType: 1
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 0
-      afflictionType: 8
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 7
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000
@@ -4757,7 +3788,7 @@ MonoBehaviour:
     accuracy: 15
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Heals self
+    abilityDescription: Applies random status
     appearance: A skeletal figure, cloaked in tatters, eyes glowing with a baleful
       light. He carries the weight of ancient secrets.
     backstory: Once a revered prophet, sought after by kings, Morgrath delved too
@@ -4825,42 +3856,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -4892,8 +3887,7 @@ MonoBehaviour:
     accuracy: 4
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: A titanic figure carved of living stone, eyes aglow with the fires
       of the earth's core, standing sentinel over his domain.
     backstory: 'Golgoth was once part of the mountain itself until the earth''s magic
@@ -4939,42 +3933,6 @@ MonoBehaviour:
     villainNickName: The Voidwalker
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 2
-      villainAbilityActionName: Confusion Hex
-      villainAbilitydescription: Confuses a random hero.
-      hitChance: 0.3
-      actionType: 3
-      powerType: 0
-      power1: 2
-      power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 0
-      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -5024,7 +3982,7 @@ MonoBehaviour:
     accuracy: 14
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Apply confusion status|Random status
+    abilityDescription: Applies random status
     appearance: A lithe figure, her skin a canvas of shifting nebulae, eyes glowing
       with starlight.
     backstory: Born from a cosmic anomaly, Zytheria is bound to the astral winds,
@@ -5086,42 +4044,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -5153,8 +4075,7 @@ MonoBehaviour:
     accuracy: 9
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: A skeletal behemoth, its bones charred black, eyes glowing with the
       malice of the abyss.
     backstory: Forged in the cataclysmic upheavals of the world's creation, it seeks
@@ -5217,24 +4138,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -5266,7 +4169,7 @@ MonoBehaviour:
     accuracy: 8
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero
+    abilityDescription: High-damage strike on one hero
     appearance: A regal skeleton clad in the rusted remnants of its royal armor.
     backstory: Once a proud ruler, now it commands from beyond the veil of death.
     personality: Regal and merciless, a tyrant bound to no flesh.
@@ -5306,24 +4209,6 @@ MonoBehaviour:
     villainNickName: The Luminous Sentinel
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     - villainAbilityActionId: 11
       villainAbilityActionName: Mystic Flux
       villainAbilitydescription: Applies random status.
@@ -5373,7 +4258,7 @@ MonoBehaviour:
     accuracy: 10
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Random status
+    abilityDescription: Applies random status
     appearance: A towering figure sculpted from luminous, blue-hued crystals.
     backstory: Emerged from the depths to defend the world's arcane secrets.
     personality: Stoic and enigmatic, it speaks rarely, and when it does, its voice
@@ -5431,42 +4316,6 @@ MonoBehaviour:
         - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
         - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
         - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-    - villainAbilityActionId: 6
-      villainAbilityActionName: Omnidirectional Slam
-      villainAbilitydescription: Hits all heroes in battle.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 7
-      afflictionType: 8
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 000000000100000002000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
     itemDropId: 0
     itemDropChance: 0
     randomItemDropIds: 0
@@ -5498,8 +4347,7 @@ MonoBehaviour:
     accuracy: 13
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Damage one hero|Heavy damage to hero|Heavy damage to all
-      heroes
+    abilityDescription: High-damage strike on one hero
     appearance: A fearsome skeletal figure, draped in tattered seafarer garb.
     backstory: Once a fearsome pirate, now a cursed phantom bound to the sea.
     personality: Ruthless and vengeful, forever seeking to reclaim his lost life.
@@ -5586,7 +4434,7 @@ MonoBehaviour:
     accuracy: 20
     reugular_ability_id: 0
     special_Ability_id: 0
-    abilityDescription: Heals self
+    abilityDescription: Heals self based on attack
     appearance: A spectral terror, wreathed in the howling winds and crashing waves.
     backstory: Once a noble sailor, now a cursed revenant, thirsting for vengeance
       upon the living.
