@@ -146,15 +146,15 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 7
+    - heroAbilityActionId: 5
       heroAbilityActionName: Single Heal
-      heroAbilitydescription: Heals one selected hero
+      heroAbilitydescription: Restores HP to one hero
       hitChance: 1
       actionType: 1
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: CASTER_MAX_HP
+      powerFormula: CASTER_ATTACK
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
@@ -183,8 +183,8 @@ MonoBehaviour:
     heroEquipped: Plasma
     IG: 100
     abilityIDs: 
-    characterNickName: Doc
-    abilitiesDescription: Doc can heal only one hero at a time.
+    characterNickName: Hakim
+    abilitiesDescription: 'Single Heal: Restores 50% max HP to one hero'
     gemReward: 30
     coinReward: 10
   - characterName: Sir Cedric the Valiant
@@ -306,7 +306,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
       heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+      heroAbilitydescription: Damage based on attack to a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -342,7 +342,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Valiant
-    abilitiesDescription: Valiant can target and damage a single enemy with precision.
+    abilitiesDescription: 'Random Shot: Damage based on attack to a random enemy'
     gemReward: 10
     coinReward: 30
   - characterName: Gorath the Warbringer
@@ -466,7 +466,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -502,7 +502,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Warbringer
-    abilitiesDescription: Warbringer unleashes fury to damage all enemies in battle.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 10
     coinReward: 35
   - characterName: Ariella of the Crystal Spire
@@ -625,16 +625,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 15
-      heroAbilityActionName: Chaos Orb
-      heroAbilitydescription: Casts random status effect
+    - heroAbilityActionId: 9
+      heroAbilityActionName: Confuse Enemy
+      heroAbilitydescription: 30% confusion to a selected villain
       hitChance: 1
       actionType: 3
       powerType: 0
       power1: 30
       power2: 0
       powerFormula: 
-      affliction: {fileID: 0}
+      affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -645,7 +645,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
       heroAbilityActionTargetType: 4
-      afflictionType: 7
+      afflictionType: 0
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -663,8 +663,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Crystal
-    abilitiesDescription: Crystal can cast a slowness curse reducing enemy speed
-      by 50%.
+    abilitiesDescription: 'Confuse Enemy: 30% confusion to a selected villain'
     gemReward: 10
     coinReward: 40
   - characterName: Zeta-5 Sentinel of the Nexus
@@ -791,16 +790,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+    - heroAbilityActionId: 10
+      heroAbilityActionName: Exhaustion Hex
+      heroAbilitydescription: 30% tiredness to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -811,7 +810,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
       heroAbilityActionTargetType: 4
-      afflictionType: 8
+      afflictionType: 2
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -829,7 +828,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Nexus
-    abilitiesDescription: Nexus focuses to deliver powerful blows to a single enemy.
+    abilitiesDescription: 'Exhaustion Hex: 30% tiredness to a selected villain'
     gemReward: 10
     coinReward: 45
   - characterName: Marshal James 'Ironside' Corbett
@@ -951,15 +950,15 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 17
+    - heroAbilityActionId: 13
       heroAbilityActionName: Mighty Blow
-      heroAbilitydescription: Delivers significant damage
+      heroAbilitydescription: Double attack damage to a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: CASTER_ATTACK*2
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
@@ -989,7 +988,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Ironside
-    abilitiesDescription: Ironside deals significant damage to a random enemy.
+    abilitiesDescription: 'Mighty Blow: Double attack damage to a random enemy'
     gemReward: 10
     coinReward: 50
   - characterName: Eliana the Sage
@@ -1114,15 +1113,15 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 6
+    - heroAbilityActionId: 4
       heroAbilityActionName: Mass Healing
-      heroAbilitydescription: Restores health to all heroes
+      heroAbilitydescription: Restores 50% max HP to all heroes
       hitChance: 1
       actionType: 1
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: CASTER_MAX_HP
+      powerFormula: CASTER_MAX_HP/2
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
@@ -1152,8 +1151,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Sage
-    abilitiesDescription: Sage provides healing to all heroes ensuring their continued
-      fighting capability.
+    abilitiesDescription: 'Mass Healing: Restores 50% max HP to all heroes'
     gemReward: 35
     coinReward: 15
   - characterName: Madeline 'Quickdraw' Boone
@@ -1279,16 +1277,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 2
-      heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+    - heroAbilityActionId: 11
+      heroAbilityActionName: Slow Trap
+      heroAbilitydescription: 30% slowness to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -1298,8 +1296,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 1
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -1317,7 +1315,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Quickdraw
-    abilitiesDescription: Quickdraw's shots can randomly hit any enemy.
+    abilitiesDescription: 'Slow Trap: 30% slowness to a selected villain'
     gemReward: 10
     coinReward: 55
   - characterName: Victoria 'Vex' Sterling
@@ -1444,16 +1442,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 13
-      heroAbilityActionName: Exhaustion Hex
-      heroAbilitydescription: Reduces enemy's energy
-      hitChance: 0.7
+    - heroAbilityActionId: 12
+      heroAbilityActionName: Chaos Orb
+      heroAbilitydescription: Random effect with 30% impact to a selected villain
+      hitChance: 1
       actionType: 3
       powerType: 0
       power1: 30
       power2: 0
       powerFormula: 
-      affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -1464,28 +1462,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
       heroAbilityActionTargetType: 4
-      afflictionType: 2
-    - heroAbilityActionId: 14
-      heroAbilityActionName: Slow Trap
-      heroAbilitydescription: Decreases enemy speed
-      hitChance: 0.25
-      actionType: 3
-      powerType: 0
-      power1: 30
-      power2: 0
-      powerFormula: 
-      affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-      afflictionsDictionary:
-        keys: 000000000100000002000000030000000400000005000000
-        values:
-        - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
-        - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-        - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 4
-      afflictionType: 1
+      afflictionType: 7
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -1503,8 +1480,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Vex
-    abilitiesDescription: Vex can cast spells to confuse or tire opponents potentially
-      making them attack their allies or weakening their combat abilities.
+    abilitiesDescription: 'Chaos Orb: Random effect with 30% impact to a selected
+      villain'
     gemReward: 40
     coinReward: 20
   - characterName: Tristan 'Pathfinder' Hale
@@ -1632,7 +1609,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1668,7 +1645,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Pathfinder
-    abilitiesDescription: Pathfinder strikes all enemies with ranged precision.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 10
     coinReward: 60
   - characterName: Elara the Artisan
@@ -1791,7 +1768,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+      heroAbilitydescription: Damage based on attack to a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1827,8 +1804,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Artisan
-    abilitiesDescription: Artisan focuses her skills to deliver a precise strike
-      to a single enemy.
+    abilitiesDescription: 'Targeted Strike: Damage based on attack to a selected
+      villain'
     gemReward: 10
     coinReward: 65
   - characterName: Nathaniel 'Compass' Redford
@@ -1952,7 +1929,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
       heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+      heroAbilitydescription: Damage based on attack to a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -1988,8 +1965,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Compass
-    abilitiesDescription: Compass's explorative shots randomly target enemies exploiting
-      their vulnerabilities.
+    abilitiesDescription: 'Random Shot: Damage based on attack to a random enemy'
     gemReward: 10
     coinReward: 70
   - characterName: Julian 'Diplomat' Maras
@@ -2116,16 +2092,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 13
-      heroAbilityActionName: Exhaustion Hex
-      heroAbilitydescription: Reduces enemy's energy
-      hitChance: 0.7
+    - heroAbilityActionId: 9
+      heroAbilityActionName: Confuse Enemy
+      heroAbilitydescription: 30% confusion to a selected villain
+      hitChance: 1
       actionType: 3
       powerType: 0
       power1: 30
       power2: 0
       powerFormula: 
-      affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -2136,7 +2112,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
       heroAbilityActionTargetType: 4
-      afflictionType: 2
+      afflictionType: 0
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -2154,8 +2130,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Diplomat
-    abilitiesDescription: Diplomat employs his negotiating skills to confuse an enemy
-      causing potential friendly fire incidents.
+    abilitiesDescription: 'Confuse Enemy: 30% confusion to a selected villain'
     gemReward: 45
     coinReward: 25
   - characterName: Sir Gareth the Vigilant
@@ -2283,7 +2258,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+      heroAbilitydescription: Damage based on attack to a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2319,8 +2294,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Vigilant
-    abilitiesDescription: Vigilant defends his allies with a focused attack on a
-      single foe showcasing his knightly prowess.
+    abilitiesDescription: 'Targeted Strike: Damage based on attack to a selected
+      villain'
     gemReward: 10
     coinReward: 75
   - characterName: Bromir Stoneheart
@@ -2445,7 +2420,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2481,8 +2456,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Stoneheart
-    abilitiesDescription: Stoneheart channels his inner strength to inflict damage
-      on all enemies simultaneously.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 10
     coinReward: 80
   - characterName: Lia 'Swiftwind' Eversong
@@ -2612,16 +2586,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 2
-      heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+    - heroAbilityActionId: 10
+      heroAbilityActionName: Exhaustion Hex
+      heroAbilitydescription: 30% tiredness to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -2631,8 +2605,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 2
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -2650,8 +2624,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Swiftwind
-    abilitiesDescription: Swiftwind's agile attacks randomly strike enemies reflecting
-      her swift scouting skills.
+    abilitiesDescription: 'Exhaustion Hex: 30% tiredness to a selected villain'
     gemReward: 10
     coinReward: 85
   - characterName: Sir Alden the Guardian
@@ -2777,11 +2750,11 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+    - heroAbilityActionId: 5
+      heroAbilityActionName: Single Heal
+      heroAbilitydescription: Restores HP to one hero
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
@@ -2796,7 +2769,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 5
       afflictionType: 8
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -2815,8 +2788,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Guardian
-    abilitiesDescription: Guardian delivers a powerful blow to a single enemy protecting
-      his allies through focused defense.
+    abilitiesDescription: 'Single Heal: Restores 50% max HP to one hero'
     gemReward: 10
     coinReward: 90
   - characterName: Evelyn 'Trailblazer' Hawke
@@ -2926,7 +2898,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
       heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+      heroAbilitydescription: Damage based on attack to a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -2962,8 +2934,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Trailblazer
-    abilitiesDescription: Trailblazer's pioneering spirit enables her to randomly
-      target and disrupt enemy formations with her attacks.
+    abilitiesDescription: 'Random Shot: Damage based on attack to a random enemy'
     gemReward: 10
     coinReward: 95
   - characterName: Lia 'Nimbleleaf' Greenwillow
@@ -3071,15 +3042,15 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 2
-      heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+    - heroAbilityActionId: 16
+      heroAbilityActionName: Single Heal Full
+      heroAbilitydescription: Restores full HP to one hero
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: CASTER_MAX_HP
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
@@ -3090,7 +3061,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
+      heroAbilityActionTargetType: 5
       afflictionType: 8
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -3109,8 +3080,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Nimbleleaf
-    abilitiesDescription: Nimbleleaf's quick movements allow her to randomly damage
-      enemies with unpredictable strikes.
+    abilitiesDescription: 'Single Heal Full: Restores full HP to one hero'
     gemReward: 10
     coinReward: 100
   - characterName: Thane Kael Oathkeeper
@@ -3228,16 +3198,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 3
-      heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+    - heroAbilityActionId: 11
+      heroAbilityActionName: Slow Trap
+      heroAbilitydescription: 30% slowness to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -3247,8 +3217,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 8
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 1
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -3266,8 +3236,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Oathkeeper
-    abilitiesDescription: Oathkeeper unleashes his arcane wrath damaging all enemies
-      with a burst of magical energy.
+    abilitiesDescription: 'Slow Trap: 30% slowness to a selected villain'
     gemReward: 15
     coinReward: 100
   - characterName: Marcus Valeran
@@ -3384,15 +3353,15 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Mass Healing Full
+      heroAbilitydescription: Restores full HP to all heroes
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: CASTER_MAX_HP
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
@@ -3403,7 +3372,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 7
       afflictionType: 8
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -3422,8 +3391,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Valeran
-    abilitiesDescription: Valeran stands firm delivering decisive strikes to a single
-      adversary with knightly precision.
+    abilitiesDescription: 'Mass Healing Full: Restores full HP to all heroes'
     gemReward: 15
     coinReward: 105
   - characterName: Aeliana Whisperwind
@@ -3547,16 +3515,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 2
-      heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+    - heroAbilityActionId: 10
+      heroAbilityActionName: Exhaustion Hex
+      heroAbilitydescription: 30% tiredness to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -3566,8 +3534,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 2
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -3585,8 +3553,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Whisperwind
-    abilitiesDescription: Whisperwind's sharpshooting skills enable her to hit random
-      targets with deadly accuracy.
+    abilitiesDescription: 'Exhaustion Hex: 30% tiredness to a selected villain'
     gemReward: 15
     coinReward: 110
   - characterName: Cassidy 'Red' Mercer
@@ -3710,16 +3677,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 13
-      heroAbilityActionName: Exhaustion Hex
-      heroAbilitydescription: Reduces enemy's energy
-      hitChance: 0.7
+    - heroAbilityActionId: 12
+      heroAbilityActionName: Chaos Orb
+      heroAbilitydescription: Random effect with 30% impact to a selected villain
+      hitChance: 1
       actionType: 3
       powerType: 0
       power1: 30
       power2: 0
       powerFormula: 
-      affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -3730,7 +3697,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
       heroAbilityActionTargetType: 4
-      afflictionType: 2
+      afflictionType: 7
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -3748,8 +3715,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Red
-    abilitiesDescription: Techno uses advanced gadgets to disorient enemies causing
-      confusion among their ranks.
+    abilitiesDescription: 'Chaos Orb: Random effect with 30% impact to a selected
+      villain'
     gemReward: 50
     coinReward: 30
   - characterName: Nathan 'Trailseeker' Drake
@@ -3876,7 +3843,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
       heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+      heroAbilitydescription: Damage based on attack to a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -3912,8 +3879,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Trailseeker
-    abilitiesDescription: Trailseeker's explorative instincts allow him to launch
-      unpredictable attacks on random foes.
+    abilitiesDescription: 'Random Shot: Damage based on attack to a random enemy'
     gemReward: 15
     coinReward: 115
   - characterName: Brom Ironfist
@@ -4031,7 +3997,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -4067,8 +4033,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Ironfist
-    abilitiesDescription: Ironfist wields his immense strength to inflict damage
-      on all enemies showcasing his battlefield control.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 15
     coinReward: 120
   - characterName: Seraphina Emberfell
@@ -4181,15 +4146,15 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 17
-      heroAbilityActionName: Mighty Blow
-      heroAbilitydescription: Delivers significant damage
+    - heroAbilityActionId: 12
+      heroAbilityActionName: Chaos Orb
+      heroAbilitydescription: Random effect with 30% impact to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: 
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
@@ -4200,8 +4165,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 7
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -4219,8 +4184,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Emberfell
-    abilitiesDescription: Emberfell channels her fierce energy to deal significant
-      damage to a random enemy.
+    abilitiesDescription: 'Chaos Orb: Random effect with 30% impact to a selected
+      villain'
     gemReward: 15
     coinReward: 125
   - characterName: Grimar Frostbeard
@@ -4339,7 +4304,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+      heroAbilitydescription: Damage based on attack to a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -4375,8 +4340,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Frostbeard
-    abilitiesDescription: Frostbeard uses his seasoned warrior skills to deliver
-      a powerful strike to a single enemy.
+    abilitiesDescription: 'Targeted Strike: Damage based on attack to a selected
+      villain'
     gemReward: 15
     coinReward: 130
   - characterName: Liam Sunward
@@ -4501,7 +4466,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -4537,8 +4502,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Sunward
-    abilitiesDescription: Sunward commands the battlefield with radiant fury damaging
-      all enemies with his strategic might.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 15
     coinReward: 135
   - characterName: Evelyn Greycastle
@@ -4661,16 +4625,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 2
-      heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+    - heroAbilityActionId: 9
+      heroAbilityActionName: Confuse Enemy
+      heroAbilitydescription: 30% confusion to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -4680,8 +4644,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 0
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -4699,8 +4663,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Greycastle
-    abilitiesDescription: Greycastle's tactical acumen allows her to strike unpredictably
-      across the battlefield targeting foes with precision.
+    abilitiesDescription: 'Confuse Enemy: 30% confusion to a selected villain'
     gemReward: 15
     coinReward: 140
   - characterName: "Finnian \u2018Seabreaker\u2019 Thorne"
@@ -4816,15 +4779,15 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 3
-      heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+    - heroAbilityActionId: 4
+      heroAbilityActionName: Mass Healing
+      heroAbilitydescription: Restores 50% max HP to all heroes
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: CASTER_MAX_HP/2
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
@@ -4835,7 +4798,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 8
+      heroAbilityActionTargetType: 7
       afflictionType: 8
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -4854,8 +4817,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Seabreaker
-    abilitiesDescription: Seabreaker's stormy wrath engulfs all enemies in battle
-      reflecting his mastery of naval combat.
+    abilitiesDescription: 'Mass Healing: Restores 50% max HP to all heroes'
     gemReward: 15
     coinReward: 145
   - characterName: Akari Windblade
@@ -4972,16 +4934,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+    - heroAbilityActionId: 10
+      heroAbilityActionName: Exhaustion Hex
+      heroAbilitydescription: 30% tiredness to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -4992,7 +4954,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
       heroAbilityActionTargetType: 4
-      afflictionType: 8
+      afflictionType: 2
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -5010,8 +4972,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Windblade
-    abilitiesDescription: Windblade channels the air's might to deliver a slicing
-      blow to a single enemy cutting through defenses with ease.
+    abilitiesDescription: 'Exhaustion Hex: 30% tiredness to a selected villain'
     gemReward: 15
     coinReward: 150
   - characterName: Sir Tristan Veil
@@ -5138,7 +5099,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+      heroAbilitydescription: Damage based on attack to a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -5174,8 +5135,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Veil
-    abilitiesDescription: Veil focuses his martial prowess to deliver a powerful
-      strike to a single enemy.
+    abilitiesDescription: 'Targeted Strike: Damage based on attack to a selected
+      villain'
     gemReward: 15
     coinReward: 155
   - characterName: Gareth Ironclad
@@ -5295,7 +5256,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -5331,8 +5292,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Ironclad
-    abilitiesDescription: Ironclad wields his strength to inflict damage on all enemies
-      showcasing his battlefield control.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 15
     coinReward: 160
   - characterName: Bjorn Stormheart
@@ -5449,16 +5409,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 17
-      heroAbilityActionName: Mighty Blow
-      heroAbilitydescription: Delivers significant damage
+    - heroAbilityActionId: 11
+      heroAbilityActionName: Slow Trap
+      heroAbilitydescription: 30% slowness to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -5468,8 +5428,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 1
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -5487,8 +5447,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Stormheart
-    abilitiesDescription: Stormheart channels his fierce energy to deal significant
-      damage to a random enemy.
+    abilitiesDescription: 'Slow Trap: 30% slowness to a selected villain'
     gemReward: 15
     coinReward: 165
   - characterName: Katsuro the Jade Sentinel
@@ -5614,7 +5573,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+      heroAbilitydescription: Damage based on attack to a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -5650,8 +5609,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Sentinel
-    abilitiesDescription: Sentinel uses his disciplined technique to precisely strike
-      a single foe.
+    abilitiesDescription: 'Targeted Strike: Damage based on attack to a selected
+      villain'
     gemReward: 15
     coinReward: 170
   - characterName: Tiberius the Iron General
@@ -5771,7 +5730,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -5807,8 +5766,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: General
-    abilitiesDescription: General commands the battlefield damaging all enemies with
-      his strategic might.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 15
     coinReward: 175
   - characterName: Eirik the Frostborn
@@ -5924,16 +5882,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 2
-      heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+    - heroAbilityActionId: 11
+      heroAbilityActionName: Slow Trap
+      heroAbilitydescription: 30% slowness to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -5943,8 +5901,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 1
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -5962,8 +5920,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Frostborn
-    abilitiesDescription: Frostborn unleashes his chilly wrath to randomly strike
-      enemies with icy precision.
+    abilitiesDescription: 'Slow Trap: 30% slowness to a selected villain'
     gemReward: 15
     coinReward: 180
   - characterName: Isabela the Seafarer
@@ -6080,16 +6037,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 3
-      heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+    - heroAbilityActionId: 10
+      heroAbilityActionName: Exhaustion Hex
+      heroAbilitydescription: 30% tiredness to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -6099,8 +6056,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 8
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 2
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -6118,8 +6075,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Seafarer
-    abilitiesDescription: Seafarer commands the waves to damage all enemies showing
-      her mastery of naval combat.
+    abilitiesDescription: 'Exhaustion Hex: 30% tiredness to a selected villain'
     gemReward: 15
     coinReward: 185
   - characterName: Captain Eduardo Blacktide
@@ -6244,7 +6200,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+      heroAbilitydescription: Damage based on attack to a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -6280,8 +6236,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Blacktide
-    abilitiesDescription: Blacktide focuses his pirate cunning to deliver a devastating
-      blow to a single enemy.
+    abilitiesDescription: 'Targeted Strike: Damage based on attack to a selected
+      villain'
     gemReward: 15
     coinReward: 190
   - characterName: Thorne 'The Fox' Redwood
@@ -6398,7 +6354,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
       heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+      heroAbilitydescription: Damage based on attack to a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -6434,8 +6390,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Fox
-    abilitiesDescription: Fox's cunning attacks allow him to strike randomly at enemies
-      mimicking the unpredictability of his namesake.
+    abilitiesDescription: 'Random Shot: Damage based on attack to a random enemy'
     gemReward: 15
     coinReward: 195
   - characterName: Julian 'The Strategist' Vale
@@ -6549,7 +6504,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -6585,8 +6540,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Strategist
-    abilitiesDescription: Strategist uses his tactical acumen to inflict damage on
-      all enemies simultaneously orchestrating the battlefield with precision.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 15
     coinReward: 200
   - characterName: Nathan 'The Visionary' Pierce
@@ -6704,16 +6658,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 14
-      heroAbilityActionName: Slow Trap
-      heroAbilitydescription: Decreases enemy speed
-      hitChance: 0.25
+    - heroAbilityActionId: 9
+      heroAbilityActionName: Confuse Enemy
+      heroAbilitydescription: 30% confusion to a selected villain
+      hitChance: 1
       actionType: 3
       powerType: 0
       power1: 30
       power2: 0
       powerFormula: 
-      affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -6724,7 +6678,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
       heroAbilityActionTargetType: 4
-      afflictionType: 1
+      afflictionType: 0
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -6742,8 +6696,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Visionary
-    abilitiesDescription: Visionary casts a spell to induce tiredness in an enemy
-      slowing their movements and diminishing their combat effectiveness.
+    abilitiesDescription: 'Confuse Enemy: 30% confusion to a selected villain'
     gemReward: 55
     coinReward: 35
   - characterName: Rico 'The Pathfinder' Vega
@@ -6859,15 +6812,15 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 2
-      heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+    - heroAbilityActionId: 12
+      heroAbilityActionName: Chaos Orb
+      heroAbilitydescription: Random effect with 30% impact to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: 
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
@@ -6878,8 +6831,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 7
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -6897,8 +6850,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Pathfinder
-    abilitiesDescription: Pathfinder expertly navigates the battlefield to launch
-      surprise attacks on random foes.
+    abilitiesDescription: 'Chaos Orb: Random effect with 30% impact to a selected
+      villain'
     gemReward: 15
     coinReward: 205
   - characterName: Axel 'The Sentinel' Storm
@@ -7015,7 +6968,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+      heroAbilitydescription: Damage based on attack to a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7051,8 +7004,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Sentinel
-    abilitiesDescription: Sentinel stands his ground delivering powerful strikes
-      to protect his allies from harm.
+    abilitiesDescription: 'Targeted Strike: Damage based on attack to a selected
+      villain'
     gemReward: 15
     coinReward: 210
   - characterName: Vigil 'The Guardian' Lightbearer
@@ -7165,7 +7118,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7201,8 +7154,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Guardian
-    abilitiesDescription: Guardian commands the field with valor dealing damage to
-      all enemies in sight.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 15
     coinReward: 215
   - characterName: Rolan 'Swiftwind' Thorne
@@ -7319,15 +7271,15 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 17
+    - heroAbilityActionId: 13
       heroAbilityActionName: Mighty Blow
-      heroAbilitydescription: Delivers significant damage
+      heroAbilitydescription: Double attack damage to a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: CASTER_ATTACK*2
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
@@ -7357,8 +7309,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Swiftwind
-    abilitiesDescription: Swiftwind utilizes his quick reflexes to deal a heavy blow
-      to a random enemy demonstrating his rapid assault skills.
+    abilitiesDescription: 'Mighty Blow: Double attack damage to a random enemy'
     gemReward: 15
     coinReward: 220
   - characterName: Kael 'Ironheart' Arden
@@ -7476,7 +7427,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+      heroAbilitydescription: Damage based on attack to a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7512,8 +7463,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Ironheart
-    abilitiesDescription: Ironheart enforces his will through a powerful strike to
-      a single enemy fortifying his allies' morale.
+    abilitiesDescription: 'Targeted Strike: Damage based on attack to a selected
+      villain'
     gemReward: 15
     coinReward: 225
   - characterName: Bjorn 'Stormheart' Eriksson
@@ -7626,7 +7577,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7662,8 +7613,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Stormheart
-    abilitiesDescription: Stormheart unleashes his tempestuous fury striking all
-      enemies with the force of a storm.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 15
     coinReward: 230
   - characterName: Edmund 'The Lionheart' Redmaine
@@ -7783,7 +7733,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+      heroAbilitydescription: Damage based on attack to a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7819,8 +7769,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Lionheart
-    abilitiesDescription: Lionheart strikes with the courage of a king delivering
-      a powerful blow to a single enemy.
+    abilitiesDescription: 'Targeted Strike: Damage based on attack to a selected
+      villain'
     gemReward: 15
     coinReward: 235
   - characterName: Edmund 'Oakheart' Bracken
@@ -7934,7 +7884,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -7970,8 +7920,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Oakheart
-    abilitiesDescription: Oakheart uses his enduring strength to damage all enemies
-      standing as steadfast as an oak.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 15
     coinReward: 240
   - characterName: Elara 'Dawnbringer' Sunshield
@@ -8083,15 +8032,15 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 2
-      heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+    - heroAbilityActionId: 16
+      heroAbilityActionName: Single Heal Full
+      heroAbilitydescription: Restores full HP to one hero
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: CASTER_MAX_HP
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
@@ -8102,7 +8051,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
+      heroAbilityActionTargetType: 5
       afflictionType: 8
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -8121,8 +8070,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Dawnbringer
-    abilitiesDescription: Dawnbringer's attacks illuminate the battlefield randomly
-      striking enemies with the light of dawn.
+    abilitiesDescription: 'Single Heal Full: Restores full HP to one hero'
     gemReward: 15
     coinReward: 245
   - characterName: Sir Aldric 'The Stoic' Blackheart
@@ -8235,7 +8183,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 1
       heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+      heroAbilitydescription: Damage based on attack to a selected villain
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -8271,8 +8219,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Stoic
-    abilitiesDescription: Stoic targets his foes with a calm precision delivering
-      devastating blows with a single strike.
+    abilitiesDescription: 'Targeted Strike: Damage based on attack to a selected
+      villain'
     gemReward: 15
     coinReward: 250
   - characterName: Eldric 'Greenstride' Farrow
@@ -8384,16 +8332,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 2
-      heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+    - heroAbilityActionId: 11
+      heroAbilityActionName: Slow Trap
+      heroAbilitydescription: 30% slowness to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -8403,8 +8351,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 1
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -8422,8 +8370,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Greenstride
-    abilitiesDescription: Greenstride moves with the swiftness of the forest winds
-      randomly targeting enemies with his attacks.
+    abilitiesDescription: 'Slow Trap: 30% slowness to a selected villain'
     gemReward: 15
     coinReward: 255
   - characterName: Lia 'Silverwing' Valheart
@@ -8531,16 +8478,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 17
-      heroAbilityActionName: Mighty Blow
-      heroAbilitydescription: Delivers significant damage
+    - heroAbilityActionId: 10
+      heroAbilityActionName: Exhaustion Hex
+      heroAbilitydescription: 30% tiredness to a selected villain
       hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
+      actionType: 3
+      powerType: 0
+      power1: 30
       power2: 0
-      powerFormula: CASTER_ATTACK
-      affliction: {fileID: 0}
+      powerFormula: 
+      affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -8550,8 +8497,8 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 2
-      afflictionType: 8
+      heroAbilityActionTargetType: 4
+      afflictionType: 2
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -8569,8 +8516,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Silverwing
-    abilitiesDescription: Silverwing descends upon her foes with grace dealing heavy
-      damage to a randomly chosen enemy.
+    abilitiesDescription: 'Exhaustion Hex: 30% tiredness to a selected villain'
     gemReward: 15
     coinReward: 260
   - characterName: Cyrus 'Shadowdancer' Zephyr
@@ -8688,7 +8634,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -8724,8 +8670,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Shadowdancer
-    abilitiesDescription: Shadowdancer weaves through shadows striking all enemies
-      with the grace of a dancer.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 15
     coinReward: 265
   - characterName: Lady Seraphina 'Ravenwood' Eldur
@@ -8835,15 +8780,15 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 1
-      heroAbilityActionName: Targeted Strike
-      heroAbilitydescription: Strikes a selected villain
+    - heroAbilityActionId: 17
+      heroAbilityActionName: Mass Healing Full
+      heroAbilitydescription: Restores full HP to all heroes
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
-      powerFormula: CASTER_ATTACK
+      powerFormula: CASTER_MAX_HP
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
@@ -8854,7 +8799,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-      heroAbilityActionTargetType: 4
+      heroAbilityActionTargetType: 7
       afflictionType: 8
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
@@ -8873,8 +8818,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Ravenwood
-    abilitiesDescription: Ravenwood channels her noble spirit to deliver a precise
-      and powerful strike to a single enemy.
+    abilitiesDescription: 'Mass Healing Full: Restores full HP to all heroes'
     gemReward: 15
     coinReward: 270
   - characterName: Merlin 'The Sage' Ambrosius
@@ -8983,10 +8927,10 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 14
+    - heroAbilityActionId: 11
       heroAbilityActionName: Slow Trap
-      heroAbilitydescription: Decreases enemy speed
-      hitChance: 0.25
+      heroAbilitydescription: 30% slowness to a selected villain
+      hitChance: 1
       actionType: 3
       powerType: 0
       power1: 30
@@ -9021,8 +8965,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Sage
-    abilitiesDescription: Sage casts ancient spells to tire enemies reducing their
-      combat effectiveness with his profound wisdom.
+    abilitiesDescription: 'Slow Trap: 30% slowness to a selected villain'
     gemReward: 60
     coinReward: 40
   - characterName: Dr. Henry 'Dusty Pages' Callahan
@@ -9135,16 +9078,16 @@ MonoBehaviour:
       HeroName: 
       worldDescription: 
     heroAbilityAction_RegularAttack:
-    - heroAbilityActionId: 13
-      heroAbilityActionName: Exhaustion Hex
-      heroAbilitydescription: Reduces enemy's energy
-      hitChance: 0.7
+    - heroAbilityActionId: 12
+      heroAbilityActionName: Chaos Orb
+      heroAbilitydescription: Random effect with 30% impact to a selected villain
+      hitChance: 1
       actionType: 3
       powerType: 0
       power1: 30
       power2: 0
       powerFormula: 
-      affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 000000000100000002000000030000000400000005000000
         values:
@@ -9155,7 +9098,7 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
         - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
       heroAbilityActionTargetType: 4
-      afflictionType: 2
+      afflictionType: 7
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}
@@ -9173,8 +9116,8 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Dusty
-    abilitiesDescription: Dusty uses his vast knowledge to confuse enemies casting
-      disarray among their ranks with his magical incantations.
+    abilitiesDescription: 'Chaos Orb: Random effect with 30% impact to a selected
+      villain'
     gemReward: 65
     coinReward: 45
   - characterName: Don Esteban 'El Zorro' Cruz
@@ -9283,7 +9226,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 2
       heroAbilityActionName: Random Shot
-      heroAbilitydescription: Hits a random enemy
+      heroAbilitydescription: Damage based on attack to a random enemy
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -9319,8 +9262,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Zorro
-    abilitiesDescription: Zorro wields his rapier with legendary finesse unpredictably
-      striking enemies across the battlefield.
+    abilitiesDescription: 'Random Shot: Damage based on attack to a random enemy'
     gemReward: 15
     coinReward: 275
   - characterName: Marco 'Crimson Crest' Valenti
@@ -9437,7 +9379,7 @@ MonoBehaviour:
     heroAbilityAction_RegularAttack:
     - heroAbilityActionId: 3
       heroAbilityActionName: Area Assault
-      heroAbilitydescription: Attacks all enemies
+      heroAbilitydescription: Damage based on attack to all enemies
       hitChance: 1
       actionType: 0
       powerType: 2
@@ -9473,8 +9415,7 @@ MonoBehaviour:
     IG: 100
     abilityIDs: 
     characterNickName: Crimson
-    abilitiesDescription: Crimson dominates the battlefield with sweeping attacks
-      his crimson blade striking fear and damage into all foes.
+    abilitiesDescription: 'Area Assault: Damage based on attack to all enemies'
     gemReward: 15
     coinReward: 280
   itemsData:

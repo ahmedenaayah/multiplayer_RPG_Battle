@@ -8,7 +8,7 @@ using UnityEngine.Events;
 using TMPro;
 using Ares.ActorComponents;
 using UnityEditor;
-
+using DamageNumbersPro;
 namespace Ares.Examples
 {
 
@@ -102,6 +102,14 @@ namespace Ares.Examples
         public GameObject tiredness_Status;
         public GameObject slowness_Status;
 
+        public DamageNumber takeDamageAmountText;
+        public DamageNumber healedAmountText;
+        public DamageNumber coinDropText;
+        public DamageNumber gemDropText;
+        public DamageNumber xpDropText;
+        public DamageNumber levelDropText;
+
+
         public Animator actorAnimator;
 
         [HideInInspector] public int parentIndex;
@@ -123,6 +131,9 @@ namespace Ares.Examples
 
         public GameObject sheildIcon;
         public TMP_Text defendText;
+
+
+
         public enum InputType
         {
             Gesture, Button, SwipeButton, None
