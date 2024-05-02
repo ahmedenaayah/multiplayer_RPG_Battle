@@ -2108,7 +2108,7 @@ namespace Ares
             }
             else if (item.Data.increaseIg)
             {
-                targets[0].actorComponentHolder.FillIg();
+              //  targets[0].actorComponentHolder.FillIg();
             }
 
             ActorInfo actorInfo = ActorInfo[currentActor];

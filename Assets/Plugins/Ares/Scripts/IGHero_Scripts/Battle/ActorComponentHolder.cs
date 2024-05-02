@@ -107,8 +107,15 @@ namespace Ares.Examples
         public DamageNumber coinDropText;
         public DamageNumber gemDropText;
         public DamageNumber xpDropText;
-        public DamageNumber levelDropText;
+        public DamageNumber levelText;
+        public DamageNumber statusEffectText;
 
+        //public Transform takeDamageAmountTextTransform;
+        //public Transform healedAmountTextTransform;
+        //public Transform coinDropTextTransform;
+        //public Transform gemDropTextTransform;
+        //public Transform xpDropTextTransform;
+        //public Transform levelTextTransform;
 
         public Animator actorAnimator;
 
@@ -170,18 +177,17 @@ namespace Ares.Examples
 
            
             actorProfileImage.transform.GetChild(0).GetComponent<Button>().onClick.RemoveAllListeners();
-            actorProfileImage.transform.GetChild(0).GetComponent<Button>().onClick.AddListener(() => ShowCodex());
+         //   actorProfileImage.transform.GetChild(0).GetComponent<Button>().onClick.AddListener(() => ShowCodex());
         }
-
+        private void Start()
+        {
+//            actorAnimator = actor.GetComponent<Animator>();
+        }
         /// <summary>Fills the IG (in-game) currency.</summary>
         /// <remarks>
         /// This method calls the BuyIg method of the actor component holder to fill the in-game currency.
         /// </remarks>
-        public void FillIg()
-        {
-            BuyIg();
-        }
-
+    
         public void LaunchEntryExitEffect(bool entry)
         {
             entryEffectRef.SetActive(false);
@@ -312,7 +318,9 @@ namespace Ares.Examples
         public void SetActorComponents(Animator anim)
         {
             actorAnimator = anim;
+            
             actor.GetComponent<ActorAnimation>().SetAnimator(actorAnimator);
+            
             actor.throwAttack = actorAnimator.gameObject.GetComponent<ThrowAttack>();
 
             //   heroAnimator.SetFloat("speed", 1);
@@ -330,10 +338,9 @@ namespace Ares.Examples
             actor.OnHPDeplete.AddListener(() => RemoveStatusEffect(null));
 
             //if (PlayerPrefsConfiguration.isTutorialEnabled() == false)
-            {
+            
                 actor.OnHPChange.AddListener(UpdateActorHp);
-                actor.OnIGChange.AddListener(UpdateActorIG);
-            }
+      
             actor.OnHPChange.AddListener(newHP =>
             {
                 if (newHP < actor.HP)
@@ -382,17 +389,20 @@ namespace Ares.Examples
                 actorAnimator.SetBool("isConfused", false);
             //    confusion_Status.SetActive(false);
               
-                //  transform.localScale = new Vector2(1, 1);
-                actor.Abilities[0].Data = abilites[0];
-            //    actor.Abilities[2].Data = abilites[2];
+                ////  transform.localScale = new Vector2(1, 1);
+                //actor.Abilities[0].Data = abilites[0];
+                //actor.Abilities[1].Data = abilites[1];
             }
             else if (actor.afflictionType == AfflictionData.AfflictionType.Slowness)
             {
                 //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
-               
-              //  slowness_Status.SetActive(false);
+
+                //  slowness_Status.SetActive(false);
+              //  DamageNumber damage = new DamageNumber()
+                //actor.Abilities[0].Data = abilites[0];
+                //actor.Abilities[1].Data = abilites[1];
                 actor.nextRoundSpeed = actor.Stats["speed"].baseValue;
-                actorAnimator.SetFloat("speed", 1);
+             //   actorAnimator.SetFloat("speed", 1);
                 SpeedManager.Instance.nextRoundSpeedBars.sortObjects();
             }
             else if (actor.afflictionType == AfflictionData.AfflictionType.Tiredness)
@@ -401,11 +411,50 @@ namespace Ares.Examples
                 
                 //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
                 actorAnimator.SetBool("isTired", false);
-
-                actorAnimator.SetTrigger("Idle");
+                //actor.Abilities[0].Data = abilites[0];
+                //actor.Abilities[1].Data = abilites[1];
+                //   actorAnimator.SetTrigger("Idle");
                 if (actor.HP > 0)
                 {
                     actor.actorInTirednessState = false;
+                }
+            }
+            if (actor.afflictionType == AfflictionData.AfflictionType.Random)
+            {
+                int i = Random.Range(1, 3);
+                if (i == 1)
+                {
+                    //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
+                    actorAnimator.SetBool("isConfused", false);
+                    //    confusion_Status.SetActive(false);
+
+                    //  transform.localScale = new Vector2(1, 1);
+                    //actor.Abilities[0].Data = abilites[0];
+                    //actor.Abilities[1].Data = abilites[1];
+                }
+                else if (i == 2)
+
+                {
+                    //   tiredness_Status.SetActive(false);
+
+                    //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
+                    actorAnimator.SetBool("isTired", false);
+                    //actor.Abilities[0].Data = abilites[0];
+                    //actor.Abilities[1].Data = abilites[1];
+                    if (actor.HP > 0)
+                    {
+                        actor.actorInTirednessState = false;
+                    }
+                }
+                else if (i == 3)
+
+                {
+                    //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
+                    //actor.Abilities[0].Data = abilites[0];
+                    //actor.Abilities[1].Data = abilites[1];
+                    actor.nextRoundSpeed = actor.Stats["speed"].baseValue;
+                 //   actorAnimator.SetFloat("speed", 1);
+                    SpeedManager.Instance.nextRoundSpeedBars.sortObjects();
                 }
             }
             actor.afflictionType = AfflictionData.AfflictionType.None;
@@ -440,19 +489,22 @@ namespace Ares.Examples
             actor.afflictionOnThisActor = affliction.Data;
 
 
-           
+            Vector3 spawnPosition = new Vector3(this.gameObject.transform.position.x, this.gameObject.transform.position.y+3.4f, this.gameObject.transform.position.z);
                 if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Confusion)
             {
                 //confusion_Status.SetActive(true);
                 //tiredness_Status.SetActive(false);
                 //slowness_Status.SetActive(false);
-                actorAnimator.SetBool("isConfused", true);
-
+              actorAnimator.SetBool("isConfused", true);
+                  Debug.Log("isConfused");
                 //transform.localRotation = new Quaternion(1, 1,-1,1);
                 actor.afflictionType = AfflictionData.AfflictionType.Confusion;
 
-               // actor.Abilities[0].Data = confusionAbilities[0];
-               // actor.Abilities[2].Data = confusionAbilities[1];
+
+                DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Confusion");
+
+                // actor.Abilities[0].Data = confusionAbilities[0];
+                // actor.Abilities[2].Data = confusionAbilities[1];
             }
             else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Tiredness)
             {
@@ -462,8 +514,11 @@ namespace Ares.Examples
                 //tiredness_Status.SetActive(true);
                 //slowness_Status.SetActive(false);
                 actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
-
+                Debug.Log("isTired");
                 actorAnimator.SetBool("isTired",true);
+
+                DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Tired");
+
             }
             else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Slowness)
             {
@@ -472,8 +527,10 @@ namespace Ares.Examples
                 //slowness_Status.SetActive(true);
                 actor.afflictionType = AfflictionData.AfflictionType.Slowness;
                 SpeedManager.Instance.ApplySlownessStatusEffect(actor);
+                DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Slowness");
+                Debug.Log("Slowness");
 
-                actorAnimator.SetFloat("speed", .5f);
+                //   actorAnimator.SetFloat("speed", .5f);
             }
 
             if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Random)
@@ -481,11 +538,11 @@ namespace Ares.Examples
                 int i = Random.Range(1, 3);
                 if (i==1)
                 {
-                    //confusion_Status.SetActive(true);
-                    //tiredness_Status.SetActive(false);
-                    //slowness_Status.SetActive(false);
+                    confusion_Status.SetActive(true);
+                    tiredness_Status.SetActive(false);
+                    slowness_Status.SetActive(false);
+                    Debug.Log("isConfused Random");
 
-                    transform.localScale = new Vector2(-1, 1);
                     actor.afflictionType = AfflictionData.AfflictionType.Confusion;
                     actorAnimator.SetBool("isConfused", true);
 
@@ -497,23 +554,26 @@ namespace Ares.Examples
                 {
                     actor.actorInTirednessState = true;
 
-                    //confusion_Status.SetActive(false);
-                    //tiredness_Status.SetActive(true);
-                    //slowness_Status.SetActive(false);
+                    confusion_Status.SetActive(false);
+                    tiredness_Status.SetActive(true);
+                    slowness_Status.SetActive(false);
                     actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
+                    Debug.Log("isTired Random");
 
-                    actorAnimator.SetBool("isTired", true);
+                  actorAnimator.SetBool("isTired", true);
                 }
                 else if (i == 3)
 
                 {
-                    //confusion_Status.SetActive(false);
-                    //tiredness_Status.SetActive(false);
-                    //slowness_Status.SetActive(true);
+                    confusion_Status.SetActive(false);
+                    tiredness_Status.SetActive(false);
+                    slowness_Status.SetActive(true);
+
+                    Debug.Log("Slowness Random");
                     actor.afflictionType = AfflictionData.AfflictionType.Slowness;
                     SpeedManager.Instance.ApplySlownessStatusEffect(actor);
 
-                    actorAnimator.SetFloat("speed", .5f);
+                  //  actorAnimator.SetFloat("speed", .5f);
                 }
             }
         }
@@ -525,14 +585,14 @@ namespace Ares.Examples
         /// </remarks>
         private void LaunchHealingEffect()
         {
-            if (!targetHitEffect)
+            if (targetHitEffect==null)
             {
                 return;
             }
             var effect = Instantiate(targetHitEffect.gameObject);
             effect.transform.position = transform.position;
-            targetHitEffect = null;
-            Destroy(effect, 1);
+           targetHitEffect = null;
+           Destroy(effect, 1);
         }
         /// <summary>Initializes the dialogue arrays for heroes and villains.</summary>
         /// <remarks>
@@ -584,102 +644,7 @@ namespace Ares.Examples
         /// <remarks>
         /// This method updates the hero codex panel with information about the current actor, including their name, class, HP, attack, defense, speed, and special attack. If the current actor is a hero, the panel also displays information about their level and XP. If the current actor is a villain, the panel displays information about their minion spawn chance and special villain ability actions.
         /// </remarks>
-        private void ShowCodex()
-        {
-            GameManager.Instance.heroCodexPanel.ClosePanel();
-           
-            GameManager.Instance.heroCodexPanel.debugText.text = debugString;
-            GameManager.Instance.bigButton.SetActive(true);
-            //            Debug.Log("Panel Opening For "+actor.DisplayName+" Hp "+actor.HP); 
-
-
-            // Time.timeScale = 0;
-            if (hero)
-            {
-                GameManager.Instance.heroCodexPanel.minionSpawnChanceText.text = "";
-
-                GameManager.Instance.heroCodexPanel.attackFormulas.text =
-                    "Regular = " + actor.Abilities[0].Data.Actions[0].powerFormula;
-                 
-
-                // UpdateActorAttackTypeInfo(true);
-                GameManager.Instance.heroCodexPanel.defenceSlider.gameObject.SetActive(true);
-
-                GameManager.Instance.heroCodexPanel.gameObject.SetActive(true);
-                GameManager.Instance.heroCodexPanel.idText.text = heroCharacterData.heroId.ToString();
-                GameManager.Instance.heroCodexPanel.nameText.text = heroCharacterData.characterName.ToString();
-                GameManager.Instance.heroCodexPanel.classText.text = heroCharacterData.characterClass.ToString();
-                GameManager.Instance.heroCodexPanel.hpText.text = "HP Current = " + actor.HP.ToString() + "  MAX = " + actor.MaxHP.ToString();
-                GameManager.Instance.heroCodexPanel.attackText.text = "Attack -  " + actor.Stats["attack"].baseValue.ToString();
-                GameManager.Instance.heroCodexPanel.defenceText.text = "Defense  -  " + actor.Stats["defense"].baseValue.ToString();
-                GameManager.Instance.heroCodexPanel.speedText.text = "Speed  -  " + actor.Stats["speed"].baseValue.ToString();
-                GameManager.Instance.heroCodexPanel.IGText.text = "   -  " + actor.IG.ToString();
-                //GameManager.Instance.heroCodexPanel.specialAttackName.text = heroActor.specialPowerName;
-                //GameManager.Instance.heroCodexPanel.specialAttackDescription.text = heroActor.equipmentDescription
-                //    + " - chances( " + GetStatusEffectHitChanceOfHero(heroActor.heroAbilityAction_SpecialAttack) + "% )";
-
-                GameManager.Instance.heroCodexPanel.hpSlider.maxValue = actor.MaxHP;
-                GameManager.Instance.heroCodexPanel.hpSlider.value = actor.HP;
-
-                GameManager.Instance.heroCodexPanel.attackSlider.value = actor.Stats["attack"].baseValue;
-                GameManager.Instance.heroCodexPanel.defenceSlider.value = actor.Stats["defense"].baseValue;
-                GameManager.Instance.heroCodexPanel.levelText.text = "Level : " + PlayerPrefsConfiguration.GetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId).ToString();
-                GameManager.Instance.heroCodexPanel.xpText.text = "XP : " + PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId).ToString();
-            }
-            else if (villain)
-            {
-                if (isboss)
-                {
-                    float healthPercentage = (float)((float)actor.HP / (float)actor.MaxHP);
-
-                    healthPercentage *= 100;
-                    healthPercentage = (int)healthPercentage;
-
-                    GameManager.Instance.heroCodexPanel.minionSpawnChanceText.text =
-                        "Minion Spawn Chance At HP < " + GetMinionSpawnChance() + "%  -> Current Health % " + healthPercentage;
-                }
-                else
-                {
-                    GameManager.Instance.heroCodexPanel.minionSpawnChanceText.text = "";
-                }
-
-                GameManager.Instance.heroCodexPanel.attackFormulas.text =
-                    "Regular = " + actor.Abilities[0].Data.Actions[0].powerFormula;
- 
-                //   UpdateActorAttackTypeInfo(false);
-                GameManager.Instance.heroCodexPanel.gameObject.SetActive(true);
-                GameManager.Instance.heroCodexPanel.idText.text = villainCharacterData.villainId.ToString();
-                GameManager.Instance.heroCodexPanel.nameText.text = villainCharacterData.villainName.ToString();
-                GameManager.Instance.heroCodexPanel.classText.text = villainCharacterData.villainClass.ToString();
-                GameManager.Instance.heroCodexPanel.hpText.text = "HP Current = " + actor.HP.ToString() + "  MAX = " + actor.MaxHP.ToString();
-                GameManager.Instance.heroCodexPanel.attackText.text = "Attack =  " + actor.Stats["attack"].baseValue.ToString();
-                GameManager.Instance.heroCodexPanel.defenceText.text = "Defense  =  " + actor.Stats["defense"].baseValue.ToString();
-                GameManager.Instance.heroCodexPanel.speedText.text = "Speed  =  " + actor.Stats["speed"].baseValue.ToString();
-                GameManager.Instance.heroCodexPanel.IGText.text = "       -  " + actor.IG.ToString();
-                //GameManager.Instance.heroCodexPanel.specialAttackName.text = villainActor.specialVillainAbilityActions[0].villainAbilityActionName;
-                //GameManager.Instance.heroCodexPanel.specialAttackDescription.text = villainActor.specialVillainAbilityActions[0].villainAbilityActionName +
-                //    " - chances( " + GetStatusEffectHitChanceOfVillain(villainActor.specialVillainAbilityActions) + "% )";
-
-                //if (villainActor.specialVillainAbilityActions.Length > 1)
-                //{
-                //    GameManager.Instance.heroCodexPanel.specialAttackDescription.text += villainActor.specialVillainAbilityActions[1].villainAbilityActionName;
-                //}
-
-                GameManager.Instance.heroCodexPanel.hpSlider.maxValue = actor.MaxHP;
-                GameManager.Instance.heroCodexPanel.hpSlider.value = actor.HP;
-
-
-
-                GameManager.Instance.heroCodexPanel.attackSlider.value = actor.Stats["attack"].baseValue;
-                GameManager.Instance.heroCodexPanel.defenceSlider.gameObject.SetActive(false);
-
-                GameManager.Instance.heroCodexPanel.levelText.text = "";
-                GameManager.Instance.heroCodexPanel.xpText.text = "";
-            }
-            GameManager.Instance.heroCodexPanel.actorComponentHolder = this;
-            GameManager.Instance.heroCodexPanel.setSlider = true;
-        }
-
+      
         /// <summary>Gets the hit chance of a hero's status effect ability.</summary>
         /// <param name="abilityAction">An array of HeroAbilityAction objects representing the hero's abilities.</param>
         /// <returns>The hit chance of the hero's status effect ability as a percentage, or "null" if no status effect ability is found.</returns>
@@ -729,44 +694,33 @@ namespace Ares.Examples
             return "null";
         }
     
-        /// <summary>
-        /// link ig button reference to actor IG
-        /// </summary>
-        private void LinkHeroIgButton()
-        {
-            //count = 3;
-            if (iGBuyButton)
-            {
-                iGBuyButton.onClick.RemoveAllListeners();
-                iGBuyButton.onClick.AddListener(() => { BuyIg(); });
-            }
-        }
-
-        /// <summary>
-        /// IG Button click method to purchase IG
-        /// </summary>
-        public void BuyIg()
-        {
-            actor.GainIG((int)((actor.MaxIG)));
-        }
 
         /// <summary>Updates the current HP of an actor.</summary>
         /// <param name="newHp">The new HP value to set.</param>
         /// <remarks>This method updates the current HP of an actor and saves the new value to the player preferences.</remarks>
         public void UpdateActorHp(int newHp)
         {
+            //int currentHP=PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, actorID, true);
+
+            //int hpChange = newHp - currentHP;
+
+            //if (hpChange > 0)
+            //{
+            //    Vector3 spawnPosition = new Vector3(this.gameObject.transform.position.x, this.gameObject.transform.position.y + 3.4f, this.gameObject.transform.position.z);
+            //    DamageNumber damageNumber = healedAmountText.Spawn(spawnPosition, hpChange);
+            //}
+            //else {
+
+               
+            //        Vector3 spawnPosition = new Vector3(this.gameObject.transform.position.x, this.gameObject.transform.position.y + 3.4f, this.gameObject.transform.position.z);
+            //        DamageNumber damageNumber = takeDamageAmountText.Spawn(spawnPosition, hpChange);
+               
+            //}
             PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, actorID, newHp, true);
         }
 
 
-        /// <summary>Updates the in-game power of an actor.</summary>
-        /// <param name="newIG">The new in-game power value.</param>
-        /// <remarks>This method updates the in-game power of an actor and saves the change to the player preferences.</remarks>
-        public void UpdateActorIG(int newIG)
-        {
-            PlayerPrefsConfiguration.SetIgPowerOfHero(PlayerPrefsConfiguration.currentPlayerId, actorID, newIG, true);
-        }
-
+     
         /// <summary>Displays the actor's entry in battle.</summary>
         /// <remarks>
         /// This method sets the visibility of various UI elements related to the actor's entry in battle, such as the actor's shadow, HP and IG bars, profile image, name text, and type image.

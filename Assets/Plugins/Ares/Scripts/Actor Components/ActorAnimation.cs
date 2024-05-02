@@ -103,7 +103,7 @@ namespace Ares.ActorComponents
             this.allowDefaultAbilityAnimation = allowDefaultAbilityAnimation;
             this.allowDefaultItemAnimation = allowDefaultItemAnimation;
             this.allowDefaultAfflictionAnimation = allowDefaultAfflictionAnimation;
-            this.resetParametersAfterSet = resetParametersAfterSet;
+            this.resetParametersAfterSet = false;
             this.intParameterResetType = intParameterResetType;
             this.intParameterResetValue = intParameterResetValue;
             this.floatParameterResetType = floatParameterResetType;

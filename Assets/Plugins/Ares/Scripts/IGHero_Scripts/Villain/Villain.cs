@@ -304,6 +304,9 @@ namespace Ares.Examples
         }
 
 
+
+
+
         /// <summary>Removes the status effect from the actor.</summary>
         /// <remarks>
         /// This method removes the status effect from the actor and restores their original abilities and stats.
@@ -322,12 +325,13 @@ namespace Ares.Examples
             {
                 //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
 
-                var parentScale = actorComponentHolder.transform.localScale;
-                parentScale.x *= -1;
-                actorComponentHolder.transform.localScale = parentScale;
+                //var parentScale = actorComponentHolder.transform.localScale;
+                //parentScale.x *= -1;
+                //actorComponentHolder.transform.localScale = parentScale;
+                villainAnimator.SetBool("isConfused", true);
 
                 actor.Abilities[0].Data = actorComponentHolder.abilites[0];
-                actor.Abilities[1].Data = actorComponentHolder.abilites[1];
+    //            actor.Abilities[1].Data = actorComponentHolder.abilites[1];
             }
             else if (actor.afflictionType == AfflictionData.AfflictionType.Slowness)
             {
@@ -340,11 +344,54 @@ namespace Ares.Examples
             {
                 //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
 
-                villainAnimator.SetTrigger("Idle");
+                villainAnimator.SetBool("isConfused", true);
 
                 if (actor.HP > 0)
                 {
                     actor.actorInTirednessState = false;
+                }
+            }
+
+
+
+
+            if (actor.afflictionType == AfflictionData.AfflictionType.Random)
+            {
+                int i = Random.Range(1, 3);
+                if (i == 1)
+                {
+                    confusion_Status.SetActive(true);
+                    tiredness_Status.SetActive(false);
+                    slowness_Status.SetActive(false);
+                    villainAnimator.SetBool("isConfused", true);
+
+                    //var parentScale = actorComponentHolder.transform.localScale;
+                    //parentScale.x *= -1;
+                    //actorComponentHolder.transform.localScale = parentScale;
+
+                    actor.afflictionType = AfflictionData.AfflictionType.Confusion;
+                }
+                else if (i == 2)
+
+                {
+                    actor.actorInTirednessState = true;
+
+                    confusion_Status.SetActive(false);
+                    tiredness_Status.SetActive(true);
+                    slowness_Status.SetActive(false);
+                    actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
+
+                    villainAnimator.SetBool("isTired", true);
+                }
+                else if (i == 3)
+
+                {
+                    confusion_Status.SetActive(false);
+                    tiredness_Status.SetActive(false);
+                    slowness_Status.SetActive(true);
+                    actor.afflictionType = AfflictionData.AfflictionType.Slowness;
+                    SpeedManager.Instance.ApplySlownessStatusEffect(actor);
+                    villainAnimator.SetFloat("speed", .5f);
                 }
             }
             actor.afflictionType = AfflictionData.AfflictionType.None;
@@ -392,9 +439,11 @@ namespace Ares.Examples
                 tiredness_Status.SetActive(false);
                 slowness_Status.SetActive(false);
 
-                var parentScale = actorComponentHolder.transform.localScale;
-                parentScale.x *= -1;
-                actorComponentHolder.transform.localScale = parentScale;
+                villainAnimator.SetBool("isConfused",true);
+
+                //var parentScale = actorComponentHolder.transform.localScale;
+                //parentScale.x *= -1;
+                //actorComponentHolder.transform.localScale = parentScale;
 
                 actor.afflictionType = AfflictionData.AfflictionType.Confusion;
 
@@ -408,8 +457,8 @@ namespace Ares.Examples
                 tiredness_Status.SetActive(true);
                 slowness_Status.SetActive(false);
                 actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
+                villainAnimator.SetBool("isTired", true);
 
-                villainAnimator.SetTrigger("Tired");
 
             }
             else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Slowness)
@@ -421,6 +470,46 @@ namespace Ares.Examples
                 SpeedManager.Instance.ApplySlownessStatusEffect(actor);
                 villainAnimator.SetFloat("speed", .5f);
 
+            }
+
+            if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Random)
+            {
+                int i = Random.Range(1, 3);
+                if (i == 1)
+                {
+                    confusion_Status.SetActive(true);
+                    tiredness_Status.SetActive(false);
+                    slowness_Status.SetActive(false);
+                    villainAnimator.SetBool("isConfused", true);
+
+                    //var parentScale = actorComponentHolder.transform.localScale;
+                    //parentScale.x *= -1;
+                    //actorComponentHolder.transform.localScale = parentScale;
+
+                    actor.afflictionType = AfflictionData.AfflictionType.Confusion;
+                }
+                else if (i == 2)
+
+                {
+                    actor.actorInTirednessState = true;
+
+                    confusion_Status.SetActive(false);
+                    tiredness_Status.SetActive(true);
+                    slowness_Status.SetActive(false);
+                    actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
+
+                    villainAnimator.SetBool("isTired", true);
+                }
+                else if (i == 3)
+
+                {
+                    confusion_Status.SetActive(false);
+                    tiredness_Status.SetActive(false);
+                    slowness_Status.SetActive(true);
+                    actor.afflictionType = AfflictionData.AfflictionType.Slowness;
+                    SpeedManager.Instance.ApplySlownessStatusEffect(actor);
+                    villainAnimator.SetFloat("speed", .5f);
+                }
             }
         }
 
