@@ -135,6 +135,9 @@ namespace Ares.Examples
         private List<int> bossMiniVillainParentsIndexes = new List<int>();
 
         [SerializeField] private BattleBackgroundManager battleBackgroundManager;
+
+        [Space]
+        public SwapHero ActorInfoCard;
      
         /// <summary>Initializes the battle scene.</summary>
         /// <remarks>

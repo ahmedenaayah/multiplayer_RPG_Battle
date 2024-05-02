@@ -97,6 +97,22 @@ namespace Ares.Examples
             speed.text = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId).ToString();
         }
 
+        //This Function is Only used to set villain data on actor info cards
+        public void SetVillainData(VillainCharacter villain)
+        {
+            heroId = villain.villainId;
+            heroName.text = villain.villainName;
+            heroImage.sprite = villain.icon;
+            heroClass = villain.actor_Type;
+            SetHpBarProgress();
+            UpdateOutlines();
+            heroDescription.text = villain.abilityDescription;
+
+            attack.text = PlayerPrefsConfiguration.GetAttackStrengthOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId).ToString();
+            defence.text = PlayerPrefsConfiguration.GetDefenceStrengthOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId).ToString();
+            speed.text = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId).ToString();
+        }
+
 
         public void SetHpBarProgress()
         {
