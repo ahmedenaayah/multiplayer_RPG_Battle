@@ -180,28 +180,28 @@ namespace Ares.Examples
         }
 
 
-        /// <summary>Sets the hero class based on a string value.</summary>
-        /// <param name="value">The string value representing the hero class.</param>
-        /// <remarks>The value must be one of the following: "DPS", "HEALER", "MAGE", or "TANK".</remarks>
-        public void SetHeroClass(string value)
-        {
-            if (value == "DPS")
-            {
-                heroClass = HeroClass.DPS;
-            }
-            else if (value == "HEALER")
-            {
-                heroClass = HeroClass.Healer;
-            }
-            else if (value == "MAGE")
-            {
-                heroClass = HeroClass.Mage;
-            }
-            else if (value == "TANK")
-            {
-                heroClass = HeroClass.Tank;
-            }
-        }
+        ///// <summary>Sets the hero class based on a string value.</summary>
+        ///// <param name="value">The string value representing the hero class.</param>
+        ///// <remarks>The value must be one of the following: "DPS", "HEALER", "MAGE", or "TANK".</remarks>
+        //public void SetHeroClass(string value)
+        //{
+        //    if (value == "DPS")
+        //    {
+        //        heroClass = HeroClass.DPS;
+        //    }
+        //    else if (value == "HEALER")
+        //    {
+        //        heroClass = HeroClass.Healer;
+        //    }
+        //    else if (value == "MAGE")
+        //    {
+        //        heroClass = HeroClass.Mage;
+        //    }
+        //    else if (value == "TANK")
+        //    {
+        //        heroClass = HeroClass.Tank;
+        //    }
+        //}
 
 
         /// <summary>Sets the hero type based on the given string value.</summary>
@@ -209,17 +209,17 @@ namespace Ares.Examples
         /// <remarks>The value must be one of the following: "ANTIBODY", "TOXIN", or "GRANULE".</remarks>
         public void SetHeroType(string value)
         {
-            if (value == "ANTIBODY")
+            if (value == "Healer")
             {
-                heroType = HeroType.Antibody;
+                actorType = ActorTypeMap.ActorType.Healer;
             }
-            else if (value == "TOXIN")
+            else if (value == "Mage")
             {
-                heroType = HeroType.Toxin;
+                actorType = ActorTypeMap.ActorType.Mage;
             }
-            else if (value == "GRANULE")
+            else if (value == "Warrior")
             {
-                heroType = HeroType.Granule;
+                actorType = ActorTypeMap.ActorType.Warrior;
             }
         }
 
@@ -241,8 +241,9 @@ namespace Ares.Examples
             if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)
             {
                 //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
+                heroAnimator.SetBool("isConfused", false);
 
-                transform.localScale = new Vector2(1, 1);
+                //   transform.localScale = new Vector2(1, 1);
                 actor.Abilities[0].Data = actorComponentHolder.abilites[0];
                 actor.Abilities[2].Data = actorComponentHolder.abilites[2];
             }
@@ -257,8 +258,8 @@ namespace Ares.Examples
             else if (actor.afflictionType == AfflictionData.AfflictionType.Tiredness)
             {
                 //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
+                heroAnimator.SetBool("isTired", false);
 
-                heroAnimator.SetTrigger("Idle");
                 if (actor.HP > 0)
                 {
                     actor.actorInTirednessState = false;
@@ -306,11 +307,14 @@ namespace Ares.Examples
                 confusion_Status.SetActive(true);
                 tiredness_Status.SetActive(false);
                 slowness_Status.SetActive(false);
+                heroAnimator.SetBool("isConfused", true);
 
-                transform.localScale = new Vector2(-1, 1);
+                Debug.Log("isConfused");
+
+                //  transform.localScale = new Vector2(-1, 1);
                 actor.afflictionType = AfflictionData.AfflictionType.Confusion;
 
-              
+
             }
             else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Tiredness)
             {
@@ -321,7 +325,7 @@ namespace Ares.Examples
                 slowness_Status.SetActive(false);
                 actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
 
-                heroAnimator.SetTrigger("Sleep");
+                heroAnimator.SetBool("isTired", true);
             }
             else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Slowness)
             {
@@ -333,6 +337,46 @@ namespace Ares.Examples
 
                 heroAnimator.SetFloat("speed", .5f);
             }
+            if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Random)
+            {
+                int i = Random.Range(1, 3);
+                if (i == 1)
+                {
+                    confusion_Status.SetActive(true);
+                    tiredness_Status.SetActive(false);
+                    slowness_Status.SetActive(false);
+
+                    actor.afflictionType = AfflictionData.AfflictionType.Confusion;
+                    heroAnimator.SetBool("isConfused", true);
+
+                    // actor.Abilities[0].Data = confusionAbilities[0];
+                    // actor.Abilities[2].Data = confusionAbilities[1];
+                }
+                else if (i == 2)
+
+                {
+                    actor.actorInTirednessState = true;
+
+                    confusion_Status.SetActive(false);
+                    tiredness_Status.SetActive(true);
+                    slowness_Status.SetActive(false);
+                    actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
+
+                    heroAnimator.SetBool("isTired", true);
+                }
+                else if (i == 3)
+
+                {
+                    confusion_Status.SetActive(false);
+                    tiredness_Status.SetActive(false);
+                    slowness_Status.SetActive(true);
+                    actor.afflictionType = AfflictionData.AfflictionType.Slowness;
+                    SpeedManager.Instance.ApplySlownessStatusEffect(actor);
+
+                    heroAnimator.SetFloat("speed", .5f);
+                }
+            }
+
         }
 
 
@@ -340,10 +384,10 @@ namespace Ares.Examples
         /// <remarks>
         /// This method calls the BuyIg method of the actor component holder to fill the in-game currency.
         /// </remarks>
-        public void FillIg()
-        {
-            actorComponentHolder.BuyIg();
-        }
+        //public void FillIg()
+        //{
+        //    actorComponentHolder.BuyIg();
+        //}
 
 
         /// <summary>Updates the current HP of an actor.</summary>

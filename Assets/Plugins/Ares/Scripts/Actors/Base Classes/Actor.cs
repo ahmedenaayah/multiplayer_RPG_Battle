@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using Ares.Extensions;
+using DamageNumbersPro;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -449,6 +450,11 @@ namespace Ares
 
             HP -= Mathf.Max(0, power);
 
+            Vector3 spawnPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y + 4f, actorComponentHolder.gameObject.transform.position.z);
+            DamageNumber damageNumber = actorComponentHolder.takeDamageAmountText.Spawn(spawnPosition,"-"+ Mathf.Max(0, power));
+
+
+
             actorComponentHolder.debugString = debugString;
 
             if (actorComponentHolder.heroDefend)
@@ -468,6 +474,12 @@ namespace Ares
             int oldHP = HP;
 
             HP += Mathf.Max(0, power);
+
+
+     
+
+                Vector3 spawnPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y + 4f, actorComponentHolder.gameObject.transform.position.z);
+                DamageNumber damageNumber = actorComponentHolder.healedAmountText.Spawn(spawnPosition,"+"+ Mathf.Max(0, power));
 
             return HP - oldHP;
         }
