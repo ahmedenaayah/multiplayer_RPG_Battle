@@ -47,7 +47,7 @@ namespace Ares.Examples
         /// </remarks>
         public void SetCurrentActorArrow()
         {
-             var hasCurrentActorInBars = false;
+            var hasCurrentActorInBars = false;
 
             for (int i = 0; i < nextRoundSpeedIconTransforms.Count; i++)
             {
