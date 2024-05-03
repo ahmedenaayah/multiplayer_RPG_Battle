@@ -7,13 +7,15 @@ public class BattleBackground : MonoBehaviour
 {
     public Image background;
 
-    public Vector3 heroPosition1;
-    public Vector3 heroPosition2;
-    public Vector3 heroPosition3;
+    [Space]
+
+    public Transform heroPosition_1;
+    public Transform heroPosition_2;
+    public Transform heroPosition_3;
 
     [Space]
 
-    public Vector3 villainPosition1;
-    public Vector3 villainPosition2;
-    public Vector3 villainPosition3;
+    public Transform villainPosition_1;
+    public Transform villainPosition_2;
+    public Transform villainPosition_3;
 }

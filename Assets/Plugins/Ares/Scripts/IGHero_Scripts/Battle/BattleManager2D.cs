@@ -94,6 +94,7 @@ namespace Ares.Examples
         [SerializeField] private Image targetsMask;
         [SerializeField] private Image itemsMask;
         [SerializeField] private Image swapHeroMask;
+        [SerializeField] private Image actorInfoCardMask;
         [SerializeField] private Image endBattleOverlay;
         [SerializeField] private Text endBattleText;
         [SerializeField, Header("UI Controls")] private float eventTextScrollSpeed;
@@ -138,7 +139,6 @@ namespace Ares.Examples
 
         [Space]
         [SerializeField] private SwapHero actorInfoCard;
-        [SerializeField] private Transform actorInfoCardParent; 
      
         /// <summary>Initializes the battle scene.</summary>
         /// <remarks>
@@ -345,8 +345,10 @@ namespace Ares.Examples
         {
             actorInfoCard.SetHeroData(hero);
 
+            actorInfoCardMask.gameObject.SetActive(true);
+
             StartCoroutine(CRTweenImageFill(abilitiesMask, abilitiesMask.fillAmount, 0f, 0.2f));
-            StartCoroutine(CRTweenImageFill(actorInfoCardParent.GetComponent<Image>(), 0f, 1f, 0.2f));
+            StartCoroutine(CRTweenImageFill(actorInfoCardMask, 0f, 1f, 0.2f));
             StartCoroutine(CRRotateRectTransformY(backButton.transform as RectTransform, 0, 0.2f, 0.2f));
         }
 
@@ -354,8 +356,10 @@ namespace Ares.Examples
         {
             actorInfoCard.SetVillainData(villain);
 
+            actorInfoCardMask.gameObject.SetActive(true);
+
             StartCoroutine(CRTweenImageFill(abilitiesMask, abilitiesMask.fillAmount, 0f, 0.2f));
-            StartCoroutine(CRTweenImageFill(actorInfoCardParent.GetComponent<Image>(), 0f, 1f, 0.2f));
+            StartCoroutine(CRTweenImageFill(actorInfoCardMask, 0f, 1f, 0.2f));
             StartCoroutine(CRRotateRectTransformY(backButton.transform as RectTransform, 0, 0.2f, 0.2f));
         }
 
@@ -1408,20 +1412,10 @@ namespace Ares.Examples
 
 
             targetsMask.gameObject.SetActive(false);
-
-
-
             itemsMask.gameObject.SetActive(false);
-
-
-
-
-
             abilitiesMask.gameObject.SetActive(true);
-
             swapHeroMask.gameObject.SetActive(false);
-
-
+            actorInfoCardMask.gameObject.SetActive(false);
 
             StartCoroutine(CRTweenImageFill(abilitiesMask, 0f, 1f, 0.2f));
 
@@ -2635,10 +2629,6 @@ namespace Ares.Examples
             var parent = heroesParent[index];
             var hero = Instantiate(heroCharacterData.charaterPrefab, parent);
 
-            var actorAnchor = parent.GetComponent<AnchorGameObject>();
-            actorAnchor.anchorOffset = battleBackgroundManager.GetHeroNewPosition(index);
-            battleBackgroundManager.heroAnchor[index] = actorAnchor;
-
             // Resources.UnloadAsset(heroPrefab);
 
             actorComponentHolder.actorSpriteRenderer = hero.GetComponent<SpriteRenderer>();
@@ -3043,9 +3033,6 @@ namespace Ares.Examples
 
                     actorComponentHolder.isboss = false;
 
-                    var actorAnchor = villainsParent[i].GetComponent<AnchorGameObject>();
-                    actorAnchor.anchorOffset = battleBackgroundManager.GetVillainNewPosition(i);
-                    battleBackgroundManager.villainAnchor[i] = actorAnchor;
                 }
                 else if (launchBossMiniVillains)
                 {
@@ -3552,9 +3539,7 @@ namespace Ares.Examples
             StartCoroutine(CRTweenImageFill(itemsMask, itemsMask.fillAmount, 0f, 0.2f));
             StartCoroutine(CRTweenImageFill(swapHeroMask, swapHeroMask.fillAmount, 0f, 0.2f));
             StartCoroutine(CRTweenImageFill(targetsMask, targetsMask.fillAmount, 0f, 0.2f));
-
-            var actorInforCardMask = actorInfoCardParent.GetComponent<Image>();
-            StartCoroutine(CRTweenImageFill(actorInforCardMask, actorInforCardMask.fillAmount, 0f, 0.2f));
+            StartCoroutine(CRTweenImageFill(actorInfoCardMask, actorInfoCardMask.fillAmount, 0f, 0.2f));
 
             yield return new WaitForSeconds(0.2f);
             onComplete();
