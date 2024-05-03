@@ -3674,7 +3674,6 @@ namespace Ares.Examples
             }
             else if (playerWon)
             {
-                HeroLevelAndXpUpgrade();
 
                 GameManager.Instance.recievedItemsIds.Add(6); // Add Revive Item To Collecte Reward Screen  
 
@@ -3774,69 +3773,53 @@ namespace Ares.Examples
         /// If a hero's XP exceeds the XP threshold for the next level, the hero's level is increased and the XP threshold is updated.
         /// The hero's stats update status is set to true if the hero's level has increased.
         /// </remarks>
-        private void HeroLevelAndXpUpgrade()
+        ///
+        public static int CalculateXPForLevel(int level, double baseXP, double incrementFactor)
         {
-            var average = (int)GetAverageOfAllHeroesCharacterLevel();
-            var stageLevel = PlayerPrefsConfiguration.GetCurrentStageLevelId(PlayerPrefsConfiguration.currentPlayerId);
+         
 
-            foreach (var villain in GameManager.Instance.VillainParticipatedIds)
+            // Calculate XP required for the given level using the formula
+            return (int)(baseXP * System.Math.Pow(1 + incrementFactor, level - 1));
+        }
+
+        public void HeroLevelAndXpUpgrade(Actor heroActor,int heroID, int xpIncrease)
+        {
+            //   var average = (int)GetAverageOfAllHeroesCharacterLevel();
+            var heroLevel = PlayerPrefsConfiguration.GetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroID);
+            int xp_threshold = PlayerPrefsConfiguration.GetNextXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId,heroID);
+            int current_xp = PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID);
+            double next_xp_threshold=0;
+
+            Debug.Log("HeroLevelAndXpUpgrade");
+
+            if ((current_xp + xpIncrease) > xp_threshold)
             {
-                print(stageLevel + " <- stageLevel   average->  " + average + "  ");
+                double baseXP = PlayerPrefsConfiguration.GetPreviousXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID);  // Base XP for Level 1
+                double incrementFactor = 0.25;  // Increment factor of 25%
+                next_xp_threshold = CalculateXPForLevel(heroLevel, baseXP, incrementFactor);
 
-                if (PlayerPrefsConfiguration.isBossBattleEnabled())
-                {
-                    GameManager.Instance.xpToRewardAtTheEndOfBattle += (10 * stageLevel + average) * 7;
+                Debug.Log("next_xp_threshold"+ next_xp_threshold);
+                PlayerPrefsConfiguration.SetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID, current_xp+xpIncrease);
+                PlayerPrefsConfiguration.SetPreviousXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID, (int)next_xp_threshold);
+                PlayerPrefsConfiguration.SetNextXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID,(int)next_xp_threshold);
+                PlayerPrefsConfiguration.SetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroID,heroLevel+1);
+                UpdateHeroStats(heroActor,heroID);
+                SetBattlePlayerPref(false);
 
-                }
-                else
-                {
-                    GameManager.Instance.xpToRewardAtTheEndOfBattle += 10 * stageLevel + average;
+                heroActor.actorComponentHolder.actorAnimator.SetTrigger("LevelUpgrade");
 
-                }
-                print(" Final XP   " + GameManager.Instance.xpToRewardAtTheEndOfBattle + "  ");
-
-
-                //                Debug.LogError(average + " .. aver + " + GameManager.Instance.xpToRewardAtTheEndOfBattle + " .. stage .. " + PlayerPrefsConfiguration.GetCurrentStageLevelId(PlayerPrefsConfiguration.currentPlayerId));
-
+          
+                Debug.Log("after level up GetCurrentXpOfHero" + PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID));
             }
-            foreach (var heroId in GameManager.Instance.HeroParticipatedIds)    // Hero Participated in the battle 
+            else
             {
-                if (PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId.actorID, true) > 0) // HP of heroes should not be less than or equal to zero 
-                {
-                    var heroLevel = PlayerPrefsConfiguration.GetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroId.actorID);
-                    var XPThreshold = 5 * ((heroLevel + 1) * (heroLevel + 1)) - (5 * (heroLevel + 1));
-
-                    var previousLevel = heroLevel;
-                    // print(heroId.name + " old level   - " + previousLevel);
-
-                    var heroXp = PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId.actorID);
-                    heroXp += GameManager.Instance.xpToRewardAtTheEndOfBattle;
-                    PlayerPrefsConfiguration.SetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId.actorID, heroXp);
-
-                    //   Debug.LogError(heroId + " <-id hero level " + heroLevel + " .. xpThresold " + XPThreshold + "  .. hero xp " + heroXp);
-                    while (heroXp >= XPThreshold)
-                    {
-                        PlayerPrefsConfiguration.SetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroId.actorID, ++heroLevel);
-                        XPThreshold = 5 * ((heroLevel + 1) * (heroLevel + 1)) - (5 * (heroLevel + 1));
-
-                    }
-                    var newHeroLevel = PlayerPrefsConfiguration.GetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroId.actorID);
-
-                    PlayerPrefsConfiguration.SetHeroStatsUpdateStatus(heroId.actorID,
-                        previousLevel != newHeroLevel);
-
-                    // print(heroId.name + "  level   - " + previousLevel + "  matching  " + newHeroLevel+" stats "+
-                    //    PlayerPrefsConfiguration.GetHeroStatsUpdateStatus(heroId.heroId));
-
-                    // Debug.LogError(heroId + " after calculation XP " + heroXp + " after calculation LEVEL " + heroLevel);
-                }
+                PlayerPrefsConfiguration.SetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID, current_xp + xpIncrease);
+                Debug.Log("Just XP upgrade GetCurrentXpOfHero"+PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId,heroID));
             }
+                    
+           
+         //   PlayerPrefsConfiguration.SetHeroStatsUpdateStatus(heroID, previousLevel != newHeroLevel);
 
-
-            UpdateHeroStats();
-
-
-            SetBattlePlayerPref(false);
             // UpdateVillainStats();
         }
 
@@ -3845,45 +3828,52 @@ namespace Ares.Examples
         /// The stats of a hero are updated if the hero is still alive and if the hero's stats have not been updated yet.
         /// The updated stats are calculated by adding 5% of the current value to the current value.
         /// </remarks>
-        private void UpdateHeroStats()
+        private void UpdateHeroStats(Actor heroActor,int heroID)
         {
-            foreach (var hero in GameManager.Instance.HeroParticipatedIds)    // Hero Participated in the battle 
-            {
-                var playerId = PlayerPrefsConfiguration.currentPlayerId;
+
+            var playerId = PlayerPrefsConfiguration.currentPlayerId;
 
 
-                if (PlayerPrefsConfiguration.GetCurrentHpOfHero(playerId, hero.actorID, true) > 0) // HP of heroes should not be less than or equal to zero 
-                {
-
-                    if (PlayerPrefsConfiguration.GetHeroStatsUpdateStatus(hero.actorID) == true)
-                    {
-                        var currHp = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(playerId, hero.actorID);
-                        //   var currIG = PlayerPrefsConfiguration.GetIgPowerOfHero(playerId, hero.heroId);
-
-                        var currAttackStrength = PlayerPrefsConfiguration.GetAttackStrengthOfHero(playerId, hero.actorID);
-                        var currDefenseStrength = PlayerPrefsConfiguration.GetDefenceStrengthOfHero(playerId, hero.actorID);
-                        var currSpeed = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(playerId, hero.actorID, true);
-
-                        //Stat = 0.20 * previous_stat + previous_stat 
-
-                        var multiplier = 0.05f;
 
 
-                        currHp = (int)Mathf.Round(multiplier * currHp + currHp);
+            var currHp = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(playerId, heroID);
+            //   var currIG = PlayerPrefsConfiguration.GetIgPowerOfHero(playerId, hero.heroId);
 
-                        currAttackStrength = (int)Mathf.Round(multiplier * currAttackStrength + currAttackStrength);
-                        currDefenseStrength = (int)Mathf.Round(multiplier * currDefenseStrength + currDefenseStrength);
-                        currSpeed = (int)Mathf.Round(multiplier * currSpeed + currSpeed);
+            var currAttackStrength = PlayerPrefsConfiguration.GetAttackStrengthOfHero(playerId, heroID);
+            var currDefenseStrength = PlayerPrefsConfiguration.GetDefenceStrengthOfHero(playerId, heroID);
+            var currSpeed = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(playerId, heroID, true);
 
-                        PlayerPrefsConfiguration.SetCurrentMaxHpOfHero(playerId, hero.actorID, currHp);
+            //Stat = 0.20 * previous_stat + previous_stat 
 
-                        PlayerPrefsConfiguration.SetAttackStrengthOfHero(playerId, hero.actorID, currAttackStrength);
-                        PlayerPrefsConfiguration.SetDefenceStrengthOfHero(playerId, hero.actorID, currDefenseStrength);
-                        PlayerPrefsConfiguration.SetCurrentSpeedOfHero(playerId, hero.actorID, currSpeed, true);
-                    }
-                }
-            }
+            var multiplier = 0.25f;
+
+            var increasedHp = (int)Mathf.Round(multiplier * currHp + currHp);
+            var increasedAttackStrength = (int)Mathf.Round(multiplier * currAttackStrength + currAttackStrength);
+            var increasedDefenseStrength = (int)Mathf.Round(multiplier * currDefenseStrength + currDefenseStrength);
+            var increasedSpeed = (int)Mathf.Round(multiplier * currSpeed + currSpeed);
+
+
+            currHp = (int)Mathf.Round(multiplier * currHp + currHp);
+
+            currAttackStrength = (int)Mathf.Round(multiplier * currAttackStrength + currAttackStrength);
+            currDefenseStrength = (int)Mathf.Round(multiplier * currDefenseStrength + currDefenseStrength);
+            currSpeed = (int)Mathf.Round(multiplier * currSpeed + currSpeed);
+
+
+
+            PlayerPrefsConfiguration.SetCurrentMaxHpOfHero(playerId, heroID, currHp);
+            PlayerPrefsConfiguration.SetAttackStrengthOfHero(playerId, heroID, currAttackStrength);
+            PlayerPrefsConfiguration.SetDefenceStrengthOfHero(playerId, heroID, currDefenseStrength);
+            PlayerPrefsConfiguration.SetCurrentSpeedOfHero(playerId, heroID, currSpeed, true);
+
+
+            heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x-0.1f, heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "HP +"+ increasedHp);
+            heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x , heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "Attack Strength +" + increasedAttackStrength);
+            heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x + 0.1f, heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "Defense +" + increasedDefenseStrength);
+            heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x + 0.2f, heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "Speed +" + increasedSpeed);
+
         }
+
 
         /// <summary>Updates the stats of the villains based on the current stage level and the average level of the participating hero characters.</summary>
         /// <remarks>

@@ -666,6 +666,12 @@ namespace Ares.Examples
                 PlayerPrefsConfiguration.SetAttackStrengthOfHero(playerID, heroID, (int)heroesData.data[i].strength);
                 PlayerPrefsConfiguration.SetDefenceStrengthOfHero(playerID, heroID, heroesData.data[i].maxHP);
                 PlayerPrefsConfiguration.SetCurrentSpeedOfHero(playerID, heroID,(int)heroesData.data[i].speed);
+
+                PlayerPrefsConfiguration.SetCurrentXpOfHero(playerID, heroID, 1);
+                PlayerPrefsConfiguration.SetPreviousXpThresholdOfHero(playerID, heroID, 1);
+                PlayerPrefsConfiguration.SetNextXpThresholdOfHero(playerID, heroID, 5);
+                PlayerPrefsConfiguration.SetHeroUpgradeLevel(playerID, heroID,1);
+
             }
         }
         private List<string> ParseCSVRow(string r)

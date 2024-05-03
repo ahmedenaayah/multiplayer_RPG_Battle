@@ -905,11 +905,22 @@ namespace Ares.Examples
                     OnHeroSwapExitHidePopUp();
                     DelaySetOff();
                 }
+                Debug.Log("Hero GetCurrentXpOfHero" + PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, actor.ActorID));
 
             }
             else
             {
                 yield return new WaitForSeconds(1);
+
+
+                Actor heroToIncreaseXP = battleManager.battle.GetCurrentActor();
+
+                Debug.Log("before update Hero GetCurrentXpOfHero" + PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroToIncreaseXP.ActorID));
+                Debug.Log("reward xp " + villainCharacterData.reward_XP);
+
+                battleManager.HeroLevelAndXpUpgrade(heroToIncreaseXP, heroToIncreaseXP.ActorID,villainCharacterData.reward_XP);
+
+                Debug.Log("after update Hero GetCurrentXpOfHero" + PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroToIncreaseXP.ActorID));
 
                 //as we dont need revive item on villain exit    GameManager.Instance.recievedItemsIds.Add(6); // Add Revive Item To Collecte Reward Screen 
                 DelaySetOff();
