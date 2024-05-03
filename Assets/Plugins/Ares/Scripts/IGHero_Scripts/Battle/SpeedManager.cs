@@ -56,18 +56,16 @@ namespace Ares.Examples
                         var actorComponentHolder = battle.queuedActors[i].actorComponentHolder;
 
                         currentRoundSpeedBars.nextRoundSpeed[i].actorImage.sprite = actorComponentHolder.hero ? actorComponentHolder.heroCharacterData.icon : actorComponentHolder.villainCharacterData.icon;
-                        var actorInfoCard = currentRoundSpeedBars.battleManager2D.ActorInfoCard;
+                        var battleManager = currentRoundSpeedBars.battleManager2D;
                         currentRoundSpeedBars.nextRoundSpeed[i].button.onClick.RemoveAllListeners();
                         if(actorComponentHolder.hero)
                         {
-                            currentRoundSpeedBars.nextRoundSpeed[i].button.onClick.AddListener(() => actorInfoCard.SetHeroData(actorComponentHolder.heroCharacterData));
+                            currentRoundSpeedBars.nextRoundSpeed[i].button.onClick.AddListener(() => battleManager.ActorInfoButtonListner_Hero(actorComponentHolder.heroCharacterData));
                         }
                         else
                         {
-                            currentRoundSpeedBars.nextRoundSpeed[i].button.onClick.AddListener(() => actorInfoCard.SetVillainData(actorComponentHolder.villainCharacterData));
+                            currentRoundSpeedBars.nextRoundSpeed[i].button.onClick.AddListener(() => battleManager.ActorInfoButtonListner_Villain(actorComponentHolder.villainCharacterData));
                         }
-                        currentRoundSpeedBars.nextRoundSpeed[i].button.onClick.AddListener(() => actorInfoCard.transform.parent.gameObject.SetActive(true));
-
                         currentRoundSpeedBars.nextRoundSpeed[i].actorId = actorComponentHolder.actorID;
                         currentRoundSpeedBars.nextRoundSpeed[i].actor = battle.queuedActors[i];
                         currentRoundSpeedBars.nextRoundSpeed[i].name = battle.queuedActors[i].DisplayName + " Bar";

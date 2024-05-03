@@ -137,7 +137,8 @@ namespace Ares.Examples
         [SerializeField] private BattleBackgroundManager battleBackgroundManager;
 
         [Space]
-        public SwapHero ActorInfoCard;
+        [SerializeField] private SwapHero actorInfoCard;
+        [SerializeField] private Transform actorInfoCardParent; 
      
         /// <summary>Initializes the battle scene.</summary>
         /// <remarks>
@@ -339,6 +340,25 @@ namespace Ares.Examples
 
 
         }
+
+        public void ActorInfoButtonListner_Hero(Character hero)
+        {
+            actorInfoCard.SetHeroData(hero);
+
+            StartCoroutine(CRTweenImageFill(abilitiesMask, abilitiesMask.fillAmount, 0f, 0.2f));
+            StartCoroutine(CRTweenImageFill(actorInfoCardParent.GetComponent<Image>(), 0f, 1f, 0.2f));
+            StartCoroutine(CRRotateRectTransformY(backButton.transform as RectTransform, 0, 0.2f, 0.2f));
+        }
+
+        public void ActorInfoButtonListner_Villain(VillainCharacter villain)
+        {
+            actorInfoCard.SetVillainData(villain);
+
+            StartCoroutine(CRTweenImageFill(abilitiesMask, abilitiesMask.fillAmount, 0f, 0.2f));
+            StartCoroutine(CRTweenImageFill(actorInfoCardParent.GetComponent<Image>(), 0f, 1f, 0.2f));
+            StartCoroutine(CRRotateRectTransformY(backButton.transform as RectTransform, 0, 0.2f, 0.2f));
+        }
+
 
         /// <summary>Plays the appropriate battle music based on whether it's a boss battle or not.</summary>
         /// <remarks>
@@ -2536,7 +2556,7 @@ namespace Ares.Examples
             }
 
             swapHeroMask.gameObject.SetActive(false);
-            StartCoroutine(CRTweenImageFill(swapHeroMask, 1f, 0f, 0));
+            StartCoroutine(CRTweenImageFill(swapHeroMask, 1f, 0f, 0.2f));
 
             StartCoroutine(CRRotateRectTransformY(backButton.transform as RectTransform, 90f, 0, 0));
 
@@ -3531,8 +3551,11 @@ namespace Ares.Examples
         {
             StartCoroutine(CRTweenImageFill(itemsMask, itemsMask.fillAmount, 0f, 0.2f));
             StartCoroutine(CRTweenImageFill(swapHeroMask, swapHeroMask.fillAmount, 0f, 0.2f));
+            StartCoroutine(CRTweenImageFill(targetsMask, targetsMask.fillAmount, 0f, 0.2f));
 
-            StartCoroutine(CRTweenImageFill(targetsMask, 1f, 0f, 0.2f));
+            var actorInforCardMask = actorInfoCardParent.GetComponent<Image>();
+            StartCoroutine(CRTweenImageFill(actorInforCardMask, actorInforCardMask.fillAmount, 0f, 0.2f));
+
             yield return new WaitForSeconds(0.2f);
             onComplete();
         }

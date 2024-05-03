@@ -139,8 +139,6 @@ public class TargetSelectionCard : MonoBehaviour
     }
     public void SetDataForHero(Character hero)
     {
-        print("ffffffffff");
-
         ActorName.text = hero.characterName;
         ActorImage.sprite = hero.icon;
         actorClass = hero.actor_Type;
