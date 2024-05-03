@@ -3671,7 +3671,6 @@ namespace Ares.Examples
             }
             else if (playerWon)
             {
-                HeroLevelAndXpUpgrade();
 
                 GameManager.Instance.recievedItemsIds.Add(6); // Add Revive Item To Collecte Reward Screen  
 

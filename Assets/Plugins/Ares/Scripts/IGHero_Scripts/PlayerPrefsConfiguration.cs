@@ -118,7 +118,7 @@ public class PlayerPrefsConfiguration : MonoBehaviour
 
     private static string[] stageLevels = { Strings.BUS_STOP_LEVEL, Strings.LUNCH_ROOM_LEVEL, Strings.PLAY_GROUND_LEVEL, Strings.WATER_PARK_LEVEL };
 
-    private static string VILLAIN_INDEX_COUNT = "villain_index_count";
+    private static string VILLAIN_INDEX_COUNT = "Enemy_index_count";
 
     private static string music_volume = "music_volume";
     private static string sfx_volume = "sfx_volume";
