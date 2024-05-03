@@ -32,7 +32,7 @@ public class HomeSceneManager : MonoBehaviour
     }
     public void SetCoins()
     {
-        var coins = PlayerPrefsConfiguration.GetUserCoins();
+        var coins = PlayerPrefsConfiguration.GetCoins(PlayerPrefsConfiguration.currentPlayerId);
         foreach (var coinText in coinsText)
         {
             coinText.text = coins.ToString();
@@ -40,7 +40,7 @@ public class HomeSceneManager : MonoBehaviour
     }
     public void SetGems()
     {
-        var gems = PlayerPrefsConfiguration.GetUserGems();
+        var gems = PlayerPrefsConfiguration.GetGems(PlayerPrefsConfiguration.currentPlayerId);
         foreach (var gemText in gemsText)
         {
             gemText.text = gems.ToString();

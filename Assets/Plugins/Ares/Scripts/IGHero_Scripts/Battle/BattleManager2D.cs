@@ -10,6 +10,7 @@ using TMPro;
 using log4net.Core;
 //using System.Security.Policy;
 using UnityEditor.Graphs;
+using DamageNumbersPro;
 
 namespace Ares.Examples
 {
@@ -139,7 +140,10 @@ namespace Ares.Examples
 
         [Space]
         [SerializeField] private SwapHero actorInfoCard;
-     
+
+        public DamageNumber coinsText;
+        public DamageNumber gemsText;
+
         /// <summary>Initializes the battle scene.</summary>
         /// <remarks>
         /// This method sets up the battle scene by configuring various UI elements and game objects.
@@ -250,6 +254,10 @@ namespace Ares.Examples
 
             SetUpStatusTextCallbacks(battle);
             battle.OnActorHasGivenAllNeededInput.AddListener(OnActorHasGivenAllNeededInput);
+
+
+            coinsText.number = PlayerPrefsConfiguration.GetCoins(PlayerPrefsConfiguration.currentPlayerId);
+            gemsText.number = PlayerPrefsConfiguration.GetGems(PlayerPrefsConfiguration.currentPlayerId);
 
             //Set up groups, actors and actor event listeners
 

@@ -41,8 +41,8 @@ public class LevelManager : MonoBehaviour
                 currentWorldIndex = 0;
                 curentWorld = heroesData.data[currentWorldIndex].world;
                 PlayerPrefsConfiguration.SetCurrentWorldID(1);
-                PlayerPrefsConfiguration.SetUserCoins(300);
-                PlayerPrefsConfiguration.SetUserGems(300);
+                PlayerPrefsConfiguration.SetCoins(PlayerPrefsConfiguration.currentPlayerId,300);
+                PlayerPrefsConfiguration.SetGems(PlayerPrefsConfiguration.currentPlayerId,300);
 
                 for (int i = 1; i <= heroesData.consumable_Items.Count; i++)
                 {

@@ -130,6 +130,10 @@ public class PlayerPrefsConfiguration : MonoBehaviour
 
     private const string IsTeamAccomlishedName = "teamAccomplished";
 
+    static string coins = "user_coins";
+    static string gems = "user_gems";
+
+
     private static string GetCopySourceProfileName(int profileId)
     {
         return copyProfileId + profileId.ToString();
@@ -1639,6 +1643,26 @@ public class PlayerPrefsConfiguration : MonoBehaviour
         return value;
     }
 
+
+    public static void SetCoins(int playerID, int coins)
+    {
+        PlayerPrefs.SetInt(PlayerPrefsConfiguration.coins, coins);
+    }
+    public static int GetCoins(int playerID )
+    {
+        return PlayerPrefs.GetInt(coins);
+    }
+
+
+    public static void SetGems(int playerID, int gems)
+    {
+        PlayerPrefs.SetInt(PlayerPrefsConfiguration.gems, gems);
+    }
+    public static int GetGems(int playerID)
+    {
+        return PlayerPrefs.GetInt(gems);
+    }
+
     public static void Set_IsBattleToMap(bool transition)
     {
         var value = transition == false ? 0 : 1;
@@ -1813,24 +1837,5 @@ public class PlayerPrefsConfiguration : MonoBehaviour
         return heroesIDs.Distinct().ToArray();
     }
 
-    static  string userCoins = "user_coins";
-    public static void SetUserCoins(int coins)
-    {
-        PlayerPrefs.SetInt(userCoins, coins);
-    }
-    public static int GetUserCoins()
-    {
-       return PlayerPrefs.GetInt(userCoins);
-    }
-
-    static string userGems = "user_gems";
-
-    public static void SetUserGems(int gems)
-    {
-        PlayerPrefs.SetInt(userGems, gems);
-    }
-    public static int GetUserGems()
-    {
-        return PlayerPrefs.GetInt(userGems);
-    }
+  
 }

@@ -405,8 +405,8 @@ MonoBehaviour:
   slowness_Status: {fileID: 700690965}
   takeDamageAmountText: {fileID: 422398728870146496, guid: 7a11a312ebf4b4b31bc747308108be2f, type: 3}
   healedAmountText: {fileID: 5057170515519143892, guid: a5d216cdd39904a9d92cd436883d0452, type: 3}
-  coinDropText: {fileID: 8008823627796725703, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
-  gemDropText: {fileID: 8020932502678056265, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+  coinDropText: {fileID: 5558424098167051132, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+  gemDropText: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
   xpDropText: {fileID: 8301352851836012177, guid: e30367680ab2f450a95ac85c86f486e1, type: 3}
   levelText: {fileID: 5079558006072448886, guid: 65c608fdf480643dd80d813698ceac88, type: 3}
   statusEffectText: {fileID: 8301352851836012177, guid: d6b48f9e04949414c91393b7a9188fc2, type: 3}
@@ -981,6 +981,48 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b78578ea1f33649a7babf73a71c948b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!21 &15522942
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
+    - _r: {r: 40, g: -0.3, b: 40, a: -9.6}
+    - _rect2props: {r: -2.324997, g: -2.3250046, b: 32.158302, a: 63.942753}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!21 &16191655
 Material:
   serializedVersion: 8
@@ -1154,48 +1196,6 @@ MonoBehaviour:
   healthText: {fileID: 0}
   battleBackgroundManager: {fileID: 0}
   _actor: 0
---- !u!21 &19031248
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
-    - _r: {r: 40, g: -0.3, b: 40, a: -9.6}
-    - _rect2props: {r: -2.324997, g: -2.3250046, b: 32.158302, a: 63.942753}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &19172275
 GameObject:
   m_ObjectHideFlags: 0
@@ -2237,48 +2237,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 198df02fc22dff747b54b601f24eab46, type: 3}
---- !u!21 &20095699
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 159.37436, g: 160.0786, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 190.53203, a: 190.53203}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &20153120
 GameObject:
   m_ObjectHideFlags: 0
@@ -8521,48 +8479,6 @@ Material:
     - _rect2props: {r: -0.11746216, g: 0.11746216, b: 391.5649, a: 391.39874}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!21 &55131164
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 151.30438, g: 151.3636, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.0000076293945, g: -0.000015258789, b: 178.66325, a: 178.66325}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &59208773
 GameObject:
   m_ObjectHideFlags: 0
@@ -9108,48 +9024,6 @@ Material:
     - _rect2props: {r: 0.0000076293945, g: -0.000015258789, b: 123.49444, a: 123.49444}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!21 &75468810
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &77521553
 GameObject:
   m_ObjectHideFlags: 0
@@ -9361,6 +9235,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 77575027}
   m_CullTransparentMesh: 1
+--- !u!21 &79400282
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 157.7343, g: 158.41714, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 188.19751, a: 188.19751}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &79782882
 GameObject:
   m_ObjectHideFlags: 0
@@ -9520,90 +9436,6 @@ Material:
     - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 176.7767, a: 176.7767}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!21 &86083079
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
-    - _r: {r: -0.3, g: 39.01, b: -28, a: 40.5}
-    - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!21 &87206391
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!21 &89996150
 Material:
   serializedVersion: 8
@@ -9644,48 +9476,6 @@ Material:
     - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
     - _r: {r: 70, g: 70, b: 70, a: 70}
     - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!21 &94134293
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 157.7343, g: 158.41714, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 188.19751, a: 188.19751}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &96357365
@@ -10866,48 +10656,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 118663005}
   m_CullTransparentMesh: 0
---- !u!21 &123981581
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 252.7342, g: 451.3077, b: 0, a: 0}
-    - _r: {r: 72.03, g: 72.5, b: 72.5, a: 72.5}
-    - _rect2props: {r: -0.11746216, g: 0.11740112, b: 446.7338, a: 446.5676}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!21 &125451442
 Material:
   serializedVersion: 8
@@ -11439,8 +11187,8 @@ MonoBehaviour:
   slowness_Status: {fileID: 183079974}
   takeDamageAmountText: {fileID: 422398728870146496, guid: 7a11a312ebf4b4b31bc747308108be2f, type: 3}
   healedAmountText: {fileID: 5057170515519143892, guid: a5d216cdd39904a9d92cd436883d0452, type: 3}
-  coinDropText: {fileID: 8008823627796725703, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
-  gemDropText: {fileID: 8020932502678056265, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+  coinDropText: {fileID: 5558424098167051132, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+  gemDropText: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
   xpDropText: {fileID: 8301352851836012177, guid: e30367680ab2f450a95ac85c86f486e1, type: 3}
   levelText: {fileID: 5079558006072448886, guid: 65c608fdf480643dd80d813698ceac88, type: 3}
   statusEffectText: {fileID: 8301352851836012177, guid: d6b48f9e04949414c91393b7a9188fc2, type: 3}
@@ -11546,6 +11294,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 134438803}
   m_CullTransparentMesh: 1
+--- !u!21 &137996834
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 159.37436, g: 160.0786, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 190.53203, a: 190.53203}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &139818410
 GameObject:
   m_ObjectHideFlags: 0
@@ -13440,48 +13230,6 @@ MonoBehaviour:
   attackSlider: {fileID: 1370456005}
   actorComponentHolder: {fileID: 0}
   setSlider: 0
---- !u!21 &180608968
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1001 &183079973
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -15349,48 +15097,6 @@ Material:
     - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!21 &210030367
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 159.37436, g: 160.0786, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 190.53203, a: 190.53203}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &213172931
 GameObject:
   m_ObjectHideFlags: 0
@@ -15506,48 +15212,6 @@ Material:
     - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
     - _r: {r: 70, g: 70, b: 70, a: 70}
     - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!21 &217688434
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 159.37436, g: 160.0786, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 190.53203, a: 190.53203}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &219797599
@@ -15824,48 +15488,6 @@ Material:
     - _halfSize: {r: 150, g: 150, b: 0, a: 0}
     - _r: {r: 50, g: 50, b: 50, a: 50}
     - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 176.7767, a: 176.7767}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!21 &232699224
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
-    - _r: {r: 40, g: -0.3, b: 40, a: -9.6}
-    - _rect2props: {r: -2.324997, g: -2.3250046, b: 32.158302, a: 63.942753}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &233340883
@@ -16463,48 +16085,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!21 &238364521
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: 40, g: -7.3, b: 40, a: 0}
-    - _rect2props: {r: 1.8250008, g: 1.824997, b: 30.970114, a: 61.835327}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &239202694
 GameObject:
   m_ObjectHideFlags: 0
@@ -21554,6 +21134,90 @@ ParticleSystem:
         m_PostInfinity: 2
         m_RotationOrder: 4
     vectorLabel1_3: W
+--- !u!21 &250168144
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 157.7343, g: 158.41714, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 188.19751, a: 188.19751}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &250411254
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &250707113
 GameObject:
   m_ObjectHideFlags: 0
@@ -21728,6 +21392,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 251113852}
   m_CullTransparentMesh: 1
+--- !u!21 &251136759
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &253585011
 GameObject:
   m_ObjectHideFlags: 0
@@ -22774,6 +22480,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 288644059}
   m_CullTransparentMesh: 1
+--- !u!21 &291316876
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 159.37436, g: 160.0786, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 190.53203, a: 190.53203}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &296413229
 GameObject:
   m_ObjectHideFlags: 0
@@ -22910,7 +22658,7 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 296413229}
   m_CullTransparentMesh: 1
---- !u!21 &298796315
+--- !u!21 &302577206
 Material:
   serializedVersion: 8
   m_ObjectHideFlags: 0
@@ -22947,9 +22695,9 @@ Material:
     - _StencilWriteMask: 255
     - _UseUIAlphaClip: 0
     m_Colors:
-    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
-    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
+    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
+    - _r: {r: -0.3, g: 39.01, b: -28, a: 40.5}
+    - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &307577164
@@ -23606,48 +23354,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!21 &329535635
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 157.7343, g: 158.41714, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 188.19751, a: 188.19751}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &332541755
 GameObject:
   m_ObjectHideFlags: 0
@@ -23864,6 +23570,48 @@ CanvasRenderer:
   m_GameObject: {fileID: 333675826}
   m_CullTransparentMesh: 0
 --- !u!21 &335054563
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 252.7342, g: 451.3077, b: 0, a: 0}
+    - _r: {r: 72.03, g: 72.5, b: 72.5, a: 72.5}
+    - _rect2props: {r: -0.11746216, g: 0.11740112, b: 446.7338, a: 446.5676}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &335373142
 Material:
   serializedVersion: 8
   m_ObjectHideFlags: 0
@@ -24254,6 +24002,48 @@ MonoBehaviour:
   - {fileID: 515691795}
   - {fileID: 1842727312}
   battleManager2D: {fileID: 423851429}
+--- !u!21 &346959438
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
+    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
+    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!21 &350716391
 Material:
   serializedVersion: 8
@@ -24448,6 +24238,48 @@ Material:
     - _halfSize: {r: 157.7343, g: 80.39665, b: 0, a: 0}
     - _r: {r: 50, g: 50, b: 50, a: 50}
     - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 133.02869, a: 133.02869}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &357033367
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 150, g: 150, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 176.7767, a: 176.7767}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &362220073
@@ -24760,6 +24592,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 372257266}
   m_CullTransparentMesh: 1
+--- !u!21 &372554428
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 151.30438, g: 151.3636, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.0000076293945, g: -0.000015258789, b: 178.66325, a: 178.66325}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &374866002
 GameObject:
   m_ObjectHideFlags: 0
@@ -26672,6 +26546,8 @@ MonoBehaviour:
   enableEndPartTutorial: 0
   battleBackgroundManager: {fileID: 805977509}
   actorInfoCard: {fileID: 21108639}
+  coinsText: {fileID: 9191601753573462824}
+  gemsText: {fileID: 1745582166}
 --- !u!1 &424066475
 GameObject:
   m_ObjectHideFlags: 0
@@ -27235,48 +27111,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!21 &439180300
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &444951572
 GameObject:
   m_ObjectHideFlags: 0
@@ -28670,48 +28504,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 481428888}
   m_CullTransparentMesh: 1
---- !u!21 &484851955
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
-    - _r: {r: 40, g: -0.3, b: 40, a: -9.6}
-    - _rect2props: {r: -2.324997, g: -2.3250046, b: 32.158302, a: 63.942753}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &486083334
 GameObject:
   m_ObjectHideFlags: 0
@@ -28923,6 +28715,132 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 489723229}
   m_CullTransparentMesh: 0
+--- !u!21 &490348266
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 151.30438, g: 151.3636, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.0000076293945, g: -0.000015258789, b: 178.66325, a: 178.66325}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &490417080
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
+    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
+    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &491208999
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
+    - _r: {r: -0.3, g: 39.01, b: -28, a: 40.5}
+    - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!21 &494018899
 Material:
   serializedVersion: 8
@@ -31968,6 +31886,48 @@ Material:
     - _rect2props: {r: -0.11746216, g: 0.11746216, b: 393.0827, a: 392.91653}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
+--- !u!21 &578050641
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 252.7342, g: 451.3077, b: 0, a: 0}
+    - _r: {r: 72.03, g: 72.5, b: 72.5, a: 72.5}
+    - _rect2props: {r: -0.11746216, g: 0.11740112, b: 446.7338, a: 446.5676}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &579464912
 GameObject:
   m_ObjectHideFlags: 0
@@ -32615,48 +32575,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 581126369}
   m_CullTransparentMesh: 0
---- !u!21 &581156659
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 257.25, g: 456.50037, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0, g: -0.00012207031, b: 455.2003, a: 455.2003}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &581228807
 GameObject:
   m_ObjectHideFlags: 0
@@ -32768,6 +32686,48 @@ RectTransform:
   m_AnchoredPosition: {x: -15.63208, y: -0.49609375}
   m_SizeDelta: {x: 74.354, y: -0.496}
   m_Pivot: {x: 0, y: 1}
+--- !u!21 &585847175
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
+    - _r: {r: 40, g: -0.3, b: 40, a: -9.6}
+    - _rect2props: {r: -2.324997, g: -2.3250046, b: 32.158302, a: 63.942753}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!21 &587473282
 Material:
   serializedVersion: 8
@@ -33720,6 +33680,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 610016408}
   m_CullTransparentMesh: 1
+--- !u!21 &615369385
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 159.37436, g: 160.0786, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 190.53203, a: 190.53203}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!21 &615519441
 Material:
   serializedVersion: 8
@@ -34301,6 +34303,48 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!21 &635288067
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
+    - _r: {r: -0.3, g: 39.01, b: -28, a: 40.5}
+    - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &635457252
 GameObject:
   m_ObjectHideFlags: 0
@@ -34512,6 +34556,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 636237452}
   m_CullTransparentMesh: 1
+--- !u!21 &639757621
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
+    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
+    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &641912834
 GameObject:
   m_ObjectHideFlags: 0
@@ -35357,48 +35443,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 1.1717997}
   m_Pivot: {x: 0.5, y: 1}
---- !u!21 &655657609
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
-    - _r: {r: 40, g: -0.3, b: 40, a: -9.6}
-    - _rect2props: {r: -2.324997, g: -2.3250046, b: 32.158302, a: 63.942753}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!21 &657878668
 Material:
   serializedVersion: 8
@@ -35648,48 +35692,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 665556017}
   m_CullTransparentMesh: 0
---- !u!21 &666029403
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
-    - _r: {r: -0.3, g: 39.01, b: -28, a: 40.5}
-    - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!21 &666721414
 Material:
   serializedVersion: 8
@@ -41341,6 +41343,48 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   blinkTime: 0.5
   blinkCycles: 0
+--- !u!21 &688772143
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!21 &689809286
 Material:
   serializedVersion: 8
@@ -41381,6 +41425,48 @@ Material:
     - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
     - _r: {r: 70, g: 70, b: 70, a: 70}
     - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &691765518
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 151.30438, g: 151.3636, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.0000076293945, g: -0.000015258789, b: 178.66325, a: 178.66325}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &694592102
@@ -41987,8 +42073,8 @@ MonoBehaviour:
   slowness_Status: {fileID: 1295735194}
   takeDamageAmountText: {fileID: 422398728870146496, guid: 7a11a312ebf4b4b31bc747308108be2f, type: 3}
   healedAmountText: {fileID: 5057170515519143892, guid: a5d216cdd39904a9d92cd436883d0452, type: 3}
-  coinDropText: {fileID: 8008823627796725703, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
-  gemDropText: {fileID: 8020932502678056265, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+  coinDropText: {fileID: 5558424098167051132, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+  gemDropText: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
   xpDropText: {fileID: 8301352851836012177, guid: e30367680ab2f450a95ac85c86f486e1, type: 3}
   levelText: {fileID: 5079558006072448886, guid: 65c608fdf480643dd80d813698ceac88, type: 3}
   statusEffectText: {fileID: 8301352851836012177, guid: d6b48f9e04949414c91393b7a9188fc2, type: 3}
@@ -42567,6 +42653,48 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1082514763}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!21 &714733046
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 159.37436, g: 160.0786, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 190.53203, a: 190.53203}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &716194740
 GameObject:
   m_ObjectHideFlags: 0
@@ -42646,48 +42774,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 716194740}
   m_CullTransparentMesh: 1
---- !u!21 &720881125
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
-    - _r: {r: -0.3, g: 39.01, b: -28, a: 40.5}
-    - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &728085183
 GameObject:
   m_ObjectHideFlags: 0
@@ -42824,48 +42910,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 728085183}
   m_CullTransparentMesh: 1
---- !u!21 &728678280
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 150, g: 150, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 176.7767, a: 176.7767}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &731340943
 GameObject:
   m_ObjectHideFlags: 0
@@ -43755,8 +43799,8 @@ MonoBehaviour:
   slowness_Status: {fileID: 1849474808}
   takeDamageAmountText: {fileID: 422398728870146496, guid: 7a11a312ebf4b4b31bc747308108be2f, type: 3}
   healedAmountText: {fileID: 5057170515519143892, guid: a5d216cdd39904a9d92cd436883d0452, type: 3}
-  coinDropText: {fileID: 8008823627796725703, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
-  gemDropText: {fileID: 8020932502678056265, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+  coinDropText: {fileID: 5558424098167051132, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+  gemDropText: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
   xpDropText: {fileID: 8301352851836012177, guid: e30367680ab2f450a95ac85c86f486e1, type: 3}
   levelText: {fileID: 5079558006072448886, guid: 65c608fdf480643dd80d813698ceac88, type: 3}
   statusEffectText: {fileID: 8301352851836012177, guid: d6b48f9e04949414c91393b7a9188fc2, type: 3}
@@ -44553,6 +44597,48 @@ Material:
     - _halfSize: {r: 159.37436, g: 160.07861, b: 0, a: 0}
     - _r: {r: 50, g: 50, b: 50, a: 50}
     - _rect2props: {r: 0.000015258789, g: 0, b: 190.53204, a: 190.53204}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &793807995
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 257.25, g: 456.50037, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0, g: -0.00012207031, b: 455.2003, a: 455.2003}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &797497514
@@ -45518,7 +45604,7 @@ Material:
     - _rect2props: {r: 0.000030517578, g: 0, b: 381.33347, a: 381.33347}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!21 &811298747
+--- !u!21 &814313794
 Material:
   serializedVersion: 8
   m_ObjectHideFlags: 0
@@ -45555,9 +45641,9 @@ Material:
     - _StencilWriteMask: 255
     - _UseUIAlphaClip: 0
     m_Colors:
-    - _halfSize: {r: 257.25, g: 456.50037, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0, g: -0.00012207031, b: 455.2003, a: 455.2003}
+    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
+    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
+    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &814859262
@@ -47178,6 +47264,48 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!21 &848354058
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &848556564
 GameObject:
   m_ObjectHideFlags: 0
@@ -47418,8 +47546,8 @@ MonoBehaviour:
   slowness_Status: {fileID: 1453843285}
   takeDamageAmountText: {fileID: 422398728870146496, guid: 7a11a312ebf4b4b31bc747308108be2f, type: 3}
   healedAmountText: {fileID: 5057170515519143892, guid: a5d216cdd39904a9d92cd436883d0452, type: 3}
-  coinDropText: {fileID: 8008823627796725703, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
-  gemDropText: {fileID: 8020932502678056265, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+  coinDropText: {fileID: 5558424098167051132, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+  gemDropText: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
   xpDropText: {fileID: 8301352851836012177, guid: e30367680ab2f450a95ac85c86f486e1, type: 3}
   levelText: {fileID: 5079558006072448886, guid: 65c608fdf480643dd80d813698ceac88, type: 3}
   statusEffectText: {fileID: 8301352851836012177, guid: d6b48f9e04949414c91393b7a9188fc2, type: 3}
@@ -48170,48 +48298,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 884374714}
   m_CullTransparentMesh: 1
---- !u!21 &886334991
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
-    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &887891354
 GameObject:
   m_ObjectHideFlags: 0
@@ -48288,6 +48374,48 @@ CanvasRenderer:
   m_GameObject: {fileID: 887891354}
   m_CullTransparentMesh: 0
 --- !u!21 &895375228
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
+    - _r: {r: 40, g: -0.3, b: 40, a: -9.6}
+    - _rect2props: {r: -2.324997, g: -2.3250046, b: 32.158302, a: 63.942753}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &907653570
 Material:
   serializedVersion: 8
   m_ObjectHideFlags: 0
@@ -48521,48 +48649,6 @@ Material:
     - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
     - _r: {r: -0.3, g: 39.01, b: -28, a: 40.5}
     - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!21 &913284342
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 159.37436, g: 160.0786, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 190.53203, a: 190.53203}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &917192042
@@ -49950,48 +50036,6 @@ Material:
     - _rect2props: {r: 0.0000076293945, g: -0.000030517578, b: 178.66327, a: 178.66327}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!21 &975757170
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &976305463
 GameObject:
   m_ObjectHideFlags: 0
@@ -50640,48 +50684,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 995821476}
   m_CullTransparentMesh: 0
---- !u!21 &996534779
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
-    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &1001583417
 GameObject:
   m_ObjectHideFlags: 0
@@ -56408,48 +56410,6 @@ MonoBehaviour:
   healthText: {fileID: 0}
   battleBackgroundManager: {fileID: 0}
   _actor: 0
---- !u!21 &1026949702
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
-    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &1037146746
 GameObject:
   m_ObjectHideFlags: 0
@@ -56701,48 +56661,6 @@ Material:
     - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
     - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
     - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!21 &1046377196
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 151.30438, g: 151.3636, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.0000076293945, g: -0.000015258789, b: 178.66325, a: 178.66325}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!21 &1046433875
@@ -57841,48 +57759,6 @@ RectTransform:
   m_AnchoredPosition: {x: 12.94, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 1}
---- !u!21 &1080217699
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 151.30438, g: 151.3636, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.0000076293945, g: -0.000015258789, b: 178.66325, a: 178.66325}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!21 &1081874985
 Material:
   serializedVersion: 8
@@ -58165,8 +58041,8 @@ MonoBehaviour:
   slowness_Status: {fileID: 156263438}
   takeDamageAmountText: {fileID: 422398728870146496, guid: 7a11a312ebf4b4b31bc747308108be2f, type: 3}
   healedAmountText: {fileID: 5057170515519143892, guid: a5d216cdd39904a9d92cd436883d0452, type: 3}
-  coinDropText: {fileID: 8008823627796725703, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
-  gemDropText: {fileID: 8020932502678056265, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+  coinDropText: {fileID: 5558424098167051132, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+  gemDropText: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
   xpDropText: {fileID: 8301352851836012177, guid: e30367680ab2f450a95ac85c86f486e1, type: 3}
   levelText: {fileID: 5079558006072448886, guid: 65c608fdf480643dd80d813698ceac88, type: 3}
   statusEffectText: {fileID: 8301352851836012177, guid: d6b48f9e04949414c91393b7a9188fc2, type: 3}
@@ -64751,7 +64627,7 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1138562708}
   m_CullTransparentMesh: 1
---- !u!21 &1138805625
+--- !u!21 &1140359468
 Material:
   serializedVersion: 8
   m_ObjectHideFlags: 0
@@ -64788,9 +64664,9 @@ Material:
     - _StencilWriteMask: 255
     - _UseUIAlphaClip: 0
     m_Colors:
-    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
-    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
+    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1140445663
@@ -65989,48 +65865,6 @@ Material:
     - _halfSize: {r: 157.7343, g: 158.41714, b: 0, a: 0}
     - _r: {r: 50, g: 50, b: 50, a: 50}
     - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 188.19751, a: 188.19751}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!21 &1175475370
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 257.25, g: 456.50037, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0, g: -0.00012207031, b: 455.2003, a: 455.2003}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1176227094
@@ -67475,48 +67309,6 @@ MonoBehaviour:
   constraint: 0
   camera: {fileID: 1215381749}
   executeInUpdate: 1
---- !u!21 &1217512128
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: 40, g: -7.3, b: 40, a: 0}
-    - _rect2props: {r: 1.8250008, g: 1.824997, b: 30.970114, a: 61.835327}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!21 &1221134213
 Material:
   serializedVersion: 8
@@ -67557,48 +67349,6 @@ Material:
     - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
     - _r: {r: -0.3, g: 39.01, b: -28, a: 40.5}
     - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!21 &1221792560
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 257.25, g: 456.50037, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0, g: -0.00012207031, b: 455.2003, a: 455.2003}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!21 &1224823990
@@ -67994,48 +67744,6 @@ Material:
     - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 188.19751, a: 188.19751}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!21 &1261042556
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
-    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!21 &1261451428
 Material:
   serializedVersion: 8
@@ -68397,6 +68105,48 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!21 &1277668301
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 252.7342, g: 451.3077, b: 0, a: 0}
+    - _r: {r: 72.03, g: 72.5, b: 72.5, a: 72.5}
+    - _rect2props: {r: -0.11746216, g: 0.11740112, b: 446.7338, a: 446.5676}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1279015323
 GameObject:
   m_ObjectHideFlags: 0
@@ -69647,6 +69397,48 @@ Material:
     - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
+--- !u!21 &1306645794
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
+    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
+    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1314049734
 GameObject:
   m_ObjectHideFlags: 0
@@ -69785,48 +69577,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!21 &1315144727
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 157.7343, g: 158.41714, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 188.19751, a: 188.19751}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!21 &1319086656
 Material:
   serializedVersion: 8
@@ -71110,48 +70860,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1347595418}
   m_CullTransparentMesh: 0
---- !u!21 &1348114904
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: 40, g: -7.3, b: 40, a: 0}
-    - _rect2props: {r: 1.8250008, g: 1.824997, b: 30.970114, a: 61.835327}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &1348270367
 GameObject:
   m_ObjectHideFlags: 0
@@ -73078,48 +72786,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!21 &1388880888
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &1390733158
 GameObject:
   m_ObjectHideFlags: 0
@@ -73582,8 +73248,8 @@ MonoBehaviour:
   slowness_Status: {fileID: 244880782}
   takeDamageAmountText: {fileID: 422398728870146496, guid: 7a11a312ebf4b4b31bc747308108be2f, type: 3}
   healedAmountText: {fileID: 5057170515519143892, guid: a5d216cdd39904a9d92cd436883d0452, type: 3}
-  coinDropText: {fileID: 8008823627796725703, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
-  gemDropText: {fileID: 8020932502678056265, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+  coinDropText: {fileID: 5558424098167051132, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+  gemDropText: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
   xpDropText: {fileID: 8301352851836012177, guid: e30367680ab2f450a95ac85c86f486e1, type: 3}
   levelText: {fileID: 5079558006072448886, guid: 65c608fdf480643dd80d813698ceac88, type: 3}
   statusEffectText: {fileID: 8301352851836012177, guid: d6b48f9e04949414c91393b7a9188fc2, type: 3}
@@ -73946,6 +73612,48 @@ Material:
     - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
     - _r: {r: 70, g: 70, b: 70, a: 70}
     - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &1407595956
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
+    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
+    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1407773120
@@ -75771,6 +75479,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1461114768}
   m_CullTransparentMesh: 1
+--- !u!21 &1462322175
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
+    - _r: {r: 40, g: -7.3, b: 40, a: 0}
+    - _rect2props: {r: 1.8250008, g: 1.824997, b: 30.970114, a: 61.835327}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1001 &1463921633
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -75779,6 +75529,46 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 159525730}
     m_Modifications:
+    - target: {fileID: 1307796594072506456, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1307796594072506456, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1307796594072506456, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1307796594072506456, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1307796594072506456, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: -92
+      objectReference: {fileID: 0}
+    - target: {fileID: 1307796594072506456, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 34
+      objectReference: {fileID: 0}
+    - target: {fileID: 1307796594072506456, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 68.54
+      objectReference: {fileID: 0}
+    - target: {fileID: 1307796594072506456, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 70.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1307796594072506456, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 33.912
+      objectReference: {fileID: 0}
+    - target: {fileID: 1307796594072506456, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 34.003998
+      objectReference: {fileID: 0}
     - target: {fileID: 3709148812355926316, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
       propertyPath: m_Name
       value: Status_Gem
@@ -75863,9 +75653,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    - target: {fileID: 7915211993375374931, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      propertyPath: textValue
+      value: 
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 342982499031232148, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+    m_RemovedGameObjects:
+    - {fileID: 2943724733348163879, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 6278606128835604645, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
+      insertIndex: 1
+      addedObject: {fileID: 1745582164}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 27e651a019751c149ab0caa4322a008a, type: 3}
 --- !u!224 &1463921634 stripped
@@ -77322,8 +77121,8 @@ MonoBehaviour:
   slowness_Status: {fileID: 1787444658}
   takeDamageAmountText: {fileID: 422398728870146496, guid: 7a11a312ebf4b4b31bc747308108be2f, type: 3}
   healedAmountText: {fileID: 5057170515519143892, guid: a5d216cdd39904a9d92cd436883d0452, type: 3}
-  coinDropText: {fileID: 8008823627796725703, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
-  gemDropText: {fileID: 8020932502678056265, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+  coinDropText: {fileID: 5558424098167051132, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+  gemDropText: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
   xpDropText: {fileID: 8301352851836012177, guid: e30367680ab2f450a95ac85c86f486e1, type: 3}
   levelText: {fileID: 5079558006072448886, guid: 65c608fdf480643dd80d813698ceac88, type: 3}
   statusEffectText: {fileID: 8301352851836012177, guid: d6b48f9e04949414c91393b7a9188fc2, type: 3}
@@ -77406,6 +77205,48 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   battleBackgroundManager: {fileID: 805977509}
   actor: 2
+--- !u!21 &1499035800
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1500302447
 GameObject:
   m_ObjectHideFlags: 0
@@ -77504,6 +77345,48 @@ MonoBehaviour:
   actorExit: 0
   actorTurn: 0
   actor: {fileID: 0}
+--- !u!21 &1503170590
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 157.7343, g: 158.41714, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 188.19751, a: 188.19751}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1505969509
 GameObject:
   m_ObjectHideFlags: 0
@@ -78272,48 +78155,6 @@ MonoBehaviour:
     m_NumAlphaKeys: 2
   tweenMode: 0
   tweenSpeed: 140
---- !u!21 &1515163424
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
-    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &1516486462
 GameObject:
   m_ObjectHideFlags: 0
@@ -78472,6 +78313,48 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!21 &1517580639
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
+    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
+    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1518296249
 GameObject:
   m_ObjectHideFlags: 0
@@ -78660,6 +78543,48 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!21 &1519803246
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 252.7342, g: 451.3077, b: 0, a: 0}
+    - _r: {r: 72.03, g: 72.5, b: 72.5, a: 72.5}
+    - _rect2props: {r: -0.11746216, g: 0.11740112, b: 446.7338, a: 446.5676}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1523040189
 GameObject:
   m_ObjectHideFlags: 0
@@ -78829,6 +78754,48 @@ MonoBehaviour:
   healthText: {fileID: 0}
   battleBackgroundManager: {fileID: 0}
   _actor: 6
+--- !u!21 &1525587039
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
+    - _r: {r: 40, g: -0.3, b: 40, a: -9.6}
+    - _rect2props: {r: -2.324997, g: -2.3250046, b: 32.158302, a: 63.942753}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1526763750
 GameObject:
   m_ObjectHideFlags: 0
@@ -81386,6 +81353,90 @@ Material:
     - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 188.19751, a: 188.19751}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
+--- !u!21 &1588693211
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 150, g: 150, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 176.7767, a: 176.7767}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &1589431376
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
+    - _r: {r: 40, g: -7.3, b: 40, a: 0}
+    - _rect2props: {r: 1.8250008, g: 1.824997, b: 30.970114, a: 61.835327}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1589518783
 GameObject:
   m_ObjectHideFlags: 0
@@ -82076,90 +82127,6 @@ Material:
     - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
     - _r: {r: -0.3, g: 39.01, b: -28, a: 40.5}
     - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!21 &1603514033
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: 40, g: -7.3, b: 40, a: 0}
-    - _rect2props: {r: 1.8250008, g: 1.824997, b: 30.970114, a: 61.835327}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!21 &1603923184
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 150, g: 150, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 176.7767, a: 176.7767}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1604827178
@@ -87853,48 +87820,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1643814577}
   m_CullTransparentMesh: 1
---- !u!21 &1644549208
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 252.7342, g: 451.3077, b: 0, a: 0}
-    - _r: {r: 72.03, g: 72.5, b: 72.5, a: 72.5}
-    - _rect2props: {r: -0.11746216, g: 0.11740112, b: 446.7338, a: 446.5676}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!21 &1649765399
 Material:
   serializedVersion: 8
@@ -88461,48 +88386,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!21 &1661930149
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!21 &1662042261
 Material:
   serializedVersion: 8
@@ -90724,6 +90607,48 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: -1}
   m_Pivot: {x: 0, y: 1}
+--- !u!21 &1687525243
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
+    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
+    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!21 &1689536603
 Material:
   serializedVersion: 8
@@ -91576,6 +91501,111 @@ Material:
     - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
+--- !u!1001 &1713818694
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1463921634}
+    m_Modifications:
+    - target: {fileID: 1934612887740857325, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_Name
+      value: gemDropText
+      objectReference: {fileID: 0}
+    - target: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: enableOffsetFadeOut
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: enableStartRotation
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 93.3297
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 68
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 37.993904
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0.000028372
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
 --- !u!1 &1714362737
 GameObject:
   m_ObjectHideFlags: 0
@@ -92008,6 +92038,48 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!21 &1724081690
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1725518853
 GameObject:
   m_ObjectHideFlags: 0
@@ -92562,48 +92634,22 @@ Material:
     - _rect2props: {r: 1.8250008, g: 1.824997, b: 30.970114, a: 61.835327}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!21 &1745235729
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+--- !u!224 &1745582164 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 7226655463663616316, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+  m_PrefabInstance: {fileID: 1713818694}
   m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 151.30438, g: 151.3636, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.0000076293945, g: -0.000015258789, b: 178.66325, a: 178.66325}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
+--- !u!114 &1745582166 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+  m_PrefabInstance: {fileID: 1713818694}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 970bc0384e845f941a90f0d12b80b0c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1748941278
 GameObject:
   m_ObjectHideFlags: 0
@@ -93098,6 +93144,48 @@ MonoBehaviour:
   healthText: {fileID: 0}
   battleBackgroundManager: {fileID: 0}
   _actor: 0
+--- !u!21 &1757815860
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 257.25, g: 456.50037, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0, g: -0.00012207031, b: 455.2003, a: 455.2003}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1764881414
 GameObject:
   m_ObjectHideFlags: 0
@@ -94377,6 +94465,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1801881203}
   m_CullTransparentMesh: 1
+--- !u!21 &1803308257
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 257.25, g: 456.50037, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0, g: -0.00012207031, b: 455.2003, a: 455.2003}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1805511903
 GameObject:
   m_ObjectHideFlags: 0
@@ -94706,7 +94836,7 @@ Material:
     - _rect2props: {r: -2.324997, g: -2.3250046, b: 32.158302, a: 63.942753}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!21 &1811885351
+--- !u!21 &1812615491
 Material:
   serializedVersion: 8
   m_ObjectHideFlags: 0
@@ -94744,8 +94874,8 @@ Material:
     - _UseUIAlphaClip: 0
     m_Colors:
     - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
-    - _r: {r: -13.9, g: 39, b: 0, a: 39.8}
-    - _rect2props: {r: -3.274994, g: 3.6749935, b: 64.16878, a: 31.394377}
+    - _r: {r: 40, g: -7.3, b: 40, a: 0}
+    - _rect2props: {r: 1.8250008, g: 1.824997, b: 30.970114, a: 61.835327}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1815055602
@@ -94938,6 +95068,132 @@ Material:
     - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
     - _r: {r: 40, g: -7.3, b: 40, a: 0}
     - _rect2props: {r: 1.8250008, g: 1.824997, b: 30.970114, a: 61.835327}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &1816989357
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &1823339303
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 41.4016, g: 42.39675, b: 0, a: 0}
+    - _r: {r: 40, g: -7.3, b: 40, a: 0}
+    - _rect2props: {r: 1.8250008, g: 1.824997, b: 30.970114, a: 61.835327}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &1824559337
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 151.30438, g: 151.3636, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.0000076293945, g: -0.000015258789, b: 178.66325, a: 178.66325}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &1825422740
@@ -96716,6 +96972,48 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 14.728586, y: 25.453917}
   m_EdgeRadius: 0
+--- !u!21 &1842935490
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
+    - _r: {r: -0.3, g: 39.01, b: -28, a: 40.5}
+    - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1843170496
 GameObject:
   m_ObjectHideFlags: 0
@@ -97221,6 +97519,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1855405867}
   m_CullTransparentMesh: 0
+--- !u!21 &1859159210
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 157.7343, g: 158.41714, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 188.19751, a: 188.19751}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1860199105
 GameObject:
   m_ObjectHideFlags: 0
@@ -97550,48 +97890,6 @@ Material:
     - _rect2props: {r: 0.0000076293945, g: -0.000015258789, b: 125.01217, a: 125.01217}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!21 &1873244313
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 252.7342, g: 451.3077, b: 0, a: 0}
-    - _r: {r: 72.03, g: 72.5, b: 72.5, a: 72.5}
-    - _rect2props: {r: -0.11746216, g: 0.11740112, b: 446.7338, a: 446.5676}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &1878861278
 GameObject:
   m_ObjectHideFlags: 0
@@ -97898,13 +98196,20 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4155811430110480288, guid: ceb9fb5e3803392458578baa14483f89, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7682372694091701062, guid: ceb9fb5e3803392458578baa14483f89, type: 3}
       propertyPath: m_Name
       value: Status_Coins
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1973825111071654773, guid: ceb9fb5e3803392458578baa14483f89, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 2857266174373403676}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ceb9fb5e3803392458578baa14483f89, type: 3}
 --- !u!224 &1887851698 stripped
@@ -98567,6 +98872,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1912307818}
   m_CullTransparentMesh: 1
+--- !u!21 &1912430440
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 150, g: 150, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 176.7767, a: 176.7767}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!1 &1914444304
 GameObject:
   m_ObjectHideFlags: 0
@@ -100600,6 +100947,48 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1971110792}
   m_CullTransparentMesh: 1
+--- !u!21 &1973728715
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 150, g: 150, b: 0, a: 0}
+    - _r: {r: 50, g: 50, b: 50, a: 50}
+    - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 176.7767, a: 176.7767}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!21 &1974663020
 Material:
   serializedVersion: 8
@@ -102610,48 +102999,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2003583683}
   m_CullTransparentMesh: 1
---- !u!21 &2004136250
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 150, g: 150, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 176.7767, a: 176.7767}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &2005072439
 GameObject:
   m_ObjectHideFlags: 0
@@ -104280,48 +104627,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2042275551}
   m_CullTransparentMesh: 1
---- !u!21 &2042703360
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 42.3086, g: 43.1701, b: 0, a: 0}
-    - _r: {r: -0.3, g: 39.01, b: -28, a: 40.5}
-    - _rect2props: {r: 7.2975063, g: -6.5525093, b: 70.448135, a: 32.331543}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &2043697179
 GameObject:
   m_ObjectHideFlags: 0
@@ -104736,90 +105041,6 @@ Material:
     - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 176.7767, a: 176.7767}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
---- !u!21 &2055381875
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 150, g: 150, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000015258789, b: 176.7767, a: 176.7767}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
---- !u!21 &2058882160
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 252.7342, g: 451.3077, b: 0, a: 0}
-    - _r: {r: 72.03, g: 72.5, b: 72.5, a: 72.5}
-    - _rect2props: {r: -0.11746216, g: 0.11740112, b: 446.7338, a: 446.5676}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &2067636230
 GameObject:
   m_ObjectHideFlags: 0
@@ -105024,48 +105245,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2067657647}
   m_CullTransparentMesh: 0
---- !u!21 &2068574875
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 245, g: 442.3074, b: 0, a: 0}
-    - _r: {r: 70, g: 70, b: 70, a: 70}
-    - _rect2props: {r: 0.000030517578, g: -0.000061035156, b: 436.5023, a: 436.5023}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &2068755945
 GameObject:
   m_ObjectHideFlags: 0
@@ -105438,48 +105617,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2079924801}
   m_CullTransparentMesh: 1
---- !u!21 &2084059611
-Material:
-  serializedVersion: 8
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: UI/RoundedCorners/IndependentRoundedCorners
-  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
-  m_Parent: {fileID: 0}
-  m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
-  m_InvalidKeywords: []
-  m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
-  m_DoubleSidedGI: 0
-  m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
-  m_LockedProperties: 
-  m_SavedProperties:
-    serializedVersion: 3
-    m_TexEnvs:
-    - _MainTex:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    m_Ints: []
-    m_Floats:
-    - _ColorMask: 15
-    - _Stencil: 0
-    - _StencilComp: 8
-    - _StencilOp: 0
-    - _StencilReadMask: 255
-    - _StencilWriteMask: 255
-    - _UseUIAlphaClip: 0
-    m_Colors:
-    - _halfSize: {r: 157.7343, g: 158.41714, b: 0, a: 0}
-    - _r: {r: 50, g: 50, b: 50, a: 50}
-    - _rect2props: {r: 0.000015258789, g: -0.000030517578, b: 188.19751, a: 188.19751}
-  m_BuildTextureStacks: []
-  m_AllowLocking: 1
 --- !u!1 &2084904280
 GameObject:
   m_ObjectHideFlags: 0
@@ -106750,8 +106887,8 @@ MonoBehaviour:
   slowness_Status: {fileID: 1075270658}
   takeDamageAmountText: {fileID: 422398728870146496, guid: 7a11a312ebf4b4b31bc747308108be2f, type: 3}
   healedAmountText: {fileID: 5057170515519143892, guid: a5d216cdd39904a9d92cd436883d0452, type: 3}
-  coinDropText: {fileID: 8008823627796725703, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
-  gemDropText: {fileID: 8020932502678056265, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
+  coinDropText: {fileID: 5558424098167051132, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+  gemDropText: {fileID: 4351059642287181320, guid: 51dded5d235ff4cd197c8cb116445782, type: 3}
   xpDropText: {fileID: 8301352851836012177, guid: e30367680ab2f450a95ac85c86f486e1, type: 3}
   levelText: {fileID: 5079558006072448886, guid: 65c608fdf480643dd80d813698ceac88, type: 3}
   statusEffectText: {fileID: 8301352851836012177, guid: d6b48f9e04949414c91393b7a9188fc2, type: 3}
@@ -108315,6 +108452,48 @@ Material:
     - _halfSize: {r: 157.7343, g: 158.41716, b: 0, a: 0}
     - _r: {r: 50, g: 50, b: 50, a: 50}
     - _rect2props: {r: 0.000015258789, g: 0, b: 188.19751, a: 188.19751}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!21 &2146770901
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI/RoundedCorners/IndependentRoundedCorners
+  m_Shader: {fileID: 4800000, guid: d3beb88e61f88ca4393acdefb005fa70, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _ColorMask: 15
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _UseUIAlphaClip: 0
+    m_Colors:
+    - _halfSize: {r: 257.25, g: 456.50037, b: 0, a: 0}
+    - _r: {r: 70, g: 70, b: 70, a: 70}
+    - _rect2props: {r: 0, g: -0.00012207031, b: 455.2003, a: 455.2003}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!1 &2147407521
@@ -110654,11 +110833,113 @@ RectTransform:
   m_AnchoredPosition: {x: 188.76994, y: -6.123932}
   m_SizeDelta: {x: 29.594534, y: 33}
   m_Pivot: {x: 0.5, y: 1}
+--- !u!224 &2857266174373403676 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+  m_PrefabInstance: {fileID: 5103897249925807245}
+  m_PrefabAsset: {fileID: 0}
 --- !u!224 &2963177928449634961 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7074939068983930651, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
   m_PrefabInstance: {fileID: 5417946047036349834}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &5103897249925807245
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1887851698}
+    m_Modifications:
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 93.3297
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 68
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 37.993904
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0.000028372
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3055140116704838653, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5713158818905180626, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+      propertyPath: m_Name
+      value: coinDropText
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
 --- !u!1001 &5417946047036349834
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -110799,6 +111080,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3236759440379402915, guid: 7fbc0976f026845508c4c223ac4eba15, type: 3}
   m_PrefabInstance: {fileID: 5417946047036349834}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &9191601753573462824 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5558424098167051132, guid: 18e172ba590e744988c01eceb7d3a438, type: 3}
+  m_PrefabInstance: {fileID: 5103897249925807245}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 970bc0384e845f941a90f0d12b80b0c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

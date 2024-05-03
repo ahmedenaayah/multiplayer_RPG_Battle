@@ -444,14 +444,15 @@ namespace Ares
                 debugString += "\n DefendApplied Damage : " + power;
 
 
+             
 
             }
             int oldHP = HP;
 
             HP -= Mathf.Max(0, power);
 
-            Vector3 spawnPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y + 4f, actorComponentHolder.gameObject.transform.position.z);
-            DamageNumber damageNumber = actorComponentHolder.takeDamageAmountText.Spawn(spawnPosition,"-"+ Mathf.Max(0, power));
+            //Vector3 spawnPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y + 4f, actorComponentHolder.gameObject.transform.position.z);
+            //DamageNumber damageNumber = actorComponentHolder.takeDamageAmountText.Spawn(spawnPosition,"-"+ Mathf.Max(0, power));
 
 
 
@@ -464,6 +465,41 @@ namespace Ares
             else
             {
                  //AudioManager.Instance.PlaySfx(AudioClipId.GORE_Splat_Hit_Bubbles_mono_OneShot, 0f);
+            }
+            if (attackingActor.actorComponentHolder.hero)
+            {
+
+
+                if (attackingActor.actorComponentHolder.heroCharacterData.coinReward > 0)
+                {
+                    Debug.Log(displayName + " Coin Reward   " + attackingActor.actorComponentHolder.heroCharacterData.coinReward);
+
+                    Vector3 spawncoinRewardPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y+4f, actorComponentHolder.gameObject.transform.position.z);
+                    DamageNumber coinReward = this.actorComponentHolder.coinDropText.Spawn(spawncoinRewardPosition, "" + attackingActor.actorComponentHolder.heroCharacterData.coinReward);
+                    //   coinReward.SetFollowedTarget(actorComponentHolder.battleManager.coinsText.transform);
+
+
+                    PlayerPrefsConfiguration.SetCoins(PlayerPrefsConfiguration.currentPlayerId, PlayerPrefsConfiguration.GetCoins(PlayerPrefsConfiguration.currentPlayerId) + attackingActor.actorComponentHolder.heroCharacterData.coinReward);
+                    this.actorComponentHolder.battleManager.coinsText.number = PlayerPrefsConfiguration.GetCoins(PlayerPrefsConfiguration.currentPlayerId);
+                    this.actorComponentHolder.battleManager.gemsText.UpdateText();
+
+                }
+
+                if (attackingActor.actorComponentHolder.heroCharacterData.gemReward > 0)
+                {
+                    Debug.Log(displayName + " gem Reward   " + attackingActor.actorComponentHolder.heroCharacterData.gemReward);
+
+                    Vector3 spawnGemRewardPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y + 4f, actorComponentHolder.gameObject.transform.position.z);
+                    DamageNumber gemReward = this.actorComponentHolder.gemDropText.Spawn(spawnGemRewardPosition, "" + attackingActor.actorComponentHolder.heroCharacterData.gemReward);
+                    //   coinReward.SetFollowedTarget(actorComponentHolder.battleManager.coinsText.transform);
+
+
+                    PlayerPrefsConfiguration.SetGems(PlayerPrefsConfiguration.currentPlayerId, PlayerPrefsConfiguration.GetGems(PlayerPrefsConfiguration.currentPlayerId) + attackingActor.actorComponentHolder.heroCharacterData.gemReward);
+                    this.actorComponentHolder.battleManager.gemsText.number = PlayerPrefsConfiguration.GetGems(PlayerPrefsConfiguration.currentPlayerId);
+                    this.actorComponentHolder.battleManager.gemsText.UpdateText();
+
+                }
+
             }
 
             return oldHP - HP;

@@ -275,18 +275,18 @@ public class QuestItemHandler : MonoBehaviour
     public int RewardCoins()
     {
         var rewardCoins = Random.Range(100,300);
-        var coins = PlayerPrefsConfiguration.GetUserCoins();
+        var coins = PlayerPrefsConfiguration.GetCoins(PlayerPrefsConfiguration.currentPlayerId);
         coins += rewardCoins;
-        PlayerPrefsConfiguration.SetUserCoins(coins);
+        PlayerPrefsConfiguration.SetCoins(PlayerPrefsConfiguration.currentPlayerId,coins);
         return rewardCoins;
     }
     public int RewardGems()
     {
         var rewardGems= Random.Range(300, 500);
 
-        var gems = PlayerPrefsConfiguration.GetUserGems();
+        var gems = PlayerPrefsConfiguration.GetGems(PlayerPrefsConfiguration.currentPlayerId);
         gems += rewardGems;
-        PlayerPrefsConfiguration.SetUserGems(gems);
+        PlayerPrefsConfiguration.SetGems(PlayerPrefsConfiguration.currentPlayerId,gems);
         return rewardGems;
     }
 

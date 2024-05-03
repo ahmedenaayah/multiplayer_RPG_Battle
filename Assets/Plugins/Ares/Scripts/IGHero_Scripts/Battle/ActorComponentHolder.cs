@@ -798,13 +798,13 @@ namespace Ares.Examples
 
             //EnableNaniNovelPopUps();en
 
-            EnableActorPopup();
+          //  EnableActorPopup();
 
-            // if (actor.villain)
-            {
-                yield return new WaitForSeconds(2f);
-                ExitActorAfterDialog();
-            }
+            //// if (actor.villain)
+            //{
+                yield return new WaitForSeconds(0.00f);
+            ExitActor();
+            //}
         }
         /// <summary>Enables the actor popup and displays a random dialogue.</summary>
         /// <remarks>
@@ -906,7 +906,7 @@ namespace Ares.Examples
                     DelaySetOff();
                 }
                 Debug.Log("Hero GetCurrentXpOfHero" + PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, actor.ActorID));
-
+                
             }
             else
             {

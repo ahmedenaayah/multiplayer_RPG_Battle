@@ -53,7 +53,7 @@ public class ShowItemsManager : MonoBehaviour
     }
     public void SetStatItemPurchaseStatus()
     {
-        var gems = PlayerPrefsConfiguration.GetUserGems();
+        var gems = PlayerPrefsConfiguration.GetGems(PlayerPrefsConfiguration.currentPlayerId);
         var balanceGems = gems - statItemPrice;
 
         statItemPurchaseButton.interactable = balanceGems >= 0;
@@ -95,10 +95,10 @@ public class ShowItemsManager : MonoBehaviour
 
     private void PurchaseStatItemAmount()
     {
-        var gems = PlayerPrefsConfiguration.GetUserGems();
+        var gems = PlayerPrefsConfiguration.GetGems(PlayerPrefsConfiguration.currentPlayerId);
         var balanceGems = gems - statItemPrice;
 
-        PlayerPrefsConfiguration.SetUserGems(balanceGems);
+        PlayerPrefsConfiguration.SetGems(PlayerPrefsConfiguration.currentPlayerId,balanceGems);
         HomeSceneManager.Instance.SetGems();
         HomeSceneManager.Instance.UpdateGemPurshase();
         IncreseStatItemAmount();
@@ -135,7 +135,7 @@ public class ShowItemsManager : MonoBehaviour
     }
     public void SetConsumableItemPurchaseStatus()
     {
-        var coins = PlayerPrefsConfiguration.GetUserCoins();
+        var coins = PlayerPrefsConfiguration.GetCoins(PlayerPrefsConfiguration.currentPlayerId);
         var balanceCoins = coins - consumableItemPrice;
          
         consumableItemPurchaseButton.interactable = balanceCoins >= 0;
@@ -179,10 +179,10 @@ public class ShowItemsManager : MonoBehaviour
 
     private void PurchaseItemAmount()
     {
-        var coins = PlayerPrefsConfiguration.GetUserCoins();
+        var coins = PlayerPrefsConfiguration.GetCoins(PlayerPrefsConfiguration.currentPlayerId);
         var balanceCoins = coins - consumableItemPrice;
 
-        PlayerPrefsConfiguration.SetUserCoins(balanceCoins);
+        PlayerPrefsConfiguration.SetCoins(PlayerPrefsConfiguration.currentPlayerId,balanceCoins);
         HomeSceneManager.Instance.SetCoins();
         HomeSceneManager.Instance.UpdateCoinPurshase();
         IncreseItemAmount();                
