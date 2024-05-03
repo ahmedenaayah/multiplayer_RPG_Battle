@@ -114,7 +114,7 @@ public class AnchorGameObject : MonoBehaviour
     //    }
     //#endif
 
-    enum Actor
+    public enum Actor
     {
         hero_1,
         hero_2,
@@ -130,15 +130,10 @@ public class AnchorGameObject : MonoBehaviour
     [SerializeField] private BattleBackgroundManager battleBackgroundManager;
     [SerializeField] private Actor actor;
 
-    private ActorComponentHolder actorComponentHolder;
-    private bool isHero;
     private Transform positionReference;
 
     private void Start()
-    {
-        print("ffffffff");
-        actorComponentHolder = GetComponent<ActorComponentHolder>();
-        isHero = actorComponentHolder.heroDefend;
+    {  
         positionReference = GetReferenceTransform();
     }
 

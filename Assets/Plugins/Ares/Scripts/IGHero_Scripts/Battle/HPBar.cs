@@ -6,6 +6,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using System.Collections;
 using TMPro;
+using System.Net.NetworkInformation;
 
 namespace Ares.Examples
 {
@@ -57,7 +58,7 @@ namespace Ares.Examples
         protected override void Start()
         {
             base.Start();
-
+            //SetHPBarPosition();
 
         }
 
@@ -144,6 +145,39 @@ namespace Ares.Examples
             }
             //fill.color = colors.Evaluate(to);
             healthText.text = actor.HP + "/" + actor.MaxHP;
+        }
+
+        //variables to set HP bar position
+
+        [SerializeField] private BattleBackgroundManager battleBackgroundManager;
+
+        [SerializeField] private AnchorGameObject.Actor _actor;
+
+        private void SetHPBarPosition()
+        {
+            var referenceTransform = GetReferenceTransform();
+            transform.position = new Vector3(referenceTransform.position.x, referenceTransform.position.y);
+        }
+
+        Transform GetReferenceTransform()
+        {
+            switch (_actor)
+            {
+                case AnchorGameObject.Actor.hero_1:
+                    return battleBackgroundManager.battleBackground.heroPosition_1;
+                case AnchorGameObject.Actor.hero_2:
+                    return battleBackgroundManager.battleBackground.heroPosition_2;
+                case AnchorGameObject.Actor.hero_3:
+                    return battleBackgroundManager.battleBackground.heroPosition_3;
+                case AnchorGameObject.Actor.Villain_1:
+                    return battleBackgroundManager.battleBackground.villainPosition_1;
+                case AnchorGameObject.Actor.Villain_2:
+                    return battleBackgroundManager.battleBackground.villainPosition_2;
+                case AnchorGameObject.Actor.Villain_3:
+                    return battleBackgroundManager.battleBackground.villainPosition_3;
+                default:
+                    return null;
+            }
         }
     }
 }
