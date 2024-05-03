@@ -101,6 +101,11 @@ public class PlayerPrefsConfiguration : MonoBehaviour
     private static string enemy_defence_strength = "enemy_defence_strength";
 
 
+    private static string hero_previous_XP_Threshold = "hero_previous_XP_Threshold";
+    private static string enemy_previous_XP_Threshold = "enemy_previous_XP_Threshold";
+    private static string hero_next_XP_Threshold = "hero_next_XP_Threshold";
+    private static string enemy_next_XP_Threshold = "enemy_next_XP_Threshold";
+
     private static string is_tutorial_enabled= "is_tutorial_enabled";
     private static string is_sound_enabled;
     private static string is_music_enabled;
@@ -180,7 +185,7 @@ public class PlayerPrefsConfiguration : MonoBehaviour
         PlayerPrefsConfiguration.SetTimesPlayed(2, 32);
         PlayerPrefsConfiguration.SetTimesPlayed(3, 56);
 
-        // PlayerPrefsConfiguration.SetVillainIndexCount(-1);
+        // PlayerPrefsConfiguration.SetEnemyIndexCount(-1);
 
         Debug.Log("Reset Player Pref & CSV New Data Fetched");
     }
@@ -734,40 +739,79 @@ public class PlayerPrefsConfiguration : MonoBehaviour
       */
     public static void SetCurrentXpOfHero(int playerID, int heroId, int currentXp)//, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)                         //Hero Current Xp
     {
-        //if (useBattleLocalPlayerPref)
-        //{
-        //    PlayerPrefs.SetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_xp + PlayerPrefsConfiguration.use_battle_local_player_prefs, currentXp);
-
-        //}
-        //else
-        //{
-        //    if (updateBothValues)
-        //    {
-        //        PlayerPrefs.SetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_xp + PlayerPrefsConfiguration.use_battle_local_player_prefs, currentXp);
-
-        //    }
+  
         PlayerPrefs.SetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_xp, currentXp);
 
-        //}
     }
     public static int GetCurrentXpOfHero(int playerID, int heroId)//, bool useBattleLocalPlayerPref = false)
     {
-        //if (useBattleLocalPlayerPref)
-        //{
-        //    return PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_xp + PlayerPrefsConfiguration.use_battle_local_player_prefs);
-
-        //}
-        //else
-        {
             return PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_xp);
 
-        }
     }
 
 
-    /*
-      Setter and Getter for
-      */
+
+    public static void SetPreviousXpThresholdOfHero(int playerID, int heroID, int previousXPThreshold)//, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)                         //Hero Current Xp
+    {
+
+        PlayerPrefs.SetInt(playerID.ToString() + heroID + PlayerPrefsConfiguration.hero_previous_XP_Threshold, previousXPThreshold);
+
+    }
+    public static int GetPreviousXpThresholdOfHero(int playerID, int heroID)//, bool useBattleLocalPlayerPref = false)
+    {
+      
+            return PlayerPrefs.GetInt(playerID.ToString() + heroID + PlayerPrefsConfiguration.hero_previous_XP_Threshold);
+
+    }
+
+
+
+    public static void SetPreviousXpThresholdOfEnemy(int playerID, int EnemyId, int previousXPThreshold)//, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)                         //Hero Current Xp
+    {
+
+        PlayerPrefs.SetInt(playerID.ToString() + EnemyId + PlayerPrefsConfiguration.enemy_previous_XP_Threshold, previousXPThreshold);
+
+    }
+    public static int GetPreviousXpThresholdOfEnemy(int playerID, int EnemyId)//, bool useBattleLocalPlayerPref = false)
+    {
+            return PlayerPrefs.GetInt(playerID.ToString() + EnemyId + PlayerPrefsConfiguration.enemy_previous_XP_Threshold);
+    }
+
+
+
+
+
+
+    public static void SetNextXpThresholdOfHero(int playerID, int heroID, int nextXPThreshold)//, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)                         //Hero Current Xp
+    {
+
+        PlayerPrefs.SetInt(playerID.ToString() + heroID + PlayerPrefsConfiguration.hero_next_XP_Threshold, nextXPThreshold);
+
+    }
+    public static int GetNextXpThresholdOfHero(int playerID, int heroID)//, bool useBattleLocalPlayerPref = false)
+    {
+
+        return PlayerPrefs.GetInt(playerID.ToString() + heroID + PlayerPrefsConfiguration.hero_next_XP_Threshold);
+
+    }
+
+
+
+    public static void SetNextXpThresholdOfEnemy(int playerID, int EnemyId, int nextXPThreshold)//, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)                         //Hero Current Xp
+    {
+
+        PlayerPrefs.SetInt(playerID.ToString() + EnemyId + PlayerPrefsConfiguration.enemy_next_XP_Threshold, nextXPThreshold);
+
+    }
+    public static int GetNextXpThresholdOfEnemy(int playerID, int EnemyId)//, bool useBattleLocalPlayerPref = false)
+    {
+        return PlayerPrefs.GetInt(playerID.ToString() + EnemyId + PlayerPrefsConfiguration.enemy_next_XP_Threshold);
+    }
+
+
+
+
+
     public static void SetCurrentSpeedOfHero(int playerID, int heroId, int currentSpeed, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)                      // Hero Current Speed
     {
         if (useBattleLocalPlayerPref)
@@ -1780,6 +1824,7 @@ public class PlayerPrefsConfiguration : MonoBehaviour
     }
 
     static string userGems = "user_gems";
+
     public static void SetUserGems(int gems)
     {
         PlayerPrefs.SetInt(userGems, gems);
