@@ -3819,7 +3819,7 @@ namespace Ares.Examples
                 PlayerPrefsConfiguration.SetPreviousXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID, (int)next_xp_threshold);
                 PlayerPrefsConfiguration.SetNextXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID,(int)next_xp_threshold);
                 PlayerPrefsConfiguration.SetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroID,heroLevel+1);
-                UpdateHeroStats(heroActor,heroID);
+                StartCoroutine( UpdateHeroStats(heroActor,heroID));
                 SetBattlePlayerPref(false);
 
                 heroActor.actorComponentHolder.actorAnimator.SetTrigger("LevelUpgrade");
@@ -3844,7 +3844,7 @@ namespace Ares.Examples
         /// The stats of a hero are updated if the hero is still alive and if the hero's stats have not been updated yet.
         /// The updated stats are calculated by adding 5% of the current value to the current value.
         /// </remarks>
-        private void UpdateHeroStats(Actor heroActor,int heroID)
+        private IEnumerator UpdateHeroStats(Actor heroActor,int heroID)
         {
 
             var playerId = PlayerPrefsConfiguration.currentPlayerId;
@@ -3884,18 +3884,22 @@ namespace Ares.Examples
 
 
             heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x-0.1f, heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "HP +"+ increasedHp);
+            yield return new WaitForSeconds(0.5f);
             heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x , heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "Attack Strength +" + increasedAttackStrength);
+            yield return new WaitForSeconds(0.5f);
             heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x + 0.1f, heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "Defense +" + increasedDefenseStrength);
+            yield return new WaitForSeconds(0.5f);
             heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x + 0.2f, heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "Speed +" + increasedSpeed);
 
         }
 
+       
 
-        /// <summary>Updates the stats of the villains based on the current stage level and the average level of the participating hero characters.</summary>
-        /// <remarks>
-        /// The stats that are updated are the attack strength, defense strength, and speed of each villain that has participated in the game.
-        /// </remarks>
-        private void UpdateVillainStats()
+            /// <summary>Updates the stats of the villains based on the current stage level and the average level of the participating hero characters.</summary>
+            /// <remarks>
+            /// The stats that are updated are the attack strength, defense strength, and speed of each villain that has participated in the game.
+            /// </remarks>
+            private void UpdateVillainStats()
         {
             foreach (var villain in GameManager.Instance.VillainParticipatedIds)    // Hero Participated in the battle 
             {

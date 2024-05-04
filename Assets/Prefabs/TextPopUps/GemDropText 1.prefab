@@ -310,7 +310,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   permanent: 0
-  lifetime: 2
+  lifetime: 1
   unscaledTime: 0
   enable3DGame: 0
   faceCameraView: 1
@@ -475,21 +475,21 @@ MonoBehaviour:
   enableLerp: 1
   lerpSettings:
     speed: 5
-    minX: -0.4
-    maxX: 0.4
-    minY: 0.5
-    maxY: 1
+    minX: 1
+    maxX: 2
+    minY: -1
+    maxY: -2
     randomFlip: 0
-  enableVelocity: 0
+  enableVelocity: 1
   velocitySettings:
-    minX: -1
+    minX: 0
     maxX: 1
-    minY: 4
-    maxY: 5
+    minY: 0
+    maxY: 1
     randomFlip: 0
     dragX: 0.1
     dragY: 1
-    gravity: 3
+    gravity: 0
   enableShaking: 0
   shakeSettings:
     offset: {x: 0.005, y: 0.005}

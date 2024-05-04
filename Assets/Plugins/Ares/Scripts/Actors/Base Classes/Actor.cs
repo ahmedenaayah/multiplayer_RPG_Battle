@@ -451,8 +451,8 @@ namespace Ares
 
             HP -= Mathf.Max(0, power);
 
-            //Vector3 spawnPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y + 4f, actorComponentHolder.gameObject.transform.position.z);
-            //DamageNumber damageNumber = actorComponentHolder.takeDamageAmountText.Spawn(spawnPosition,"-"+ Mathf.Max(0, power));
+            Vector3 spawnPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y + 4f, actorComponentHolder.gameObject.transform.position.z);
+            DamageNumber damageNumber = actorComponentHolder.takeDamageAmountText.Spawn(spawnPosition,"-"+ Mathf.Max(0, power));
 
 
 
@@ -474,14 +474,13 @@ namespace Ares
                 {
                     Debug.Log(displayName + " Coin Reward   " + attackingActor.actorComponentHolder.heroCharacterData.coinReward);
 
-                    Vector3 spawncoinRewardPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y+4f, actorComponentHolder.gameObject.transform.position.z);
+                    Vector3 spawncoinRewardPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y+5f, actorComponentHolder.gameObject.transform.position.z);
                     DamageNumber coinReward = this.actorComponentHolder.coinDropText.Spawn(spawncoinRewardPosition, "" + attackingActor.actorComponentHolder.heroCharacterData.coinReward);
                     //   coinReward.SetFollowedTarget(actorComponentHolder.battleManager.coinsText.transform);
 
 
                     PlayerPrefsConfiguration.SetCoins(PlayerPrefsConfiguration.currentPlayerId, PlayerPrefsConfiguration.GetCoins(PlayerPrefsConfiguration.currentPlayerId) + attackingActor.actorComponentHolder.heroCharacterData.coinReward);
-                    this.actorComponentHolder.battleManager.coinsText.number = PlayerPrefsConfiguration.GetCoins(PlayerPrefsConfiguration.currentPlayerId);
-                    this.actorComponentHolder.battleManager.gemsText.UpdateText();
+                    StartCoroutine(updateCoinsAndGems(this.actorComponentHolder.battleManager.coinsText, attackingActor.actorComponentHolder.heroCharacterData.coinReward));
 
                 }
 
@@ -489,15 +488,14 @@ namespace Ares
                 {
                     Debug.Log(displayName + " gem Reward   " + attackingActor.actorComponentHolder.heroCharacterData.gemReward);
 
-                    Vector3 spawnGemRewardPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y + 4f, actorComponentHolder.gameObject.transform.position.z);
+                    Vector3 spawnGemRewardPosition = new Vector3(actorComponentHolder.gameObject.transform.position.x, actorComponentHolder.gameObject.transform.position.y + 5f, actorComponentHolder.gameObject.transform.position.z);
                     DamageNumber gemReward = this.actorComponentHolder.gemDropText.Spawn(spawnGemRewardPosition, "" + attackingActor.actorComponentHolder.heroCharacterData.gemReward);
                     //   coinReward.SetFollowedTarget(actorComponentHolder.battleManager.coinsText.transform);
 
 
                     PlayerPrefsConfiguration.SetGems(PlayerPrefsConfiguration.currentPlayerId, PlayerPrefsConfiguration.GetGems(PlayerPrefsConfiguration.currentPlayerId) + attackingActor.actorComponentHolder.heroCharacterData.gemReward);
-                    this.actorComponentHolder.battleManager.gemsText.number = PlayerPrefsConfiguration.GetGems(PlayerPrefsConfiguration.currentPlayerId);
-                    this.actorComponentHolder.battleManager.gemsText.UpdateText();
-
+                    // this.actorComponentHolder.battleManager.gemsText.number = PlayerPrefsConfiguration.GetGems(PlayerPrefsConfiguration.currentPlayerId);
+                    StartCoroutine(updateCoinsAndGems(this.actorComponentHolder.battleManager.gemsText, attackingActor.actorComponentHolder.heroCharacterData.gemReward));
                 }
 
             }
@@ -519,13 +517,41 @@ namespace Ares
 
             return HP - oldHP;
         }
-        /// <summary>Reduces the current IG (Influence Gauge) by a certain amount.</summary>
-        /// <returns>The amount by which the IG was reduced.</returns>
-        /// <remarks>
-        /// If the character is a hero, the IG reduction is determined by the maximum IG and the number of times the hero has used IG.
-        /// Otherwise, the IG reduction is determined by the maximum IG only.
-        /// </remarks>
-        public int LooseIG()
+
+        public IEnumerator updateCoinsAndGems(DamageNumber amountText,int increaseAmount)
+        {
+
+            int i = 0;
+            Debug.Log("amountText.number"+ amountText.number + " targetNumber  " + increaseAmount);
+
+            while (i < increaseAmount)
+            {
+                float duration = 3/increaseAmount;
+                //Wait 1 second.
+                amountText.SetScale(1.7f);
+
+                yield return new WaitForSeconds(duration);
+                amountText.number++;
+                amountText.SetScale(1f);
+
+                amountText.UpdateText();
+                yield return new WaitForSeconds(duration);
+
+              
+
+                i++;
+            }
+
+          
+        }
+       
+    /// <summary>Reduces the current IG (Influence Gauge) by a certain amount.</summary>
+    /// <returns>The amount by which the IG was reduced.</returns>
+    /// <remarks>
+    /// If the character is a hero, the IG reduction is determined by the maximum IG and the number of times the hero has used IG.
+    /// Otherwise, the IG reduction is determined by the maximum IG only.
+    /// </remarks>
+    public int LooseIG()
         {
             int power = maxIG;
 
