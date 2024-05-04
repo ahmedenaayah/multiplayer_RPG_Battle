@@ -1,8 +1,10 @@
 using Ares.Examples;
 using System.Collections;
 using System.Collections.Generic;
+using System.Runtime.InteropServices;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.Windows;
 
 public class BattleBackgroundManager : MonoBehaviour
 {

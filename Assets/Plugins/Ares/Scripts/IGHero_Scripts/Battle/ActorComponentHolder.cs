@@ -53,7 +53,6 @@ namespace Ares.Examples
         public AbilityData[] abilites;
          public IGBar igBar;
         public HPBar hpBar;
-        public Transform hpBarTransform;
         public Image actorProfileImage;
         #endregion public field
         public Actor actor;
@@ -252,7 +251,6 @@ namespace Ares.Examples
         private void SetActorHpBar(bool swappedHero)
         {
             hpBar.gameObject.SetActive(false);
-            hpBar.transform.position = Vector3.zero;
             var yOffset = (hero && swappedHero == false) ? 2 : 0;
 
             // Get the character's mesh renderer
@@ -281,7 +279,6 @@ namespace Ares.Examples
 
                 Vector3 characterHeadScreenPosition = Camera.main.WorldToScreenPoint(imagePosition);
 
-                hpBar.transform.position = characterHeadScreenPosition;
                 hpBar.gameObject.SetActive(true);
 
                 characterOutline = characterMeshRenderer.gameObject.AddComponent<OutlineActor>();

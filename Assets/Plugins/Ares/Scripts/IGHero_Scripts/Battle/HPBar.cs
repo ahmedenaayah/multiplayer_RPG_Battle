@@ -58,8 +58,7 @@ namespace Ares.Examples
         protected override void Start()
         {
             base.Start();
-            //SetHPBarPosition();
-
+            referenceTransform = GetReferenceTransform();
         }
 
         /// <summary>Sets the initial HP value of an actor.</summary>
@@ -153,10 +152,11 @@ namespace Ares.Examples
 
         [SerializeField] private AnchorGameObject.Actor _actor;
 
-        private void SetHPBarPosition()
+        private Transform referenceTransform;
+
+        private void Update()
         {
-            var referenceTransform = GetReferenceTransform();
-            transform.position = new Vector3(referenceTransform.position.x, referenceTransform.position.y);
+            transform.position = Camera.main.WorldToScreenPoint(new Vector3(referenceTransform.position.x, referenceTransform.position.y + 4));
         }
 
         Transform GetReferenceTransform()
