@@ -2,6 +2,8 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
+using System.Collections;
+
 namespace Ares.Examples
 {    
     public class SwapHero : MonoBehaviour
@@ -10,6 +12,15 @@ namespace Ares.Examples
         [SerializeField] private TMP_Text heroName;
         [SerializeField] private Image heroImage;
         [SerializeField] private Image heroClassImage;
+        [SerializeField] public Slider healthBarSlider;
+        [SerializeField] public TMP_Text healthSliderText;
+        [Header("Hero Specific Fields")]
+        [SerializeField] public TMP_Text lvlText;
+        [SerializeField] public TMP_Text xpText;
+        //public TMP_Text previousXpThresholdText;
+        //public TMP_Text nextXpThresholdText;
+        [SerializeField] public Slider xpSlider;
+
 
         public ActorTypeMap.ActorType heroClass;
 
@@ -50,7 +61,8 @@ namespace Ares.Examples
         [SerializeField] private TMP_Text speed;
 
         [Space]
-
+        [Header("Hero Specific Fields")]
+       
         public Color healerColorsForOuterOutlines1;
         public Color healerColorsForOuterOutlines2;
         public Color healerColorsForActorImageOutlines1;
@@ -74,7 +86,12 @@ namespace Ares.Examples
         Color colorsForActorImageOutlines2;
         Color colorsForActorImageOutlines3;
 
-
+        private int health;
+        private int maxHealth = 100;
+        private int xp;
+        private int previousXpThreshold;
+        private int nextXpThreshold;
+        private float animationDuration = 1.5f;
         public int HeroId => heroId;
 
         [SerializeField] private Button swapHeroProfileButton;
@@ -95,6 +112,22 @@ namespace Ares.Examples
             attack.text = PlayerPrefsConfiguration.GetAttackStrengthOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId).ToString();
             defence.text = PlayerPrefsConfiguration.GetDefenceStrengthOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId).ToString();
             speed.text = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId).ToString();
+
+
+
+            int currentXP = PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, hero.heroId);
+            int nextXP = PlayerPrefsConfiguration.GetNextXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, hero.heroId);
+            int previousXP=PlayerPrefsConfiguration.GetPreviousXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, hero.heroId);
+
+            xpSlider.transform.parent.gameObject.SetActive(true);
+            xpText.text =""+currentXP+"/"+nextXP ;
+            //previousXpThresholdText.text = "0";
+            //nextXpThresholdText.text = "0";
+            xpSlider.minValue = previousXP;
+            xpSlider.value = currentXP;//(xp - previousXpThreshold) / (nextXpThreshold - previousXpThreshold);
+            xpSlider.maxValue = nextXP;
+
+            lvlText.text = PlayerPrefsConfiguration.GetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, hero.heroId).ToString(); ;
         }
 
         //This Function is Only used to set villain data on actor info cards
@@ -124,7 +157,26 @@ namespace Ares.Examples
             hpText.text = (int)health + "/" + maxHP;
 
         }
+        
 
+        void StartSliderAnimations()
+        {
+            StartCoroutine(AnimateSlider(healthBarSlider, (float)health / maxHealth));
+            StartCoroutine(AnimateSlider(xpSlider, (float)(xp - previousXpThreshold) / (nextXpThreshold - previousXpThreshold)));
+        }
+
+        IEnumerator AnimateSlider(Slider slider, float targetValue)
+        {
+            float currentValue = slider.value;
+            float elapsedTime = 0f;
+            while (elapsedTime < animationDuration)
+            {
+                elapsedTime += Time.deltaTime;
+                slider.value = Mathf.Lerp(currentValue, targetValue, elapsedTime / animationDuration);
+                yield return null;
+            }
+            slider.value = targetValue; // Ensure it ends exactly at the target value
+        }
         void UpdateOutlines()
         {
             // colorsForOuterOutlines1 = new Color(198E1C);  // Red

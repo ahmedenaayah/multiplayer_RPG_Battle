@@ -11,6 +11,7 @@ using log4net.Core;
 //using System.Security.Policy;
 using UnityEditor.Graphs;
 using DamageNumbersPro;
+using System;
 
 namespace Ares.Examples
 {
@@ -58,7 +59,7 @@ namespace Ares.Examples
         [SerializeField] private GameObject continueButton;
 
         [SerializeField] private SpeedManager speedManager;
-        
+
         [SerializeField] private int[] heroId;
         [SerializeField] public GameObject battleUIBars;
         [SerializeField] private GameObject itemButtonPrefab;
@@ -181,11 +182,11 @@ namespace Ares.Examples
                 PlayerPrefsConfiguration.SetTutorialStatus(false);
             }
 
-           
+
             tutorialBattle = PlayerPrefsConfiguration.isTutorialEnabled();
 
-//            print(PlayerPrefsConfiguration.isBossBattleEnabled() + " .. BOSS batttle ");
-       //     print(tutorialBattle+" .. tutorila batttle ");
+            //            print(PlayerPrefsConfiguration.isBossBattleEnabled() + " .. BOSS batttle ");
+            //     print(tutorialBattle+" .. tutorila batttle ");
 
             if (tutorialBattle)
             {
@@ -328,7 +329,7 @@ namespace Ares.Examples
             {
                 var hero = Instantiate(swapHeroPrefab, parent).GetComponent<SwapHero>();
 
-                var HeroScript = GameManager.Instance.heroesData.data[unlockedHereosIds[i] -1];
+                var HeroScript = GameManager.Instance.heroesData.data[unlockedHereosIds[i] - 1];
                 hero.SetHeroData(HeroScript);
                 swapHeroProfiles[i] = hero;
 
@@ -340,7 +341,7 @@ namespace Ares.Examples
 
                 //hero.actorTypeImage.sprite = GameManager.Instance.actorTypeMap.GetActorTypeIcon(HeroScript.actorType);
 
-              //  print(HeroScript.characterClass+"  hlr  "+HeroScript.characterName );
+                //  print(HeroScript.characterClass+"  hlr  "+HeroScript.characterName );
                 //hero.healerImage.gameObject.SetActive(HeroScript.characterClass == CharacterClass.Healer);
 
             }
@@ -379,8 +380,8 @@ namespace Ares.Examples
         /// </remarks>
         private void PlayBattleMusic()
         {
-                var isBossBattle = PlayerPrefsConfiguration.isBossBattleEnabled();
-                if (isBossBattle)
+            var isBossBattle = PlayerPrefsConfiguration.isBossBattleEnabled();
+            if (isBossBattle)
             {
                 //AudioManager.Instance.PlayMusic(AudioClipId.BossBattle);
             }
@@ -421,7 +422,7 @@ namespace Ares.Examples
             }
 
             //Recharging local HP of all heroes before starting the battle
-            for (int i = 1; i <= GameManager.Instance.heroesData.data.Count; i++) 
+            for (int i = 1; i <= GameManager.Instance.heroesData.data.Count; i++)
             {
                 var heroId = i;
                 if (setLocal)
@@ -430,7 +431,7 @@ namespace Ares.Examples
                     var heroXp = PlayerPrefsConfiguration.GetCurrentXpOfHero(playerID, heroId);
                     var currentHP = PlayerPrefsConfiguration.GetCurrentHpOfHero(playerID, heroId);
                     var currentMaxHP = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(playerID, heroId);
-                    var currentIG = PlayerPrefsConfiguration.GetIgPowerOfHero(playerID, heroId);
+                  //  var currentIG = PlayerPrefsConfiguration.GetIgPowerOfHero(playerID, heroId);
                     var baseAttackStrength = PlayerPrefsConfiguration.GetAttackStrengthOfHero(playerID, heroId);
                     var baseDefendStrength = PlayerPrefsConfiguration.GetDefenceStrengthOfHero(playerID, heroId);
                     var speed = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(playerID, heroId);
@@ -438,7 +439,7 @@ namespace Ares.Examples
                     // PlayerPrefsConfiguration.SetCurrentXpOfHero(playerID, hero.heroId, heroXp, true);
                     PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, heroId, currentHP, true);
                     // PlayerPrefsConfiguration.SetCurrentMaxHpOfHero(playerID, hero.heroId, currentMaxHP, true);
-                    PlayerPrefsConfiguration.SetIgPowerOfHero(playerID, heroId, currentIG, true);
+                  //  PlayerPrefsConfiguration.SetIgPowerOfHero(playerID, heroId, currentIG, true);
                     // PlayerPrefsConfiguration.SetAttackStrengthOfHero(playerID, hero.heroId, baseAttackStrength, true);
                     // PlayerPrefsConfiguration.SetDefenceStrengthOfHero(playerID, hero.heroId, baseDefendStrength, true);
                     PlayerPrefsConfiguration.SetCurrentSpeedOfHero(playerID, heroId, speed, true);
@@ -544,7 +545,7 @@ namespace Ares.Examples
             }
         }
 
-      
+
 
         /// <summary>Launches the battle actors.</summary>
         /// <remarks>
@@ -732,9 +733,9 @@ namespace Ares.Examples
                 //}// while (GameManager.Instance.villainsData.data == Villain.VillainType.Boss);
                 PlayerPrefs.SetInt("HeroCount", villainIndex);
 
-//                Debug.Log("VillainIndex" + villainIndex);
-                var randomPlayers = Random.Range(0, villainIndex);   // For Random Players
-                                                                     //CreateHeroActor(randomPlayers, i);
+                //                Debug.Log("VillainIndex" + villainIndex);
+                var randomPlayers = UnityEngine.Random.Range(0, villainIndex);   // For Random Players
+                                                                                 //CreateHeroActor(randomPlayers, i);
                 CreateHeroActor(i, i);
             }
             //Added on Nove 22                
@@ -919,7 +920,7 @@ namespace Ares.Examples
 
                 actor.Abilities[2].SetAbilityEnabled(actor.HasIG());
 
-               // abilityButtons[2].SetAppearance(actor.GetComponent<Hero>().specialAttackButton);
+                // abilityButtons[2].SetAppearance(actor.GetComponent<Hero>().specialAttackButton);
 
             }
 
@@ -935,7 +936,7 @@ namespace Ares.Examples
 
             var hasHealer = actor.actorComponentHolder.heroCharacterData.characterClass == CharacterClass.Healer;
 
-           // healButton.SetActive(hasHealer);
+            // healButton.SetActive(hasHealer);
 
             healGestureButton.SetActive(hasHealer);
 
@@ -1078,7 +1079,7 @@ namespace Ares.Examples
                         actor.actorComponentHolder.gestureControlData.defendAbilityEvent.AddListener(() =>
                         {
 
-                           // AudioManager.Instance.PlaySfx(AudioClipId.SWORD_Whoosh_Hit_Armor_Hard_RR2_mono_OneShot, 0f);
+                            // AudioManager.Instance.PlaySfx(AudioClipId.SWORD_Whoosh_Hit_Armor_Hard_RR2_mono_OneShot, 0f);
 
                             SelectAbility(actor, ability, actionInput.AbilitySelectCallback);
                         });
@@ -1169,7 +1170,7 @@ namespace Ares.Examples
 
                         specialAttackButton = abilityButtons[i];
 
-                        specialAttackButton.transform.GetChild(0).GetComponent<Text>().text = string.Format("{0} /n specialAttack",actor.actorComponentHolder.heroCharacterData.characterName);
+                        specialAttackButton.transform.GetChild(0).GetComponent<Text>().text = string.Format("{0} /n specialAttack", actor.actorComponentHolder.heroCharacterData.characterName);
 
 
 
@@ -1283,7 +1284,7 @@ namespace Ares.Examples
             //Debug.LogError(items.Length+" ...............");
 
             itemButton.interactable = items.Length > 0;
-                      
+
 
             gestureItemButton.onClick.RemoveAllListeners();// commented on sept 19           
 
@@ -1476,23 +1477,23 @@ namespace Ares.Examples
         /// </remarks>
         private bool GetSwapHeroSelectionStatus()
         {
-            List<int> actorsAvailableToSwap = new List<int>() ;
+            List<int> actorsAvailableToSwap = new List<int>();
             for (int i = 0; i < swapHeroProfiles.Length; i++)
             {
                 actorsAvailableToSwap.Add(0);
             }
 
-           // print(actorsAvailableToSwap.Count + " befre  availbe heroes");
+            // print(actorsAvailableToSwap.Count + " befre  availbe heroes");
             for (var i = 0; i < swapHeroProfiles.Length; i++)
             {
                 float health = PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, swapHeroProfiles[i].HeroId, true);
                 swapHeroProfiles[i].gameObject.SetActive(true);
 
                 if (health > 0)
-                {                   
+                {
                     swapHeroProfiles[i].SwapHeroProfileButton.interactable = true;
                     for (var k = 0; k < friendlyActors.Count; k++)
-                    { 
+                    {
                         if (friendlyActors[k].ActorID == swapHeroProfiles[i].HeroId)
                         {
                             //print("heroesi n battle lock");
@@ -1512,12 +1513,13 @@ namespace Ares.Examples
                 }
             }
 
-            print(actorsAvailableToSwap.Count +"  availbe heroes");
+            print(actorsAvailableToSwap.Count + "  availbe heroes");
 
-            if(actorsAvailableToSwap.Count>0)
+            if (actorsAvailableToSwap.Count > 0)
             {
                 return true;
-            }else
+            }
+            else
             {
                 return false;
             }
@@ -1542,8 +1544,8 @@ namespace Ares.Examples
 
                 //swapHeroProfiles[i].HpIgImageEnable(true);
 
-               // swapHeroProfiles[i].hpBar.gameObject.SetActive(true);
-               // swapHeroProfiles[i].igBar.gameObject.SetActive(true);
+                // swapHeroProfiles[i].hpBar.gameObject.SetActive(true);
+                // swapHeroProfiles[i].igBar.gameObject.SetActive(true);
 
                 //swapHeroProfiles[i].gameObject.SetActive(PlayerPrefsConfiguration.IsHeroAvailable(id));
 
@@ -1578,7 +1580,7 @@ namespace Ares.Examples
             {
                 var id = swapHeroProfiles[i].HeroId;
                 swapHeroProfiles[i].gameObject.SetActive(PlayerPrefsConfiguration.IsHeroAvailable(id));
-                
+
                 swapHeroProfiles[i].SwapHeroProfileButton.onClick.RemoveAllListeners();
                 swapHeroProfiles[i].SwapHeroProfileButton.onClick.AddListener(() => SwapDefeatHero(actor, id));
             }
@@ -1623,7 +1625,7 @@ namespace Ares.Examples
             var reviveGameObject = CreateHeroActor(heroSpawnId, actor.actorComponentHolder.parentIndex, preActor); // todo
 
             SetActorSpeedOnSwapAndRevive(reviveGameObject.GetComponent<Actor>());
-             var reviveActor = reviveGameObject.GetComponent<Actor>();
+            var reviveActor = reviveGameObject.GetComponent<Actor>();
 
             //if (TutorialManager.tutorialInProgress && flag == false)
             //{
@@ -1705,7 +1707,7 @@ namespace Ares.Examples
                 if (i < consumableItems.Count)
                 {
                     var itemClassesArray = consumableItems[i].itemClasses;
-                    foreach(var Class in itemClassesArray)
+                    foreach (var Class in itemClassesArray)
                     {
                         if (actor.Hero.actor_Type == Class)
                         {
@@ -1823,7 +1825,7 @@ namespace Ares.Examples
                 //    return false;
                 //}
 
-           
+
 
                 if (item.Data.Actions[0].Action == ChainEvaluator.ActionType.Heal)
                 {
@@ -1931,7 +1933,7 @@ namespace Ares.Examples
 
                                     var reviveGameObject = CreateHeroActor(target, heroParent, actorComponentHolder.actor ? actorComponentHolder.actor : null);
                                     SetActorSpeedOnSwapAndRevive(reviveGameObject.GetComponent<Actor>());
-                                     var reviveActor = reviveGameObject.GetComponent<Actor>();
+                                    var reviveActor = reviveGameObject.GetComponent<Actor>();
 
                                     friendlyActors[reviveActor.actorComponentHolder.friendlyActorIndex] = reviveActor;
                                     playerGroup.AddActor(reviveActor, true, true, preActor);
@@ -2061,7 +2063,7 @@ namespace Ares.Examples
             {
                 var sortedValidTargets = SortActorsByPosition(targetInput.ValidTargets);
 
-                var actionTarget = sortedValidTargets.ElementAt(Random.Range(0, sortedValidTargets.Count()));
+                var actionTarget = sortedValidTargets.ElementAt(UnityEngine.Random.Range(0, sortedValidTargets.Count()));
 
                 if (actor.actorComponentHolder.playerInputType == ActorComponentHolder.InputType.Gesture)
                 {
@@ -2086,11 +2088,11 @@ namespace Ares.Examples
                 //                print(tutorialBattle + "  1111111111111111111111111111");
                 var sortedValidTargets = SortActorsByPosition(targetInput.ValidTargets);
 
-                if(itemAction)
+                if (itemAction)
                 {
-                    if(itemSelected.Data.hasRandomTarget)
+                    if (itemSelected.Data.hasRandomTarget)
                     {
-                        var actionTarget = sortedValidTargets.ElementAt(Random.Range(0, sortedValidTargets.Count()));
+                        var actionTarget = sortedValidTargets.ElementAt(UnityEngine.Random.Range(0, sortedValidTargets.Count()));
                         SelectTarget(actor, actionTarget, targetInput.TargetSelectCallback);
                         return;
                     }
@@ -2216,7 +2218,7 @@ namespace Ares.Examples
                     //targetButtons[i].SetAppearance(abilityButtonTargetColors.Evaluate((float)target.HP / target.MaxHP), target.DisplayName);
 
                     var targetSelectionCard = targetButtons[i].GetComponent<TargetSelectionCard>();
-                   
+
                     if (target.actorComponentHolder.heroDefend == null)
                     {
                         var villainData = target.actorComponentHolder.villainCharacterData;
@@ -2642,23 +2644,23 @@ namespace Ares.Examples
             actorComponentHolder.actorSpriteRenderer = hero.GetComponent<SpriteRenderer>();
 
             var heroActor = hero.AddComponent<PlayerActor>();
-           // var heroAct = hero.GetComponent<Hero>();
+            // var heroAct = hero.GetComponent<Hero>();
 
             heroActor.ActorID = heroCharacterData.heroId;
             hero.name = heroCharacterData.characterName;
             //todo actorComponentHolder.abilityButtonPosition = heroAct.abilityButtonPosition.gameObject;
 
             // heroAct.actorComponentHolder = actorComponentHolder;
-//            print(heroActor +"  anim..."+ heroCharacterData+ actorComponentHolder);
+            //            print(heroActor +"  anim..."+ heroCharacterData+ actorComponentHolder);
             actorComponentHolder.hero = true;
             actorComponentHolder.villain = false;
-            actorComponentHolder.InitReferences(heroActor,heroCharacterData, swappingHeroActor?true:false);
+            actorComponentHolder.InitReferences(heroActor, heroCharacterData, swappingHeroActor ? true : false);
             actorComponentHolder.SetHeroAbility();
 
             actorComponentHolder.parentIndex = swappingHeroActor ? swappingHeroActor.actorComponentHolder.parentIndex : parentIndex;
             actorComponentHolder.friendlyActorIndex = swappingHeroActor ? swappingHeroActor.actorComponentHolder.friendlyActorIndex : parentIndex;
 
-           
+
 
             heroActor.throwAttack = hero.GetComponent<ThrowAttack>();
             heroActor.heroDefend = actorComponentHolder.heroDefend;
@@ -2670,7 +2672,7 @@ namespace Ares.Examples
             //actorComponentHolder.actorTypeImage.sprite = GameManager.Instance.actorTypeMap.GetActorTypeIcon(heroAct.actorType);
             GameManager.Instance.AddParticipatedHeroInBattle(actorComponentHolder);
 
-           // actorComponentHolder.healerImage.SetActive(heroCharacterData.characterClass == CharacterClass.Healer);
+            // actorComponentHolder.healerImage.SetActive(heroCharacterData.characterClass == CharacterClass.Healer);
 
             //heroAct.heroReference = GameManager.Instance.game.heroes[heroIndex];
 
@@ -2719,7 +2721,7 @@ namespace Ares.Examples
                 ;
                 int maxHP = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId);
 
-                heroActor.Init(heroCharacterData.characterName,heroCharacterData, 300, 300, 100, 100,
+                heroActor.Init(heroCharacterData.characterName, heroCharacterData, 300, 300, 100, 100,
              heroStats, heroAbilities, null, null, null);
             }
             else
@@ -2758,10 +2760,10 @@ namespace Ares.Examples
                 PlayerPrefsConfiguration.GetIgPowerOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId, true), heroCharacterData.IG,
                  heroStats, heroAbilities, null, null, null);
 
-             //       heroActor.Init(heroCharacterData.characterName,
-             // (int)heroCharacterData.maxHP, (int)heroCharacterData.maxHP,
-             //(int)heroCharacterData.magicPower, (int)heroCharacterData.magicPower,
-             //   heroStats, heroAbilities, null, null, null);
+                    //       heroActor.Init(heroCharacterData.characterName,
+                    // (int)heroCharacterData.maxHP, (int)heroCharacterData.maxHP,
+                    //(int)heroCharacterData.magicPower, (int)heroCharacterData.magicPower,
+                    //   heroStats, heroAbilities, null, null, null);
 
                 }
             }
@@ -2830,7 +2832,7 @@ namespace Ares.Examples
 
             //Almost there, let's hook up the HP bar and unparent it
 
-             //actorComponentHolder.actorProfileImage.sprite = heroCharacterData.icon;
+            //actorComponentHolder.actorProfileImage.sprite = heroCharacterData.icon;
             actorComponentHolder.actor = heroActor;
 
             actorComponentHolder.hpBar.Init(heroActor);
@@ -2970,7 +2972,7 @@ namespace Ares.Examples
             var preVillainIndex = new int[2];
             var isBossBattle = PlayerPrefsConfiguration.isBossBattleEnabled();
 
-//            print( isBossBattle+"  .. is boss battle");
+            //            print( isBossBattle+"  .. is boss battle");
             var createVillainCount = villainsParent.Length;
             if (launchBossMiniVillains)
             {
@@ -2980,35 +2982,35 @@ namespace Ares.Examples
             for (var i = 0; i < createVillainCount; i++)
             {
                 var villainIndex = i;
-              /*  if (isBossBattle == false)
-                {
-                    var checkForOtherVillain = false;
-                    do
-                    {
-                        checkForOtherVillain = false;
-                        villainIndex = Random.Range(1, 42);
+                /*  if (isBossBattle == false)
+                  {
+                      var checkForOtherVillain = false;
+                      do
+                      {
+                          checkForOtherVillain = false;
+                          villainIndex = Random.Range(1, 42);
 
 
-                        foreach (var launchedVillain in villainsLaunchedArr)
-                        {
-                            if (launchedVillain == villainIndex)
-                            {
-                                checkForOtherVillain = true;
-                                break;
-                            }
-                        }
-                        if (checkForOtherVillain == false)
-                        {
-                            if (villainIndex == 2 || villainIndex == 5 || villainIndex == 23 || villainIndex == 22 || villainIndex == 10 || villainIndex == 11
-                                || villainIndex == 32 || villainIndex == 35)
-                            {
-                                checkForOtherVillain = true;
-                            }
-                        }
+                          foreach (var launchedVillain in villainsLaunchedArr)
+                          {
+                              if (launchedVillain == villainIndex)
+                              {
+                                  checkForOtherVillain = true;
+                                  break;
+                              }
+                          }
+                          if (checkForOtherVillain == false)
+                          {
+                              if (villainIndex == 2 || villainIndex == 5 || villainIndex == 23 || villainIndex == 22 || villainIndex == 10 || villainIndex == 11
+                                  || villainIndex == 32 || villainIndex == 35)
+                              {
+                                  checkForOtherVillain = true;
+                              }
+                          }
 
-                    } while (checkForOtherVillain);
+                      } while (checkForOtherVillain);
 
-                }*/
+                  }*/
 
                 var villain = gameObject;
                 ActorComponentHolder actorComponentHolder;
@@ -3044,8 +3046,8 @@ namespace Ares.Examples
                 }
                 else if (launchBossMiniVillains)
                 {
-                    villainIndex = PlayerPrefsConfiguration.GetCurrentActiveTeamBossID()-1;
-                
+                    villainIndex = PlayerPrefsConfiguration.GetCurrentActiveTeamBossID() - 1;
+
                     villainCharacterData = GameManager.Instance.villainsData.data[villainIndex];
 
 
@@ -3059,9 +3061,9 @@ namespace Ares.Examples
                 }
                 else
                 {
-                    villainIndex = PlayerPrefsConfiguration.GetCurrentActiveTeamBossID()-1;
+                    villainIndex = PlayerPrefsConfiguration.GetCurrentActiveTeamBossID() - 1;
 
-                     villainCharacterData = GameManager.Instance.villainsData.data[villainIndex];
+                    villainCharacterData = GameManager.Instance.villainsData.data[villainIndex];
 
                     if (launchBossVillain)
                     {
@@ -3069,7 +3071,7 @@ namespace Ares.Examples
                         villainIndex = bossID;
 
                     }
-                  
+
                     villain = Instantiate(villainCharacterData.characterPrefab, bossParent);
                     actorComponentHolder = bossParent.GetComponent<ActorComponentHolder>();
                     actorComponentHolder.LaunchEntryExitEffect(true);
@@ -3095,12 +3097,12 @@ namespace Ares.Examples
                 villain.name = villainCharacterData.villainName;
 
                 var villainActor = villain.AddComponent<AIActor>();
-                 
+
                 villainActor.ActorID = villainCharacterData.villainId;
 
                 GameManager.Instance.AddParticipatedVillainInBattle(actorComponentHolder);
 
-                 //	vilainAct.villainActorId = GameManager.Instance.game.villains[villainIndex].villainId;
+                //	vilainAct.villainActorId = GameManager.Instance.game.villains[villainIndex].villainId;
                 actorComponentHolder.parentIndex = i;
 
 
@@ -3115,7 +3117,7 @@ namespace Ares.Examples
                 actorComponentHolder.SetActorSize();
                 actorComponentHolder.InitVillainReferences(villainActor, villainCharacterData);
 
-               
+
                 villainActor.throwAttack = villain.GetComponent<ThrowAttack>();
                 villainActor.throwAttack.InitReference(villainActor, villainCharacterData.regularTargetHitEffectPrefab, villainCharacterData.specialTargetHitEffectPrefab);
 
@@ -3124,9 +3126,9 @@ namespace Ares.Examples
 
 
                 var vilainAbilities = actorComponentHolder.abilites.Select(a => new Ability(a)).ToArray();
-               
-                    actorComponentHolder.SetVillainAbility();
-               
+
+                actorComponentHolder.SetVillainAbility();
+
 
 
                 var setSpeedType = PlayerPrefs.GetInt("set_one_to_one_battle", 1);
@@ -3244,7 +3246,7 @@ namespace Ares.Examples
 
                 villainActor.Init(launchBossMiniVillains ? villain.name : villainCharacterData.villainName, null,
                     (int)currHp, (int)currHp,
-                  (int) villainCharacterData.magicPower, (int)villainCharacterData.magicPower,
+                  (int)villainCharacterData.magicPower, (int)villainCharacterData.magicPower,
                     villainStats, vilainAbilities, null, null, null);
 
                 // Debug.LogError("actor base speed " + villainActor.Stats["speed"].baseValue);
@@ -3291,7 +3293,7 @@ namespace Ares.Examples
                 // actorComponentHolder.actorProfileImage.sprite = villainCharacterData.icon;
                 actorComponentHolder.actor = villainActor;
                 actorComponentHolder.hpBar.Init(villainActor);
-               // actorComponentHolder.igBar.Init(villainActor);
+                // actorComponentHolder.igBar.Init(villainActor);
                 if (actorComponentHolder.SetLayer)
                 {
                     SetActorCollidersForNewActor(actorComponentHolder);
@@ -3330,14 +3332,14 @@ namespace Ares.Examples
                             {
                                 bossMiniVillainsParent[parent].GetComponent<ActorComponentHolder>().SetOffActorStuff();
                             }
-                           // actorComponentHolder.actorTypeImage.gameObject.SetActive(true);
+                            // actorComponentHolder.actorTypeImage.gameObject.SetActive(true);
 
                         }
                     }
                 }
                 else
                 {
-                   // actorComponentHolder.actorTypeImage.gameObject.SetActive(true);
+                    // actorComponentHolder.actorTypeImage.gameObject.SetActive(true);
 
                     SetActorSpeedOnSwapAndRevive(villainActor);
 
@@ -3666,7 +3668,7 @@ namespace Ares.Examples
 
             DisableHeroesShield();
 
-           
+
             abilitiesMask.gameObject.SetActive(false);
 
             SpeedManager.Instance.currentRoundSpeedBars.gameObject.SetActive(false);
@@ -3707,7 +3709,7 @@ namespace Ares.Examples
                 }
 
                 PlayerPrefsConfiguration.SetBattleWonStatus(true);
-               
+
 
                 if (PlayerPrefsConfiguration.isBossBattleEnabled()) // boss battle win
                 {
@@ -3752,12 +3754,12 @@ namespace Ares.Examples
 
             }
             else
-            { 
+            {
                 PlayerPrefsConfiguration.SetSpecialIgRewardAvailability(false);
                 PlayerPrefsConfiguration.SetBattleWonStatus(false);
 
                 UI_Manager.Instance.InvokeBattleLoseUI();
-                
+
             }
         }
 
@@ -3790,61 +3792,71 @@ namespace Ares.Examples
         /// The hero's stats update status is set to true if the hero's level has increased.
         /// </remarks>
         ///
-        public static int CalculateXPForLevel(int level, double baseXP, double incrementFactor)
+        public int CalculateXPForLevel(int level)
         {
-         
+            int baseXP = 100;  // The base XP required for the first level-up.
+            float growthRate = 1.05f;  // This is the growth rate per level; 15% increase per level.
 
-            // Calculate XP required for the given level using the formula
-            return (int)(baseXP * System.Math.Pow(1 + incrementFactor, level - 1));
-        }
-
-        public void HeroLevelAndXpUpgrade(Actor heroActor,int heroID, int xpIncrease)
-        {
-            //   var average = (int)GetAverageOfAllHeroesCharacterLevel();
-            var heroLevel = PlayerPrefsConfiguration.GetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroID);
-            int xp_threshold = PlayerPrefsConfiguration.GetNextXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId,heroID);
-            int current_xp = PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID);
-            double next_xp_threshold=0;
-
-            Debug.Log("HeroLevelAndXpUpgrade");
-
-            if ((current_xp + xpIncrease) > xp_threshold)
+            // Calculate XP required for the given level using exponential growth formula
+            if (level == 1)
             {
-                double baseXP = PlayerPrefsConfiguration.GetPreviousXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID);  // Base XP for Level 1
-                double incrementFactor = 0.25;  // Increment factor of 25%
-                next_xp_threshold = CalculateXPForLevel(heroLevel, baseXP, incrementFactor);
-
-                Debug.Log("next_xp_threshold"+ next_xp_threshold);
-                PlayerPrefsConfiguration.SetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID, current_xp+xpIncrease);
-                PlayerPrefsConfiguration.SetPreviousXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID, (int)next_xp_threshold);
-                PlayerPrefsConfiguration.SetNextXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID,(int)next_xp_threshold);
-                PlayerPrefsConfiguration.SetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroID,heroLevel+1);
-                StartCoroutine( UpdateHeroStats(heroActor,heroID));
-                SetBattlePlayerPref(false);
-
-                heroActor.actorComponentHolder.actorAnimator.SetTrigger("LevelUpgrade");
-
-          
-                Debug.Log("after level up GetCurrentXpOfHero" + PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID));
+                return baseXP - 99;  // Level 1 to Level 2 XP threshold
             }
             else
             {
-                PlayerPrefsConfiguration.SetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID, current_xp + xpIncrease);
-                Debug.Log("Just XP upgrade GetCurrentXpOfHero"+PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId,heroID));
+                return (int)Math.Floor(baseXP * Math.Pow(growthRate, level - 1)) - 99;
             }
-                    
-           
-         //   PlayerPrefsConfiguration.SetHeroStatsUpdateStatus(heroID, previousLevel != newHeroLevel);
-
-            // UpdateVillainStats();
         }
+
+        public void HeroLevelAndXpUpgrade(Actor heroActor, int heroID, int xpIncrease)
+        {
+        
+            int heroLevel = PlayerPrefsConfiguration.GetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroID);
+            int current_xp = PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID);
+            int next_xp_threshold = PlayerPrefsConfiguration.GetNextXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID);
+
+            current_xp += xpIncrease; // Add the XP increase to the current total XP
+            PlayerPrefsConfiguration.SetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID, current_xp); // Update the total XP in PlayerPrefs
+
+            while (current_xp >= next_xp_threshold)
+            {
+                heroLevel++; // Increment level
+                PlayerPrefsConfiguration.SetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroID, heroLevel);
+
+                int previous_xp_threshold = next_xp_threshold;
+                next_xp_threshold = CalculateXPForLevel(heroLevel);
+                PlayerPrefsConfiguration.SetPreviousXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID, previous_xp_threshold);
+                PlayerPrefsConfiguration.SetNextXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID, next_xp_threshold);
+
+                StartCoroutine(UpdateHeroStats(heroLevel, heroActor, heroID)); // Update hero stats asynchronously
+                heroActor.actorComponentHolder.actorAnimator.SetTrigger("LevelUpgrade"); // Trigger level-up animation
+
+                Debug.Log($"Level up! New level: {heroLevel}, Current XP: {current_xp}, Previous XP Threshold: {previous_xp_threshold}, Next XP Threshold: {next_xp_threshold}");
+            }
+
+            Debug.Log("XP updated. Current XP: " + current_xp);
+
+
+        }
+
 
         /// <summary>Updates the stats of all heroes that participated in the game.</summary>
         /// <remarks>
         /// The stats of a hero are updated if the hero is still alive and if the hero's stats have not been updated yet.
         /// The updated stats are calculated by adding 5% of the current value to the current value.
         /// </remarks>
-        private IEnumerator UpdateHeroStats(Actor heroActor,int heroID)
+        ///
+        static float Sigmoid(double value)
+        {
+            return (float)(1.0 / (1.0 + Math.Exp(-value)));
+        }
+
+        static float CalculateMultiplier(int level, double curveSteepness, double curveMidpoint)
+        {
+            // Adjust level by subtracting the midpoint to center the curve around the midpoint level
+            return Sigmoid(curveSteepness * (level - curveMidpoint));
+        }
+        private IEnumerator UpdateHeroStats(int level, Actor heroActor, int heroID)
         {
 
             var playerId = PlayerPrefsConfiguration.currentPlayerId;
@@ -3860,20 +3872,23 @@ namespace Ares.Examples
             var currSpeed = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(playerId, heroID, true);
 
             //Stat = 0.20 * previous_stat + previous_stat 
-
-            var multiplier = 0.25f;
-
-            var increasedHp = (int)Mathf.Round(multiplier * currHp + currHp);
-            var increasedAttackStrength = (int)Mathf.Round(multiplier * currAttackStrength + currAttackStrength);
-            var increasedDefenseStrength = (int)Mathf.Round(multiplier * currDefenseStrength + currDefenseStrength);
-            var increasedSpeed = (int)Mathf.Round(multiplier * currSpeed + currSpeed);
+            float hpMultiplier = CalculateMultiplier(level, 0.3, 15);  // Steeper curve for HP
+            float attackMultiplier = CalculateMultiplier(level, 0.25, 15);  // Adjust as needed
+            float defenseMultiplier = CalculateMultiplier(level, 0.2, 15);  // Slightly less steep
+            float speedMultiplier = CalculateMultiplier(level, 0.15, 15);  // Least steep for speed
 
 
-            currHp = (int)Mathf.Round(multiplier * currHp + currHp);
+            var increasedHp = (int)Math.Round(hpMultiplier * currHp + currHp);
+            var increasedAttackStrength = (int)Math.Round(attackMultiplier * currAttackStrength + currAttackStrength);
+            var increasedDefenseStrength = (int)Math.Round(defenseMultiplier * currDefenseStrength + currDefenseStrength);
+            var increasedSpeed = (int)Math.Round(speedMultiplier * currSpeed + currSpeed);
 
-            currAttackStrength = (int)Mathf.Round(multiplier * currAttackStrength + currAttackStrength);
-            currDefenseStrength = (int)Mathf.Round(multiplier * currDefenseStrength + currDefenseStrength);
-            currSpeed = (int)Mathf.Round(multiplier * currSpeed + currSpeed);
+
+            currHp = (int)Mathf.Round(hpMultiplier * currHp + currHp);
+
+            currAttackStrength = (int)Mathf.Round(attackMultiplier * currAttackStrength + currAttackStrength);
+            currDefenseStrength = (int)Mathf.Round(defenseMultiplier * currDefenseStrength + currDefenseStrength);
+            currSpeed = (int)Mathf.Round(speedMultiplier * currSpeed + currSpeed);
 
 
 
@@ -3883,9 +3898,9 @@ namespace Ares.Examples
             PlayerPrefsConfiguration.SetCurrentSpeedOfHero(playerId, heroID, currSpeed, true);
 
 
-            heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x-0.1f, heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "HP +"+ increasedHp);
+            heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x - 0.1f, heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "HP +" + increasedHp);
             yield return new WaitForSeconds(0.5f);
-            heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x , heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "Attack Strength +" + increasedAttackStrength);
+            heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x, heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "Attack Strength +" + increasedAttackStrength);
             yield return new WaitForSeconds(0.5f);
             heroActor.actorComponentHolder.levelText.Spawn(new Vector3(heroActor.actorComponentHolder.gameObject.transform.position.x + 0.1f, heroActor.actorComponentHolder.gameObject.transform.position.y + 3.4f, heroActor.actorComponentHolder.gameObject.transform.position.z), "Defense +" + increasedDefenseStrength);
             yield return new WaitForSeconds(0.5f);
@@ -3893,13 +3908,13 @@ namespace Ares.Examples
 
         }
 
-       
 
-            /// <summary>Updates the stats of the villains based on the current stage level and the average level of the participating hero characters.</summary>
-            /// <remarks>
-            /// The stats that are updated are the attack strength, defense strength, and speed of each villain that has participated in the game.
-            /// </remarks>
-            private void UpdateVillainStats()
+
+        /// <summary>Updates the stats of the villains based on the current stage level and the average level of the participating hero characters.</summary>
+        /// <remarks>
+        /// The stats that are updated are the attack strength, defense strength, and speed of each villain that has participated in the game.
+        /// </remarks>
+        private void UpdateVillainStats()
         {
             foreach (var villain in GameManager.Instance.VillainParticipatedIds)    // Hero Participated in the battle 
             {
@@ -3945,7 +3960,7 @@ namespace Ares.Examples
                 var heroCharacterLevel = PlayerPrefsConfiguration.GetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroId.actorID);
                 sum += heroCharacterLevel;
 
-             }
+            }
             var average = sum / GameManager.Instance.HeroParticipatedIds.Count;
             return (int)Mathf.Round(average);
         }
@@ -3972,7 +3987,7 @@ namespace Ares.Examples
         /// <remarks>
         /// This method sets the next level button, main menu button, and final won background to active, allowing the user to proceed to the next level or return to the main menu.
         /// </remarks>
-        
+
         /// <summary>Sets up event callbacks for displaying status text.</summary>
         /// <param name="actor">The actor to set up the callbacks for.</param>
         /// <remarks>

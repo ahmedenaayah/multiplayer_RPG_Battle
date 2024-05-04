@@ -410,8 +410,8 @@ namespace Ares.Examples
 
                 heroesData.data[i].heroId = int.Parse( row[CSV_column_ids_for_Hero.HeroID]);  
                 heroesData.data[i].characterName = row[CSV_column_ids_for_Hero.HeroName];
-                heroesData.data[i].heroLevel = int.Parse(row[CSV_column_ids_for_Hero.HeroLevel]);
-                heroesData.data[i].heroXp = int.Parse(row[CSV_column_ids_for_Hero.XP]);
+                heroesData.data[i].heroLevel = 1;
+                heroesData.data[i].heroXp = 1;
                 heroesData.data[i].maxHP = int.Parse(row[CSV_column_ids_for_Hero.HP]);
                 heroesData.data[i].strength = int.Parse(row[CSV_column_ids_for_Hero.Strength]);
                 heroesData.data[i].defensePower = int.Parse(row[CSV_column_ids_for_Hero.DefendStrength]);
@@ -669,7 +669,7 @@ namespace Ares.Examples
 
                 PlayerPrefsConfiguration.SetCurrentXpOfHero(playerID, heroID, 1);
                 PlayerPrefsConfiguration.SetPreviousXpThresholdOfHero(playerID, heroID, 1);
-                PlayerPrefsConfiguration.SetNextXpThresholdOfHero(playerID, heroID, 5);
+                PlayerPrefsConfiguration.SetNextXpThresholdOfHero(playerID, heroID, 2);
                 PlayerPrefsConfiguration.SetHeroUpgradeLevel(playerID, heroID,1);
 
             }

@@ -85,12 +85,12 @@ public class TargetSelectionCard : MonoBehaviour
     public bool isHero = false;
 
 
-    [Header("Hero Specific Fields")]
-    public TMP_Text lvlText;
-    public TMP_Text xpText;
-    public TMP_Text previousXpThresholdText;
-    public TMP_Text nextXpThresholdText;
-    public Slider xpSlider;
+    //[Header("Hero Specific Fields")]
+    //public TMP_Text lvlText;
+    //public TMP_Text xpText;
+    //public TMP_Text previousXpThresholdText;
+    //public TMP_Text nextXpThresholdText;
+    //public Slider xpSlider;
 
 
 
@@ -129,7 +129,7 @@ public class TargetSelectionCard : MonoBehaviour
 
         isHero = false;
 
-        xpSlider.transform.parent.gameObject.SetActive(false);
+     //   xpSlider.transform.parent.gameObject.SetActive(false);
         LevelOutline1.gameObject.SetActive(false);
         MakeDarker(colorsForOuterOutlines1, 1);
         MakeDarker(colorsForOuterOutlines2, 1);
@@ -157,13 +157,13 @@ public class TargetSelectionCard : MonoBehaviour
 
         isHero = true;
 
-        xpSlider.transform.parent.gameObject.SetActive(true);
-        xpText.text = PlayerPrefsConfiguration.GetCurrentXpOfHero(commonParameter, hero.heroId).ToString();
-        previousXpThresholdText.text = "0";
-        nextXpThresholdText.text = "0";
-        xpSlider.value = 0.5f;//(xp - previousXpThreshold) / (nextXpThreshold - previousXpThreshold);
+        //xpSlider.transform.parent.gameObject.SetActive(true);
+        //xpText.text = PlayerPrefsConfiguration.GetCurrentXpOfHero(commonParameter, hero.heroId).ToString();
+        //previousXpThresholdText.text = "0";
+        //nextXpThresholdText.text = "0";
+        //xpSlider.value = 0.5f;//(xp - previousXpThreshold) / (nextXpThreshold - previousXpThreshold);
 
-        lvlText.text = "0";
+        //lvlText.text = "0";
     }
 
     //void UpdateTextFields()
@@ -186,24 +186,24 @@ public class TargetSelectionCard : MonoBehaviour
     //    xpSlider.value = (float)(xp - previousXpThreshold) / (nextXpThreshold - previousXpThreshold);
     //}
 
-    void StartSliderAnimations()
-    {
-        StartCoroutine(AnimateSlider(healthBarSlider, (float)health / maxHealth));
-        StartCoroutine(AnimateSlider(xpSlider, (float)(xp - previousXpThreshold) / (nextXpThreshold - previousXpThreshold)));
-    }
+    //void StartSliderAnimations()
+    //{
+    //    StartCoroutine(AnimateSlider(healthBarSlider, (float)health / maxHealth));
+    //    StartCoroutine(AnimateSlider(xpSlider, (float)(xp - previousXpThreshold) / (nextXpThreshold - previousXpThreshold)));
+    //}
 
-    IEnumerator AnimateSlider(Slider slider, float targetValue)
-    {
-        float currentValue = slider.value;
-        float elapsedTime = 0f;
-        while (elapsedTime < animationDuration)
-        {
-            elapsedTime += Time.deltaTime;
-            slider.value = Mathf.Lerp(currentValue, targetValue, elapsedTime / animationDuration);
-            yield return null;
-        }
-        slider.value = targetValue; // Ensure it ends exactly at the target value
-    }
+    //IEnumerator AnimateSlider(Slider slider, float targetValue)
+    //{
+    //    float currentValue = slider.value;
+    //    float elapsedTime = 0f;
+    //    while (elapsedTime < animationDuration)
+    //    {
+    //        elapsedTime += Time.deltaTime;
+    //        slider.value = Mathf.Lerp(currentValue, targetValue, elapsedTime / animationDuration);
+    //        yield return null;
+    //    }
+    //    slider.value = targetValue; // Ensure it ends exactly at the target value
+    //}
     void UpdateOutlines()
     {
         if (actorClass == ActorTypeMap.ActorType.Healer)
