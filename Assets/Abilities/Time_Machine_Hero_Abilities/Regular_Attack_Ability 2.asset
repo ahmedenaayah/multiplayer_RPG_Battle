@@ -15,7 +15,7 @@ MonoBehaviour:
   displayName: Sir Cedric the Valiant RegularAttack
   description: Random Shot
   abilityType: 0
-  useDefaultActionDelay: 0
+  useDefaultActionDelay: 1
   hasRandomTarget: 1
   specialHealTargets: 0
   baseDuration: 0
@@ -66,6 +66,29 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
+  - action: 4
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+    isChildEffect: 0
+    duration: 0.75
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 100
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 7
+    targetType: 0
+    hasDifferentTargets: 1
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
   animation:
     enabled: 1
     parameterName: Attack

@@ -376,6 +376,7 @@ namespace Ares.Examples
                 return;
             }
 
+
             //confusion_Status.SetActive(false);
             //tiredness_Status.SetActive(false);
             //slowness_Status.SetActive(false);
@@ -482,11 +483,18 @@ namespace Ares.Examples
         /// This method sets the status effect of an affliction on the actor, playing a sound effect and updating the actor's abilities and animations accordingly.
         /// </remarks>
         private void SetStatusEffect(Affliction affliction)
-        { 
+        {
             actor.afflictionOnThisActor = affliction.Data;
 
 
-            Vector3 spawnPosition = new Vector3(this.gameObject.transform.position.x, this.gameObject.transform.position.y+3.4f, this.gameObject.transform.position.z);
+            Vector3 spawnPosition = new Vector3(this.gameObject.transform.position.x, this.gameObject.transform.position.y + 3.4f, this.gameObject.transform.position.z);
+
+
+            if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Cure_Confusion || affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Cure_Slowness|| affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Cure_Tiredness|| affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Cure_All)
+                {
+                Debug.Log("Affliction Cure|||||||||||||||||||||||||||||||||||||||||||||||||||||||");
+            }
+
                 if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Confusion)
             {
                 //confusion_Status.SetActive(true);
@@ -1186,9 +1194,9 @@ namespace Ares.Examples
                     }
                     else
                     {
-                        if (!heroAbilityAction[j].afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Slowness, out afflictionData))
+                        if (!heroAbilityAction[j].afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Confusion, out afflictionData))
                         {
-                            Debug.Log("Slowness Affliction not Set in HeroesData in inspector");
+                            Debug.Log("Confusion Affliction not Set in HeroesData in inspector");
                         }
                     }
                     abilityAction.Affliction = afflictionData;

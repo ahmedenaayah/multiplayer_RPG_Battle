@@ -16,3 +16,7 @@ hero_ability_action_id,hero_ability_action_name,hero_ability_action_type,hero_ab
 15,"Mighty Blow","DAMAGE","Triple attack damage to a random enemy","Formula","CASTER_ATTACK*3",100,"RANDOM_ENEMY"
 16,"Single Heal Full","HEAL","Restores full HP to one hero","Formula","CASTER_MAX_HP",100,"SELECTED_HERO"
 17,"Mass Healing Full","HEAL","Restores full HP to all heroes","Formula","CASTER_MAX_HP",100,"ALL_HEROES_IN_BATTLE"
+18,"Confuse Cure All","REMOVE_CONFUSION_STATUS_EFFECT","Cures Confusion from all Heroes","Constant",100,100,"ALL_HEROES_IN_BATTLE"
+19,"TIREDNESS Cure All","REMOVE_TIREDNESS_STATUS_EFFECT","Cures TIREDNESS from all Heroes","Constant",100,100,"ALL_HEROES_IN_BATTLE"
+20,"SLOWNESS Cure All","REMOVE_SLOWNESS_STATUS_EFFECT","Cures SLOWNESS from all Heroes","Constant",100,100,"ALL_HEROES_IN_BATTLE"
+21,"Complete Cure All","REMOVE_ALL_STATUS_EFFECT","Cures all effects from all Heroes","Constant",100,100,"ALL_HEROES_IN_BATTLE"

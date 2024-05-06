@@ -130,6 +130,16 @@ namespace Ares.Examples
                         Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
                     }
                 }
+                else if (value == "REMOVE_ALL_STATUS_EFFECT")
+                {
+                    actionType = ChainEvaluator.ActionType.Cure;
+                    //   itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Tiredness;
+
+                    if (!afflictionsDictionary.dictionary.TryGetValue(AfflictionData.AfflictionType.Cure_All, out affliction))
+                    {
+                        Debug.Log("Tiredness Affliction not Set in HeroesData in inspector");
+                    }
+                }
                 else if (value == "INCREASE_IG")
                 {
                     actionType = ChainEvaluator.ActionType.Heal;
