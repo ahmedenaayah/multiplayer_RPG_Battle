@@ -9,7 +9,8 @@ namespace Ares.Examples
     public class SpeedBars : MonoBehaviour
     {
         [SerializeField] private Sprite whiteImage;
-        [SerializeField] public Material actorExitMaterial;
+        [SerializeField] public Color actorExitColor = Color.red;
+        [SerializeField] public Color turnOverColor = Color.gray;
         [SerializeField] public Transform currentActorTurnArrow;
         [SerializeField] public List<Transform> nextRoundSpeedIconTransforms;
         [SerializeField] public List<Speed> nextRoundSpeed;
@@ -49,10 +50,19 @@ namespace Ares.Examples
         {
             var hasCurrentActorInBars = false;
 
+            var turnOverBoolean = false;
+
             for (int i = 0; i < nextRoundSpeedIconTransforms.Count; i++)
             {
                 Speed speed = nextRoundSpeedIconTransforms[i].GetComponent<Speed>();
                 speed.blinkingImage.gameObject.SetActive(false);
+                speed.actorImage.color = Color.white;
+
+                if (!turnOverBoolean)
+                {
+                    speed.actorImage.color = turnOverColor;
+                }
+
                 //speed.blinkingImage.StopBlinking();
                 if (nextRoundSpeedIconTransforms[i].gameObject.activeInHierarchy)
                 {
@@ -61,8 +71,10 @@ namespace Ares.Examples
                         if (hasCurrentActorInBars == false && speed.actor == battleManager2D.battle.GetCurrentActor())
                         {
                             speed.blinkingImage.gameObject.SetActive(true);
+                            speed.actorImage.color = Color.white;
                             //speed.blinkingImage.StartBlinking();
                             hasCurrentActorInBars = true;
+                            turnOverBoolean = true;
                         }
                     }
                     var image = nextRoundSpeedIconTransforms[i].GetComponent<Speed>().actorImage;
@@ -71,7 +83,7 @@ namespace Ares.Examples
                     {
                         if (nextRoundSpeed[i].actor.HP <= 0)
                         {
-                            image.material = actorExitMaterial;
+                            image.color = actorExitColor;
                         }
                         else
                         {
@@ -206,7 +218,7 @@ namespace Ares.Examples
                 var image = nextRoundSpeedIconTransforms[i].GetComponent<Image>();
                 if (nextRoundSpeed[i].actorExit)
                 {
-                    image.material = actorExitMaterial;
+                    image.color = actorExitColor;
                 }
                 else
                 {

@@ -11,7 +11,7 @@ public class Speed : MonoBehaviour
     public Image actorIcon;
     public Image actorImage;
     public Button button;
-    //public GameObject highlightObject;
+    public GameObject highlightObject;
     public BlinkingImage blinkingImage;
     public bool actorExit;
     public bool actorTurn;
