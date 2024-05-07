@@ -16,21 +16,21 @@ MonoBehaviour:
   powerMultiplier: 1
   powerFormula: 
   powerScalingMode: 0
-  minStage: -5
-  maxStage: 5
+  minStage: -1
+  maxStage: -1
   displayName: Tiredness Effect
   description: 
   afflictionType: 5
   baseDuration: 0
   power: 0
   cureCondition: 0
-  duration1: 3
+  duration1: 0
   duration2: 0
-  cureChance: 0
-  cureOnAfflictedDeath: 0
+  cureChance: 1
+  cureOnAfflictedDeath: 1
   cureOnAfflicterDeath: 0
   canAfflictDefeatedActors: 0
-  effectProcessingMoment: 1
+  effectProcessingMoment: 3
   durationProcessingMoment: 0
   doubleSetStageBehaviour: 0
   doubleSetDurationBehaviour: 0
@@ -47,7 +47,7 @@ MonoBehaviour:
     duration: 1
     normalizedProcessTime: 1
     chance: 1
-    power1: 0
+    power1: -1
     power2: 0
     powerFormula: 
     special1: 0

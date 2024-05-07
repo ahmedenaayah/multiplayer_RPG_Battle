@@ -11,7 +11,7 @@ using Ares;
 public class VillainsData : ScriptableObject
 {
     [SerializeField] private List<VillainCharacter> characterData = new List<VillainCharacter>();
-    public List<VillainCharacter> data => characterData;
+    public List<VillainCharacter> Data => characterData;
 
     public SerializableDictionary<AfflictionData.AfflictionType, AfflictionData> afflictionsDictionary;
 

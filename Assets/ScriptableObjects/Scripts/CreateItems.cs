@@ -21,8 +21,10 @@ public class CreateItems : MonoBehaviour
         item.description = description;
 
         // Save the asset
+#if UNITY_EDITOR
         UnityEditor.AssetDatabase.CreateAsset(item, "Assets/_Time_Machine_Assets/_ScriptableObjects/ConsumableItems/" + itemName.Replace(" ", "") + ".asset");
         UnityEditor.AssetDatabase.SaveAssets();
+#endif
     }
 
  

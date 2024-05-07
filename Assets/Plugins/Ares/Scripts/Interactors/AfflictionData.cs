@@ -136,6 +136,12 @@ namespace Ares
             this.stage = stage;
             Debug.Log(afflictionData.DisplayName);
             roundsRemaining = afflictionData.CureCondition == AfflictionData.Cure.RandomChance ? -1 : afflictionData.GetCureDuration();
+            if (afflictionData.AfflictionStatus == AfflictionData.AfflictionType.Cure_Confusion || (afflictionData.AfflictionStatus == AfflictionData.AfflictionType.Cure_Slowness) || (afflictionData.AfflictionStatus == AfflictionData.AfflictionType.Cure_Tiredness) || (afflictionData.AfflictionStatus == AfflictionData.AfflictionType.Cure_All))
+            {
+                Debug.Log(" Affliction Cure"+afflictionData.AfflictionStatus);
+
+            }
+
         }
 
         private bool animationObtainEventConsumed = false;

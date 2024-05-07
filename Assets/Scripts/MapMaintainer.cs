@@ -14,7 +14,7 @@ public class MapMaintainer
         foreach(var map in mapReferences)
         {
             var mapAccomplished = PlayerPrefsConfiguration.HasWorldAccomplished(map.mapID);
-            Debug.Log(mapAccomplished+"  map acc "+ unlockNewMap+"  current map "+ hasCurrentPlayingMapUnlocked);
+//            Debug.Log(mapAccomplished+"  map acc "+ unlockNewMap+"  current map "+ hasCurrentPlayingMapUnlocked);
             if(mapAccomplished)
             {
                 // Unlock all Accomplished Maps

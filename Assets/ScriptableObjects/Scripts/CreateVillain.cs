@@ -17,7 +17,7 @@ public class CreateVillain : MonoBehaviour
     }
     private void createVillains()
     {
-        VillainCharacter villainCharacter = villainsData.data[0];
+        VillainCharacter villainCharacter = villainsData.Data[0];
         villainCharacter.villainName = "Morgane the Enchantress";
         villainCharacter.isBoss = true;
         villainCharacter.age = 37;
@@ -56,7 +56,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter.enemyDescription = "a noble hero imbued with a radiant light, determined to thwart Morgane's dark ambitions and protect the realm from her grasp";
         villainCharacter.killLine = "In the end, all lights fade in the shadow of my power.";
 
-        VillainCharacter villainCharacter1 = villainsData.data[1];
+        VillainCharacter villainCharacter1 = villainsData.Data[1];
         villainCharacter1.villainName = "Branthar Doomhorn";
         villainCharacter1.isBoss = true;
         villainCharacter1.age = 53;
@@ -96,7 +96,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter1.killLine = "Your valor dies with you, knight. None can withstand the Doomhorn!";
 
 
-        VillainCharacter villainCharacter2 = villainsData.data[2];
+        VillainCharacter villainCharacter2 = villainsData.Data[2];
         villainCharacter2.isBoss = false;
         villainCharacter2.villainName = "Grand Inquisitor Valtor";
         villainCharacter2.isBoss = false;
@@ -137,7 +137,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter2.killLine = "The verdict is passed. Your sentence is irrevocable.";
 
 
-        VillainCharacter villainCharacter3 = villainsData.data[3];
+        VillainCharacter villainCharacter3 = villainsData.Data[3];
         villainCharacter3.villainName = "Thornheart the Stone Sentinel";
         villainCharacter3.isBoss = true;
         villainCharacter3.age = 1000;
@@ -177,7 +177,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter3.killLine = "Return to the earth from whence you came.";
 
 
-        VillainCharacter villainCharacter4 = villainsData.data[4];
+        VillainCharacter villainCharacter4 = villainsData.Data[4];
 
         villainCharacter4.villainName = "Emberon, the Ashen Overlord";
         villainCharacter4.isBoss = true;
@@ -220,7 +220,7 @@ public class CreateVillain : MonoBehaviour
         //AssetDatabase.CreateAsset(theDragonQueen; "Assets/_ScriptableObjects/Villains/theDragonQueen.asset");
         //AssetDatabase.SaveAssets();
 
-        VillainCharacter villainCharacter5 = villainsData.data[5];
+        VillainCharacter villainCharacter5 = villainsData.Data[5];
         villainCharacter5.villainName = "Ghrelk the Insidious";
         villainCharacter5.isBoss = false;
         villainCharacter5.age = 127; // Goblins age differently.
@@ -259,7 +259,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter5.enemyDescription = "a seasoned knight renowned for his relentless pursuit of goblin packs that threaten the frontier, driven by a personal vendetta against Ghrelk who once outsmarted him";
         villainCharacter5.killLine = "The bigger they are, hehe, the harder they fall!";
 
-        VillainCharacter villainCharacter6 = villainsData.data[6];
+        VillainCharacter villainCharacter6 = villainsData.Data[6];
 
         villainCharacter6.villainName = "Commander Vexor Stratos";
         villainCharacter6.isBoss = true;
@@ -302,7 +302,7 @@ public class CreateVillain : MonoBehaviour
         //AssetDatabase.CreateAsset(theMadScientist; "Assets/_ScriptableObjects/Villains/theMadScientist.asset");
         //AssetDatabase.SaveAssets();
 
-        VillainCharacter villainCharacter7 = villainsData.data[7];
+        VillainCharacter villainCharacter7 = villainsData.Data[7];
         villainCharacter7.villainName = "Warlord Kazumi of the Crimson Mask";
         villainCharacter7.isBoss = true;
         villainCharacter7.age = 52;
@@ -344,7 +344,7 @@ public class CreateVillain : MonoBehaviour
         //AssetDatabase.CreateAsset(theDemonLord; "Assets/_ScriptableObjects/Villains/theDemonLord.asset");
         //AssetDatabase.SaveAssets();
 
-        VillainCharacter villainCharacter8 = villainsData.data[8];
+        VillainCharacter villainCharacter8 = villainsData.Data[8];
         villainCharacter8.villainName = "Bokrug, the Swamp King";
         villainCharacter8.isBoss = true;
         villainCharacter8.age = 1000;
@@ -386,7 +386,7 @@ public class CreateVillain : MonoBehaviour
         //AssetDatabase.CreateAsset(theCyberWarlord; "Assets/_ScriptableObjects/Villains/theCyberWarlord.asset");
         //AssetDatabase.SaveAssets();
 
-        VillainCharacter villainCharacter9 = villainsData.data[9];
+        VillainCharacter villainCharacter9 = villainsData.Data[9];
         villainCharacter9.villainName = "Mordukh, Veil of the Banished";
         villainCharacter9.isBoss = true;
         villainCharacter9.age = 1000;
@@ -428,7 +428,7 @@ public class CreateVillain : MonoBehaviour
         //AssetDatabase.CreateAsset(theShadowAssassin; "Assets/_ScriptableObjects/Villains/theShadowAssassin.asset");
         //AssetDatabase.SaveAssets();
 
-        VillainCharacter villainCharacter10 = villainsData.data[10];
+        VillainCharacter villainCharacter10 = villainsData.Data[10];
         villainCharacter10.villainName = "Cerun the Forest Revenant";
         villainCharacter10.isBoss = false; // More like a lurking menace rather than a final boss.
         villainCharacter10.age = 1000;
@@ -469,7 +469,7 @@ public class CreateVillain : MonoBehaviour
 
         //AssetDatabase.CreateAsset(theDarkSorcerer; "Assets/_ScriptableObjects/Villains/theDarkSorcerer.asset");
         //AssetDatabase.SaveAssets();
-        VillainCharacter villainCharacter11 = villainsData.data[11];
+        VillainCharacter villainCharacter11 = villainsData.Data[11];
         villainCharacter11.villainName = "Gorok the Thunderfist";
         villainCharacter11.isBoss = true;
         villainCharacter11.age = 47; // Orcs have a shorter lifespan, typically.
@@ -511,7 +511,7 @@ public class CreateVillain : MonoBehaviour
         //AssetDatabase.CreateAsset(theChiefGoblin; "Assets/_ScriptableObjects/Villains/theChiefGoblin.asset");
         //AssetDatabase.SaveAssets();
 
-        VillainCharacter villainCharacter12 = villainsData.data[12];
+        VillainCharacter villainCharacter12 = villainsData.Data[12];
         villainCharacter12.villainName = "Sir Cadaverous, the Undying";
         villainCharacter12.isBoss = true;
         villainCharacter12.age = 1100;
@@ -553,7 +553,7 @@ public class CreateVillain : MonoBehaviour
         //AssetDatabase.CreateAsset(theMummy; "Assets/_ScriptableObjects/Villains/theMummy.asset");
         //AssetDatabase.SaveAssets();
 
-        VillainCharacter villainCharacter13 = villainsData.data[13];
+        VillainCharacter villainCharacter13 = villainsData.Data[13];
         villainCharacter13.villainName = "Black Bart, the Silent Scourge";
         villainCharacter13.isBoss = true;
         villainCharacter13.age = 34;
@@ -595,7 +595,7 @@ public class CreateVillain : MonoBehaviour
         //AssetDatabase.CreateAsset(theBadGuy; "Assets/_ScriptableObjects/Villains/theBadGuy.asset");
         //AssetDatabase.SaveAssets();
 
-        VillainCharacter villainCharacter14 = villainsData.data[14];
+        VillainCharacter villainCharacter14 = villainsData.Data[14];
         villainCharacter14.villainName = "Skelethar, Guardian of the Crypt";
         villainCharacter14.isBoss = false; // Serves as a guardian rather than a main antagonist.
         villainCharacter14.age = 1000;
@@ -637,7 +637,7 @@ public class CreateVillain : MonoBehaviour
         //AssetDatabase.CreateAsset(theSkeleton; "Assets/_ScriptableObjects/Villains/theSkeleton.asset");
         //AssetDatabase.SaveAssets();
 
-        VillainCharacter villainCharacter15 = villainsData.data[15];
+        VillainCharacter villainCharacter15 = villainsData.Data[15];
         villainCharacter15.villainName = "Sir Arcturus, the Azure Wraith";
         villainCharacter15.isBoss = true;
         villainCharacter15.age = 1000;
@@ -679,7 +679,7 @@ public class CreateVillain : MonoBehaviour
         //AssetDatabase.CreateAsset(theGhost; "Assets/_ScriptableObjects/Villains/theGhost.asset");
         //AssetDatabase.SaveAssets();
 
-        VillainCharacter villainCharacter16 = villainsData.data[16];
+        VillainCharacter villainCharacter16 = villainsData.Data[16];
         villainCharacter16.villainName = "General Oni Kage";
         villainCharacter16.isBoss = true;
         villainCharacter16.age = 43;
@@ -719,7 +719,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter16.killLine = "Your honor is your downfall. My ambition is my blade.";
 
 
-        VillainCharacter villainCharacter17 = villainsData.data[17];
+        VillainCharacter villainCharacter17 = villainsData.Data[17];
         villainCharacter17.villainName = "Grumsh the Breaker";
         villainCharacter17.isBoss = true;
         villainCharacter17.age = 35; // In his prime for an orc.
@@ -762,7 +762,7 @@ public class CreateVillain : MonoBehaviour
 
         //AssetDatabase.CreateAsset(mountainTroll; "Assets/_ScriptableObjects/Villains/mountainTroll.asset");
         //AssetDatabase.SaveAssets();
-        VillainCharacter villainCharacter18 = villainsData.data[18];
+        VillainCharacter villainCharacter18 = villainsData.Data[18];
         villainCharacter18.villainName = "Mortifer, The Bone Sovereign";
         villainCharacter18.isBoss = true;
         villainCharacter18.age = 1000;
@@ -801,7 +801,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter18.enemyDescription = "a paladin whose very presence is anathema to the undead, carrying a radiant sword said to be blessed by the gods themselves";
         villainCharacter18.killLine = "Your light fades, but my darkness is eternal.";
 
-        VillainCharacter villainCharacter19 = villainsData.data[19];
+        VillainCharacter villainCharacter19 = villainsData.Data[19];
         villainCharacter19.villainName = "Throk Ironfist";
         villainCharacter19.isBoss = true;
         villainCharacter19.age = 47; // In the prime of his life for an orc.
@@ -840,7 +840,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter19.enemyDescription = "a slaver lord who seeks to subjugate the orcs once more, using dark magic to bind and control.";
         villainCharacter19.killLine = "Your chains are broken. Now, meet your end!";
 
-        VillainCharacter villainCharacter20 = villainsData.data[20];
+        VillainCharacter villainCharacter20 = villainsData.Data[20];
         villainCharacter20.villainName = "Grimbolt the Gearmaster";
         villainCharacter20.isBoss = true;
         villainCharacter20.age = 139; // Dwarves are known for their longevity.
@@ -879,7 +879,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter20.enemyDescription = "a powerful mage who dismisses technology, believing true power lies in ancient tomes and mystical artifacts";
         villainCharacter20.killLine = "Your antiquated ways are no match for the march of progress!";
 
-        VillainCharacter villainCharacter21 = villainsData.data[21];
+        VillainCharacter villainCharacter21 = villainsData.Data[21];
         villainCharacter21.villainName = "Titanus, The Iron Sentinel";
         villainCharacter21.isBoss = true;
         villainCharacter21.age = 1000;
@@ -919,7 +919,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter21.killLine = "*Target neutralized*...";
 
 
-        VillainCharacter villainCharacter22 = villainsData.data[22];
+        VillainCharacter villainCharacter22 = villainsData.Data[22];
         villainCharacter22.villainName = "Sorceress Velyssra";
         villainCharacter22.isBoss = true;
         villainCharacter22.age = 217; // Elvenkind are often blessed with long lives.
@@ -958,7 +958,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter22.enemyDescription = "a guardian mage sworn to prevent the misuse of magic, equipped with artifacts designed to nullify her spells";
         villainCharacter22.killLine = "Let the cosmos claim you... or scatter you to the winds.";
 
-        VillainCharacter villainCharacter23 = villainsData.data[23];
+        VillainCharacter villainCharacter23 = villainsData.Data[23];
         villainCharacter23.villainName = "Cairnwatcher Eldergrove";
         villainCharacter23.isBoss = true;
         villainCharacter23.age = 1000;
@@ -997,7 +997,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter23.enemyDescription = "an industrial magnate whose machines tear into the earth, caring nothing for the ancient balance.";
         villainCharacter23.killLine = "Return to the dust from whence you came.";
 
-        VillainCharacter villainCharacter24 = villainsData.data[24];
+        VillainCharacter villainCharacter24 = villainsData.Data[24];
         villainCharacter24.villainName = "Grovewarden Thornheart";
         villainCharacter24.isBoss = true;
         villainCharacter24.age = 1000;
@@ -1037,7 +1037,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter24.killLine = "Become one with the soil you sought to conquer.";
 
 
-        VillainCharacter villainCharacter25 = villainsData.data[25];
+        VillainCharacter villainCharacter25 = villainsData.Data[25];
         villainCharacter25.villainName = "Warlord Karrum, The Horned Fury";
         villainCharacter25.isBoss = true;
         villainCharacter25.age = 37; // In the prime of his strength and savagery.
@@ -1077,7 +1077,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter25.killLine = "Fall before the Horned Fury, and be forgotten!";
 
 
-        VillainCharacter villainCharacter26 = villainsData.data[26];
+        VillainCharacter villainCharacter26 = villainsData.Data[26];
         villainCharacter26.villainName = "Anubrax, The Jackal of the Sands";
         villainCharacter26.isBoss = true;
         villainCharacter26.age = 1000;
@@ -1118,7 +1118,7 @@ public class CreateVillain : MonoBehaviour
         ;
 
 
-        VillainCharacter villainCharacter27 = villainsData.data[27];
+        VillainCharacter villainCharacter27 = villainsData.Data[27];
         villainCharacter27.villainName = "Cyber-Lord Nexus";
         villainCharacter27.isBoss = true;
         villainCharacter27.age = 1000;
@@ -1158,7 +1158,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter27.killLine = "You have been deemed obsolete.";
 
 
-        VillainCharacter villainCharacter28 = villainsData.data[28];
+        VillainCharacter villainCharacter28 = villainsData.Data[28];
         villainCharacter28.villainName = "Guardian Tormax, The Last Bastion";
         villainCharacter28.isBoss = true;
         villainCharacter28.age = 1000;
@@ -1198,7 +1198,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter28.killLine = "*The silence after destruction, the quiet sentinel resuming its watch*.";
 
 
-        VillainCharacter villainCharacter29 = villainsData.data[29];
+        VillainCharacter villainCharacter29 = villainsData.Data[29];
         villainCharacter29.villainName = "Moloch the Dread Sovereign";
         villainCharacter29.isBoss = true;
         villainCharacter29.age = 1000;
@@ -1237,7 +1237,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter29.enemyDescription = "a celestial warrior, wielding a sword of purest radiance, sworn to vanquish the darkness of Moloch.";
         villainCharacter29.killLine = "Embrace oblivion, for I am its master.";
 
-        VillainCharacter villainCharacter30 = villainsData.data[30];
+        VillainCharacter villainCharacter30 = villainsData.Data[30];
         villainCharacter30.villainName = "Brogg the War-Tusk";
         villainCharacter30.isBoss = false;
         villainCharacter30.age = 34; // In his prime, a veteran of countless skirmishes.
@@ -1278,7 +1278,7 @@ public class CreateVillain : MonoBehaviour
 
 
 
-        VillainCharacter villainCharacter31 = villainsData.data[31];
+        VillainCharacter villainCharacter31 = villainsData.Data[31];
         villainCharacter31.villainName = "Skadia, the Shadow of the Wilds";
         villainCharacter31.isBoss = false;
         villainCharacter31.age = 29; // In the prime years of her life, as fierce as the wild beasts she emulates.
@@ -1317,7 +1317,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter31.enemyDescription = "a notorious poacher whose name is a curse upon the lips of all who respect the wilds.";
         villainCharacter31.killLine = "Your last breath will feed the forest.";
 
-        VillainCharacter villainCharacter32 = villainsData.data[32];
+        VillainCharacter villainCharacter32 = villainsData.Data[32];
         villainCharacter32.villainName = "Velrak, Whisperer of the Forgotten";
         villainCharacter32.isBoss = false;
         villainCharacter32.age = 47; // Age has only deepened his connection to the ancient energies.
@@ -1356,7 +1356,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter32.enemyDescription = "a mage of the radiant order, dedicated to sealing the breaches that Velrak has opened.";
         villainCharacter32.killLine = "Embrace the darkness; let it consume your fears.";
 
-        VillainCharacter villainCharacter33 = villainsData.data[33];
+        VillainCharacter villainCharacter33 = villainsData.Data[33];
         villainCharacter33.villainName = "Eldyra the Moonblade";
         villainCharacter33.isBoss = true;
         villainCharacter33.age = 127; // Ancient by human standards, yet in her elven prime.
@@ -1397,7 +1397,7 @@ public class CreateVillain : MonoBehaviour
 
 
 
-        VillainCharacter villainCharacter34 = villainsData.data[34];
+        VillainCharacter villainCharacter34 = villainsData.Data[34];
         villainCharacter34.villainName = "Sylithra the Gorgon Queen";
         villainCharacter34.isBoss = true;
         villainCharacter34.age = 1000; // Her age is as timeless as the curse she wields.
@@ -1437,7 +1437,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter34.killLine = "You will stand eternal, a testament to my might.";
 
 
-        VillainCharacter villainCharacter35 = villainsData.data[35];
+        VillainCharacter villainCharacter35 = villainsData.Data[35];
         villainCharacter35.villainName = "Malgorth the Blooded Horn";
         villainCharacter35.isBoss = true;
         villainCharacter35.age = 1000; // As timeless as the abyss from which he emerged.
@@ -1477,7 +1477,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter35.killLine = "Fall to shadow, and let your demise be a message to those who would oppose me.";
 
 
-        VillainCharacter villainCharacter36 = villainsData.data[36];
+        VillainCharacter villainCharacter36 = villainsData.Data[36];
         villainCharacter36.villainName = "Throt the Blightspawn";
         villainCharacter36.isBoss = true;
         villainCharacter36.age = 1000; // Spawned from an ancient blight, it has endured ages.
@@ -1516,7 +1516,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter36.enemyDescription = "a guardian of the natural order, harnessing the power of life and growth to push back against Throt's decay.";
         villainCharacter36.killLine = "Even in death, you will feed the blight.";
 
-        VillainCharacter villainCharacter37 = villainsData.data[37];
+        VillainCharacter villainCharacter37 = villainsData.Data[37];
         villainCharacter37.villainName = "Morgrath the Sightless Oracle";
         villainCharacter37.isBoss = true;
         villainCharacter37.age = 1000; // His existence stretches across eons, his life prolonged by necromancy.
@@ -1556,7 +1556,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter37.killLine = "Your thread has been cut, and with it, your tale ends.";
 
 
-        VillainCharacter villainCharacter38 = villainsData.data[38];
+        VillainCharacter villainCharacter38 = villainsData.Data[38];
         villainCharacter38.villainName = "Golgoth the Mountain Sentinel";
         villainCharacter38.isBoss = true;
         villainCharacter38.age = 1000; // As old as the very mountains he inhabits.
@@ -1595,7 +1595,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter38.enemyDescription = "an ambitious warlord who seeks to conquer Golgoth's peaks and harness their power.";
         villainCharacter38.killLine = "Returned to the dust from whence you came.";
 
-        VillainCharacter villainCharacter39 = villainsData.data[39];
+        VillainCharacter villainCharacter39 = villainsData.Data[39];
         villainCharacter39.villainName = "Zytheria of the Void";
         villainCharacter39.isBoss = true;
         villainCharacter39.age = 1000; // Her age is as mysterious as the cosmos.
@@ -1635,7 +1635,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter39.killLine = "'In the vast silence of space, your screams will echo forever.'";
         ;
 
-        VillainCharacter villainCharacter40 = villainsData.data[40];
+        VillainCharacter villainCharacter40 = villainsData.Data[40];
         villainCharacter40.villainName = "Skull Lord of the Inferno";
         villainCharacter40.isBoss = true;
         villainCharacter40.age = 1000; // Time has ceased for this eternal specter.
@@ -1675,7 +1675,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter40.killLine = "'All will turn to ash and shadow under my reign.'";
 
 
-        VillainCharacter villainCharacter41 = villainsData.data[41];
+        VillainCharacter villainCharacter41 = villainsData.Data[41];
         villainCharacter41.villainName = "The Hollow Monarch";
         villainCharacter41.isBoss = true;
         villainCharacter41.age = 1000; // As old as the ruins that house it.
@@ -1714,7 +1714,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter41.enemyDescription = "a paladin whose heart burns with holy fire against the darkness.";
         villainCharacter41.killLine = "'Another soul for my kingdom. Your life is forfeit to my crown.'";
 
-        VillainCharacter villainCharacter42 = villainsData.data[42];
+        VillainCharacter villainCharacter42 = villainsData.Data[42];
         villainCharacter42.villainName = "The Crystal Warden";
         villainCharacter42.isBoss = true;
         villainCharacter42.age = 1000; // Born from the earth's ancient magic.
@@ -1754,7 +1754,7 @@ public class CreateVillain : MonoBehaviour
         villainCharacter42.killLine = "'Reduced to dust, as all shall be by the sands of time.'";
 
 
-        VillainCharacter villainCharacter43 = villainsData.data[43];
+        VillainCharacter villainCharacter43 = villainsData.Data[43];
         villainCharacter43.villainName = "Skeletar, the Marauder of the Mists";
         villainCharacter43.isBoss = true;
         villainCharacter43.age = 1000; // An undying specter from the Age of Fog.
@@ -1796,7 +1796,7 @@ public class CreateVillain : MonoBehaviour
 
 
 
-        VillainCharacter villainCharacter44 = villainsData.data[44];
+        VillainCharacter villainCharacter44 = villainsData.Data[44];
         villainCharacter44.villainName = "Captain Leoric Swiftgale";
         villainCharacter44.age = 1000; // Cursed to roam the seas for all time.
         villainCharacter44.era = "Age of Eternal Tempests";
@@ -1838,7 +1838,7 @@ public class CreateVillain : MonoBehaviour
     {
         var _string = "";
 
-        foreach (var villain in villainsData.data)
+        foreach (var villain in villainsData.Data)
         {
             _string = _string + villain.villainName + " :\n" + villain.appearance + "\n\n";
         }

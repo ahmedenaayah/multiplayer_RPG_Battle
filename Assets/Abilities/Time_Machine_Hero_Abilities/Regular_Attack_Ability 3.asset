@@ -15,7 +15,7 @@ MonoBehaviour:
   displayName: Gorath the Warbringer RegularAttack
   description: Area Assault
   abilityType: 0
-  useDefaultActionDelay: 1
+  useDefaultActionDelay: 0
   hasRandomTarget: 0
   specialHealTargets: 0
   baseDuration: 0
@@ -62,6 +62,7 @@ MonoBehaviour:
     specialFormula: 
     breaksChainOnMiss: 0
     abilityActionTargetType: 8
+    stages: 0
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
@@ -73,7 +74,7 @@ MonoBehaviour:
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
     affliction: {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-    isChildEffect: 0
+    isChildEffect: 1
     duration: 0.75
     normalizedProcessTime: 1
     chance: 1
@@ -85,6 +86,7 @@ MonoBehaviour:
     specialFormula: 
     breaksChainOnMiss: 0
     abilityActionTargetType: 7
+    stages: -1
     targetType: 0
     hasDifferentTargets: 1
     specialHealTargets: 0

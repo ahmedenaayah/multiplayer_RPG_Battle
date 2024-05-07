@@ -88,8 +88,9 @@ namespace Ares.Examples
         public int currentMinionSpawnIndex = 0;
         [SerializeField] private GameObject entryEffect;
         [SerializeField] private GameObject exitEffect;
-
-          public bool heroInBattle;
+        [SerializeField] private GameObject healEffect;
+        [SerializeField] private GameObject cureStatusEffect;
+        public bool heroInBattle;
 
         public GameObject heroShield;
 
@@ -245,7 +246,7 @@ namespace Ares.Examples
             {
                 currentMinionSpawnIndex = -1;
             }
-            Debug.Log("updated minion chance  " + currentMinionSpawnIndex);
+        //    Debug.Log("updated minion chance  " + currentMinionSpawnIndex);
         }
 
         private void SetActorHpBar(bool swappedHero)
@@ -273,8 +274,8 @@ namespace Ares.Examples
                 // Position the UI image above the character
                 Vector3 imagePosition = characterMeshRenderer.transform.position + Vector3.up * (characterSize.y + yOffset);
 
-                print(imagePosition + "  swap hero mesh " + characterMeshRenderer.name + " offsegt " + yOffset
-                    + characterMeshRenderer.transform.position + " mesh pos " + " size up " + characterSize.y + " multiplier " + (characterSize.y + yOffset));
+//                print(imagePosition + "  swap hero mesh " + characterMeshRenderer.name + " offsegt " + yOffset
+              //      + characterMeshRenderer.transform.position + " mesh pos " + " size up " + characterSize.y + " multiplier " + (characterSize.y + yOffset));
 
 
                 Vector3 characterHeadScreenPosition = Camera.main.WorldToScreenPoint(imagePosition);
@@ -329,10 +330,10 @@ namespace Ares.Examples
 
             hasParticipatedInBattle = true;
 
-             actor.OnAfflictionObtain.AddListener(a => { RemoveStatusEffect(a); SetStatusEffect(a); });
-            actor.OnAfflictionEnd.AddListener(a => { RemoveStatusEffect(a); });
-            actor.OnAfflictionCure.AddListener(a => { RemoveStatusEffect(a); });
-            actor.OnHPDeplete.AddListener(() => RemoveStatusEffect(null));
+             actor.OnAfflictionObtain.AddListener(a => { RemovePreviousStatusEffect(a); SetStatusEffect(a); });
+            actor.OnAfflictionEnd.AddListener(a => { RemoveStatusEffectOnAfflictionEnd(a); });
+            actor.OnAfflictionCure.AddListener(a => { RemoveStatusEffectOnAfflictionCure(a); });
+            actor.OnHPDeplete.AddListener(() => RemoveStatusEffectOnActorDeath(null));
 
             //if (PlayerPrefsConfiguration.isTutorialEnabled() == false)
             
@@ -369,92 +370,39 @@ namespace Ares.Examples
         /// <remarks>
         /// This method removes the status effect from the actor and restores the actor's original abilities and stats.
         /// </remarks>
-        private void RemoveStatusEffect(Affliction currentAffliction)
+        private void RemoveStatusEffectOnAfflictionEnd(Affliction currentAffliction)
         {
             if (actor.afflictionType == AfflictionData.AfflictionType.None)
             {
                 return;
             }
 
+            Debug.Log("In RemoveStatusEffect  " + currentAffliction.Data.AfflictionStatus);
 
-            //confusion_Status.SetActive(false);
-            //tiredness_Status.SetActive(false);
-            //slowness_Status.SetActive(false);
-
-            if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)
+          
+            if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_All || actor.afflictionType == AfflictionData.AfflictionType.Cure_Confusion)
             {
-                //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
                 actorAnimator.SetBool("isConfused", false);
-            //    confusion_Status.SetActive(false);
-              
-                ////  transform.localScale = new Vector2(1, 1);
-                //actor.Abilities[0].Data = abilites[0];
-                //actor.Abilities[1].Data = abilites[1];
-            }
-            else if (actor.afflictionType == AfflictionData.AfflictionType.Slowness)
-            {
-                //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
+                actor.actorInTirednessState = false;
 
-                //  slowness_Status.SetActive(false);
-              //  DamageNumber damage = new DamageNumber()
-                //actor.Abilities[0].Data = abilites[0];
-                //actor.Abilities[1].Data = abilites[1];
+
+            }
+            if (actor.afflictionType == AfflictionData.AfflictionType.Slowness)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_Slowness || actor.afflictionType == AfflictionData.AfflictionType.Cure_All)
+            {
+
                 actor.nextRoundSpeed = actor.Stats["speed"].baseValue;
-             //   actorAnimator.SetFloat("speed", 1);
                 SpeedManager.Instance.nextRoundSpeedBars.sortObjects();
             }
-            else if (actor.afflictionType == AfflictionData.AfflictionType.Tiredness)
+             if (actor.afflictionType == AfflictionData.AfflictionType.Tiredness)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_Tiredness || actor.afflictionType == AfflictionData.AfflictionType.Cure_All)
             {
-             //   tiredness_Status.SetActive(false);
-                
-                //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
+
                 actorAnimator.SetBool("isTired", false);
-                //actor.Abilities[0].Data = abilites[0];
-                //actor.Abilities[1].Data = abilites[1];
-                //   actorAnimator.SetTrigger("Idle");
                 if (actor.HP > 0)
                 {
                     actor.actorInTirednessState = false;
                 }
             }
-            if (actor.afflictionType == AfflictionData.AfflictionType.Random)
-            {
-                int i = Random.Range(1, 3);
-                if (i == 1)
-                {
-                    //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
-                    actorAnimator.SetBool("isConfused", false);
-                    //    confusion_Status.SetActive(false);
-
-                    //  transform.localScale = new Vector2(1, 1);
-                    //actor.Abilities[0].Data = abilites[0];
-                    //actor.Abilities[1].Data = abilites[1];
-                }
-                else if (i == 2)
-
-                {
-                    //   tiredness_Status.SetActive(false);
-
-                    //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
-                    actorAnimator.SetBool("isTired", false);
-                    //actor.Abilities[0].Data = abilites[0];
-                    //actor.Abilities[1].Data = abilites[1];
-                    if (actor.HP > 0)
-                    {
-                        actor.actorInTirednessState = false;
-                    }
-                }
-                else if (i == 3)
-
-                {
-                    //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
-                    //actor.Abilities[0].Data = abilites[0];
-                    //actor.Abilities[1].Data = abilites[1];
-                    actor.nextRoundSpeed = actor.Stats["speed"].baseValue;
-                 //   actorAnimator.SetFloat("speed", 1);
-                    SpeedManager.Instance.nextRoundSpeedBars.sortObjects();
-                }
-            }
+        
             actor.afflictionType = AfflictionData.AfflictionType.None;
             actor.afflictionOnThisActor = null;
 
@@ -473,7 +421,244 @@ namespace Ares.Examples
                     }
                 }
                 actor.Cure(afflictionToRemove, -1);
+                Instantiate(cureStatusEffect, actor.transform);
+
+
+
             }
+
+        }
+
+        private void RemovePreviousStatusEffect(Affliction currentAffliction)
+        {
+            if (actor.afflictionType == AfflictionData.AfflictionType.None)
+            {
+                return;
+            }
+
+            Debug.Log("In RemoveStatusEffect  " + currentAffliction.Data.AfflictionStatus);
+
+
+            if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_All || actor.afflictionType == AfflictionData.AfflictionType.Cure_Confusion)
+            {
+                actorAnimator.SetBool("isConfused", false);
+                actor.actorInTirednessState = false;
+
+
+            }
+            if (actor.afflictionType == AfflictionData.AfflictionType.Slowness)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_Slowness || actor.afflictionType == AfflictionData.AfflictionType.Cure_All)
+            {
+
+                actor.nextRoundSpeed = actor.Stats["speed"].baseValue;
+                SpeedManager.Instance.nextRoundSpeedBars.sortObjects();
+            }
+            if (actor.afflictionType == AfflictionData.AfflictionType.Tiredness)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_Tiredness || actor.afflictionType == AfflictionData.AfflictionType.Cure_All)
+            {
+
+                actorAnimator.SetBool("isTired", false);
+                if (actor.HP > 0)
+                {
+                    actor.actorInTirednessState = false;
+                }
+            }
+            //if (actor.afflictionType == AfflictionData.AfflictionType.Random)
+            //{
+            //    int i = Random.Range(1, 3);
+            //    if (i == 1)
+            //    {
+            //        Instantiate(cureStatusEffect, actor.transform);
+
+            //        actorAnimator.SetBool("isConfused", false);
+
+            //    }
+            //    else if (i == 2)
+
+            //    {
+            //        Instantiate(cureStatusEffect, actor.transform);
+
+            //        actorAnimator.SetBool("isTired", false);
+
+            //        if (actor.HP > 0)
+            //        {
+            //            actor.actorInTirednessState = false;
+            //        }
+            //    }
+            //    else if (i == 3)
+
+            //    {
+            //        Instantiate(cureStatusEffect, actor.transform);
+
+            //        actor.nextRoundSpeed = actor.Stats["speed"].baseValue;
+            //        SpeedManager.Instance.nextRoundSpeedBars.sortObjects();
+            //    }
+            //}
+            actor.afflictionType = AfflictionData.AfflictionType.None;
+            actor.afflictionOnThisActor = null;
+
+            if (currentAffliction != null)
+            {
+                var afflictionToRemove = currentAffliction;
+                foreach (var a in actor.Afflictions)
+                {
+                    // print(a.Data.DisplayName + "   afflictions on " + actor.DisplayName);
+
+                    if (a != currentAffliction)
+                    {
+                        // print(a.Data.DisplayName + " Removing theafflictiohn ");
+                        afflictionToRemove = a;
+                        //actor.Cure(a, -1);
+                    }
+                }
+                actor.Cure(afflictionToRemove, -1);
+
+
+
+            }
+
+        }
+
+
+        private void RemoveStatusEffectOnActorDeath(Affliction currentAffliction)
+        {
+            if (actor.afflictionType == AfflictionData.AfflictionType.None)
+            {
+                return;
+            }
+
+            if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_All || actor.afflictionType == AfflictionData.AfflictionType.Cure_Confusion)
+            {
+                actorAnimator.SetBool("isConfused", false);
+                actor.actorInTirednessState = false;
+
+
+            }
+            if (actor.afflictionType == AfflictionData.AfflictionType.Slowness)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_Slowness || actor.afflictionType == AfflictionData.AfflictionType.Cure_All)
+            {
+
+                actor.nextRoundSpeed = actor.Stats["speed"].baseValue;
+                SpeedManager.Instance.nextRoundSpeedBars.sortObjects();
+            }
+            if (actor.afflictionType == AfflictionData.AfflictionType.Tiredness)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_Tiredness || actor.afflictionType == AfflictionData.AfflictionType.Cure_All)
+            {
+
+                actorAnimator.SetBool("isTired", false);
+                if (actor.HP > 0)
+                {
+                    actor.actorInTirednessState = false;
+                }
+            }
+       
+            actor.afflictionType = AfflictionData.AfflictionType.None;
+            actor.afflictionOnThisActor = null;
+
+            if (currentAffliction != null)
+            {
+                var afflictionToRemove = currentAffliction;
+                foreach (var a in actor.Afflictions)
+                {
+                    // print(a.Data.DisplayName + "   afflictions on " + actor.DisplayName);
+
+                    if (a != currentAffliction)
+                    {
+                        // print(a.Data.DisplayName + " Removing theafflictiohn ");
+                        afflictionToRemove = a;
+                        //actor.Cure(a, -1);
+                    }
+                }
+                actor.Cure(afflictionToRemove, -1);
+                Instantiate(cureStatusEffect, actor.transform);
+
+
+
+            }
+
+        }
+        private void RemoveStatusEffectOnAfflictionCure(Affliction currentAffliction)
+        {
+            if (actor.afflictionType == AfflictionData.AfflictionType.None)
+            {
+                return;
+            }
+
+            Debug.Log("In RemoveStatusEffect  " + currentAffliction.Data.AfflictionStatus);
+
+
+            if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_All || actor.afflictionType == AfflictionData.AfflictionType.Cure_Confusion)
+            {
+                actorAnimator.SetBool("isConfused", false);
+                actor.actorInTirednessState = false;
+
+
+            }
+            if (actor.afflictionType == AfflictionData.AfflictionType.Slowness)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_Slowness || actor.afflictionType == AfflictionData.AfflictionType.Cure_All)
+            {
+
+                actor.nextRoundSpeed = actor.Stats["speed"].baseValue;
+                SpeedManager.Instance.nextRoundSpeedBars.sortObjects();
+            }
+            if (actor.afflictionType == AfflictionData.AfflictionType.Tiredness)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_Tiredness || actor.afflictionType == AfflictionData.AfflictionType.Cure_All)
+            {
+
+                actorAnimator.SetBool("isTired", false);
+                if (actor.HP > 0)
+                {
+                    actor.actorInTirednessState = false;
+                }
+            }
+            //if (actor.afflictionType == AfflictionData.AfflictionType.Random)
+            //{
+            //    int i = Random.Range(1, 3);
+            //    if (i == 1)
+            //    {
+            //        Instantiate(cureStatusEffect, actor.transform);
+
+            //        actorAnimator.SetBool("isConfused", false);
+
+            //    }
+            //    else if (i == 2)
+
+            //    {
+            //        Instantiate(cureStatusEffect, actor.transform);
+
+            //        actorAnimator.SetBool("isTired", false);
+
+            //        if (actor.HP > 0)
+            //        {
+            //            actor.actorInTirednessState = false;
+            //        }
+            //    }
+            //    else if (i == 3)
+
+            //    {
+                Instantiate(cureStatusEffect, actor.transform);
+
+            //        actor.nextRoundSpeed = actor.Stats["speed"].baseValue;
+            //        SpeedManager.Instance.nextRoundSpeedBars.sortObjects();
+            //    }
+            //}
+            actor.afflictionType = AfflictionData.AfflictionType.None;
+            actor.afflictionOnThisActor = null;
+
+            if (currentAffliction != null)
+            {
+                var afflictionToRemove = currentAffliction;
+                foreach (var a in actor.Afflictions)
+                {
+                    // print(a.Data.DisplayName + "   afflictions on " + actor.DisplayName);
+
+                    if (a != currentAffliction)
+                    {
+                        // print(a.Data.DisplayName + " Removing theafflictiohn ");
+                        afflictionToRemove = a;
+                        //actor.Cure(a, -1);
+                    }
+                }
+                actor.Cure(afflictionToRemove, -1);
+
+
+
+            }
+
         }
 
 
@@ -484,16 +669,16 @@ namespace Ares.Examples
         /// </remarks>
         private void SetStatusEffect(Affliction affliction)
         {
+            Debug.Log("In SetStatusEffect affliction.Data.AfflictionStatus" + affliction.Data.AfflictionStatus);
+
+
             actor.afflictionOnThisActor = affliction.Data;
 
 
             Vector3 spawnPosition = new Vector3(this.gameObject.transform.position.x, this.gameObject.transform.position.y + 3.4f, this.gameObject.transform.position.z);
 
 
-            if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Cure_Confusion || affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Cure_Slowness|| affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Cure_Tiredness|| affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Cure_All)
-                {
-                Debug.Log("Affliction Cure|||||||||||||||||||||||||||||||||||||||||||||||||||||||");
-            }
+        
 
                 if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Confusion)
             {
@@ -501,10 +686,11 @@ namespace Ares.Examples
                 //tiredness_Status.SetActive(false);
                 //slowness_Status.SetActive(false);
               actorAnimator.SetBool("isConfused", true);
-                  Debug.Log("isConfused");
+                Debug.Log(affliction.Afflicter.DisplayName + "Inflicted Confusion  on " + actor.DisplayName);
                 //transform.localRotation = new Quaternion(1, 1,-1,1);
                 actor.afflictionType = AfflictionData.AfflictionType.Confusion;
 
+                actor.actorInConfusionState = true;
 
                 DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Confusion");
 
@@ -519,10 +705,10 @@ namespace Ares.Examples
                 //tiredness_Status.SetActive(true);
                 //slowness_Status.SetActive(false);
                 actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
-                Debug.Log("isTired");
                 actorAnimator.SetBool("isTired",true);
 
                 DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Tired");
+                Debug.Log(affliction.Afflicter.DisplayName + "Inflicted Tired  on " + actor.DisplayName);
 
             }
             else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Slowness)
@@ -533,7 +719,7 @@ namespace Ares.Examples
                 actor.afflictionType = AfflictionData.AfflictionType.Slowness;
                 SpeedManager.Instance.ApplySlownessStatusEffect(actor);
                 DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Slowness");
-                Debug.Log("Slowness");
+                Debug.Log(affliction.Afflicter.DisplayName+"Inflicted Slowness  on "+actor.DisplayName);
 
                 //   actorAnimator.SetFloat("speed", .5f);
             }
@@ -550,6 +736,7 @@ namespace Ares.Examples
 
                     actor.afflictionType = AfflictionData.AfflictionType.Confusion;
                     actorAnimator.SetBool("isConfused", true);
+                    actor.actorInConfusionState = true;
 
                     // actor.Abilities[0].Data = confusionAbilities[0];
                     // actor.Abilities[2].Data = confusionAbilities[1];
@@ -1160,8 +1347,23 @@ namespace Ares.Examples
                 abilityAction.power2 = heroAbilityAction[j].power2;
                 abilityAction.powerFormula = heroAbilityAction[j].powerFormula;
 
+                if (abilityAction.Action == ChainEvaluator.ActionType.Cure)
+                {
+                    abilityAction.HitChance = 100;
+                    abilityAction.stages = -1;
+                    abilityAction.HitChance = 1;
+                    abilityAction.TargetMode = AbilityAction.TargetType.AllHeroes;
+                    abilityAction.abilityActionTargetType = heroAbilityAction[j].heroAbilityActionTargetType;
+                  
+                    abilityAction.hasDifferentTargets = true;
+                    if (j > 0)
+                    {
+                        abilityAction.IsChildEffect = true;
 
-                if (heroAbilityAction[j].afflictionType == AfflictionData.AfflictionType.Random)
+                    }
+                }
+
+                    if (heroAbilityAction[j].afflictionType == AfflictionData.AfflictionType.Random)
                 {
 
                     AfflictionData afflictionData = new AfflictionData();

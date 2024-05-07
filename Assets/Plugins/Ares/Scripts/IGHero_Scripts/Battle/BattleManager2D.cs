@@ -4,12 +4,12 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
-using static TeamCompositionData;
-using static UnityEngine.GraphicsBuffer;
+//using static TeamCompositionData;
+//using static UnityEngine.GraphicsBuffer;
 using TMPro;
-using log4net.Core;
+//using log4net.Core;
 //using System.Security.Policy;
-using UnityEditor.Graphs;
+//using UnityEditor.Graphs;
 using DamageNumbersPro;
 using System;
 
@@ -1513,7 +1513,7 @@ namespace Ares.Examples
                 }
             }
 
-            print(actorsAvailableToSwap.Count + "  availbe heroes");
+            print("in GetSwapHeroSelectionStatus " + actorsAvailableToSwap.Count + "  availbe heroes");
 
             if (actorsAvailableToSwap.Count > 0)
             {
@@ -3034,7 +3034,7 @@ namespace Ares.Examples
 
                 if (isBossBattle == false)
                 {
-                    villainCharacterData = GameManager.Instance.villainsData.data[villainIndex];
+                    villainCharacterData = GameManager.Instance.villainsData.Data[villainIndex];
 
                     villain = Instantiate(villainCharacterData.characterPrefab, villainsParent[i]);
 
@@ -3048,7 +3048,7 @@ namespace Ares.Examples
                 {
                     villainIndex = PlayerPrefsConfiguration.GetCurrentActiveTeamBossID() - 1;
 
-                    villainCharacterData = GameManager.Instance.villainsData.data[villainIndex];
+                    villainCharacterData = GameManager.Instance.villainsData.Data[villainIndex];
 
 
                     villain = Instantiate(villainCharacterData.characterPrefab, bossMiniVillainsParent[bossMiniVillainParentsIndexes[i]]);
@@ -3061,9 +3061,9 @@ namespace Ares.Examples
                 }
                 else
                 {
-                    villainIndex = PlayerPrefsConfiguration.GetCurrentActiveTeamBossID() - 1;
+                   // villainIndex = PlayerPrefsConfiguration.GetCurrentActiveTeamBossID() - 1;
 
-                    villainCharacterData = GameManager.Instance.villainsData.data[villainIndex];
+                    villainCharacterData = GameManager.Instance.villainsData.Data[villainIndex];
 
                     if (launchBossVillain)
                     {
@@ -3346,6 +3346,8 @@ namespace Ares.Examples
                     enemyActors.Add(villainActor);
                     enemyGroup.AddActor(villainActor, true, true);
                     SetUpStatusTextCallbacks(villainActor);
+                    actorComponentHolder.hpBar.Init(villainActor);
+
                 }
 
             }

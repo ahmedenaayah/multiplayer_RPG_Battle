@@ -178,6 +178,7 @@ namespace Ares
         public Ares.Examples.ThrowAttack throwAttack;
 
         public bool actorInTirednessState;
+        public bool actorInConfusionState;
 
         public bool popUpShown = false;
 

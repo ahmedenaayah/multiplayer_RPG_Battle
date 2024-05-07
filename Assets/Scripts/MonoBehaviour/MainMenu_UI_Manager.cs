@@ -719,11 +719,11 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
     private void villains_Spawn()
     {
-        for (int i = 0; i < villainsData.data.Count; i++)
+        for (int i = 0; i < villainsData.Data.Count; i++)
         {
-            if (villainsData.data[i].isBoss == true)
+            if (villainsData.Data[i].isBoss == true)
             {
-                bossVillains.Add(villainsData.data[i]);
+                bossVillains.Add(villainsData.Data[i]);
             }
         }
 

@@ -185,7 +185,7 @@ public class HeroCard : MonoBehaviour
 
         if (ColorUtility.TryParseHtmlString(colorsForOuterOutlines1.ToHexString(), out colorsForOuterOutlines1))
         {
-            Debug.Log("Color parsed successfully!");
+           // Debug.Log("Color parsed successfully!");
         }
         else
         {
@@ -195,7 +195,7 @@ public class HeroCard : MonoBehaviour
 
         if (ColorUtility.TryParseHtmlString(colorsForOuterOutlines2.ToHexString(), out colorsForOuterOutlines2))
         {
-            Debug.Log("Color parsed successfully!");
+           // Debug.Log("Color parsed successfully!");
         }
         else
         {
@@ -205,7 +205,7 @@ public class HeroCard : MonoBehaviour
 
         if (ColorUtility.TryParseHtmlString(colorsForActorImageOutlines1.ToHexString(), out colorsForActorImageOutlines1))
         {
-            Debug.Log("Color parsed successfully!");
+           // Debug.Log("Color parsed successfully!");
         }
         else
         {
@@ -216,7 +216,7 @@ public class HeroCard : MonoBehaviour
 
         if (ColorUtility.TryParseHtmlString(colorsForActorImageOutlines2.ToHexString(), out colorsForActorImageOutlines2))
         {
-            Debug.Log("Color parsed successfully!");
+           // Debug.Log("Color parsed successfully!");
         }
         else
         {
@@ -227,7 +227,7 @@ public class HeroCard : MonoBehaviour
 
         if (ColorUtility.TryParseHtmlString(colorsForActorImageOutlines3.ToHexString(), out colorsForActorImageOutlines3))
         {
-            Debug.Log("Color parsed successfully!");
+           // Debug.Log("Color parsed successfully!");
         }
         else
         {

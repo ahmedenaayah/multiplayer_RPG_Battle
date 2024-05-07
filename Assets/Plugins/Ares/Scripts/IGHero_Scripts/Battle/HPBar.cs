@@ -156,7 +156,10 @@ namespace Ares.Examples
 
         private void Update()
         {
-            transform.position = Camera.main.WorldToScreenPoint(new Vector3(referenceTransform.position.x, referenceTransform.position.y + 4));
+            if (actor != null&&referenceTransform!=null)
+            {
+                transform.position = Camera.main.WorldToScreenPoint(new Vector3(referenceTransform.position.x, referenceTransform.position.y + 4));
+            }
         }
 
         Transform GetReferenceTransform()
@@ -174,6 +177,12 @@ namespace Ares.Examples
                 case AnchorGameObject.Actor.Villain_2:
                     return battleBackgroundManager.battleBackground.villainPosition_2;
                 case AnchorGameObject.Actor.Villain_3:
+                    return battleBackgroundManager.battleBackground.villainPosition_3;
+                case AnchorGameObject.Actor.Boss:
+                    return battleBackgroundManager.battleBackground.villainPosition_1;
+                case AnchorGameObject.Actor.MiniVillain_1:
+                    return battleBackgroundManager.battleBackground.villainPosition_2;
+                case AnchorGameObject.Actor.MiniVillain_2:
                     return battleBackgroundManager.battleBackground.villainPosition_3;
                 default:
                     return null;

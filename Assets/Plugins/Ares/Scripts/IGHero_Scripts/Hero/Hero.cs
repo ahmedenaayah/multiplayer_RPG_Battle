@@ -130,7 +130,7 @@ namespace Ares.Examples
             actor.OnAfflictionEnd.AddListener(a => { RemoveStatusEffect(a); });
             actor.OnAfflictionCure.AddListener(a => { RemoveStatusEffect(a); });
             actor.OnHPDeplete.AddListener(() => RemoveStatusEffect(null));
-
+            
             actor.GetComponent<ActorAnimation>().SetAnimator(heroAnimator);
             actor.throwAttack = heroAnimator.gameObject.GetComponent<ThrowAttack>();
              //if (PlayerPrefsConfiguration.isTutorialEnabled() == false)

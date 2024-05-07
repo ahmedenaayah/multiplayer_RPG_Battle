@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
 using System.Collections;
-using Codice.CM.Client.Differences;
+//using Codice.CM.Client.Differences;
 
 namespace Ares.Examples
 {

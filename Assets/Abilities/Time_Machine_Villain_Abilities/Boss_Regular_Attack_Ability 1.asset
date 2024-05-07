@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b60d24c9ad2814f8e90f8f3866760da3, type: 3}
   m_Name: Boss_Regular_Attack_Ability 1
   m_EditorClassIdentifier: 
-  displayName: 
-  description: 
+  displayName: Boss_Regular_Attack_Ability 1
+  description: Boss_Regular_Attack_Ability 1
   abilityType: 0
   useDefaultActionDelay: 0
   hasRandomTarget: 0
@@ -43,25 +43,26 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 0
-    powerType: 2
+  - action: 3
+    powerType: 0
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 0}
+    affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
     isChildEffect: 0
     duration: 0.5
     normalizedProcessTime: 1
     chance: 1
-    power1: 0
+    power1: 100
     power2: 0
-    powerFormula: CASTER_ATTACK
+    powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
     abilityActionTargetType: 0
+    stages: 0
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0

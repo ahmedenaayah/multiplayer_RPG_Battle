@@ -591,7 +591,7 @@ namespace Ares.Examples
                 
               //  var column = rows[i + 1].Split(',');
            //     var currentColumn = 6;
-                var villain = villainsData.data[i];
+                var villain = villainsData.Data[i];
                 List<string> row = parsedRows[i+1];
                 /*
            * villain_id,------------------------0
@@ -645,7 +645,7 @@ namespace Ares.Examples
                     }
                 }
 
-                villainsData.data[i]=villain ;
+                villainsData.Data[i]=villain ;
 
             }
 #if UNITY_EDITOR

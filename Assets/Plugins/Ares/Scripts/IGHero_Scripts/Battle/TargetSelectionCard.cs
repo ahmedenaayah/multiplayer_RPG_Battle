@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
@@ -252,7 +252,7 @@ public class TargetSelectionCard : MonoBehaviour
         
         if (ColorUtility.TryParseHtmlString(colorsForOuterOutlines1.ToHexString(), out colorsForOuterOutlines1))
         {
-            Debug.Log("Color parsed successfully!");
+           // Debug.Log("Color parsed successfully!");
         }
         else
         {
@@ -262,7 +262,7 @@ public class TargetSelectionCard : MonoBehaviour
 
         if (ColorUtility.TryParseHtmlString(colorsForOuterOutlines2.ToHexString(), out colorsForOuterOutlines2))
         {
-            Debug.Log("Color parsed successfully!");
+           // Debug.Log("Color parsed successfully!");
         }
         else
         {
@@ -272,7 +272,7 @@ public class TargetSelectionCard : MonoBehaviour
 
         if (ColorUtility.TryParseHtmlString(colorsForActorImageOutlines1.ToHexString(), out colorsForActorImageOutlines1))
         {
-            Debug.Log("Color parsed successfully!");
+           // Debug.Log("Color parsed successfully!");
         }
         else
         {
@@ -283,7 +283,7 @@ public class TargetSelectionCard : MonoBehaviour
 
         if (ColorUtility.TryParseHtmlString(colorsForActorImageOutlines2.ToHexString(), out colorsForActorImageOutlines2))
         {
-            Debug.Log("Color parsed successfully!");
+           // Debug.Log("Color parsed successfully!");
         }
         else
         {
@@ -294,7 +294,7 @@ public class TargetSelectionCard : MonoBehaviour
 
         if (ColorUtility.TryParseHtmlString(colorsForActorImageOutlines3.ToHexString(), out colorsForActorImageOutlines3))
         {
-            Debug.Log("Color parsed successfully!");
+           // Debug.Log("Color parsed successfully!");
         }
         else
         {
@@ -305,7 +305,7 @@ public class TargetSelectionCard : MonoBehaviour
         if (OuterFrameOutline != null)
         {
             OuterFrameOutline.color = colorsForOuterOutlines1;
-            Debug.Log("OuterFrameOutline color set to " + colorsForOuterOutlines1);
+           // Debug.Log("OuterFrameOutline color set to " + colorsForOuterOutlines1);
         }
         else
         {
@@ -315,7 +315,7 @@ public class TargetSelectionCard : MonoBehaviour
         if (OuterFrameOutlineOuterMost != null)
         {
             OuterFrameOutlineOuterMost.color = colorsForOuterOutlines2;
-            Debug.Log("OuterFrameOutlineOuterMost color set to " + colorsForOuterOutlines2);
+          //  Debug.Log("OuterFrameOutlineOuterMost color set to " + colorsForOuterOutlines2);
         }
         else
         {
@@ -325,7 +325,7 @@ public class TargetSelectionCard : MonoBehaviour
         if (ActorImageOutline != null)
         {
             ActorImageOutline.color = colorsForActorImageOutlines1;
-            Debug.Log("ActorImageOutline color set to " + colorsForActorImageOutlines1);
+          //  Debug.Log("ActorImageOutline color set to " + colorsForActorImageOutlines1);
         }
         else
         {
@@ -335,7 +335,7 @@ public class TargetSelectionCard : MonoBehaviour
         if (ActorImageOutline1 != null)
         {
             ActorImageOutline1.color = colorsForActorImageOutlines2;
-            Debug.Log("ActorImageOutline1 color set to " + colorsForActorImageOutlines2);
+         //   Debug.Log("ActorImageOutline1 color set to " + colorsForActorImageOutlines2);
         }
         else
         {
@@ -345,7 +345,7 @@ public class TargetSelectionCard : MonoBehaviour
         if (ActorImageOutline2 != null)
         {
             ActorImageOutline2.color = colorsForActorImageOutlines3;
-            Debug.Log("ActorImageOutline2 color set to " + colorsForActorImageOutlines3);
+        //    Debug.Log("ActorImageOutline2 color set to " + colorsForActorImageOutlines3);
         }
         else
         {
@@ -355,7 +355,7 @@ public class TargetSelectionCard : MonoBehaviour
         if (ActorClassOutline != null)
         {
             ActorClassOutline.color = colorsForActorImageOutlines1;
-            Debug.Log("ActorClassOutline color set to " + colorsForActorImageOutlines1);
+          //  Debug.Log("ActorClassOutline color set to " + colorsForActorImageOutlines1);
         }
         else
         {
@@ -365,7 +365,7 @@ public class TargetSelectionCard : MonoBehaviour
         if (LevelOutline1 != null)
         {
             LevelOutline1.color = colorsForActorImageOutlines1;
-            Debug.Log("LevelOutline1 color set to " + colorsForActorImageOutlines1);
+          //  Debug.Log("LevelOutline1 color set to " + colorsForActorImageOutlines1);
         }
         else
         {

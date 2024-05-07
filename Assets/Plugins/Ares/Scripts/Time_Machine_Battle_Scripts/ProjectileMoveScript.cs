@@ -39,7 +39,7 @@ public class ProjectileMoveScript : MonoBehaviour {
 	private Rigidbody rb;
   //  private RotateToMouseScript rotateToMouse;
     private GameObject target;
-    public Ares.Examples.ThrowAttack throwAttack;
+    public Ares.Examples.ThrowAttack throwAttack1;
     public ConsumableItemEffectManager consumableItemEffectManager;
     void Start () {
         startPos = transform.position;
@@ -155,10 +155,10 @@ public class ProjectileMoveScript : MonoBehaviour {
              Destroy(this);*/
         }
 
-        if (throwAttack)
+        if (throwAttack1)
         {
-            throwAttack.AbilityDelayManage();
-            throwAttack = null;
+            throwAttack1.AbilityDelayManage();
+            throwAttack1 = null;
         }
         else if(consumableItemEffectManager)
         {

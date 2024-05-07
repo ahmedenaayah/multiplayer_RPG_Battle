@@ -143,7 +143,7 @@ public class SpawnAttackHitEffectProjectile : MonoBehaviour {
 					var projectileMoveScript = vfx.GetComponent<ProjectileMoveScript>();
 
 					projectileMoveScript.SetTarget(target);
-					projectileMoveScript.throwAttack = throwAttack;
+					projectileMoveScript.throwAttack1 = throwAttack;
 					projectileMoveScript.consumableItemEffectManager = consumableItemEffectManager;
 
 

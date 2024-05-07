@@ -2210,20 +2210,15 @@ namespace Ares
             {
 
                 var allies = Actors.Where(a => a.HP > 0 && ActorInfo[a].Group == ActorInfo[currentActor].Group /*&& a != currentActor*/);
-                if (currentActor.afflictionType == AfflictionData.AfflictionType.Confusion)
+                var opponents = Actors.Where(a => a.HP > 0 && ActorInfo[a].Group != ActorInfo[currentActor].Group);
+                if (currentActor.actorInConfusionState )
                 {
-                    Actor villainActoGroup = null;
-
-                    for (int i = 0; i < queuedActors.Count; i++)
-                    {
-                        if (queuedActors[i].actorComponentHolder.villain)
-                        {
-                            villainActoGroup = queuedActors[i];
-                            var opponents = Actors.Where(a => a.HP > 0 && ActorInfo[a].Group == ActorInfo[villainActoGroup].Group /*&& a != currentActor*/);
-                            allies = opponents;
-                            break;
-                        }
-                    }
+                    // Actor villainActoGroup = null;
+                    Debug.Log("ProcessAbilityActionEffect "+currentActor.DisplayName+"Changing target");
+                            opponents = allies;
+                            allies = Actors.Where(a => a.HP > 0 && ActorInfo[a].Group != ActorInfo[currentActor].Group);
+                 
+       
                 }
                 int actorCount = -1;
                 var healAudioTrigger = false;
@@ -2279,13 +2274,13 @@ namespace Ares
                     {
                         Actor actionTarget = chosenAbilityTargets[i];
 
-                        /*if (currentAction.hasDifferentTargets)
+                        if (currentAction.hasDifferentTargets)
 						{
 							actionTarget = allies.ElementAt(i);
 
 							Debug.LogError(" ..All actors selecting " + actionTarget.DisplayName + "  " + i);
-						}*/
-                        //else
+						}
+                        else
                         {
                             switch (currentAction.TargetMode)
                             {
@@ -2293,14 +2288,36 @@ namespace Ares
                                     actionTarget = currentActor;
                                     break;
                                 case AbilityAction.TargetType.RandomAlly:
-
-                                    allies = Actors.Where(a => ActorInfo[a].Group == ActorInfo[currentActor].Group && a != currentActor);
-                                    actionTarget = allies.ElementAt(0);//Random.Range(0, allies.Count())
+                                    //   allies = Actors.Where(a => ActorInfo[a].Group == ActorInfo[currentActor].Group && a != currentActor);
+                                    actionTarget = allies.ElementAt(Random.Range(0, allies.Count()));
                                     break;
                                 case AbilityAction.TargetType.RandomEnemy:
-                                    var enemies = Actors.Where(a => ActorInfo[a].Group != ActorInfo[currentActor].Group && a != currentActor);
-                                    actionTarget = enemies.ElementAt(Random.Range(0, enemies.Count()));
+                                   // var enemies = Actors.Where(a => ActorInfo[a].Group != ActorInfo[currentActor].Group && a != currentActor);
+                                    actionTarget = opponents.ElementAt(Random.Range(0, opponents.Count()));
                                     break;
+                                case AbilityAction.TargetType.AllHeroes:
+                                    if (currentActor.actorComponentHolder.hero)
+                                    {
+                                        actionTarget = allies.ElementAt(i);
+                                    }
+                                    else
+                                    {
+                                        actionTarget = opponents.ElementAt(i);
+
+                                    }
+                                    break;
+                                case AbilityAction.TargetType.AllVillains:
+                                    if (!currentActor.actorComponentHolder.hero)
+                                    {
+                                        actionTarget = allies.ElementAt(i);
+                                    }
+                                    else
+                                    {
+                                        actionTarget = opponents.ElementAt(i);
+
+                                    }
+                                    break;
+
                             }
                         }
                         if (currentAction.Action == ChainEvaluator.ActionType.Heal)
@@ -2487,7 +2504,45 @@ namespace Ares
 
                             return target.BuffStat(action.Stat, power);
                         case ChainEvaluator.ActionType.Cure:
-                            return target.Cure(action.Affliction, power);
+
+                            var heroes = Actors.Where(a => a.HP > 0 && ActorInfo[a].Group == ActorInfo[currentActor].Group);
+
+                            foreach (Actor act in heroes)
+                            {
+                                var afflictions = act.Afflictions.ToList(); // Convert to list to handle removals safely
+                                int i = 0;
+                                while (i < afflictions.Count)
+                                {
+
+
+                                    Affliction af = afflictions[i++];
+                                    if (action.Affliction.AfflictionStatus ==AfflictionData.AfflictionType.Cure_Confusion &&  act.afflictionType == AfflictionData.AfflictionType.Confusion || action.Affliction.AfflictionStatus == AfflictionData.AfflictionType.Cure_All && act.afflictionType == AfflictionData.AfflictionType.Confusion)
+                                    {
+                                        af.Stage = -1;
+                                        // act.Cure(af, -1);
+                                        act.OnAfflictionCure.Invoke(af);
+                                        Debug.Log(action.Affliction.DisplayName + "  ProcessChainAction : Cure " + "" + act.DisplayName);
+                                    }
+                                    else if (action.Affliction.AfflictionStatus == AfflictionData.AfflictionType.Cure_Tiredness && act.afflictionType == AfflictionData.AfflictionType.Tiredness || action.Affliction.AfflictionStatus == AfflictionData.AfflictionType.Cure_All && act.afflictionType == AfflictionData.AfflictionType.Tiredness)
+                                    {
+                                        af.Stage = -1;
+                                        // act.Cure(af, -1);
+                                        act.OnAfflictionCure.Invoke(af);
+                                        Debug.Log(action.Affliction.DisplayName + "  ProcessChainAction : Cure " + "" + act.DisplayName);
+                                    }
+                                    else if (action.Affliction.AfflictionStatus == AfflictionData.AfflictionType.Cure_Slowness && act.afflictionType == AfflictionData.AfflictionType.Slowness || action.Affliction.AfflictionStatus == AfflictionData.AfflictionType.Cure_All && act.afflictionType == AfflictionData.AfflictionType.Slowness)
+                                    {
+                                        af.Stage = -1;
+                                        // act.Cure(af, -1);
+                                        act.OnAfflictionCure.Invoke(af);
+                                        Debug.Log(action.Affliction.DisplayName + "  ProcessChainAction : Cure " + "" + act.DisplayName);
+                                    }
+                                }
+                                // Assuming Cure removes the affliction from act.Afflictions
+                            }
+
+
+                            return caster.Cure(action.Affliction, -1);
                         case ChainEvaluator.ActionType.Environment:
                             return ModifyEnvironmentVariable(action.EnvironmentVariable, action.EnvironmentVariableSetMode, power, caster);
                         case ChainEvaluator.ActionType.Afflict:

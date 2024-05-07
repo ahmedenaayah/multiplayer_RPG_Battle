@@ -344,7 +344,7 @@ namespace Ares.Examples
             {
                 //AudioManager.Instance.PlaySfx(AudioClipId.GLASS_Fragment_11_mono_OneShot, 0f);
 
-                villainAnimator.SetBool("isConfused", true);
+                villainAnimator.SetBool("isTired", true);
 
                 if (actor.HP > 0)
                 {
