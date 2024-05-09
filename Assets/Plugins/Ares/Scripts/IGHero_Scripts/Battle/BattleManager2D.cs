@@ -145,12 +145,19 @@ namespace Ares.Examples
         public DamageNumber coinsText;
         public DamageNumber gemsText;
 
+
+        // speed check panel variable
+        [Space]
+        [SerializeField] private Button speedCheckPanelButton;
+        [SerializeField] private Transform actorIconsParent;
+
         /// <summary>Initializes the battle scene.</summary>
         /// <remarks>
         /// This method sets up the battle scene by configuring various UI elements and game objects.
         /// </remarks>
         private void Awake()
         {
+            SetSpeedCheckPanel();
             //if (playTutorialBattle)
             //{
             //    PlayerPrefsConfiguration.SetBossBattleEnabled(false);
@@ -4155,6 +4162,39 @@ namespace Ares.Examples
         private string WithIndefiniteArticle(string subject)
         {
             return ("aeiou".IndexOf(subject[0].ToString().ToLower()) > -1 ? "an " : "a ") + subject;
+        }
+
+        //speed check panel Function 
+
+        private void SetSpeedCheckPanel()
+        {
+            for (int i = 0; i < actorIconsParent.childCount; i++)
+            {
+                actorIconsParent.GetChild(i).gameObject.SetActive(false);
+            }
+            actorIconsParent.gameObject.SetActive(false);
+            speedCheckPanelButton.onClick.AddListener(() => StartCoroutine(SetActorIcons(true)));
+        }
+
+        IEnumerator SetActorIcons(bool status)
+        {
+            if(status)
+                actorIconsParent.gameObject.SetActive(true);
+
+            for (int i = 0; i < actorIconsParent.childCount; i++) 
+            {
+                actorIconsParent.GetChild(i).gameObject.SetActive(status);
+                yield return new WaitForSeconds(0.01f);
+            }
+
+            if(!status)
+                actorIconsParent.gameObject.SetActive(false);
+
+            speedCheckPanelButton.onClick.RemoveAllListeners();
+            speedCheckPanelButton.onClick.AddListener(() => StartCoroutine(SetActorIcons(!status)));
+
+            var arrowImage = speedCheckPanelButton.GetComponentInChildren<Image>().transform;
+            arrowImage.rotation = status ? Quaternion.identity : Quaternion.Euler(0, 0, 180);
         }
     }
 }
