@@ -93,7 +93,7 @@ namespace Ares
         public int NumberOfTargets { get { return numberOfTargets; } }
         public BattleInteractorData.TargetGroupActors ValidTargets { get { return validTargets; } set { validTargets = value; } }// IG_HERO CHANGE
         public bool IsTargetable { get { return isTargetable; } }
-        public BattleInteractorData.TargetGroupGroups ValidTargetGroups { get { return validTargetGroups; } }
+        public BattleInteractorData.TargetGroupGroups ValidTargetGroups { get { return validTargetGroups; } set { validTargetGroups = value; } }
         public BattleInteractorData.TargetAliveState ValidTargetStates { get { return validTargetStates; } }
         public BattleInteractorData.TargetParticipationState ValidTargetParticipants { get { return validTargetParticipants; } }
         public bool TurnTowardsTarget { get { return turnTowardsTarget; } }
@@ -185,35 +185,206 @@ namespace Ares
         // For example, a subclass could add extra hp or enemy type requirements.
         public virtual bool CanUse(ActorInfo user, ActorInfo target)
         {
-            if ((Data.ValidTargetStates == BattleInteractorData.TargetAliveState.Alive && target.Actor.HP == 0) ||
-               (Data.ValidTargetStates == BattleInteractorData.TargetAliveState.Defeated && target.Actor.HP > 0) ||
-               (Data.ValidTargetParticipants == BattleInteractorData.TargetParticipationState.Participating && !target.IsParticipating) ||
-               (Data.ValidTargetParticipants == BattleInteractorData.TargetParticipationState.NonParticipating && target.IsParticipating))
-            {
-                return false;
-            }
 
-            if (Data.TargetType == BattleInteractorData.TargetType.SingleActor || Data.TargetType == BattleInteractorData.TargetType.NumberOfActors)
+
+
+            //if (user.Actor.actorInConfusionState)
+            //{
+            //    switch (user.Actor.actorComponentHolder.villainCharacterData.regularVillainAbilityActions[0].villainAbilityActionTargetType)
+            //    {
+            //        case AbilityAction.AbilityActionTargetType.Self: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Self; break;
+            //        case AbilityAction.AbilityActionTargetType.AllHeroes: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Allies; break;
+            //        case AbilityAction.AbilityActionTargetType.RandomHero: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Allies; break;
+            //        case AbilityAction.AbilityActionTargetType.SelectedHero: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Allies; break;
+            //        case AbilityAction.AbilityActionTargetType.SelectedVillain: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents; break;
+            //        case AbilityAction.AbilityActionTargetType.AllVillains: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents; break;
+            //        case AbilityAction.AbilityActionTargetType.RandomEnemy: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Allies; break;
+            //        case AbilityAction.AbilityActionTargetType.RandomAlly: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents; break;
+            //        case AbilityAction.AbilityActionTargetType.RandomActor: Data.ValidTargets = BattleInteractorData.TargetGroupActors.All; break;
+            //    }
+
+            //    switch (user.Actor.actorComponentHolder.heroCharacterData.heroAbilityAction_RegularAttack[0].heroAbilityActionTargetType)
+            //    {
+            //        case AbilityAction.AbilityActionTargetType.Self: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Self; break;
+            //        case AbilityAction.AbilityActionTargetType.AllHeroes: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents; break;
+            //        case AbilityAction.AbilityActionTargetType.RandomHero: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents; break;
+            //        case AbilityAction.AbilityActionTargetType.SelectedHero: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents; break;
+            //        case AbilityAction.AbilityActionTargetType.SelectedVillain: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Allies; break;
+            //        case AbilityAction.AbilityActionTargetType.AllVillains: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Allies; break;
+            //        case AbilityAction.AbilityActionTargetType.RandomEnemy: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Allies; break;
+            //        case AbilityAction.AbilityActionTargetType.RandomAlly: Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents; break;
+            //        case AbilityAction.AbilityActionTargetType.RandomActor: Data.ValidTargets = BattleInteractorData.TargetGroupActors.All; break;
+            //    }
+
+            //}
+            //else {
+            if (user.Actor.actorComponentHolder.hero)
             {
-                switch (Data.ValidTargets)
+                switch (user.Actor.actorComponentHolder.heroCharacterData.heroAbilityAction_RegularAttack[0].heroAbilityActionTargetType)
                 {
-                    case BattleInteractorData.TargetGroupActors.Self: return user.Actor == target.Actor;
-                    case BattleInteractorData.TargetGroupActors.Allies: return user.Group == target.Group && user.Actor != target.Actor;
-                    case BattleInteractorData.TargetGroupActors.AlliesAndSelf: return user.Group == target.Group;
-                    case BattleInteractorData.TargetGroupActors.AlliesAndOpponents: return user.Actor != target.Actor;
-                    case BattleInteractorData.TargetGroupActors.Opponents: return user.Group != target.Group;
-                    case BattleInteractorData.TargetGroupActors.All: return true;
+                    case AbilityAction.AbilityActionTargetType.Self:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Self;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.AllHeroes:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Allies;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.RandomHero:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Allies;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.SelectedHero:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.AlliesAndSelf;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.SelectedVillain:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.AllVillains:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.RandomEnemy:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.RandomAlly:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Allies;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.RandomActor:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.All;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.All;
+
+                        break;
                 }
             }
             else
             {
-                switch (Data.ValidTargetGroups)
+                switch (user.Actor.actorComponentHolder.villainCharacterData.regularVillainAbilityActions[0].villainAbilityActionTargetType)
                 {
-                    case BattleInteractorData.TargetGroupGroups.Allies: return user.Group == target.Group;
-                    case BattleInteractorData.TargetGroupGroups.Opponents: return user.Group != target.Group;
-                    case BattleInteractorData.TargetGroupGroups.All: return true;
+                    case AbilityAction.AbilityActionTargetType.Self:
+
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Self;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.AllHeroes:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+                        break;
+                    case AbilityAction.AbilityActionTargetType.RandomHero:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.SelectedHero:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.SelectedVillain:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.AlliesAndSelf;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.AllVillains:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Allies;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.RandomEnemy:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.RandomAlly:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.AlliesAndSelf;
+                        Data.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+                        break;
+                    case AbilityAction.AbilityActionTargetType.RandomActor:
+                        Data.ValidTargets = BattleInteractorData.TargetGroupActors.All;
+
+                        break;
                 }
             }
+
+           // }
+            if (user.Actor.actorInConfusionState )
+            {
+                if ((Data.ValidTargetStates == BattleInteractorData.TargetAliveState.Alive && target.Actor.HP == 0) ||
+                   (Data.ValidTargetStates == BattleInteractorData.TargetAliveState.Defeated && target.Actor.HP > 0) ||
+                   (Data.ValidTargetParticipants == BattleInteractorData.TargetParticipationState.Participating && !target.IsParticipating) ||
+                   (Data.ValidTargetParticipants == BattleInteractorData.TargetParticipationState.NonParticipating && target.IsParticipating))
+                {
+                    return false;
+                }
+
+                if (Data.TargetType == BattleInteractorData.TargetType.SingleActor || Data.TargetType == BattleInteractorData.TargetType.NumberOfActors)
+                {
+                    switch (Data.ValidTargets)
+                    {
+                        case BattleInteractorData.TargetGroupActors.Self: return true;
+                        case BattleInteractorData.TargetGroupActors.Allies: return user.Group != target.Group; 
+                        case BattleInteractorData.TargetGroupActors.AlliesAndSelf: return user.Group == target.Group && user.Actor != target.Actor;
+                        case BattleInteractorData.TargetGroupActors.AlliesAndOpponents: return user.Actor != target.Actor;
+                        case BattleInteractorData.TargetGroupActors.Opponents: return user.Group == target.Group && user.Actor != target.Actor;
+                        case BattleInteractorData.TargetGroupActors.All: return true;
+                    }
+                }
+                else
+                {
+                    switch (Data.ValidTargetGroups)
+                    {
+                        case BattleInteractorData.TargetGroupGroups.Allies: return user.Group != target.Group;
+                        case BattleInteractorData.TargetGroupGroups.Opponents: return user.Group == target.Group; 
+                        case BattleInteractorData.TargetGroupGroups.All: return true;
+                    }
+                }
+            }
+            else
+            {
+                if ((Data.ValidTargetStates == BattleInteractorData.TargetAliveState.Alive && target.Actor.HP == 0) ||
+             (Data.ValidTargetStates == BattleInteractorData.TargetAliveState.Defeated && target.Actor.HP > 0) ||
+             (Data.ValidTargetParticipants == BattleInteractorData.TargetParticipationState.Participating && !target.IsParticipating) ||
+             (Data.ValidTargetParticipants == BattleInteractorData.TargetParticipationState.NonParticipating && target.IsParticipating))
+                {
+                    return false;
+                }
+
+                if (Data.TargetType == BattleInteractorData.TargetType.SingleActor || Data.TargetType == BattleInteractorData.TargetType.NumberOfActors)
+                {
+                    switch (Data.ValidTargets)
+                    {
+                        case BattleInteractorData.TargetGroupActors.Self: return user.Actor == target.Actor;
+                        case BattleInteractorData.TargetGroupActors.Allies: return user.Group == target.Group && user.Actor != target.Actor;
+                        case BattleInteractorData.TargetGroupActors.AlliesAndSelf: return user.Group == target.Group;
+                        case BattleInteractorData.TargetGroupActors.AlliesAndOpponents: return user.Actor != target.Actor;
+                        case BattleInteractorData.TargetGroupActors.Opponents: return user.Group != target.Group;
+                        case BattleInteractorData.TargetGroupActors.All: return true;
+                    }
+                }
+                else
+                {
+                    switch (Data.ValidTargetGroups)
+                    {
+                        case BattleInteractorData.TargetGroupGroups.Allies: return user.Group == target.Group;
+                        case BattleInteractorData.TargetGroupGroups.Opponents: return user.Group != target.Group;
+                        case BattleInteractorData.TargetGroupGroups.All: return true;
+                    }
+                }
+            }
+
 
             return false;
         }

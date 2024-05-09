@@ -406,19 +406,19 @@ namespace Ares.Examples
                 var hero1 = PlayerPrefsConfiguration.GetSelectedHero1(playerID);
                 var hero2 = PlayerPrefsConfiguration.GetSelectedHero2(playerID);
                 var hero3 = PlayerPrefsConfiguration.GetSelectedHero3(playerID);
-                PlayerPrefsConfiguration.SetSelectedHero1(playerID, hero1, true);
-                PlayerPrefsConfiguration.SetSelectedHero2(playerID, hero2, true);
-                PlayerPrefsConfiguration.SetSelectedHero3(playerID, hero3, true);
+                PlayerPrefsConfiguration.SetSelectedHero1(playerID, hero1);
+                PlayerPrefsConfiguration.SetSelectedHero2(playerID, hero2);
+                PlayerPrefsConfiguration.SetSelectedHero3(playerID, hero3);
 
             }
             else
             {
-                var hero1 = PlayerPrefsConfiguration.GetSelectedHero1(playerID, true);
-                var hero2 = PlayerPrefsConfiguration.GetSelectedHero2(playerID, true);
-                var hero3 = PlayerPrefsConfiguration.GetSelectedHero3(playerID, true);
-                PlayerPrefsConfiguration.SetSelectedHero1(playerID, hero1, false, true);
-                PlayerPrefsConfiguration.SetSelectedHero2(playerID, hero2, false, true);
-                PlayerPrefsConfiguration.SetSelectedHero3(playerID, hero3, false, true);
+                var hero1 = PlayerPrefsConfiguration.GetSelectedHero1(playerID);
+                var hero2 = PlayerPrefsConfiguration.GetSelectedHero2(playerID);
+                var hero3 = PlayerPrefsConfiguration.GetSelectedHero3(playerID);
+                PlayerPrefsConfiguration.SetSelectedHero1(playerID, hero1);
+                PlayerPrefsConfiguration.SetSelectedHero2(playerID, hero2);
+                PlayerPrefsConfiguration.SetSelectedHero3(playerID, hero3);
             }
 
             //Recharging local HP of all heroes before starting the battle
@@ -500,9 +500,11 @@ namespace Ares.Examples
                     hero3 = PlayerPrefsConfiguration.GetSelectedTutorialHero3(PlayerPrefsConfiguration.currentPlayerId);
                 }
             }
-            CreateHeroActor(hero1, 0, null);
-            CreateHeroActor(hero2, 1, null);
-            CreateHeroActor(hero3, 2, null);
+
+          
+            CreateHeroActor(PlayerPrefsConfiguration.GetSelectedHero1(PlayerPrefsConfiguration.currentPlayerId), 0, null);
+            CreateHeroActor(PlayerPrefsConfiguration.GetSelectedHero2(PlayerPrefsConfiguration.currentPlayerId), 1, null);
+            CreateHeroActor(PlayerPrefsConfiguration.GetSelectedHero3(PlayerPrefsConfiguration.currentPlayerId), 2, null);
 
             foreach (var actor in friendlyActors)
             {
@@ -735,8 +737,15 @@ namespace Ares.Examples
 
                 //                Debug.Log("VillainIndex" + villainIndex);
                 var randomPlayers = UnityEngine.Random.Range(0, villainIndex);   // For Random Players
-                                                                                 //CreateHeroActor(randomPlayers, i);
-                CreateHeroActor(i, i);
+
+                //CreateHeroActor(randomPlayers, i);
+                if(i==0)
+                    CreateHeroActor(PlayerPrefsConfiguration.GetSelectedHero1(PlayerPrefsConfiguration.currentPlayerId), 0, null);
+                if (i == 1)
+                    CreateHeroActor(PlayerPrefsConfiguration.GetSelectedHero2(PlayerPrefsConfiguration.currentPlayerId), 1, null);
+                if (i == 2)
+                    CreateHeroActor(PlayerPrefsConfiguration.GetSelectedHero3(PlayerPrefsConfiguration.currentPlayerId), 2, null);
+               
             }
             //Added on Nove 22                
 
@@ -2573,7 +2582,7 @@ namespace Ares.Examples
 
             Actor swappingHeroActor = actor;
 
-            GameObject newHero = CreateHeroActor(selectedSwapHeroId - 1, 0, actor);
+            GameObject newHero = CreateHeroActor(selectedSwapHeroId, 0, actor);
 
             newActor = newHero.GetComponent<Actor>();
             SetActorSpeedOnSwapAndRevive(newActor);
@@ -2624,10 +2633,18 @@ namespace Ares.Examples
         /// <param name="swappingHeroActor">The hero actor to be swapped.</param>
         /// <param name="firstTimeBattleLaunched">A flag indicating whether the battle is launched for the first time.</param>
         /// <returns>The created hero actor.</returns>
-        private GameObject CreateHeroActor(int heroIndex, int parentIndex, Actor swappingHeroActor = null, bool firstTimeBattleLaunched = false)
+        private GameObject CreateHeroActor(int heroID, int parentIndex, Actor swappingHeroActor = null, bool firstTimeBattleLaunched = false)
         {
-            // Time Machine 
-            var heroCharacterData = GameManager.Instance.heroesData.data[heroIndex];
+            Character heroCharacterData = GameManager.Instance.heroesData.data[0];
+
+            foreach (Character c in GameManager.Instance.heroesData.data)
+            {
+                if (c.heroId == heroID)
+                {
+                     heroCharacterData = c;
+                    Debug.Log(""+heroCharacterData.characterName);
+                }
+            }
 
             var actorComponentHolder = heroesParent[swappingHeroActor ? swappingHeroActor.actorComponentHolder.parentIndex : parentIndex].GetComponent<ActorComponentHolder>();
             actorComponentHolder.LaunchEntryExitEffect(true);
@@ -2729,17 +2746,17 @@ namespace Ares.Examples
 
                 if ((swappingHeroActor != null ? swappingHeroActor.actorComponentHolder.parentIndex : parentIndex) == 0)
                 {
-                    PlayerPrefsConfiguration.SetSelectedHero1(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId, true);
+                    PlayerPrefsConfiguration.SetSelectedHero1(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId);
 
                 }
                 if ((swappingHeroActor != null ? swappingHeroActor.actorComponentHolder.parentIndex : parentIndex) == 1)
                 {
-                    PlayerPrefsConfiguration.SetSelectedHero2(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId, true);
+                    PlayerPrefsConfiguration.SetSelectedHero2(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId);
 
                 }
                 if ((swappingHeroActor != null ? swappingHeroActor.actorComponentHolder.parentIndex : parentIndex) == 2)
                 {
-                    PlayerPrefsConfiguration.SetSelectedHero3(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId, true);
+                    PlayerPrefsConfiguration.SetSelectedHero3(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId);
 
                 }
                 // int maxHP = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroAct.heroId, true);

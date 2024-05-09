@@ -672,6 +672,10 @@ namespace Ares.Examples
                 PlayerPrefsConfiguration.SetNextXpThresholdOfHero(playerID, heroID, 2);
                 PlayerPrefsConfiguration.SetHeroUpgradeLevel(playerID, heroID,1);
 
+                PlayerPrefsConfiguration.SetSelectedHero1(PlayerPrefsConfiguration.currentPlayerId,1);
+                PlayerPrefsConfiguration.SetSelectedHero2(PlayerPrefsConfiguration.currentPlayerId,2);
+                PlayerPrefsConfiguration.SetSelectedHero3(PlayerPrefsConfiguration.currentPlayerId,3);
+
             }
         }
         private List<string> ParseCSVRow(string r)

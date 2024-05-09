@@ -2211,15 +2211,15 @@ namespace Ares
 
                 var allies = Actors.Where(a => a.HP > 0 && ActorInfo[a].Group == ActorInfo[currentActor].Group /*&& a != currentActor*/);
                 var opponents = Actors.Where(a => a.HP > 0 && ActorInfo[a].Group != ActorInfo[currentActor].Group);
-                if (currentActor.actorInConfusionState )
-                {
-                    // Actor villainActoGroup = null;
-                    Debug.Log("ProcessAbilityActionEffect "+currentActor.DisplayName+"Changing target");
-                            opponents = allies;
-                            allies = Actors.Where(a => a.HP > 0 && ActorInfo[a].Group != ActorInfo[currentActor].Group);
+                //if (currentActor.actorInConfusionState )
+                //{
+                //    // Actor villainActoGroup = null;
+                //    Debug.Log("ProcessAbilityActionEffect "+currentActor.DisplayName+"Changing target");
+                //            opponents = allies;
+                //            allies = Actors.Where(a => a.HP > 0 && ActorInfo[a].Group != ActorInfo[currentActor].Group);
                  
        
-                }
+                //}
                 int actorCount = -1;
                 var healAudioTrigger = false;
                 if (currentAction.hasDifferentTargets)
@@ -2506,7 +2506,10 @@ namespace Ares
                         case ChainEvaluator.ActionType.Cure:
 
                             var heroes = Actors.Where(a => a.HP > 0 && ActorInfo[a].Group == ActorInfo[currentActor].Group);
-
+                            if (currentActor.actorInConfusionState)
+                            {
+                                heroes = Actors.Where(a => a.HP > 0 && ActorInfo[a].Group != ActorInfo[currentActor].Group);
+                            }
                             foreach (Actor act in heroes)
                             {
                                 var afflictions = act.Afflictions.ToList(); // Convert to list to handle removals safely

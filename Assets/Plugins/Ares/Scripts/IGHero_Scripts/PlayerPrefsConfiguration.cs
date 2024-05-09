@@ -326,36 +326,36 @@ public class PlayerPrefsConfiguration : MonoBehaviour
     /*
 
       */
-    public static void SetSelectedHero1(int playerID, int heroId, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)
+    public static void SetSelectedHero1(int playerID, int heroId)
     {
-        if (useBattleLocalPlayerPref)
-        {
-            PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_1 + PlayerPrefsConfiguration.use_battle_local_player_prefs, heroId);
-
-        }
-        else
-        {
-            if (updateBothValues)
-            {
-                PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_1 + PlayerPrefsConfiguration.use_battle_local_player_prefs, heroId);
-
-            }
+        //if (useBattleLocalPlayerPref)
+        //{
             PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_1, heroId);
 
-        }
-    }
-    public static int GetSelectedHero1(int playerID, bool useBattleLocalPlayerPref = false)
-    {
-        if (useBattleLocalPlayerPref)
-        {
-            return PlayerPrefs.GetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_1 + PlayerPrefsConfiguration.use_battle_local_player_prefs);
+        //}
+        //else
+        //{
+        //    if (updateBothValues)
+        //    {
+        //        PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_1 + PlayerPrefsConfiguration.use_battle_local_player_prefs, heroId);
 
-        }
-        else
-        {
+        //    }
+        //    PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_1, heroId);
+
+        //}
+    }
+    public static int GetSelectedHero1(int playerID)
+    {
+        //if (useBattleLocalPlayerPref)
+        //{
             return PlayerPrefs.GetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_1);
 
-        }
+        //}
+        //else
+        //{
+        //    return PlayerPrefs.GetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_1);
+
+        //}
     }
 
 
@@ -363,37 +363,37 @@ public class PlayerPrefsConfiguration : MonoBehaviour
           Setter and Getter for
 
       */
-    public static void SetSelectedHero2(int playerID, int heroId, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)
+    public static void SetSelectedHero2(int playerID, int heroId)
     {
-        if (useBattleLocalPlayerPref)
-        {
-            PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_2 + PlayerPrefsConfiguration.use_battle_local_player_prefs, heroId);
-
-        }
-        else
-        {
-            if (updateBothValues)
-            {
-                PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_2 + PlayerPrefsConfiguration.use_battle_local_player_prefs, heroId);
-
-            }
+        //if (useBattleLocalPlayerPref)
+        //{
             PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_2, heroId);
 
-        }
-    }
-    public static int GetSelectedHero2(int playerID, bool useBattleLocalPlayerPref = false)
-    {
-        if (useBattleLocalPlayerPref)
-        {
-            return PlayerPrefs.GetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_2 + PlayerPrefsConfiguration.use_battle_local_player_prefs);
+        //}
+        //else
+        //{
+        //    if (updateBothValues)
+        //    {
+        //        PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_2 + PlayerPrefsConfiguration.use_battle_local_player_prefs, heroId);
 
-        }
-        else
-        {
+        //    }
+        //    PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_2, heroId);
+
+        //}
+    }
+    public static int GetSelectedHero2(int playerID)
+    {
+        //if (useBattleLocalPlayerPref)
+        //{
             return PlayerPrefs.GetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_2);
 
+        //}
+        //else
+        //{
+        //    return PlayerPrefs.GetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_2);
 
-        }
+
+        //}
     }
 
 
@@ -402,36 +402,35 @@ public class PlayerPrefsConfiguration : MonoBehaviour
 
       */
 
-    public static void SetSelectedHero3(int playerID, int heroId, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)
+    public static void SetSelectedHero3(int playerID, int heroId)
     {
-        if (useBattleLocalPlayerPref)
-        {
-            PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_3 + PlayerPrefsConfiguration.use_battle_local_player_prefs, heroId);
-
-        }
-        else
-        {
-            if (updateBothValues)
-            {
-                PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_3 + PlayerPrefsConfiguration.use_battle_local_player_prefs, heroId);
-
-            }
+       
             PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_3, heroId);
 
-        }
-    }
-    public static int GetSelectedHero3(int playerID, bool useBattleLocalPlayerPref = false)
-    {
-        if (useBattleLocalPlayerPref)
-        {
-            return PlayerPrefs.GetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_3 + PlayerPrefsConfiguration.use_battle_local_player_prefs);
+        //}
+        //else
+        //{
+        //    if (updateBothValues)
+        //    {
+        //        PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_3 + PlayerPrefsConfiguration.use_battle_local_player_prefs, heroId);
 
-        }
-        else
-        {
+        //    }
+        //    PlayerPrefs.SetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_3, heroId);
+
+        //}
+    }
+    public static int GetSelectedHero3(int playerID)
+    {
+        //if (useBattleLocalPlayerPref)
+        //{
             return PlayerPrefs.GetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_3);
 
-        }
+        //}
+        //else
+        //{
+        //    return PlayerPrefs.GetInt(playerID.ToString() + PlayerPrefsConfiguration.selected_hero_3);
+
+        //}
     }
 
 

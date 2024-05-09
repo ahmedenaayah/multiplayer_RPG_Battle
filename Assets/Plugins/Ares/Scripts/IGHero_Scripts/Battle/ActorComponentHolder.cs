@@ -383,7 +383,7 @@ namespace Ares.Examples
             if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_All || actor.afflictionType == AfflictionData.AfflictionType.Cure_Confusion)
             {
                 actorAnimator.SetBool("isConfused", false);
-                actor.actorInTirednessState = false;
+                actor.actorInConfusionState = false;
 
 
             }
@@ -442,7 +442,7 @@ namespace Ares.Examples
             if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_All || actor.afflictionType == AfflictionData.AfflictionType.Cure_Confusion)
             {
                 actorAnimator.SetBool("isConfused", false);
-                actor.actorInTirednessState = false;
+                actor.actorInConfusionState = false;
 
 
             }
@@ -528,7 +528,7 @@ namespace Ares.Examples
             if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_All || actor.afflictionType == AfflictionData.AfflictionType.Cure_Confusion)
             {
                 actorAnimator.SetBool("isConfused", false);
-                actor.actorInTirednessState = false;
+                actor.actorInConfusionState = false;
 
 
             }
@@ -586,7 +586,7 @@ namespace Ares.Examples
             if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_All || actor.afflictionType == AfflictionData.AfflictionType.Cure_Confusion)
             {
                 actorAnimator.SetBool("isConfused", false);
-                actor.actorInTirednessState = false;
+                actor.actorInConfusionState = false;
 
 
             }
@@ -1435,12 +1435,63 @@ namespace Ares.Examples
         /// </remarks>
         private void SetUpHeroActions(Hero.HeroAbilityAction heroAbilityAction, int j, AbilityData heroAbilities, AbilityAction abilityAction)
         {
+
+            if (heroAbilities.Actions[0].TargetMode == AbilityAction.TargetType.SelectedHero)
+            {
+
+                heroAbilities.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+            }
+            else if (heroAbilities.Actions[0].TargetMode == AbilityAction.TargetType.AllHeroes)
+            {
+
+                heroAbilities.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+            }
+            else if (heroAbilities.Actions[0].TargetMode == AbilityAction.TargetType.Self)
+            {
+
+                heroAbilities.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+            }
+            else if (heroAbilities.Actions[0].TargetMode == AbilityAction.TargetType.AllVillains)
+            {
+
+                heroAbilities.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+
+            }
+            else if (heroAbilities.Actions[0].TargetMode == AbilityAction.TargetType.RandomEnemy)
+            {
+
+                heroAbilities.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+
+            }
+            else if (heroAbilities.Actions[0].TargetMode == AbilityAction.TargetType.SelectedVillain)
+            {
+
+                heroAbilities.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+
+            }
+            else if (heroAbilities.Actions[0].TargetMode == AbilityAction.TargetType.RandomActor)
+            {
+
+                heroAbilities.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.All;
+
+            }
+            else if (heroAbilities.Actions[0].TargetMode == AbilityAction.TargetType.RandomAlly)
+            {
+
+                heroAbilities.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+            }
+
             if (heroAbilityAction.heroAbilityActionTargetType == AbilityAction.AbilityActionTargetType.Self)
             {
                 if (j == 0)
                 {
                     heroAbilities.TargetType = BattleInteractorData.TargetType.SingleActor;
                     heroAbilities.ValidTargets = BattleInteractorData.TargetGroupActors.Self;
+
                 }
 
                 heroAbilities.Actions[j].TargetMode = AbilityAction.TargetType.Self;
@@ -1452,6 +1503,7 @@ namespace Ares.Examples
                 {
                     heroAbilities.TargetType = BattleInteractorData.TargetType.SingleActor;
                     heroAbilities.ValidTargets = BattleInteractorData.TargetGroupActors.Opponents;// manage separaratyly
+
 
                     abilityAction.useDefaultActionDelay = false;
                 }
@@ -1705,6 +1757,55 @@ namespace Ares.Examples
         /// </remarks>
         private void SetUpVillainActions(Villain.VillainAbilityAction villainAbilityAction, int j, AbilityData villainAbility, AbilityAction abilityAction)
         {
+
+            if (villainAbility.Actions[0].TargetMode == AbilityAction.TargetType.SelectedHero)
+            {
+
+                villainAbility.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+
+            }
+            else if (villainAbility.Actions[0].TargetMode == AbilityAction.TargetType.AllHeroes)
+            {
+
+                villainAbility.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Opponents;
+
+            }
+            else if (villainAbility.Actions[0].TargetMode == AbilityAction.TargetType.Self)
+            {
+
+                villainAbility.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+            }
+            else if (villainAbility.Actions[0].TargetMode == AbilityAction.TargetType.AllVillains)
+            {
+
+                villainAbility.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+            }
+            else if (villainAbility.Actions[0].TargetMode == AbilityAction.TargetType.RandomEnemy)
+            {
+
+                villainAbility.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+            }
+            else if (villainAbility.Actions[0].TargetMode == AbilityAction.TargetType.SelectedVillain)
+            {
+
+                villainAbility.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+            }
+            else if (villainAbility.Actions[0].TargetMode == AbilityAction.TargetType.RandomActor)
+            {
+
+                villainAbility.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.All;
+
+            }
+            else if (villainAbility.Actions[0].TargetMode == AbilityAction.TargetType.RandomAlly)
+            {
+
+                villainAbility.ValidTargetGroups = BattleInteractorData.TargetGroupGroups.Allies;
+
+            }
             if (villainAbilityAction.villainAbilityActionTargetType == AbilityAction.AbilityActionTargetType.Self)
             {
                 if (j == 0)
