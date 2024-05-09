@@ -58,7 +58,6 @@ namespace Ares.Examples
         protected override void Start()
         {
             base.Start();
-            referenceTransform = GetReferenceTransform();
         }
 
         /// <summary>Sets the initial HP value of an actor.</summary>
@@ -148,45 +147,45 @@ namespace Ares.Examples
 
         //variables to set HP bar position
 
-        [SerializeField] private BattleBackgroundManager battleBackgroundManager;
+        //[SerializeField] private BattleBackgroundManager battleBackgroundManager;
 
-        [SerializeField] private AnchorGameObject.Actor _actor;
+        //[SerializeField] private AnchorGameObject.Actor _actor;
 
-        private Transform referenceTransform;
+        //private Transform referenceTransform;
 
-        private void Update()
-        {
-            if (actor != null&&referenceTransform!=null)
-            {
-                transform.position = Camera.main.WorldToScreenPoint(new Vector3(referenceTransform.position.x, referenceTransform.position.y + 4));
-            }
-        }
+        //private void Update()
+        //{
+        //    if (actor != null&&referenceTransform!=null)
+        //    {
+        //        transform.position = Camera.main.WorldToScreenPoint(new Vector3(referenceTransform.position.x, referenceTransform.position.y + 4));
+        //    }
+        //}
 
-        Transform GetReferenceTransform()
-        {
-            switch (_actor)
-            {
-                case AnchorGameObject.Actor.hero_1:
-                    return battleBackgroundManager.battleBackground.heroPosition_1;
-                case AnchorGameObject.Actor.hero_2:
-                    return battleBackgroundManager.battleBackground.heroPosition_2;
-                case AnchorGameObject.Actor.hero_3:
-                    return battleBackgroundManager.battleBackground.heroPosition_3;
-                case AnchorGameObject.Actor.Villain_1:
-                    return battleBackgroundManager.battleBackground.villainPosition_1;
-                case AnchorGameObject.Actor.Villain_2:
-                    return battleBackgroundManager.battleBackground.villainPosition_2;
-                case AnchorGameObject.Actor.Villain_3:
-                    return battleBackgroundManager.battleBackground.villainPosition_3;
-                case AnchorGameObject.Actor.Boss:
-                    return battleBackgroundManager.battleBackground.villainPosition_1;
-                case AnchorGameObject.Actor.MiniVillain_1:
-                    return battleBackgroundManager.battleBackground.villainPosition_2;
-                case AnchorGameObject.Actor.MiniVillain_2:
-                    return battleBackgroundManager.battleBackground.villainPosition_3;
-                default:
-                    return null;
-            }
-        }
+        //Transform GetReferenceTransform()
+        //{
+        //    switch (_actor)
+        //    {
+        //        case AnchorGameObject.Actor.hero_1:
+        //            return battleBackgroundManager.battleBackground.heroPosition_1;
+        //        case AnchorGameObject.Actor.hero_2:
+        //            return battleBackgroundManager.battleBackground.heroPosition_2;
+        //        case AnchorGameObject.Actor.hero_3:
+        //            return battleBackgroundManager.battleBackground.heroPosition_3;
+        //        case AnchorGameObject.Actor.Villain_1:
+        //            return battleBackgroundManager.battleBackground.villainPosition_1;
+        //        case AnchorGameObject.Actor.Villain_2:
+        //            return battleBackgroundManager.battleBackground.villainPosition_2;
+        //        case AnchorGameObject.Actor.Villain_3:
+        //            return battleBackgroundManager.battleBackground.villainPosition_3;
+        //        case AnchorGameObject.Actor.Boss:
+        //            return battleBackgroundManager.battleBackground.villainPosition_1;
+        //        case AnchorGameObject.Actor.MiniVillain_1:
+        //            return battleBackgroundManager.battleBackground.villainPosition_2;
+        //        case AnchorGameObject.Actor.MiniVillain_2:
+        //            return battleBackgroundManager.battleBackground.villainPosition_3;
+        //        default:
+        //            return null;
+        //    }
+        //}
     }
 }
