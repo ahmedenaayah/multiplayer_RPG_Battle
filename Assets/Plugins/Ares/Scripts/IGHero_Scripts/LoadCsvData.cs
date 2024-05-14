@@ -118,21 +118,17 @@ namespace Ares.Examples
             if (Directory.Exists(Application.dataPath + "/CSVs"))
             {
                 Debug.Log("InitCSVData1");
+
+#if UNITY_EDITOR
                 SetStatEnhancerItems();
                 SetConsumableItemAbilityActions();
                 SetHeroAbilities();
                 SetVillainAbilities();
 
                 ResetHeroesData();
-                //SetTeam();
+              
 
-                //   SetOtherBattleValues();
-                //  SetActorTypeCombinations();
-                //  playerPrefData.SetDefaultPlayerPrefDatas();
 
-#if UNITY_EDITOR
-
-                // EditorUtility.SetDirty(playerPrefData);
 #endif
 
             }
@@ -660,7 +656,7 @@ namespace Ares.Examples
             {
                 var heroID = heroesData.data[i].heroId;
                 var playerID = PlayerPrefsConfiguration.currentPlayerId;
-
+                PlayerPrefsConfiguration.SetBaseHpOfHero(playerID, heroID, heroesData.data[i].maxHP);
                 PlayerPrefsConfiguration.SetCurrentMaxHpOfHero(playerID,heroID, heroesData.data[i].maxHP);
                 PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, heroID, heroesData.data[i].maxHP);
                 PlayerPrefsConfiguration.SetAttackStrengthOfHero(playerID, heroID, (int)heroesData.data[i].strength);

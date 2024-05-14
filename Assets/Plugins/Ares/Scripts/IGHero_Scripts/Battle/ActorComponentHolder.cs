@@ -93,7 +93,6 @@ namespace Ares.Examples
         public bool heroInBattle;
 
         public GameObject heroShield;
-
         public HeroDefend heroDefend;
 
 
@@ -166,7 +165,6 @@ namespace Ares.Examples
             playerInputType = InputType.Button;
             Dialouges();
             Init();
-
             tutorialBattle = PlayerPrefsConfiguration.isTutorialEnabled();
         }
 
@@ -181,13 +179,30 @@ namespace Ares.Examples
         }
         private void Start()
         {
-//            actorAnimator = actor.GetComponent<Animator>();
+            StartCoroutine(LoadIcons());
+
+            //            actorAnimator = actor.GetComponent<Animator>();
         }
+        private IEnumerator LoadIcons()
+        {
+            yield return new WaitForSeconds(0.01f);
+            if (hero)
+            {
+                hpBar.actorImage.sprite = heroCharacterData.icon;
+            }
+            else
+            {
+                hpBar.actorImage.sprite = villainCharacterData.icon;
+
+            }
+        }
+
         /// <summary>Fills the IG (in-game) currency.</summary>
         /// <remarks>
         /// This method calls the BuyIg method of the actor component holder to fill the in-game currency.
         /// </remarks>
-    
+        /// 
+
         public void LaunchEntryExitEffect(bool entry)
         {
             entryEffectRef.SetActive(false);
@@ -281,7 +296,7 @@ namespace Ares.Examples
                 Vector3 characterHeadScreenPosition = Camera.main.WorldToScreenPoint(imagePosition);
 
                 hpBar.gameObject.SetActive(true);
-
+                hpBar.actorImage.sprite = heroCharacterData.icon;
                 characterOutline = characterMeshRenderer.gameObject.AddComponent<OutlineActor>();
                 // characterOutline.OutlineWidth = 5;
             }
@@ -337,23 +352,8 @@ namespace Ares.Examples
 
             //if (PlayerPrefsConfiguration.isTutorialEnabled() == false)
             
-                actor.OnHPChange.AddListener(UpdateActorHp);
+           actor.OnHPChange.AddListener(UpdateActorHp);
       
-            actor.OnHPChange.AddListener(newHP =>
-            {
-                if (newHP < actor.HP)
-                {
-
-                }
-                else if (actor.HP == 0)
-                {
-                }
-                else
-                {
-                    LaunchHealingEffect();
-                }
-            });
-
             if (spawnShield)
             {
                 heroShield = Instantiate(GameManager.Instance.shieldDomeEffect);
@@ -429,6 +429,21 @@ namespace Ares.Examples
 
         }
 
+        void UpdateActorHp(int newHP)
+        {
+            if (newHP > actor.HP && actor.HP != 0)
+            {
+                PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, actorID, newHP);
+
+                LaunchHealingEffect();
+            }
+            else
+            {
+                PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, actorID, newHP);
+
+            }
+
+        }
         private void RemovePreviousStatusEffect(Affliction currentAffliction)
         {
             if (actor.afflictionType == AfflictionData.AfflictionType.None)
@@ -675,97 +690,100 @@ namespace Ares.Examples
             actor.afflictionOnThisActor = affliction.Data;
 
 
-            Vector3 spawnPosition = new Vector3(this.gameObject.transform.position.x, this.gameObject.transform.position.y + 3.4f, this.gameObject.transform.position.z);
+            if (actor.defendActive==false)
+            {
+                Vector3 spawnPosition = new Vector3(this.gameObject.transform.position.x, this.gameObject.transform.position.y + 3.4f, this.gameObject.transform.position.z);
 
 
-        
+
 
                 if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Confusion)
-            {
-                //confusion_Status.SetActive(true);
-                //tiredness_Status.SetActive(false);
-                //slowness_Status.SetActive(false);
-              actorAnimator.SetBool("isConfused", true);
-                Debug.Log(affliction.Afflicter.DisplayName + "Inflicted Confusion  on " + actor.DisplayName);
-                //transform.localRotation = new Quaternion(1, 1,-1,1);
-                actor.afflictionType = AfflictionData.AfflictionType.Confusion;
-
-                actor.actorInConfusionState = true;
-
-                DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Confusion");
-
-                // actor.Abilities[0].Data = confusionAbilities[0];
-                // actor.Abilities[2].Data = confusionAbilities[1];
-            }
-            else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Tiredness)
-            {
-                actor.actorInTirednessState = true;
-
-                //confusion_Status.SetActive(false);
-                //tiredness_Status.SetActive(true);
-                //slowness_Status.SetActive(false);
-                actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
-                actorAnimator.SetBool("isTired",true);
-
-                DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Tired");
-                Debug.Log(affliction.Afflicter.DisplayName + "Inflicted Tired  on " + actor.DisplayName);
-
-            }
-            else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Slowness)
-            {
-                //confusion_Status.SetActive(false);
-                //tiredness_Status.SetActive(false);
-                //slowness_Status.SetActive(true);
-                actor.afflictionType = AfflictionData.AfflictionType.Slowness;
-                SpeedManager.Instance.ApplySlownessStatusEffect(actor);
-                DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Slowness");
-                Debug.Log(affliction.Afflicter.DisplayName+"Inflicted Slowness  on "+actor.DisplayName);
-
-                //   actorAnimator.SetFloat("speed", .5f);
-            }
-
-            if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Random)
-            {
-                int i = Random.Range(1, 3);
-                if (i==1)
                 {
-                    confusion_Status.SetActive(true);
-                    tiredness_Status.SetActive(false);
-                    slowness_Status.SetActive(false);
-                    Debug.Log("isConfused Random");
-
-                    actor.afflictionType = AfflictionData.AfflictionType.Confusion;
+                    //confusion_Status.SetActive(true);
+                    //tiredness_Status.SetActive(false);
+                    //slowness_Status.SetActive(false);
                     actorAnimator.SetBool("isConfused", true);
+                    Debug.Log(affliction.Afflicter.DisplayName + "Inflicted Confusion  on " + actor.DisplayName);
+                    //transform.localRotation = new Quaternion(1, 1,-1,1);
+                    actor.afflictionType = AfflictionData.AfflictionType.Confusion;
+
                     actor.actorInConfusionState = true;
+
+                    DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Confusion");
 
                     // actor.Abilities[0].Data = confusionAbilities[0];
                     // actor.Abilities[2].Data = confusionAbilities[1];
                 }
-                else if (i == 2)
-
+                else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Tiredness)
                 {
                     actor.actorInTirednessState = true;
 
-                    confusion_Status.SetActive(false);
-                    tiredness_Status.SetActive(true);
-                    slowness_Status.SetActive(false);
+                    //confusion_Status.SetActive(false);
+                    //tiredness_Status.SetActive(true);
+                    //slowness_Status.SetActive(false);
                     actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
-                    Debug.Log("isTired Random");
+                    actorAnimator.SetBool("isTired", true);
 
-                  actorAnimator.SetBool("isTired", true);
+                    DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Tired");
+                    Debug.Log(affliction.Afflicter.DisplayName + "Inflicted Tired  on " + actor.DisplayName);
+
                 }
-                else if (i == 3)
-
+                else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Slowness)
                 {
-                    confusion_Status.SetActive(false);
-                    tiredness_Status.SetActive(false);
-                    slowness_Status.SetActive(true);
-
-                    Debug.Log("Slowness Random");
+                    //confusion_Status.SetActive(false);
+                    //tiredness_Status.SetActive(false);
+                    //slowness_Status.SetActive(true);
                     actor.afflictionType = AfflictionData.AfflictionType.Slowness;
                     SpeedManager.Instance.ApplySlownessStatusEffect(actor);
+                    DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Slowness");
+                    Debug.Log(affliction.Afflicter.DisplayName + "Inflicted Slowness  on " + actor.DisplayName);
 
-                  //  actorAnimator.SetFloat("speed", .5f);
+                    //   actorAnimator.SetFloat("speed", .5f);
+                }
+
+                if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Random)
+                {
+                    int i = Random.Range(1, 3);
+                    if (i == 1)
+                    {
+                        confusion_Status.SetActive(true);
+                        tiredness_Status.SetActive(false);
+                        slowness_Status.SetActive(false);
+                        Debug.Log("isConfused Random");
+
+                        actor.afflictionType = AfflictionData.AfflictionType.Confusion;
+                        actorAnimator.SetBool("isConfused", true);
+                        actor.actorInConfusionState = true;
+
+                        // actor.Abilities[0].Data = confusionAbilities[0];
+                        // actor.Abilities[2].Data = confusionAbilities[1];
+                    }
+                    else if (i == 2)
+
+                    {
+                        actor.actorInTirednessState = true;
+
+                        confusion_Status.SetActive(false);
+                        tiredness_Status.SetActive(true);
+                        slowness_Status.SetActive(false);
+                        actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
+                        Debug.Log("isTired Random");
+
+                        actorAnimator.SetBool("isTired", true);
+                    }
+                    else if (i == 3)
+
+                    {
+                        confusion_Status.SetActive(false);
+                        tiredness_Status.SetActive(false);
+                        slowness_Status.SetActive(true);
+
+                        Debug.Log("Slowness Random");
+                        actor.afflictionType = AfflictionData.AfflictionType.Slowness;
+                        SpeedManager.Instance.ApplySlownessStatusEffect(actor);
+
+                        //  actorAnimator.SetFloat("speed", .5f);
+                    }
                 }
             }
         }
@@ -887,30 +905,7 @@ namespace Ares.Examples
         }
     
 
-        /// <summary>Updates the current HP of an actor.</summary>
-        /// <param name="newHp">The new HP value to set.</param>
-        /// <remarks>This method updates the current HP of an actor and saves the new value to the player preferences.</remarks>
-        public void UpdateActorHp(int newHp)
-        {
-            //int currentHP=PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, actorID, true);
-
-            //int hpChange = newHp - currentHP;
-
-            //if (hpChange > 0)
-            //{
-            //    Vector3 spawnPosition = new Vector3(this.gameObject.transform.position.x, this.gameObject.transform.position.y + 3.4f, this.gameObject.transform.position.z);
-            //    DamageNumber damageNumber = healedAmountText.Spawn(spawnPosition, hpChange);
-            //}
-            //else {
-
-               
-            //        Vector3 spawnPosition = new Vector3(this.gameObject.transform.position.x, this.gameObject.transform.position.y + 3.4f, this.gameObject.transform.position.z);
-            //        DamageNumber damageNumber = takeDamageAmountText.Spawn(spawnPosition, hpChange);
-               
-            //}
-            PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, actorID, newHp, true);
-        }
-
+  
 
      
         /// <summary>Displays the actor's entry in battle.</summary>
@@ -1205,7 +1200,7 @@ namespace Ares.Examples
                 if (isActorInBattle == false)
                 {
                     // Debug.LogError(Id + " matched  ");
-                    if (PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, id, true) > 0)
+                    if (PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, id) > 0)
                     {
                         return true;
                     }

@@ -339,6 +339,10 @@ namespace Ares.Examples
                 var HeroScript = GameManager.Instance.heroesData.data[unlockedHereosIds[i] - 1];
                 hero.SetHeroData(HeroScript);
                 swapHeroProfiles[i] = hero;
+                if (PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, hero.HeroId)<=0)
+                {
+                    swapHeroProfiles[i].enabled = false;
+                }
 
                 //hero.isHeroAvailable = PlayerPrefsConfiguration.IsHeroAvailable(HeroScript.heroId);
                 //hero.gameObject.SetActive(hero.isHeroAvailable);
@@ -408,69 +412,60 @@ namespace Ares.Examples
         {
             var playerID = PlayerPrefsConfiguration.currentPlayerId;
 
-            if (setLocal)
+            var hero1 = PlayerPrefsConfiguration.GetSelectedHero1(playerID);
+            var hero2 = PlayerPrefsConfiguration.GetSelectedHero2(playerID);
+            var hero3 = PlayerPrefsConfiguration.GetSelectedHero3(playerID);
+
+            if (PlayerPrefsConfiguration.GetCurrentHpOfHero(playerID, hero1) <= 0)
             {
-                var hero1 = PlayerPrefsConfiguration.GetSelectedHero1(playerID);
-                var hero2 = PlayerPrefsConfiguration.GetSelectedHero2(playerID);
-                var hero3 = PlayerPrefsConfiguration.GetSelectedHero3(playerID);
+                PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, hero1, PlayerPrefsConfiguration.GetBaseHpOfHero(playerID, hero1));
+                PlayerPrefsConfiguration.SetSelectedHero3(playerID, hero3);
+
+            }
+            else {
                 PlayerPrefsConfiguration.SetSelectedHero1(playerID, hero1);
-                PlayerPrefsConfiguration.SetSelectedHero2(playerID, hero2);
+
+
+            }
+
+            if (PlayerPrefsConfiguration.GetCurrentHpOfHero(playerID, hero2) <= 0)
+            {
+                PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, hero2, PlayerPrefsConfiguration.GetBaseHpOfHero(playerID, hero2));
                 PlayerPrefsConfiguration.SetSelectedHero3(playerID, hero3);
 
             }
             else
             {
-                var hero1 = PlayerPrefsConfiguration.GetSelectedHero1(playerID);
-                var hero2 = PlayerPrefsConfiguration.GetSelectedHero2(playerID);
-                var hero3 = PlayerPrefsConfiguration.GetSelectedHero3(playerID);
-                PlayerPrefsConfiguration.SetSelectedHero1(playerID, hero1);
                 PlayerPrefsConfiguration.SetSelectedHero2(playerID, hero2);
-                PlayerPrefsConfiguration.SetSelectedHero3(playerID, hero3);
+
+
             }
+            if (PlayerPrefsConfiguration.GetCurrentHpOfHero(playerID, hero3) <= 0)
+            {
+                PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, hero3, PlayerPrefsConfiguration.GetBaseHpOfHero(playerID, hero3));
+                PlayerPrefsConfiguration.SetSelectedHero3(playerID, hero3);
+
+            }
+            else
+            {
+                PlayerPrefsConfiguration.SetSelectedHero3(playerID, hero3);
+
+
+            }
+
 
             //Recharging local HP of all heroes before starting the battle
             for (int i = 1; i <= GameManager.Instance.heroesData.data.Count; i++)
             {
                 var heroId = i;
-                if (setLocal)
+                var currentHP = PlayerPrefsConfiguration.GetCurrentHpOfHero(playerID, heroId);
+                if (currentHP<=0)
                 {
-                    var heroLevel = PlayerPrefsConfiguration.GetHeroUpgradeLevel(playerID, heroId);
-                    var heroXp = PlayerPrefsConfiguration.GetCurrentXpOfHero(playerID, heroId);
-                    var currentHP = PlayerPrefsConfiguration.GetCurrentHpOfHero(playerID, heroId);
-                    var currentMaxHP = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(playerID, heroId);
-                  //  var currentIG = PlayerPrefsConfiguration.GetIgPowerOfHero(playerID, heroId);
-                    var baseAttackStrength = PlayerPrefsConfiguration.GetAttackStrengthOfHero(playerID, heroId);
-                    var baseDefendStrength = PlayerPrefsConfiguration.GetDefenceStrengthOfHero(playerID, heroId);
-                    var speed = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(playerID, heroId);
-                    // PlayerPrefsConfiguration.SetHeroUpgradeLevel(playerID, hero.heroId, hero.heroUpgradeLevel, true);
-                    // PlayerPrefsConfiguration.SetCurrentXpOfHero(playerID, hero.heroId, heroXp, true);
-                    PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, heroId, currentHP, true);
-                    // PlayerPrefsConfiguration.SetCurrentMaxHpOfHero(playerID, hero.heroId, currentMaxHP, true);
-                  //  PlayerPrefsConfiguration.SetIgPowerOfHero(playerID, heroId, currentIG, true);
-                    // PlayerPrefsConfiguration.SetAttackStrengthOfHero(playerID, hero.heroId, baseAttackStrength, true);
-                    // PlayerPrefsConfiguration.SetDefenceStrengthOfHero(playerID, hero.heroId, baseDefendStrength, true);
-                    PlayerPrefsConfiguration.SetCurrentSpeedOfHero(playerID, heroId, speed, true);
+                   
+                    PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, heroId, PlayerPrefsConfiguration.GetBaseHpOfHero(playerID, heroId));
+               
                 }
-                else
-                {
 
-                    // PlayerPrefsConfiguration.GetHeroUpgradeLevel(playerID, hero.heroId, true),
-                    // heroXp = PlayerPrefsConfiguration.GetCurrentXpOfHero(playerID, hero.heroId, true),
-                    var currentHP = PlayerPrefsConfiguration.GetCurrentHpOfHero(playerID, heroId, true);
-                    // currentMaxHP = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(playerID, hero.heroId, true),
-
-                    var currentIG = PlayerPrefsConfiguration.GetIgPowerOfHero(playerID, heroId, true);
-                    // baseAttackStrength = PlayerPrefsConfiguration.GetAttackStrengthOfHero(playerID, hero.heroId, true),
-                    // baseDefendStrength = PlayerPrefsConfiguration.GetDefenceStrengthOfHero(playerID, hero.heroId, true),
-                    var speed = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(playerID, heroId, true);
-                    // PlayerPrefsConfiguration.SetCurrentXpOfHero(playerID, hero.heroId, heroXp, false,true);
-                    PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, heroId, currentHP, false, true);
-                    // PlayerPrefsConfiguration.SetCurrentMaxHpOfHero(playerID, hero.heroId, currentMaxHP, false, true);
-                    PlayerPrefsConfiguration.SetIgPowerOfHero(playerID, heroId, currentIG, false, true);
-                    // PlayerPrefsConfiguration.SetAttackStrengthOfHero(playerID, hero.heroId, baseAttackStrength, false, true);
-                    // PlayerPrefsConfiguration.SetDefenceStrengthOfHero(playerID, hero.heroId, baseDefendStrength, false, true);
-                    PlayerPrefsConfiguration.SetCurrentSpeedOfHero(playerID, heroId, speed, false, true);
-                }
             }
         }
 
@@ -1502,7 +1497,7 @@ namespace Ares.Examples
             // print(actorsAvailableToSwap.Count + " befre  availbe heroes");
             for (var i = 0; i < swapHeroProfiles.Length; i++)
             {
-                float health = PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, swapHeroProfiles[i].HeroId, true);
+                float health = PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, swapHeroProfiles[i].HeroId);
                 swapHeroProfiles[i].gameObject.SetActive(true);
 
                 if (health > 0)
@@ -1812,7 +1807,7 @@ namespace Ares.Examples
             {
                 for (int i = 1; i <= 11; i++)
                 {
-                    if (PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, i, true) <= 0
+                    if (PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, i) <= 0
                          && PlayerPrefsConfiguration.IsHeroAvailable(i))
                     {
                         reviveHeroAvailble = true;
@@ -1876,7 +1871,7 @@ namespace Ares.Examples
             {
                 var target = swapHeroProfiles[hero].HeroId;// GameManager.Instance.gameTeam.heroes[swapHeroProfiles[hero].heroId - 1];
 
-                if (PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target, true) <= 0
+                if (PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target) <= 0
                     && PlayerPrefsConfiguration.IsHeroAvailable(target))
                 {
                     var i = hero;
@@ -1933,13 +1928,15 @@ namespace Ares.Examples
 
 
                                     int maxHP = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target);
+                                    int baseHP = PlayerPrefsConfiguration.GetBaseHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target);
+
                                     if (itemSelected.Data.reviveHero)
                                     {
-                                        PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target, maxHP, true);
+                                        PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target, maxHP);
                                     }
                                     else if (itemSelected.Data.halfReviveHero)
                                     {
-                                        PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target, maxHP / 2, true);
+                                        PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target, baseHP);
                                     }
 
 
@@ -1977,13 +1974,13 @@ namespace Ares.Examples
                                 if (itemSelected.Data.reviveHero)
                                 {
                                     var maxHp = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target);
-                                    PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target, maxHp, true);
+                                    PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target, maxHp);
                                 }
                                 else if (itemSelected.Data.halfReviveHero)
                                 {
-                                    var maxHp = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target);
+                                    var baseHP = PlayerPrefsConfiguration.GetBaseHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target);
 
-                                    PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target, maxHp / 2, true);
+                                    PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target, baseHP);
                                 }
                                 // PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, target.heroId, target.maxHP);
 
@@ -2780,7 +2777,7 @@ namespace Ares.Examples
                 {
 
                     heroActor.Init(heroCharacterData.characterName, heroCharacterData,
-                PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId, true), PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId),
+                PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId), PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId),
                 PlayerPrefsConfiguration.GetIgPowerOfHero(PlayerPrefsConfiguration.currentPlayerId, heroCharacterData.heroId, true), heroCharacterData.IG,
                  heroStats, heroAbilities, null, null, null);
 
@@ -3744,7 +3741,7 @@ namespace Ares.Examples
                     {
                         GameManager.Instance.recievedItemsIds.Add(4); // Add IG Item To Collecte Reward Screen   
                     }
-                    RechargeHeroesHpAndIg();
+                //    RechargeHeroesHpAndIg();
 
                     if (PlayerPrefs.GetInt("test_boss_play", 0) == 0)
                     {
@@ -3794,21 +3791,21 @@ namespace Ares.Examples
         /// This method iterates through all available heroes for the current player and sets their current HP to their maximum HP,
         /// and their IG power to their maximum IG power.
         /// </remarks>
-        private void RechargeHeroesHpAndIg()
-        {
-            for (int i = 1; i <= 11; i++)
-            {
-                if (PlayerPrefsConfiguration.IsHeroAvailable(i))
-                {
-                    var playerId = PlayerPrefsConfiguration.currentPlayerId;
-                    var maxHp = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(playerId, i);
-                    var maxIg = PlayerPrefsConfiguration.GetMaxIgOfHero(playerId, i);
+        //private void RechargeHeroesHpAndIg()
+        //{
+        //    for (int i = 1; i <= 11; i++)
+        //    {
+        //        if (PlayerPrefsConfiguration.IsHeroAvailable(i))
+        //        {
+        //            var playerId = PlayerPrefsConfiguration.currentPlayerId;
+        //            var maxHp = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(playerId, i);
+        //            var maxIg = PlayerPrefsConfiguration.GetMaxIgOfHero(playerId, i);
 
-                    PlayerPrefsConfiguration.SetCurrentHpOfHero(playerId, i, maxHp);
-                    PlayerPrefsConfiguration.SetIgPowerOfHero(playerId, i, maxIg);
-                }
-            }
-        }
+        //            PlayerPrefsConfiguration.SetCurrentHpOfHero(playerId, i, maxHp);
+        //            PlayerPrefsConfiguration.SetIgPowerOfHero(playerId, i, maxIg);
+        //        }
+        //    }
+        //}
 
 
         /// <summary>Upgrades the level and XP of heroes after a battle.</summary>

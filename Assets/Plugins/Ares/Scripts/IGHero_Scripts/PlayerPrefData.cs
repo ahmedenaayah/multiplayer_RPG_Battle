@@ -107,19 +107,18 @@ public partial class PlayerPrefData : MonoBehaviour
     /// <remarks>
     /// This method sets the default heroes for the current player and restores their health to maximum.
     /// </remarks>
-    public void OnDefeatResetHeroes()
-    {
-        var playerID = PlayerPrefsConfiguration.currentPlayerId;
+    //public void OnDefeatResetHeroes()
+    //{
+    //    var playerID = PlayerPrefsConfiguration.currentPlayerId;
 
-        PlayerPrefsConfiguration.SelectDefaultHeroes(playerID, true);
-        for (var i = 0; i < heroesData.Length; i++)
-        {
-            var hero = heroesData[i];
-
-            PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, hero.ID, hero.maxHP);
-            PlayerPrefsConfiguration.SetCurrentMaxHpOfHero(playerID, hero.ID, hero.maxHP);
-        }
-    }
+    //    PlayerPrefsConfiguration.SelectDefaultHeroes(playerID, true);
+    //    for (var i = 0; i < heroesData.Length; i++)
+    //    {
+    //        var hero = heroesData[i];
+    //        PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, hero.ID, hero.maxHP);
+    //        PlayerPrefsConfiguration.SetCurrentMaxHpOfHero(playerID, hero.ID, hero.maxHP);
+    //    }
+    //}
     /// <summary>Resets the player and villain data for a given player ID.</summary>
     /// <param name="playerID">The ID of the player whose data is being reset.</param>
     /// <remarks>
@@ -161,7 +160,7 @@ public partial class PlayerPrefData : MonoBehaviour
             PlayerPrefsConfiguration.SetCurrentXpOfHero(playerID, hero.ID, hero.XP);
 
 
-            PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, hero.ID, hero.maxHP, false, true);
+            PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, hero.ID, hero.maxHP);
             PlayerPrefsConfiguration.SetCurrentMaxHpOfHero(playerID, hero.ID, hero.maxHP);
 
 

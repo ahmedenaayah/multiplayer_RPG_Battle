@@ -395,7 +395,7 @@ namespace Ares.Examples
         /// <remarks>This method updates the current HP of an actor and saves the new value to the player preferences.</remarks>
         public void UpdateActorHp(int newHp)
         {
-            PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId, newHp, true);
+            PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroId, newHp);
         }
 
 

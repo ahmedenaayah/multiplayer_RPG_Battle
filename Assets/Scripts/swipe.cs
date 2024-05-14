@@ -111,6 +111,7 @@ public class swipe : MonoBehaviour
         while (true) // Infinite loop
         {
             ScrollToItem(PlayerPrefsConfiguration.GetCurrentWorldID() - 1);
+            if(pos.Length!=0)
             index = (index + 1) % pos.Length; // Cycle through the indices
             yield return new WaitForSeconds(10); // Wait for 5 seconds
         }

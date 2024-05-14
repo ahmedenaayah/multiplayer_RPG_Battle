@@ -346,7 +346,7 @@ namespace Ares.Examples
             {
                 if (PlayerPrefsConfiguration.IsHeroAvailable(heroesData.data[heroId].heroId))
                 {
-                    if (PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroesData.data[heroId].heroId, true) > 0)
+                    if (PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroesData.data[heroId].heroId) > 0)
                     {
                         return false;
                     }

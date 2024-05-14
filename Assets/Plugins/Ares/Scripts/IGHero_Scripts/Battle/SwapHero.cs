@@ -99,6 +99,10 @@ namespace Ares.Examples
 
         public bool isHeroAvailable;
 
+        private void OnEnable()
+        {
+            SetHpBarProgress();
+        }
         public void SetHeroData(Character hero)
         {
             heroId = hero.heroId;

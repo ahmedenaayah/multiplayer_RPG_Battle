@@ -100,6 +100,8 @@ namespace Ares
 
                 if (hp == 0)
                 {
+                    OnHPChange.Invoke(0);
+
                     Afflictions.RemoveWhere(a => a.Data.CureOnAfflictedDeath);
 
                     OnHPDeplete.Invoke();
@@ -183,20 +185,20 @@ namespace Ares
         public bool popUpShown = false;
 
 #if UNITY_EDITOR
-        private void OnValidate()
-        {
-            maxHP = Mathf.Max(0, maxHP);
-            hp = Mathf.Clamp(hp, 0, maxHP);
+        //private void OnValidate()
+        //{
+        //    maxHP = Mathf.Max(0, maxHP);
+        //    hp = Mathf.Clamp(hp, 0, maxHP);
 
-            maxIG = Mathf.Max(0, maxIG);
-            ig = Mathf.Clamp(ig, 0, maxIG);
-        }
+        //    maxIG = Mathf.Max(0, maxIG);
+        //    ig = Mathf.Clamp(ig, 0, maxIG);
+        //}
 
-        private void Reset()
-        {
-            hp = maxHP = 100;
-            abilities = new Ability[0];
-        }
+        //private void Reset()
+        //{
+        //    hp = maxHP = 100;
+        //    abilities = new Ability[0];
+        //}
 #endif
 
         private void Awake()

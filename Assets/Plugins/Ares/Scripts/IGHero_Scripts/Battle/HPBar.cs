@@ -17,6 +17,8 @@ namespace Ares.Examples
         public enum TweenMode { Absolute, Relative }
 
         [SerializeField] private Actor actor;
+        [SerializeField] public Image actorImage;
+
         [SerializeField] private Gradient colors;
         [SerializeField] private TweenMode tweenMode;
         [SerializeField] private float tweenSpeed = 50f;
@@ -76,8 +78,12 @@ namespace Ares.Examples
                 fill = GetComponentInChildren<Slider>();
             }
 
-            actor.OnHPChange.RemoveAllListeners();
+            //     actor.OnHPChange.RemoveAllListeners();
 
+            if (actor.HP<=0)
+            {
+                actor.OnHPDeplete.Invoke();
+            }
             actor.OnHPChange.AddListener(UpdateValue);
 
             float t = (float)actor.HP / actor.MaxHP;
@@ -93,7 +99,13 @@ namespace Ares.Examples
         /// </remarks>
         public void UpdateValue(int newHp)
         {
+
+            if (actor.actorComponentHolder.hero)
+            {
+                PlayerPrefsConfiguration.SetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, actor.ActorID, newHp);
+            }
             float t = (float)newHp / actor.MaxHP;
+
 
             float tweenTime = tweenMode == TweenMode.Absolute ?
                 (float)Mathf.Abs(actor.HP - newHp) / tweenSpeed :

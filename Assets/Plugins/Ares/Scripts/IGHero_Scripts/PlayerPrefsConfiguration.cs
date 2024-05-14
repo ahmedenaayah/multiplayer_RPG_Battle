@@ -78,6 +78,8 @@ public class PlayerPrefsConfiguration : MonoBehaviour
     private static string hero_current_hp = "hero_current_hp";
 
     private static string hero_current_max_hp = "hero_current_max_hp";
+    private static string hero_base_hp = "hero_base_hp";
+
 
     private static string hero_current_xp = "hero_current_xp";
     private static string hero_current_speed = "hero_current_speed";
@@ -688,52 +690,52 @@ public class PlayerPrefsConfiguration : MonoBehaviour
         //  }
     }
 
+    public static int GetBaseHpOfHero(int playerID, int heroId)//, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)
+    {
+    
+            return PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_base_hp);
+
+    }
+    public static void SetBaseHpOfHero(int playerID, int heroId, int baseHp)
+    {
+
+        PlayerPrefs.SetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_base_hp, baseHp);
+
+    }
+
 
     public static int GetCurrentMaxHpOfHero(int playerID, int heroId)//, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)
     {
-        //if (useBattleLocalPlayerPref)
+    
+        //if (PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_max_hp) < PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_base_hp))
         //{
-        //    return PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_max_hp + PlayerPrefsConfiguration.use_battle_local_player_prefs);
-
+        //    return PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_max_hp);
         //}
         //else
-        {
+        //{
             return PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_max_hp);
-
-        }
+  //      }
     }
 
-    public static void SetCurrentHpOfHero(int playerID, int heroId, int currentHp, bool useBattleLocalPlayerPref = false, bool updateBothValues = false)
+    public static void SetCurrentHpOfHero(int playerID, int heroId, int currentHp)
     {
-        if (useBattleLocalPlayerPref)
-        {
-            PlayerPrefs.SetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_hp + PlayerPrefsConfiguration.use_battle_local_player_prefs, currentHp);
-        }
-        else
-        {
-            if (updateBothValues)
-            {
-                PlayerPrefs.SetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_hp + PlayerPrefsConfiguration.use_battle_local_player_prefs, currentHp);
+     
+            PlayerPrefs.SetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_hp , currentHp);
 
-            }
-            PlayerPrefs.SetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_hp, currentHp);
-
-        }
     }
 
 
-    public static int GetCurrentHpOfHero(int playerID, int heroId, bool useBattleLocalPlayerPref = false)
+    public static int GetCurrentHpOfHero(int playerID, int heroId)
     {
-        if (useBattleLocalPlayerPref)
-        {
-            return PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_hp + PlayerPrefsConfiguration.use_battle_local_player_prefs);
-
-        }
-        else
-        {
+     
+        //if (PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_max_hp) < PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_base_hp))
+        //{
+        //    return PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_max_hp);
+        //}
+        //else
+        //{
             return PlayerPrefs.GetInt(playerID.ToString() + heroId + PlayerPrefsConfiguration.hero_current_hp);
-
-        }
+   //     }
     }
 
 
