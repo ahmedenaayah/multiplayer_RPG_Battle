@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2285545474606361623
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2285545474606361621}
+  - component: {fileID: 2285545474606361620}
+  m_Layer: 0
+  m_Name: ItemsSpawningManager
+  m_TagString: ItemsSpawningManager
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2285545474606361621
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2285545474606361623}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -9.39261, y: -1.9529481, z: -131.12918}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2285545474606361620
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2285545474606361623}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3a430776e589f644397a56afcb01684d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  heroesData: {fileID: 11400000, guid: 3c903a0af134c0e4ca95c5c55c6ee3e9, type: 2}
+  Currentworld:
+    bossID: 0
+    level: 0
+    worldTitle: 
+    scene: 0
+    use: 0
+    worldBackgroundImage: {fileID: 0}
+    worldActualName: 
+    WorldUse: 0
+    windowImage: {fileID: 0}
+    Background: {fileID: 0}
+    worldStory: 
+    Battles: []
+    HeroToUnlock: {fileID: 0}
+    HeroName: 
+    worldDescription: 
+  QuestionMarkCollectable: {fileID: 3871016803687841342, guid: 99b99df813ec44e44b9b514187bdc5d9, type: 3}
+  CoinsChestCollectable: {fileID: 5708910253671791500, guid: 45cb2f84498a7c0458854d81205f72cc, type: 3}
+  GemsChestCollectable: {fileID: 1873182184033628705, guid: 5326d888f1015734e974d12b93930e4c, type: 3}
+  spawnPoints_1:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  spawnPoints_2:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  playerRespawningTransforms_1: []
+  playerRespawningTransforms_2: []
+  PlayerPrefab: {fileID: 1560088951554293773, guid: 8d559aac6a0c474458e107e47c992123, type: 3}
+  gameCamera: {fileID: 0}
+  playerSpawningTransform_1: {fileID: 0}
+  CameraTransform_1: {fileID: 0}
+  playerSpawningTransform_2: {fileID: 0}
+  CameraTransform_2: {fileID: 0}
+  BossBattleSpawningTransform_1: {fileID: 0}
+  BossBattleSpawningTransform_2: {fileID: 0}
+  bossBattlePipe: {fileID: 6445190210821570500, guid: aafe6203547a5254f8be4e2672df88f9, type: 3}
+  questItemHandler: {fileID: 0}
