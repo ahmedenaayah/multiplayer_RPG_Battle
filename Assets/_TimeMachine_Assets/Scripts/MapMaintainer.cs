@@ -14,7 +14,7 @@ public class MapMaintainer
         foreach(var map in mapReferences)
         {
             var mapAccomplished = PlayerPrefsConfiguration.HasWorldAccomplished(map.mapID-1);
-           Debug.Log(mapAccomplished+"  map acc "+ unlockNewMap+"  current map "+ hasCurrentPlayingMapUnlocked);
+          // Debug.Log(mapAccomplished+"  map acc "+ unlockNewMap+"  current map "+ hasCurrentPlayingMapUnlocked);
             if(mapAccomplished)
             {
                 // Unlock all Accomplished Maps
@@ -56,23 +56,19 @@ public class MapMaintainer
         public GameObject mapLockGameObject;
         public Image windowImage;
         public Image characterFrameImage;
-        public Sprite mapUnlockSprite;
         public GameObject mapUnlockParticleEffectGameObject;
-        public Material mapLockMaterial;
         public GameObject accomplished;
 
         public MapReference(int mapID, Button maSelectButton, GameObject mapLockGameObject, Image windowImage,
-            Image characterFrameImage, Sprite mapUnlockSprite, GameObject mapUnlockParticleEffectGameObject,
-            Material mapLockMaterial,GameObject accomplished)
+            Image characterFrameImage, GameObject mapUnlockParticleEffectGameObject,
+            GameObject accomplished)
         {
             this.mapID = mapID;
             this.maSelectButton = maSelectButton;
             this.mapLockGameObject = mapLockGameObject;
             this.windowImage = windowImage;
             this.characterFrameImage = characterFrameImage;
-            this.mapUnlockSprite = mapUnlockSprite;
             this.mapUnlockParticleEffectGameObject = mapUnlockParticleEffectGameObject;
-            this.mapLockMaterial = mapLockMaterial;
             this.accomplished = accomplished;
         }
 
@@ -80,7 +76,6 @@ public class MapMaintainer
         {
             maSelectButton.interactable = false;
             mapLockGameObject.SetActive(true);
-            characterFrameImage.sprite = mapUnlockSprite;
             mapUnlockParticleEffectGameObject.SetActive(false);
             accomplished.SetActive(false);
 
@@ -89,7 +84,6 @@ public class MapMaintainer
         {
             maSelectButton.interactable = true;
             mapLockGameObject.SetActive(false);
-            characterFrameImage.sprite = mapUnlockSprite;
             mapUnlockParticleEffectGameObject.SetActive(true);
             accomplished.SetActive(false);
         }
@@ -97,7 +91,6 @@ public class MapMaintainer
         {
             maSelectButton.interactable = false;
             mapLockGameObject.SetActive(false);
-            characterFrameImage.sprite = mapUnlockSprite;
             mapUnlockParticleEffectGameObject.SetActive(true);
             accomplished.SetActive(true);
         }

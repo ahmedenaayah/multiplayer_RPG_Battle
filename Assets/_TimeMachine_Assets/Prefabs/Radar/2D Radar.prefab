@@ -32,7 +32,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4230029393106541297}
-  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -56,7 +55,9 @@ Canvas:
   m_OverrideSorting: 0
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
   m_AdditionalShaderChannelsFlag: 0
+  m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
@@ -124,13 +125,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4230029392224441997}
+  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4230029392359851243}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4230029392224441999
 SpriteRenderer:
@@ -149,6 +150,9 @@ SpriteRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 0
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -207,6 +211,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4230029392359851242}
+  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -215,7 +220,6 @@ Transform:
   - {fileID: 4230029392224441998}
   - {fileID: 4230029393261545325}
   m_Father: {fileID: 4230029393106541297}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &4230029393106541310
 GameObject:
@@ -242,6 +246,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4230029393106541310}
+  serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -250,7 +255,6 @@ Transform:
   - {fileID: 4230029392359851243}
   - {fileID: 4230029392196829600}
   m_Father: {fileID: 0}
-  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &4230029393106541296
 MonoBehaviour:
@@ -266,8 +270,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _RadarCenterObject2D:
     IsActive: 1
-    ShowCenterBLipSettings: 0
-    ShowSpriteBlipSettings: 0
+    ShowCenterBLipSettings: 1
+    ShowSpriteBlipSettings: 1
     ShowPrefabBlipSettings: 0
     IsTrackRotation: 1
     rotatingMethod: 0
@@ -294,7 +298,7 @@ MonoBehaviour:
     OrderInLayer: 1
   Blips:
   - IsActive: 1
-    ShowBLipSettings: 0
+    ShowBLipSettings: 1
     ShowSpriteBlipSettings: 1
     ShowPrefabBlipSettings: 0
     IsTrackRotation: 0
@@ -330,7 +334,7 @@ MonoBehaviour:
       RequireInstanceObjectCheck: 0
       RecalculatePoolSizeBasedOnFirstFoundObjects: 0
   - IsActive: 1
-    ShowBLipSettings: 0
+    ShowBLipSettings: 1
     ShowSpriteBlipSettings: 1
     ShowPrefabBlipSettings: 0
     IsTrackRotation: 0
@@ -345,7 +349,7 @@ MonoBehaviour:
     AlwaysShowBlipsInRadarSpace: 1
     ShowOptimizationSettings: 0
     SmoothScaleTransition: 0
-    icon: {fileID: 21300000, guid: 6375ee604922547709d4cba093674eac, type: 3}
+    icon: {fileID: 21300000, guid: 9dde46eb5e29d40d7bfcfe0245d0377e, type: 3}
     State: BossBattle is Active
     Tag: BossBattle
     SpriteMaterial: {fileID: 0}
@@ -366,8 +370,8 @@ MonoBehaviour:
       RequireInstanceObjectCheck: 0
       RecalculatePoolSizeBasedOnFirstFoundObjects: 0
   - IsActive: 1
-    ShowBLipSettings: 0
-    ShowSpriteBlipSettings: 0
+    ShowBLipSettings: 1
+    ShowSpriteBlipSettings: 1
     ShowPrefabBlipSettings: 0
     IsTrackRotation: 0
     rotatingMethod: 0
@@ -434,7 +438,7 @@ MonoBehaviour:
     ShowDesignSection: 0
     IgnoreDiameterScale: 0
     LinkToTrackingBounds: 0
-    ShowRenderCameraSettings: 0
+    ShowRenderCameraSettings: 1
     ShowScaleSettings: 0
     ShowPositioningSettings: 0
     ShowRotationSettings: 0
@@ -510,13 +514,13 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4230029393261545324}
+  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 4230029392359851243}
-  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &4230029393261545326
 SpriteRenderer:
@@ -535,6 +539,9 @@ SpriteRenderer:
   m_ReflectionProbeUsage: 1
   m_RayTracingMode: 0
   m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:

@@ -60,7 +60,6 @@ public class LoadBattleScene : MonoBehaviour
     public void LockQuestItem()
     {
         // yellow icon in radar , tesure lock
-
         lockUI.SetActive(true);
         unLockUI.SetActive(false);
 
@@ -83,7 +82,6 @@ public class LoadBattleScene : MonoBehaviour
                 {
                     questItemHandler.StopPlayerControls();
 
-                    questItemHandler.helpPopupScreen.SetActive(true);
                     // Array of text variants
                     string[] textVariants = new string[]
                     {
@@ -97,6 +95,8 @@ public class LoadBattleScene : MonoBehaviour
 
                     // Display the randomly selected text variant
                    questItemHandler.helpText.text = textVariants[randomVariantIndex];
+
+                    questItemHandler.OpenHelpPopUp();
                     return;
                 }
             }
@@ -110,21 +110,20 @@ public class LoadBattleScene : MonoBehaviour
 
             if(PlayerPrefsConfiguration.GetCurrentWorldID() == 1 || PlayerPrefsConfiguration.GetCurrentWorldID() == 2)
             {
-                SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_1, 2.0f);
+                SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_1);
             }
             else if (PlayerPrefsConfiguration.GetCurrentWorldID() == 3)
             {
-                SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_2, 2.0f);
+                SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_2);
             }
             else
             {
-                SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE, 2.0f);
+                SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE);
             }
         }
         else if (target.tag == "Animal" && questItemUnlock == true)
         {
             questItemHandler.StopPlayerControls();
-            questItemHandler.helpPopupScreen.SetActive(true);
             string[] textVariants = new string[]
             {
             "This quest item is cleared.\nHurry up and move to the next quest item.\nCheck out the map for its location.\nThe boss is waiting!",
@@ -138,6 +137,9 @@ public class LoadBattleScene : MonoBehaviour
 
             // Display the randomly selected text variant
             questItemHandler.helpText.text = textVariants[randomVariantIndex];
+
+            questItemHandler.OpenHelpPopUp();
+
         }
     }
 

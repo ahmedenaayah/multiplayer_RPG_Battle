@@ -1,15 +1,5 @@
-using Ares.Examples;
-using DTT.Utils.Extensions;
-using MalbersAnimations.Conditions;
-using System;
 using System.Collections.Generic;
-using System.Data;
-using System.Diagnostics;
-using System.Linq; 
-using UnityEditor;
 using UnityEngine;
-using UnityEngine.SceneManagement;
-using UnityEngine.Windows;
 
 public class TreasureChestSpawner : MonoBehaviour
 {
@@ -69,6 +59,9 @@ public class TreasureChestSpawner : MonoBehaviour
     public QuestItemHandler questItemHandler;
     private void Awake()
     {
+
+        GoogleAdsManager.Instance.ShowGoogleAd( GoogleAdsManager.AdsType.Banner);
+
         Currentworld = heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 1].world;
 
         //ADDING THE CONDITION FOR TEMPORARY PURPOSE, LATER REMOVE THE CONDITION AND UNCOMMENT THE ABOVE LINE

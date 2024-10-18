@@ -13,15 +13,20 @@ public class QuestItemHandler : MonoBehaviour
     public StatEnhancerItem[] statEnhancer_Items;
 
     public GameObject questItemAccomplishedScreen;
+    public GameObject questPopUpPanel;
+
     public Image iconImage;
     public TextMeshProUGUI questItemPopUpText;
     public TextMeshProUGUI questItemNameText;
 
     public GameObject bossQuestItemAccomplishedScreen;
+    public GameObject bossQuestPopUpPanel;
     public Image bossIconImage;
     public TextMeshProUGUI bossPopUpText;
 
-    public GameObject helpPopupScreen;
+    [SerializeField] private GameObject helpPopupScreen;
+    public GameObject helpPopup;
+
     public TextMeshProUGUI helpText;
 
     
@@ -40,6 +45,9 @@ public class QuestItemHandler : MonoBehaviour
     public Slider sliderForThreeBattle;
     public Slider sliderForFiveBattle;
     public Slider sliderForSixBattle;
+
+    private GameObject popup;
+    private GameObject contButton;
 
     public Slider GetSlider(int questItemsCount)
     {
@@ -192,6 +200,8 @@ public class QuestItemHandler : MonoBehaviour
         bossQuestItemAccomplishedScreen.SetActive(false);
         helpPopupScreen.SetActive(false);
 
+        bossQuestPopUpPanel.SetActive(false);
+
         var currentQuestItemId = PlayerPrefsConfiguration.GetCurrentBattleQuestItemID() - 1;
 
         if (currentQuestItemId < 0)
@@ -208,21 +218,124 @@ public class QuestItemHandler : MonoBehaviour
 
             // Display the randomly selected text variant
             helpText.text = textVariants[randomVariantIndex];
+
+            popup = helpPopup;
+            contButton = helpScreenContinueButton.gameObject;
+
+            OpenPopup(2);
+            
         }
     }
+    public void OpenHelpPopUp()
+    {
+        helpPopupScreen.SetActive(true);
+
+        popup = helpPopup;
+        contButton = helpScreenContinueButton.gameObject;
+
+        OpenPopup(1);
+    }
+
     private void ShowQuestItemAccomplishedPopup()
     {
         StopPlayerControls();
         if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
             bossQuestItemAccomplishedScreen.SetActive(true);
+
+            popup = bossQuestPopUpPanel;
+            contButton = bossQuestItemAccomplishedContinueButton.gameObject;
+
+            OpenPopup(3);
         }
         else
         {
-            questItemAccomplishedScreen.SetActive(true); 
+            questItemAccomplishedScreen.SetActive(true);
+
+            popup = questPopUpPanel;
+            contButton = questItemAccomplishedContinueButton.gameObject;
+
+            OpenPopup(4);
         }
     }
 
+   /* private void Update()
+    {
+        if(Input.GetKeyDown( KeyCode.Alpha1))
+        {
+            bossQuestItemAccomplishedScreen.SetActive(true);
+
+            popup = bossQuestPopUpPanel;
+            contButton = bossQuestItemAccomplishedContinueButton.gameObject;
+
+            OpenPopup(1);
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha2))
+        {
+            bossQuestItemAccomplishedScreen.SetActive(true);
+
+            popup = bossQuestPopUpPanel;
+            contButton = bossQuestItemAccomplishedContinueButton.gameObject;
+
+            OpenPopup(2);
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha3))
+        {
+            bossQuestItemAccomplishedScreen.SetActive(true);
+
+            popup = bossQuestPopUpPanel;
+            contButton = bossQuestItemAccomplishedContinueButton.gameObject;
+
+            OpenPopup(3);
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha4))
+        {
+            bossQuestItemAccomplishedScreen.SetActive(true);
+
+            popup = bossQuestPopUpPanel;
+            contButton = bossQuestItemAccomplishedContinueButton.gameObject;
+
+            OpenPopup(4);
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha5))
+        {
+            bossQuestItemAccomplishedScreen.SetActive(true);
+
+            popup = bossQuestPopUpPanel;
+            contButton = bossQuestItemAccomplishedContinueButton.gameObject;
+
+            OpenPopup(5);
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha6))
+        {
+            bossQuestItemAccomplishedScreen.SetActive(true);
+
+            popup = bossQuestPopUpPanel;
+            contButton = bossQuestItemAccomplishedContinueButton.gameObject;
+
+            OpenPopup(6);
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha7))
+        {
+            bossQuestItemAccomplishedScreen.SetActive(true);
+
+            popup = bossQuestPopUpPanel;
+            contButton = bossQuestItemAccomplishedContinueButton.gameObject;
+
+            OpenPopup(7);
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha8))
+        {
+            bossQuestItemAccomplishedScreen.SetActive(true);
+
+            popup = bossQuestPopUpPanel;
+            contButton = bossQuestItemAccomplishedContinueButton.gameObject;
+
+            OpenPopup(8);
+        }
+
+    }
+   */
     private void ContinueToMapSelection()
     {
         SceneManager.LoadScene(Strings.MAIN_SCENE);
@@ -327,4 +440,182 @@ public class QuestItemHandler : MonoBehaviour
     {
         PlayerPrefsConfiguration.SetCurrentWorldItemStatus(6, false);
     }
+
+    public void OpenPopup(int effect)
+    {
+        contButton.gameObject.SetActive(true);
+        popup.SetActive(true);
+
+        if (effect == 1)
+        {
+            popup.transform.localScale = Vector3.zero;
+            iTween.ScaleTo(popup, iTween.Hash(
+                 "scale", Vector3.one,
+                 "time", 0.8f,
+                 "easeType", iTween.EaseType.easeOutElastic,
+                 "oncomplete", "ShowContinueButton",
+                 "oncompletetarget", gameObject
+             ));
+        }
+        else if (effect == 2)
+        {
+            popup.transform.localScale = Vector3.one;
+            popup.transform.localPosition = new Vector3(0, 500, 0); // Adjust as needed
+
+            // Animate the popup bouncing into place
+            iTween.MoveTo(popup, iTween.Hash(
+                "position", Vector3.zero,
+                "islocal", true,
+                "time", 0.7f,
+                "easeType", iTween.EaseType.easeOutBounce,
+                 "oncomplete", "ShowContinueButton",
+                 "oncompletetarget", gameObject
+            ));
+        }
+        else if (effect == 3)
+        {
+            popup.transform.localScale = Vector3.zero;
+            popup.transform.localRotation = Quaternion.Euler(0, 0, -45); // Rotate slightly for entry
+
+            // Animate the popup scale and rotation
+            iTween.ScaleTo(popup, iTween.Hash(
+                "scale", Vector3.one,
+                "time", 1.2f,
+                "easeType", iTween.EaseType.easeOutElastic
+            ));
+
+            iTween.RotateTo(popup, iTween.Hash(
+                "rotation", Vector3.zero,
+                "time", 1.2f,
+                "easeType", iTween.EaseType.easeOutBack,
+                 "oncomplete", "ShowContinueButton",
+                 "oncompletetarget", gameObject
+            ));
+        }
+        else if (effect == 4)//4. Flip and Scale Up Effect
+        {
+            popup.transform.localScale = Vector3.zero;
+            popup.transform.localRotation = Quaternion.Euler(0, 90, 0); // Start rotated along the Y-axis
+
+            // Animate the popup scale and rotation
+            iTween.ScaleTo(popup, iTween.Hash(
+                "scale", Vector3.one,
+                "time", 0.8f,
+                "easeType", iTween.EaseType.easeOutElastic
+            ));
+
+            iTween.RotateTo(popup, iTween.Hash(
+                "rotation", Vector3.zero,
+                "time", 0.8f,
+                "easeType", iTween.EaseType.easeOutBounce,
+                 "oncomplete", "ShowContinueButton",
+                 "oncompletetarget", gameObject
+            ));
+        }
+        else if (effect == 5)// Zoom In with Spiral Rotation
+        {
+            popup.transform.localScale = Vector3.zero;
+            popup.transform.localRotation = Quaternion.Euler(0, 0, 360); // Start rotated for a spiral effect
+
+            // Animate the popup scale and rotation
+            iTween.ScaleTo(popup, iTween.Hash(
+                "scale", Vector3.one,
+                "time", 0.9f,
+                "easeType", iTween.EaseType.easeOutElastic
+            ));
+
+            iTween.RotateTo(popup, iTween.Hash(
+                "rotation", Vector3.zero,
+                "time", 0.9f,
+                "easeType", iTween.EaseType.easeOutExpo,
+                 "oncomplete", "ShowContinueButton",
+                 "oncompletetarget", gameObject
+            ));
+        }
+        else if (effect == 6)// Zoom In with Spiral Rotation
+        {
+            popup.transform.localScale = Vector3.zero;
+            popup.transform.localRotation = Quaternion.Euler(0, 0, 360); // Start rotated for a spiral effect
+
+            // Animate the popup scale and rotation
+            iTween.ScaleTo(popup, iTween.Hash(
+                "scale", Vector3.one,
+                "time", 0.9f,
+                "easeType", iTween.EaseType.easeOutElastic
+            ));
+
+            iTween.RotateTo(popup, iTween.Hash(
+                "rotation", Vector3.zero,
+                "time", 0.9f,
+                "easeType", iTween.EaseType.easeOutExpo,
+                 "oncomplete", "ShowContinueButton",
+                 "oncompletetarget", gameObject
+            ));
+        }
+        else if (effect == 7)// Pop Up with Pulsating Effect
+        {
+            popup.transform.localScale = Vector3.zero;
+
+            // Animate the popup scale with a pop effect
+            iTween.ScaleTo(popup, iTween.Hash(
+                "scale", new Vector3(1.2f, 1.2f, 1.2f), // Scale slightly larger for the pop effect
+                "time", 0.5f,
+                "easeType", iTween.EaseType.easeOutBack,
+                "oncomplete", "ShowContinueButton",
+                "oncompletetarget", gameObject
+            ));
+
+        }
+        else if (effect == 8)//  Slide In with Rotation and Scale Up
+        {
+            popup.transform.localScale = Vector3.zero;
+            popup.transform.localPosition = new Vector3(-800, 0, 0); // Start off-screen to the left
+            popup.transform.localRotation = Quaternion.Euler(0, 0, -45); // Rotate slightly for entry
+
+            // Animate the popup scale, position, and rotation
+            iTween.ScaleTo(popup, iTween.Hash(
+                "scale", Vector3.one,
+                "time", 0.8f,
+                "easeType", iTween.EaseType.easeOutElastic
+            ));
+
+            iTween.MoveTo(popup, iTween.Hash(
+                "position", Vector3.zero,
+                "islocal", true,
+                "time", 0.8f,
+                "easeType", iTween.EaseType.easeOutBack
+            ));
+
+            iTween.RotateTo(popup, iTween.Hash(
+                "rotation", Vector3.zero,
+                "time", 0.8f,
+                "easeType", iTween.EaseType.easeOutBack,
+                 "oncomplete", "ShowContinueButton",
+                 "oncompletetarget", gameObject
+            ));
+
+        }
+    }
+    void PulsateEffect()
+    {
+        iTween.ScaleTo(popup, iTween.Hash(
+            "scale", Vector3.one,
+            "time", 0.3f,
+            "easeType", iTween.EaseType.easeInOutSine,
+            "looptype", iTween.LoopType.pingPong
+        ));
+    }
+    private void ShowContinueButton()
+    {
+        return;
+        contButton.gameObject.SetActive(true);
+        contButton.transform.localScale = Vector3.zero;
+
+        iTween.ScaleTo(contButton.gameObject, iTween.Hash(
+            "scale", Vector3.one,
+            "time", 0.5f,
+            "easeType", iTween.EaseType.easeOutBack
+        ));
+    }
+
 }

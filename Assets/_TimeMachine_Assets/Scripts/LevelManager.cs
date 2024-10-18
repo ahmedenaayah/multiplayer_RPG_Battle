@@ -1,30 +1,21 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class LevelManager : MonoBehaviour
 {
-    //[SerializeField] private World world;
     [SerializeField] private HeroesData heroesData;
-    public CSV_DATA_LOADER csvLoader;
+    [SerializeField] private Ares.Examples.LoadCsvData csvLoader;
     [SerializeField] private MainMenu_UI_Manager uiManager;
 
     private void Awake()
     {
         string s="";
-        //for (int i = 1; i <= heroesData.data.Count; i++)
-        //{
-        //    s = s + "" + heroesData.data[i].heroId+",";
-
-        //}
-      
-        for (int i = 1; i <= csvLoader.LoadCsvData.VillainsData.Data.Count; i++)
+       
+        for (int i = 1; i <= csvLoader.VillainsData.Data.Count; i++)
         {
-            s = s + "" + csvLoader.LoadCsvData.VillainsData.Data[i - 1].villainId + ",";
+            s = s + "" + csvLoader.VillainsData.Data[i - 1].villainId + ",";
 
         }
-        Debug.Log(s);
-
+ 
         if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
             var currentWorldIndex = PlayerPrefsConfiguration.GetCurrentWorldID() - 1;
@@ -35,7 +26,8 @@ public class LevelManager : MonoBehaviour
             if (currentWorldIndex <= 0)
             {
 
-                csvLoader.resetPrefs();
+                PlayerPrefs.DeleteAll();
+                csvLoader.ResetHeroesData();
 
                 currentWorldIndex = 0;
                 curentWorld = heroesData.data[currentWorldIndex].world;

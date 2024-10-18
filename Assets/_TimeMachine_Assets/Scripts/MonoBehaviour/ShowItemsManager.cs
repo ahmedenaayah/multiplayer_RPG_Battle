@@ -43,7 +43,10 @@ public class ShowItemsManager : MonoBehaviour
         statItemPurchaseButton.onClick.AddListener(PurchaseStatItemAmount);
 
         statItemGetFreeButton.onClick.RemoveAllListeners();
-        statItemGetFreeButton.onClick.AddListener(IncreseStatItemAmount);
+        statItemGetFreeButton.onClick.AddListener(()=>
+        {
+            GoogleAdsManager.Instance.ShowGoogleAd(GoogleAdsManager.AdsType.Reward, IncreseStatItemAmount);
+        });
 
         SetStatItemAmount();
         SetStatItemStatus();
@@ -108,6 +111,8 @@ public class ShowItemsManager : MonoBehaviour
         var itemAmount = PlayerPrefsConfiguration.GetStatItemAmount(statItemID);
         itemAmount++;
         PlayerPrefsConfiguration.SetStatItemAmount(statItemID, itemAmount);
+
+        SetStatItemAmount();
     }
 
 
@@ -125,7 +130,10 @@ public class ShowItemsManager : MonoBehaviour
         consumableItemPurchaseButton.onClick.AddListener(PurchaseItemAmount);
 
         consumableItemGetFreeButton.onClick.RemoveAllListeners();
-        consumableItemGetFreeButton.onClick.AddListener(IncreseItemAmount);
+        consumableItemGetFreeButton.onClick.AddListener(()=>
+        {
+            GoogleAdsManager.Instance.ShowGoogleAd(GoogleAdsManager.AdsType.Reward,IncreseItemAmount);
+        });
 
         SetConsumbaleItemAmount();
         SetItemStatus();
@@ -192,5 +200,7 @@ public class ShowItemsManager : MonoBehaviour
         var itemAmount = PlayerPrefsConfiguration.GetConsumableItemAmount(consumbaleItemID);
         itemAmount++;
         PlayerPrefsConfiguration.SetConsumableItemAmount(consumbaleItemID,itemAmount);
+
+        SetConsumbaleItemAmount();
     }
 }

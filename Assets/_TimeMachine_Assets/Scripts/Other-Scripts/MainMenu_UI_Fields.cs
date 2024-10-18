@@ -9,11 +9,7 @@ public class MainMenu_UI_Fields : MonoBehaviour
     public GameObject homeScreenPanel;
     public GameObject InventoryPanel;
     public GameObject WorldSelectionPanel;
-    public GameObject WorldDescriptionPanel;
     public GameObject ShopPanel;
-    public GameObject StatEnhancerPopup;
-    public GameObject ConsumablePopup;
-    public GameObject ChestPopup;
 
     [Space]
     [Space]
@@ -166,8 +162,7 @@ public class MainMenu_UI_Fields : MonoBehaviour
     public Transform WorldHeros_SpawningPoint;
 
     public Image WorldBackground;
-    public Button playButton;
-    public ScrollRect DescriptionPanel_ScrollRect;
+     public ScrollRect DescriptionPanel_ScrollRect;
 
     [Space]
     [Space]
@@ -181,34 +176,7 @@ public class MainMenu_UI_Fields : MonoBehaviour
 
     public ScrollRect SP_StatEnhancers_ScrollRect;
     public ScrollRect SP_Consumables_ScrollRect;
-
-    [Space]
-    [Space]
-
-    //STATENHANCER POPUP FIELDS
-
-    public TMP_Text StatEnhancer_Name;
-    public TMP_Text StatEnhancer_Description;
-    public Image StatEnhancer_Image;
-    public Transform HeroWindowsParentObject;
-
-    [Space]
-    [Space]
-
-    //CONSUMABLES POPUP FIELDS
-
-    public TMP_Text Consumable_Name;
-    public TMP_Text Consumable_Description;
-    public Image Consumable_Image;
-
-    [Space]
-    [Space]
-
-    //HOME PANLE FIELDS
-
-    public Slider LevelInfo_Slider;
-    public TMP_Text LevelInfo_Text;
-    public TMP_Text LevelsCompleted;
+   
 
     //WORLD SELECTION PANEL
     public ScrollRect worldSelectionScrollView;

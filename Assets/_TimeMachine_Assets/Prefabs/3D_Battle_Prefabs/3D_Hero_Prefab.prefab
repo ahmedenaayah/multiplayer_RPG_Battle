@@ -51,6 +51,7 @@ SpriteRenderer:
   m_RayTraceProcedural: 0
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -111,7 +112,7 @@ Transform:
   m_GameObject: {fileID: 4831583482847280698}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -197,10 +198,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8324af83ad1725048b5a6b93503ca8e8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  defendShieldPrefab: {fileID: 1523257918361162, guid: 7c1ff086b5a3f544e95e27d7cb0721ac, type: 3}
+  defendShieldPrefab: {fileID: 9219779768684255056, guid: 84894026f7c3743a5b8b793d1c44de4e, type: 3}
   defendAbility: {fileID: 0}
   defend_Effect_Parent: {fileID: 4831583482847280698}
   defend_Effect_Point: {fileID: 2030707340993431999}
+  TOTAL_DEFEND_ROUNDS_COUNT: 1
+  currentDefendRoundCount: 0
   actor: {fileID: 0}
 --- !u!114 &4187275625748395953
 MonoBehaviour:
