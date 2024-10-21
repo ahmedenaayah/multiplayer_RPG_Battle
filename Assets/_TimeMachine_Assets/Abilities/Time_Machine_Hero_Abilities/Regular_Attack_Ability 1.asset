@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b60d24c9ad2814f8e90f8f3866760da3, type: 3}
   m_Name: Regular_Attack_Ability 1
   m_EditorClassIdentifier: 
-  displayName: Hakim the Healer RegularAttack
-  description: Mass Healing
+  displayName: Marshal James 'Ironside' Corbett RegularAttack
+  description: Targeted Strike
   abilityType: 0
-  useDefaultActionDelay: 1
+  useDefaultActionDelay: 0
   hasRandomTarget: 0
   specialHealTargets: 0
   baseDuration: 0
@@ -60,17 +60,17 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
-  validTargets: 2
+  validTargets: 3
   isTargetable: 1
-  validTargetGroups: 0
+  validTargetGroups: 1
   validTargetStates: 0
   validTargetParticipants: 0
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 1
+  - action: 0
     powerType: 2
     specialType: 0
     stat: {fileID: 0}
@@ -83,17 +83,17 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: CASTER_MAX_HP/2
+    powerFormula: CASTER_ATTACK
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 7
+    abilityActionTargetType: 4
     stages: 0
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
-    useDefaultActionDelay: 1
+    useDefaultActionDelay: 0
   animation:
     enabled: 1
     parameterName: Attack

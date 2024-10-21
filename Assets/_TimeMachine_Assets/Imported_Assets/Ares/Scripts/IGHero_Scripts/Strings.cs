@@ -2,6 +2,7 @@
 
 public class Strings
 {
+    public static string DATA_LOADER = "Data_Loader";
     public static string ADVENTURE_SCENE = "Adventure";
     public static string BATTLE_ROYALE_SCENE = "BattleRoyale";
     public static string CITY_SCENE = "City";
@@ -17,6 +18,8 @@ public class Strings
     public static string WESTERN_SCENE = "Western";
     public static string MAIN_MENU_SCENE = "Home";
     public static string MAIN_SCENE = "MainScene";
+    public static string STORY_SCENE = "Story";
+
     public static string MAP_SCENE = "OverWorldScene";
     public static string MENU_SCENE = "Menu";
     public static string HERO_CODEX_SCENE = "HeroCodex";

@@ -109,16 +109,20 @@ namespace Ares.Examples
         public HeroesData HeroesData { get => heroesData; set => heroesData = value; }
         public VillainsData VillainsData { get => villainsData; set => villainsData = value; }
 
+        private TMPro.TextMeshProUGUI debugText;
         /// <summary>Initializes the CSV data.</summary>
         /// <remarks>
         /// This method sets the hero abilities, villain abilities, consumable item data, other battle values, actor type combinations, and default player preference data.
         /// </remarks>
-        public void InitCSVData()
-        {         
+        public void InitCSVData(TMPro.TextMeshProUGUI text)
+        {
+            debugText = text;
             Debug.Log("InitCSVData" + Application.dataPath);
+            debugText.text = "InitCSVData";
             if (Directory.Exists(Application.dataPath + "/CSVs"))
             {
-                Debug.Log("InitCSVData1");
+                Debug.Log("Path Found");
+                debugText.text = "Path Found";
 
 #if UNITY_EDITOR
                 SetStatEnhancerItems();

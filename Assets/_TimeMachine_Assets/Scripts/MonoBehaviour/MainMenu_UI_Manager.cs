@@ -10,6 +10,11 @@ using UnityEngine.Device;
 
 public class MainMenu_UI_Manager : MonoBehaviour
 {
+    [SerializeField] private GameObject[] mainMenuButtons;
+    [SerializeField] private Button[] playButtons;
+    [SerializeField] private Button storyButton;
+
+
     [SerializeField] private HeroesData heroesData;
     [SerializeField] private VillainsData villainsData;
     //[SerializeField] private World worldData;
@@ -65,7 +70,18 @@ public class MainMenu_UI_Manager : MonoBehaviour
     [SerializeField] private AudioClip buttonClickSound;
     [SerializeField] private AudioClip mainButtonsClickSound;
 
-  
+    private int hiddenButtonCount;
+
+
+    public void DataLoad()
+    {
+        hiddenButtonCount++;
+        if (hiddenButtonCount==5)
+        {
+            hiddenButtonCount = 0;
+            SceneLoader.Instance.LoadScene(Strings.DATA_LOADER);
+        }
+    }
     public void PlayClickSound(AudioClip clip)
     {
         audioSource.PlayOneShot(clip);
@@ -73,6 +89,8 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
     private void Start()
     {
+        hiddenButtonCount = 0;
+
         hero_Spawn();
         villains_Spawn();
         HeroItems();
@@ -84,6 +102,25 @@ public class MainMenu_UI_Manager : MonoBehaviour
         LevelInfo();
 
         GoogleAdsManager.Instance.DestroyBannerAd();
+
+        if(!LevelManager.isFirstHeroUnlocked)
+        {
+            foreach(var obj in mainMenuButtons)
+            {
+                obj.SetActive(false);
+            }
+            foreach (var btns in playButtons)
+            {
+                btns.onClick.RemoveAllListeners();
+                btns.onClick.AddListener(() =>
+                {
+                    SceneLoader.Instance.LoadScene(Strings.STORY_SCENE);
+                });
+            } 
+
+        }
+        storyButton.onClick.RemoveAllListeners();
+        storyButton.onClick.AddListener(() => SceneLoader.Instance.LoadScene(Strings.STORY_SCENE));
     }
     public void ShowScreen(GameObject screen)
     {

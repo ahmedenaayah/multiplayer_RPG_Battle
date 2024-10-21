@@ -31,8 +31,7 @@ public class swipe : MonoBehaviour
         {
             pos[i] = distance * i;
         }
-        StartCoroutine(AutoScroll());
-
+       // StartCoroutine(AutoScroll());
     }
     // Update is called once per frame
     void Update()
@@ -163,8 +162,12 @@ public class swipe : MonoBehaviour
     
 
     }
+    public void Referesh()
+    {
+        ScrollToItem(PlayerPrefsConfiguration.GetCurrentWorldID() - 1);
+    }
 
-    public void ScrollToItem(int itemIndex)
+    private void ScrollToItem(int itemIndex)
     {
         if (itemIndex >= 0 && itemIndex < pos.Length)
         {

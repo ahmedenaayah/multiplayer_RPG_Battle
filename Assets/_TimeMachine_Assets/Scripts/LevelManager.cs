@@ -6,6 +6,9 @@ public class LevelManager : MonoBehaviour
     [SerializeField] private Ares.Examples.LoadCsvData csvLoader;
     [SerializeField] private MainMenu_UI_Manager uiManager;
 
+    public static bool isFirstHeroUnlocked;
+    public static World_Data firstWorldData;
+
     private void Awake()
     {
         string s="";
@@ -15,7 +18,8 @@ public class LevelManager : MonoBehaviour
             s = s + "" + csvLoader.VillainsData.Data[i - 1].villainId + ",";
 
         }
- 
+     
+        
         if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
             var currentWorldIndex = PlayerPrefsConfiguration.GetCurrentWorldID() - 1;
@@ -107,6 +111,14 @@ public class LevelManager : MonoBehaviour
                 uiManager.ShowScreen(uiManager.UI_Fields.WorldSelectionPanel);
                 uiManager.HideScreen(uiManager.UI_Fields.homeScreenPanel);
             }
+        }
+
+
+        isFirstHeroUnlocked = PlayerPrefsConfiguration.HasWorldAccomplished(0);
+        Debug.Log("FirstHeroUnlockStatus: " + isFirstHeroUnlocked);
+        if (!isFirstHeroUnlocked)
+        {
+            firstWorldData = heroesData.data[0].world;
         }
     }
 }
