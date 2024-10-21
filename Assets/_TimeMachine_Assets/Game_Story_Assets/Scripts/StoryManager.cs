@@ -159,11 +159,11 @@ public class StoryManager : MonoBehaviour
     private IEnumerator TypeText(string text)
     {
         storyTextComponent.text = "";
-        foreach (char letter in text.ToCharArray())
+        for (int i = 0; i < text.Length; i++)
         {
-            storyTextComponent.text += letter;
-            yield return new WaitForSeconds(0.07f); // Adjust typing speed here
-        }
+            storyTextComponent.text = text.Substring(0, i + 1); 
+            yield return new WaitForSeconds(0.065f); // Adjust typing speed here
+        } 
     }
 
     // Update the alpha of the image using iTween
