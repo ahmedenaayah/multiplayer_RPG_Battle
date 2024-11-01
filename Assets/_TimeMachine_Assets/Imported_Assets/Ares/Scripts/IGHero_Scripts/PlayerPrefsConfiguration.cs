@@ -1736,7 +1736,14 @@ public class PlayerPrefsConfiguration : MonoBehaviour
     {
         return PlayerPrefs.GetInt("world_status" + worldId, 0) == 1 ? true : false;
     }
-
+    public static void SetStoryPlayedFirstTime(bool isStoryPlayed)
+    {
+        PlayerPrefs.SetInt("story_status" , isStoryPlayed ? 1 : 0);
+    }
+    public static bool IsStoryPlayedFirstTime()
+    {
+        return PlayerPrefs.GetInt("story_status" , 0) == 1 ? true : false;
+    }
 
 
     public static void NewMapUnlockStatus(bool status)
@@ -1780,7 +1787,24 @@ public class PlayerPrefsConfiguration : MonoBehaviour
         return PlayerPrefs.GetInt("is_firstTime", 1) == 1 ? true : false;
     }
 
+    public static void SetFirstAllHeroesUnlockedStaus(bool status)
+    {
+        PlayerPrefs.SetInt("all_heroes_unlocked", status ? 1 : 0);
+    }
 
+    public static bool HasAllHeroesUnlocked()
+    {
+        return PlayerPrefs.GetInt("all_heroes_unlocked", 0) == 0 ? false : true;
+    }
+    public static void SetFinalBossDefeatStatus(bool status)
+    {
+        PlayerPrefs.SetInt("final_boss_status", status ? 1 : 0);
+    }
+
+    public static bool HasFinalBossDefeated()
+    {
+        return PlayerPrefs.GetInt("final_boss_status", 0) == 0 ? false : true;
+    }
     // Player Location
 
     public static void SetPlayerPosition(UnityEngine.Vector3 position)

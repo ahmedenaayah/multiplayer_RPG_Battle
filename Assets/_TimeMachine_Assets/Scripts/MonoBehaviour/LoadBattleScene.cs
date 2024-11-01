@@ -44,7 +44,7 @@ public class LoadBattleScene : MonoBehaviour
         var slider = questItemHandler.GetSlider(questItemHandler.questItems.Count);
         var value = (float) 1 / questItemHandler.questItems.Count;
 
-        print("dddddddddd    " + value);
+       // print("dddddddddd    " + value);
 
         slider.value += value;
 
@@ -53,7 +53,7 @@ public class LoadBattleScene : MonoBehaviour
 
         gameObject.tag = "UnlockItem";
 
-        Debug.Log("Item no. " + questItemID + " is unlocked");
+        //Debug.Log("Item no. " + questItemID + " is unlocked");
 
     }
 

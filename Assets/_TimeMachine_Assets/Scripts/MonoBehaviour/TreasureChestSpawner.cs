@@ -59,10 +59,11 @@ public class TreasureChestSpawner : MonoBehaviour
     public QuestItemHandler questItemHandler;
     private void Awake()
     {
-
-        GoogleAdsManager.Instance.ShowGoogleAd( GoogleAdsManager.AdsType.Banner);
+        if(GoogleAdsManager.Instance)
+            GoogleAdsManager.Instance.ShowGoogleAd( GoogleAdsManager.AdsType.Banner);
 
         Currentworld = heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 1].world;
+
 
         //ADDING THE CONDITION FOR TEMPORARY PURPOSE, LATER REMOVE THE CONDITION AND UNCOMMENT THE ABOVE LINE
 
@@ -193,13 +194,16 @@ public class TreasureChestSpawner : MonoBehaviour
         var target = PlayerGameObject.GetComponentInChildren<MeshFilter>().gameObject;
         gameCamera.GetComponent<CameraFollow>().target = target.transform;
 
-        if (Currentworld.use == World_Data.UseCount._1)
-        {
-            SpawnItems(spawnPoints_1, BossBattleSpawningTransform_1);
-        }
-        else if (Currentworld.use == World_Data.UseCount._2)
-        {
-            SpawnItems(spawnPoints_2, BossBattleSpawningTransform_2);
+        if (!PlayerPrefsConfiguration.HasWorldAccomplished(PlayerPrefsConfiguration.GetCurrentWorldID() - 1))
+        { 
+            if (Currentworld.use == World_Data.UseCount._1)
+            {
+                SpawnItems(spawnPoints_1, BossBattleSpawningTransform_1);
+            }
+            else if (Currentworld.use == World_Data.UseCount._2)
+            {
+                SpawnItems(spawnPoints_2, BossBattleSpawningTransform_2);
+            }
         }
     }
     private void SpawnItems(List<Transform> spawnPoints, Transform BossBattleSpawningTransform)

@@ -152,7 +152,7 @@ namespace GoogleMobileAds
 
                 Debug.Log("Rewarded ad full screen content closed.");
                 LoadAd();
-#if UNITY_IOS && !UNITY_EDITOR
+#if (UNITY_IOS || UNITY_ANDROID)&& !UNITY_EDITOR
 
                 if (canGiveReward)
                 {

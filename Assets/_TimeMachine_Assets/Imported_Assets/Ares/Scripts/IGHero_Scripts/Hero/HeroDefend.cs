@@ -8,18 +8,13 @@ namespace Ares.Examples
     /// </summary>
     public class HeroDefend : MonoBehaviour
     {
-        [SerializeField] private GameObject defendShieldPrefab;
         public AbilityData defendAbility;
         public GameObject defend_Effect_Parent;
-        public Transform defend_Effect_Point;
-        private GameObject defendShield;
+        public GameObject effect;
+
         public int TOTAL_DEFEND_ROUNDS_COUNT = 3;
         public int currentDefendRoundCount = 0;
         public Actor actor;
-
-        private GameObject sheildIcon;
-        private TMP_Text defendText;
-
         /// <summary>
         /// link reference
         /// </summary>       
@@ -28,10 +23,9 @@ namespace Ares.Examples
             actor = actorRef;
             defendAbility = actor.Abilities[1].Data;
             actor.OnAbilityStart.AddListener(OnAbilityStart);
-
+            defend_Effect_Parent.SetActive(false);
+            effect.SetActive(false);
             var actorComponentHolder = gameObject.GetComponentInParent<ActorComponentHolder>();
-            sheildIcon = actorComponentHolder.sheildIcon;
-            defendText = actorComponentHolder.defendText;
         }
 
         /// <summary>
@@ -53,10 +47,10 @@ namespace Ares.Examples
         /// </summary>
         public void UpdateDefendShield()
         {
-            if (defendText)
+           /* if (defendText)
             {
                 defendText.text = actor.currentDefend.ToString();
-            }
+            }*/
         }
 
         /// <summary>
@@ -74,11 +68,11 @@ namespace Ares.Examples
           //  else
           {
                 actor.defendActive = false;
-                if (defendShield)
-                {
-                    Destroy(defendShield);
-                    sheildIcon.SetActive(false);
-                }
+
+                iTween.Stop(defend_Effect_Parent);
+                defend_Effect_Parent.SetActive(false);
+                effect.SetActive(false);
+
 
                 GameManager.Instance.actorHighlighter.ActorHighlight(actor, ActorHighlighter.HighlightType.Default);
 
@@ -90,22 +84,20 @@ namespace Ares.Examples
         /// </summary>
         public void LaunchEffect()
         {
-            //defendShield = Instantiate(defendShieldPrefab.gameObject);
-
-            if (defendShield == null)
-            {
-                defendShield = Instantiate(defendShieldPrefab, defend_Effect_Point.position, defend_Effect_Point.rotation, defend_Effect_Parent.transform);
-            }
-            //defendShield.transform.position = transform.position;
-            //defendShield.transform.position = new Vector3(defendShield.transform.position.x - 1, defendShield.transform.position.y - 15, defendShield.transform.position.z);
-
+          
             actor.currentDefend = actor.Stats["defense"].baseValue;
 
             GameManager.Instance.actorHighlighter.ActorHighlight(actor, ActorHighlighter.HighlightType.Defend);
 
-            defendText.text = actor.currentDefend.ToString();
-            sheildIcon.SetActive(true);
+           // defendText.text = actor.currentDefend.ToString();
             currentDefendRoundCount = 0;
+
+            defend_Effect_Parent.transform.localEulerAngles = Vector3.zero;
+            defend_Effect_Parent.SetActive(true);
+            effect.SetActive(true);
+
+            iTween.Stop(defend_Effect_Parent);
+            iTween.RotateBy(defend_Effect_Parent,iTween.Hash("y",1f,"easetype", iTween.EaseType.linear,"looptype",iTween.LoopType.loop));
         }
 
         public void Invisible_Defense()

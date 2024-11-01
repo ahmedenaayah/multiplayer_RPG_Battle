@@ -24,11 +24,7 @@ public class AdsRemover : MonoBehaviour {
 	}
 	public void RemoveAdReq()
 	{
-		//PurchaseManager.instance.BuyInAppNum(1);
-		//temp
-		PurchaseManager.OnInAppPurchasedCompleted(1);
-		AlertManager.Instance.InvokeAlertBox(AlertManager.Alert.PurchaseSuccessful, "Purchased Successfully");
-
+		//PurchaseManager.instance.BuyInAppNum(1); 
 	}
 
 	public void OnAdsRemoved()

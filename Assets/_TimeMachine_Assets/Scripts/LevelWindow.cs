@@ -1,3 +1,4 @@
+using DaiMangou.ProRadarBuilder.Editor;
 using System.Collections;
 using System.Collections.Generic;
 using TMPro;
@@ -5,11 +6,7 @@ using UnityEngine;
 using UnityEngine.UI;
 
 public class LevelWindow : MonoBehaviour
-{
-
-    //public GameObject stampImage; // Drag your stamp image here in the inspector
-    //                              // Drag your level image here
-
+{ 
 
     public Image levelImage;
 
@@ -44,9 +41,12 @@ public class LevelWindow : MonoBehaviour
 
     public Image classImage;
 
-    public TMP_Text heroName;
-    public TMP_Text levelName;
+    public Text heroName;
+    public  Text levelName;
     public Image levelAccomplishedImage;
+    public Image fadeImage;
+    public GameObject levelLockParent;
+
 
     public GameObject particleEffect;
 
@@ -60,59 +60,86 @@ public class LevelWindow : MonoBehaviour
 
     public Color classColorLightWarrior;
     public Color classColorDarkWarrior;
-    ////   public TMP_Text itemAvailabilityCountText;
 
-
-
-    //   public Image OuterFrameOutlineOuterMost;
-    //   public Image itemImageOutline;
-    //   public Image itemImageOutline1;
-    //   public Image itemImageOutline2;
-    //   public Image itemClassOutline;
-    //   public Image AvailabilityCountOutline1;
-    //   public Image BGImage;
-    //   public Image BGImageBackground;
-
-    // Start is called before the first frame update
-    void Start()
+    public swipe swipeScript;
+    private LevelWindow nextWorldWindow;
+  
+    public void WorldAccomplished(swipe swipeScript, LevelWindow nextWorldWindow)
     {
-    //    StartCoroutine(StampEffect());
+        swipeScript.audioSource.PlayOneShot(swipeScript.stampOpenSound);
 
-    }
+        levelAccomplishedImage.gameObject.SetActive(false);
+        levelAccomplishedImage.transform.localScale = new Vector3(2, 2, 2);
+        fadeImage.enabled = false;
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+        this.swipeScript = swipeScript;
+        this.nextWorldWindow = nextWorldWindow;
 
-    public void StampLevel()
-    {
-        StartCoroutine(StampEffect());
+        swipeScript.eventSystemObject.SetActive(false);
+        StartCoroutine(StampEffect()); 
     }
 
     IEnumerator StampEffect()
     {
-        // Optionally add a shaking effect
-        Vector3 originalPosition = levelImage.transform.position;
-        for (float t = 0; t < 1f; t += Time.deltaTime)
-        {
-            levelImage.transform.position = originalPosition + Random.insideUnitSphere * 0.1f; // Shake intensity
-            yield return null;
-        }
-        levelImage.transform.position = originalPosition;
 
-        // Show the stamp image
+
+        if (nextWorldWindow)
+        {
+            nextWorldWindow.levelLockParent.SetActive(true);
+        }
+        yield return new WaitForSeconds(0.4f);
+
         levelAccomplishedImage.gameObject.SetActive(true);
 
-        // Optionally fade in the stamp image if it starts as transparent
-        Image stamp = levelAccomplishedImage;
-        for (float t = 0; t < 1f; t += Time.deltaTime)
+        iTween.ScaleTo(levelAccomplishedImage.gameObject, iTween.Hash(
+                  "scale", Vector3.one,           // Target scale (zero for scale down)
+                  "time", 0.25f,       // Duration of the effect
+                  "easetype", iTween.EaseType.linear // Linear easing for smooth constant speed
+              ));
+        yield return new WaitForSeconds(0.26f);
+
+        iTween.ShakePosition(swipeScript.shakeParentObject, iTween.Hash(
+           "amount", new Vector3(0.2f,0.2f, 0f),   // The intensity of the shake on each axis
+           "time", 0.4f,      // Duration of the shake effect
+           "easetype", iTween.EaseType.linear // Linear easing for consistent shake
+       ));
+        swipeScript.audioSource.PlayOneShot(swipeScript.stampSound);
+
+        yield return new WaitForSeconds(0.8f);
+       // fadeImage.enabled = true;
+
+        if (PlayerPrefsConfiguration.HasAllHeroesUnlocked())
         {
-            Color c = stamp.color;
-            c.a = t; // Adjust alpha to fade in
-            stamp.color = c;
-            yield return null;
+            yield return new WaitForSeconds(0.5f);
+            PlayerPrefsConfiguration.NewMapUnlockStatus(false);
+            SceneLoader.Instance.LoadScene(Strings.FINAL_BATTLE_SCENE);
+
+        }
+        else
+        {
+
+            swipeScript.Referesh();
+
+            yield return new WaitForSeconds(0.7f);
+            if (nextWorldWindow)
+            {
+                nextWorldWindow.levelLockParent.SetActive(false);
+
+
+                var obj = nextWorldWindow.transform.GetChild(0);
+                if (obj)
+                {
+                    iTween.Stop(obj.gameObject);
+                    iTween.ScaleTo(obj.gameObject, iTween.Hash(
+              "scale", Vector3.one * 1.07f, // Slightly larger scale for highlight
+              "time", 0.5f,
+              "easeType", iTween.EaseType.easeInOutSine,
+              "loopType", iTween.LoopType.pingPong
+            ));
+                }
+            }
+
+            swipeScript.eventSystemObject.SetActive(true);
         }
     }
 }

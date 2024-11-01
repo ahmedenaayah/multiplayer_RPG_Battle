@@ -7,6 +7,7 @@ using UnityEngine.SceneManagement;
 using TMPro;
 public class QuestItemHandler : MonoBehaviour
 {
+    public GameObject pauseButton;
     public Sprite gemsIcon;
     public Sprite coinsIcon;
     public Consumable_Item[] consumable_Items;
@@ -69,14 +70,19 @@ public class QuestItemHandler : MonoBehaviour
     }
 
 
-    void Awake()   
+    void Awake()
     {
-        print(questItems.Count + " .............");
+        var sts = PlayerPrefsConfiguration.HasWorldAccomplished(PlayerPrefsConfiguration.GetCurrentWorldID() - 1);
+        if ( PlayerPrefsConfiguration.HasWorldAccomplished(PlayerPrefsConfiguration.GetCurrentWorldID()-1))
+        {
+            return;
+        }
         var slider = GetSlider(questItems.Count);
         slider.transform.parent.gameObject.SetActive(true);
 
         if (PlayerPrefsConfiguration.GetBattleWonStatus())
         {
+            pauseButton.SetActive(false);
             var battleQuestItemID = PlayerPrefsConfiguration.GetCurrentBattleQuestItemID();
             for (int i = 0; i < questItems.Count; i++)
             {
@@ -177,17 +183,21 @@ public class QuestItemHandler : MonoBehaviour
 
                         // Display the randomly selected text variant
                         bossPopUpText.text = textVariants[randomVariantIndex];
-
+                        PlayerPrefsConfiguration.NextWorldIncrement();
                         bossQuestItemAccomplishedContinueButton.onClick.RemoveAllListeners();
                         bossQuestItemAccomplishedContinueButton.onClick.AddListener(ContinueToMapSelection);
                     }
                 }
             }
-            Invoke("ShowQuestItemAccomplishedPopup", 3f);
+            Invoke("ShowQuestItemAccomplishedPopup", 1.5f);
 
             PlayerPrefsConfiguration.SetBattleWonStatus(false);
         }
-         
+        else
+        {
+            AudioManager.Instance.StopMusic();
+        }
+
         questItemAccomplishedContinueButton.onClick.RemoveAllListeners();
         questItemAccomplishedContinueButton.onClick.AddListener(ResumePlayerControls);
 
@@ -238,6 +248,7 @@ public class QuestItemHandler : MonoBehaviour
 
     private void ShowQuestItemAccomplishedPopup()
     {
+        helpPopupScreen.SetActive(false);
         StopPlayerControls();
         if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
@@ -338,21 +349,22 @@ public class QuestItemHandler : MonoBehaviour
    */
     private void ContinueToMapSelection()
     {
+      
         SceneManager.LoadScene(Strings.MAIN_SCENE);
-        PlayerPrefsConfiguration.NextWorldIncrement();
     }
 
     public void ContinueButton(GameObject popup)
     {
         popup.SetActive(false);
+        pauseButton.SetActive(true);
     }
     public void StopPlayerControls()
     {
 
     }
     public void ResumePlayerControls()
-    { 
-    
+    {
+        AudioManager.Instance.StopMusic();
     }
 
     public int RewardConsumableItem()

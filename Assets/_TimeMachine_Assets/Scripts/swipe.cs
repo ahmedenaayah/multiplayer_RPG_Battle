@@ -5,6 +5,8 @@ using UnityEngine.UI;
 
 public class swipe : MonoBehaviour
 {
+    public GameObject eventSystemObject;
+    public GameObject shakeParentObject;
     public Color[] colors;
     public GameObject scrollbar, imageContent;
     private float scroll_pos = 0;
@@ -13,6 +15,13 @@ public class swipe : MonoBehaviour
     private float time;
     private Button takeTheBtn;
     int btnNumber;
+    [SerializeField] public AudioSource audioSource;
+    [SerializeField] private AudioClip swapSound;
+    [SerializeField] public AudioClip stampOpenSound;
+    [SerializeField] public AudioClip stampSound;
+
+
+    private int currentCard;
     // Start is called before the first frame update
     void Start()
     {
@@ -22,6 +31,43 @@ public class swipe : MonoBehaviour
         {
             pos[i] = distance * i;
         }
+      
+    }
+    public void AccomplishWorld()
+    {
+        var currentWorld = PlayerPrefsConfiguration.GetCurrentWorldID() - 1;
+        currentWorld--;
+        if (currentWorld >= 0 && currentWorld < pos.Length)
+        {
+            ScrollToItem(currentWorld);
+            var levelWindow = transform.GetChild(currentWorld).GetComponent<LevelWindow>();
+            currentWorld++;
+            LevelWindow nextWorldWIndow = null;
+            if (currentWorld >= 0 && currentWorld < pos.Length)
+            {
+                nextWorldWIndow = transform.GetChild(currentWorld).GetComponent<LevelWindow>();
+            }
+
+                levelWindow.WorldAccomplished(this, nextWorldWIndow); 
+        }
+    }
+    
+    public void HighlightAndReferesh()
+    {
+        var currentWorld = LevelManager.worldIdToPlay;
+        if (currentWorld >= 0 && currentWorld < pos.Length)
+        {
+            var obj = transform.GetChild(currentWorld).GetChild(0);
+            iTween.ScaleTo(obj.gameObject, iTween.Hash(
+      "scale", Vector3.one * 1.07f, // Slightly larger scale for highlight
+      "time", 0.5f,
+      "easeType", iTween.EaseType.easeInOutSine,
+      "loopType", iTween.LoopType.pingPong
+  ));
+
+            ScrollToItem(currentWorld);
+        }
+     
     }
     private void OnEnable()
     {
@@ -30,8 +76,7 @@ public class swipe : MonoBehaviour
         for (int i = 0; i < pos.Length; i++)
         {
             pos[i] = distance * i;
-        }
-       // StartCoroutine(AutoScroll());
+        } 
     }
     // Update is called once per frame
     void Update()
@@ -77,8 +122,13 @@ public class swipe : MonoBehaviour
             if (scroll_pos < pos[i] + (distance / 2) && scroll_pos > pos[i] - (distance / 2))
             {
                 transform.GetChild(i).localScale = Vector2.Lerp(transform.GetChild(i).localScale, new Vector2(1f, 1f), 0.1f);
-                imageContent.transform.GetChild(i).localScale = Vector2.Lerp(imageContent.transform.GetChild(i).localScale, new Vector2(2f, 2f), 0.1f);
-
+                imageContent.transform.GetChild(i).localScale = Vector2.Lerp(imageContent.transform.GetChild(i).localScale, new Vector2(1.7f, 1.7f), 0.1f);
+                 
+                if(i!=currentCard)
+                {
+                    currentCard = i;
+                    audioSource.PlayOneShot(swapSound);
+                }
 
                 //                imageContent.transform.GetChild(i).GetComponent<Image>().color = colors[1];
                 for (int j = 0; j < pos.Length; j++)
@@ -162,9 +212,11 @@ public class swipe : MonoBehaviour
     
 
     }
+    
     public void Referesh()
     {
-        ScrollToItem(PlayerPrefsConfiguration.GetCurrentWorldID() - 1);
+        audioSource.PlayOneShot(swapSound);
+        ScrollToItem(LevelManager.worldIdToPlay);
     }
 
     private void ScrollToItem(int itemIndex)

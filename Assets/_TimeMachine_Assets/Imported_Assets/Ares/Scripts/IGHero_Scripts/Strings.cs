@@ -36,6 +36,7 @@ public class Strings
     public static string LUNCH_ROOM_LEVEL = "BattleScene";
     public static string WATER_PARK_LEVEL = "BattleScene";
     public static string PLAY_GROUND_LEVEL = "BattleScene";
+    public static string FINAL_BATTLE_SCENE = "Final_Battle";
     public static string BATTLE_SCENE = "BattleScene";
     public static string BATTLE_SCENE_TUTORIAL_1 = "BattleScene Tutorial 1";
     public static string BATTLE_SCENE_TUTORIAL_2 = "BattleScene Tutorial 2";

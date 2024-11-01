@@ -313,7 +313,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 7413188e847724040ae3dd9b4b1c5eda, type: 3}
+  m_Texture: {fileID: 2800000, guid: 5fed480a66cbd422a8bb5597e35b5b7b, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -328,6 +328,53 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 763246014}
   m_CullTransparentMesh: 1
+--- !u!1 &1526513067
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1526513069}
+  - component: {fileID: 1526513068}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1526513068
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1526513067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06ecc85b62c3eb048a4f78b52c878877, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mainBGMusic: {fileID: 8300000, guid: 1c5cd2ea5a530ae49a138eaa2903e7b7, type: 3}
+  battleBGMusic: {fileID: 8300000, guid: 96d4cd4b6df8246bbb4fe311d2948517, type: 3}
+  winMusic: {fileID: 8300000, guid: 8421c7c4ca33fa141a6617e292245d9c, type: 3}
+--- !u!4 &1526513069
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1526513067}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1835668347
 GameObject:
   m_ObjectHideFlags: 0
@@ -525,6 +572,7 @@ MonoBehaviour:
   - {fileID: 1708961161252704525}
   - {fileID: 1475239825890408632}
   - {fileID: 6923954533933860499}
+  - {fileID: 1526513067}
 --- !u!20 &1887779538
 Camera:
   m_ObjectHideFlags: 0
@@ -983,3 +1031,4 @@ SceneRoots:
   - {fileID: 8598538565163298233}
   - {fileID: 1281206828526832662}
   - {fileID: 4843153331896683510}
+  - {fileID: 1526513069}

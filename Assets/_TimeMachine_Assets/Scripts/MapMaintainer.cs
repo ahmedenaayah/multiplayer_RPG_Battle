@@ -42,10 +42,12 @@ public class MapMaintainer
         {
             // Do Animation for new map unlock
             var currentMapIndex = PlayerPrefsConfiguration.GetCurrentWorldID()-1;
-            var newMap = mapReferences[currentMapIndex];
-            newMap.UnlockMap();
-            PlayerPrefsConfiguration.NewMapUnlockStatus(false);
-
+            if (currentMapIndex< mapReferences.Length)
+            {
+                var newMap = mapReferences[currentMapIndex];
+                newMap.UnlockMap();
+                PlayerPrefsConfiguration.NewMapUnlockStatus(false);
+            }
         }
 
     }
@@ -89,7 +91,7 @@ public class MapMaintainer
         }
         public void SetMapAccomplished()
         {
-            maSelectButton.interactable = false;
+            maSelectButton.interactable = true;
             mapLockGameObject.SetActive(false);
             mapUnlockParticleEffectGameObject.SetActive(true);
             accomplished.SetActive(true);

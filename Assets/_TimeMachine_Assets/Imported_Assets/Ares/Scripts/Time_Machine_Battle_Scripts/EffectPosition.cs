@@ -12,11 +12,11 @@ public class EffectPosition : MonoBehaviour
         var throwAttack = transform.GetComponentInParent<Ares.Examples.ThrowAttack>();
         if (positionType == PositionType.Launch)
         {
-            throwAttack.effectLaunchPosition = this;
+          if(throwAttack)throwAttack.effectLaunchPosition = this;
         }
         else if(positionType == PositionType.Hit)
         {
-            throwAttack.effectHitPosition = this;
+            if (throwAttack) throwAttack.effectHitPosition = this;
         }
     }  
 }

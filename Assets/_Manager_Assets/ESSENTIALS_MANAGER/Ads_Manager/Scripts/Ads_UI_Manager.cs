@@ -11,7 +11,7 @@ using UnityEngine;
 public class Ads_UI_Manager
 {
     private AudioSource[] audioSources;
-
+    public GameObject audiosHolder;
     /// <summary>
     /// Called when an ad is opened or closed.
     /// </summary>
@@ -19,20 +19,20 @@ public class Ads_UI_Manager
     public void OnAdsOpenedClosed(bool adStatus)
     {
         // If music is turned off (represented by '2'), do nothing
-     /*   if (PlayerPrefs.GetInt("music") == 2)
-        {
-            return;
-        }
-
+        /*   if (PlayerPrefs.GetInt("music") == 2)
+           {
+               return;
+           }
+          */
         // If the ad is opened, get audio sources from the MusicPlayingScript instance
         if (adStatus)
         {
-            if (MusicPlayingScript.instance != null)
+            if (audiosHolder != null)
             {
-                audioSources = MusicPlayingScript.instance.GetComponents<AudioSource>();
+                audioSources = audiosHolder.GetComponents<AudioSource>();
             }
         }
-        */
+      
         // Update audio sources status based on ad status
         AudioStatus(!adStatus);
     }

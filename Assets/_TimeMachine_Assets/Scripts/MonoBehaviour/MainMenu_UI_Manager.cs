@@ -7,13 +7,18 @@ using TMPro;
 using Ares.Examples;
 using UnityEditor;
 using UnityEngine.Device;
+using static World_Data;
 
 public class MainMenu_UI_Manager : MonoBehaviour
 {
+    public  GameObject finalBossBattleButton;
+
     [SerializeField] private GameObject[] mainMenuButtons;
     [SerializeField] private Button[] playButtons;
     [SerializeField] private Button storyButton;
-
+    [SerializeField] private GameObject firstTimeGameStartButton;
+    [SerializeField] private GameObject firstTimeGameStartButtonParent;
+    [SerializeField] private swipe swipeScript;
 
     [SerializeField] private HeroesData heroesData;
     [SerializeField] private VillainsData villainsData;
@@ -97,28 +102,61 @@ public class MainMenu_UI_Manager : MonoBehaviour
         SpawnItems_Stat();
         SpawnItems_Con();
        InstantiatelevelWindowPrefabs();
-        SpawnItemsInShopPanel_Stat();
+      //  SpawnItemsInShopPanel_Stat();
         SpawnItemsInShopPanel_Con();
         LevelInfo();
 
         GoogleAdsManager.Instance.DestroyBannerAd();
+        firstTimeGameStartButtonParent.SetActive(false);
 
-        if(!LevelManager.isFirstHeroUnlocked)
+        if (LevelManager.isStoryPlayed && !PlayerPrefsConfiguration.IsStoryPlayedFirstTime())
         {
-            foreach(var obj in mainMenuButtons)
+            LevelManager.isStoryPlayed = false;
+            PlayerPrefsConfiguration.SetStoryPlayedFirstTime(true);
+
+            HideScreen(UI_Fields.homeScreenPanel);
+            UI_Fields.WorldSelectionPanel.SetActive(true);
+            swipeScript.HighlightAndReferesh();
+        }
+        else
+        {
+            if (!LevelManager.isFirstHeroUnlocked)
             {
-                obj.SetActive(false);
+                foreach (var obj in mainMenuButtons)
+                {
+                    obj.SetActive(false);
+                }
+                foreach (var btns in playButtons)
+                {
+                    btns.onClick.RemoveAllListeners();
+                    btns.onClick.AddListener(() =>
+                    {
+                        SceneLoader.Instance.LoadScene(Strings.STORY_SCENE);
+                    });
+                }
+                firstTimeGameStartButtonParent.SetActive(true);
+
+                iTween.ScaleTo(firstTimeGameStartButton.gameObject, iTween.Hash(
+         "scale", Vector3.one * 1.07f, // Slightly larger scale for highlight
+         "time", 0.5f,
+         "easeType", iTween.EaseType.easeInOutSine,
+         "loopType", iTween.LoopType.pingPong
+     ));
             }
+        }
+        if(PlayerPrefsConfiguration.HasAllHeroesUnlocked() && !PlayerPrefsConfiguration.HasFinalBossDefeated())
+        {
             foreach (var btns in playButtons)
             {
                 btns.onClick.RemoveAllListeners();
                 btns.onClick.AddListener(() =>
                 {
-                    SceneLoader.Instance.LoadScene(Strings.STORY_SCENE);
+                    SceneLoader.Instance.LoadScene(Strings.FINAL_BATTLE_SCENE);
                 });
-            } 
-
+            }
         }
+
+
         storyButton.onClick.RemoveAllListeners();
         storyButton.onClick.AddListener(() => SceneLoader.Instance.LoadScene(Strings.STORY_SCENE));
     }
@@ -127,16 +165,16 @@ public class MainMenu_UI_Manager : MonoBehaviour
         PlayClickSound(mainButtonsClickSound);
         screen.SetActive(true);
 
-        if (screen == UI_Fields.InventoryPanel) 
+        if (screen == UI_Fields.InventoryPanel)
         {
-            if (UI_Fields.IP_StatEnhancersParent.parent.gameObject.activeInHierarchy == true) 
+            if (UI_Fields.IP_StatEnhancersParent.parent.gameObject.activeInHierarchy == true)
             {
                 UI_Fields.IP_StatEnhancers_ScrollRect.verticalNormalizedPosition = 1f;
                 StatsButtonEvent(heroesData.itemsData[0], true);
                 ShowFocus(UI_Fields.IP_StatEnhancersParent.transform.GetChild(0).gameObject.transform.GetChild(3).gameObject);
             }
 
-            if (UI_Fields.IP_ConsumablesParent.parent.gameObject.activeInHierarchy == true) 
+            if (UI_Fields.IP_ConsumablesParent.parent.gameObject.activeInHierarchy == true)
             {
                 ConsumableButtonEvent(heroesData.consumable_Items[0], true);
                 ShowFocus(UI_Fields.IP_ConsumablesParent.transform.GetChild(0).gameObject.transform.GetChild(3).gameObject);
@@ -156,8 +194,33 @@ public class MainMenu_UI_Manager : MonoBehaviour
                 UI_Fields.SP_Consumables_ScrollRect.horizontalNormalizedPosition = 0f;
             }
         }
+        if (!PlayerPrefsConfiguration.HasFinalBossDefeated())
+        { 
+            if (screen == UI_Fields.WorldSelectionPanel)
+            {
+                swipeScript.HighlightAndReferesh();
+            }
+        }
     }
 
+   /* private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.V))
+        {
+            AccomplishWorld();
+        }
+    }
+    */
+    public void AccomplishWorld()
+    { 
+        HideScreen(UI_Fields.homeScreenPanel);
+        UI_Fields.WorldSelectionPanel.SetActive(true);
+         Invoke(nameof(DelayAccomplish),0f);
+    }
+    private void DelayAccomplish()
+    {
+        swipeScript.AccomplishWorld();
+    }
     public void HideScreen(GameObject screen)
     {
         screen.SetActive(false);
@@ -238,9 +301,9 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
     public void hero_Spawn()
     {
-        HerosArray = new GameObject[heroesData.data.Count];
+        HerosArray = new GameObject[LevelManager.TotalWorlds];
 
-        for (int i = 0; i < heroesData.data.Count; i++)
+        for (int i = 0; i < LevelManager.TotalWorlds; i++)
         {
             HerosArray[i] = Instantiate(heroesData.data[i].charaterPrefab, UI_Fields.HeroSpawningTransform.position, UI_Fields.HeroSpawningTransform.rotation, UI_Fields.HeroParentObject);
             HerosArray[i].transform.localScale = new Vector3(3f, 3f, 3f);
@@ -274,7 +337,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             HerosArray[heroIndex - 1].SetActive(false);
             HerosArray[heroIndex].SetActive(true);
 
-            if (heroIndex == heroesData.data.Count - 1)
+            if (heroIndex == LevelManager.TotalWorlds - 1)
             {
                 UI_Fields.Hero_NextButton.interactable = false;
             }
@@ -387,7 +450,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             {
                 UI_Fields.Hero_PrevButton.interactable = false;
             }
-            if (heroIndex < heroesData.data.Count - 1) 
+            if (heroIndex < LevelManager.TotalWorlds - 1) 
             {
                 UI_Fields.Hero_NextButton.interactable = true;
             }
@@ -419,7 +482,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             item_Btn.onClick.AddListener(delegate { ShowFocus(itemStat.transform.GetChild(3).gameObject); });
 
             var textCount = itemStat.GetComponentInChildren<TMP_Text>().gameObject;
-           // textCount.gameObject.SetActive(false);
+            textCount.gameObject.SetActive(false);
 
             if (i == 0)
             {
@@ -516,6 +579,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             item_Btn.onClick.AddListener(delegate { ShowFocus(itemCon.transform.GetChild(3).gameObject); });
 
             var textCount = itemCon.GetComponentInChildren<TMP_Text>().gameObject;
+            textCount.gameObject.SetActive(false);
 
             //if (heroesData.consumable_Items[i].available == 0) 
             //{
@@ -855,10 +919,10 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
     private void InstantiatelevelWindowPrefabs()
     {
-        mapMaintainer.mapReferences = new MapMaintainer.MapReference[heroesData.data.Count];
+        mapMaintainer.mapReferences = new MapMaintainer.MapReference[LevelManager.TotalWorlds];
 
-        levelWindowPrefabsArray = new GameObject[heroesData.data.Count];
-        for (int i = 0; i < heroesData.data.Count; i++)
+        levelWindowPrefabsArray = new GameObject[LevelManager.TotalWorlds];
+        for (int i = 0; i < LevelManager.TotalWorlds; i++)
         {
             levelWindowPrefabsArray[i] = Instantiate(levelWindowPrefab, UI_Fields.LevelWindowsParentObject);
             LevelWindow levelWindow = levelWindowPrefabsArray[i].GetComponent<LevelWindow>();
@@ -879,7 +943,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             var windowImage = levelWindowPrefabsArray[i].GetComponentInChildren<Image>();
             levelWindow.levelImage.sprite = heroesData.data[i].icon;
 
-            var levelText = levelWindowPrefabsArray[i].GetComponentInChildren<TMP_Text>();
+            var levelText = levelWindowPrefabsArray[i].GetComponentInChildren<Text>();
             levelText.text = "Level " + (i + 1).ToString();//worldData.worlds[i].level.ToString();
 
             var detailsParent = levelWindowPrefabsArray[i].GetComponentInChildren<ReferenceHolder>().gameObject;
@@ -984,7 +1048,11 @@ public class MainMenu_UI_Manager : MonoBehaviour
         }
         mapMaintainer.SetMapStatus();
     }
-
+    public void FinalBattleScene()
+    {
+        BattleManager2D.IsFinalBattle = true;
+        LoadScene(Strings.FINAL_BATTLE_SCENE);
+    }
     private void OpenWorld(World_Data world)
     {  
         var sceneName = world.scene.ToString();
@@ -1038,8 +1106,8 @@ public class MainMenu_UI_Manager : MonoBehaviour
             var Item_Con = Instantiate(ItemWindowPrefab_Con, UI_Fields.SP_ConsumablesParent).GetComponent<ShowItemsManager>();
             Item_Con.SetConsumableItem(item.uniqueItemID,item.itemName,item.itemIcon,item.price);
             var itemIndex = i;
-            Item_Con.consumableItemPurchaseButton.onClick.AddListener(() => UpdateConAmount(itemIndex));
-            Item_Con.consumableItemGetFreeButton.onClick.AddListener(() => UpdateConAmount(itemIndex));
+          //  Item_Con.consumableItemPurchaseButton.onClick.AddListener(() => UpdateConAmount(itemIndex));
+         //   Item_Con.consumableItemGetFreeButton.onClick.AddListener(() => UpdateConAmount(itemIndex));
             itemWindows_Con.Add(Item_Con.gameObject);
         }
     }

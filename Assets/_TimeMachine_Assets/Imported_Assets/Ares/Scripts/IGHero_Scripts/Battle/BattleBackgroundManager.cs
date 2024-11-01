@@ -8,53 +8,25 @@ using UnityEngine.Windows;
 
 public class BattleBackgroundManager : MonoBehaviour
 {
+    [SerializeField] private GameObject finalBattleBackgroundPrefab;
+
     [SerializeField] private GameObject[] BackgroundPrefabs;
     [SerializeField] private Transform parent;
 
-    [HideInInspector] public  BattleBackground battleBackground;
-
-
-    //Temporary
-    private BattleBackground[] backgrounds;
-    private int backgroundIndex = 0;
-
-    private void Awake()
-    {
-        //Awake fundtion is defined temporary for testing
-        backgrounds = new BattleBackground[BackgroundPrefabs.Length];
-        for (int i = 0; i < backgrounds.Length; i++)
-        {
-            backgrounds[i] = Instantiate(BackgroundPrefabs[i], parent).GetComponent<BattleBackground>();
-            backgrounds[i].gameObject.SetActive(false);
-        }
-    }
-
+    [HideInInspector] public  BattleBackground battleBackground; 
+  
     public void SetRandomBackground()
     {
-        var randomBackground = Random.Range(0, BackgroundPrefabs.Length);
-        battleBackground = Instantiate(BackgroundPrefabs[randomBackground], parent).GetComponent<BattleBackground>();
-        backgroundIndex = randomBackground;
-    }
-
-    public void NextBack()
-    {
-        if (backgroundIndex < backgrounds.Length - 1)
+        if (BattleManager2D.IsFinalBattle)
         {
-            backgrounds[backgroundIndex].gameObject.SetActive(false);
-            backgroundIndex++;
-            backgrounds[backgroundIndex].gameObject.SetActive(true);
-            battleBackground = backgrounds[backgroundIndex].GetComponent<BattleBackground>();
+            battleBackground = Instantiate(finalBattleBackgroundPrefab, parent).GetComponent<BattleBackground>();
+        }
+        else
+        {
+            var randomBackground = Random.Range(0, BackgroundPrefabs.Length);
+            battleBackground = Instantiate(BackgroundPrefabs[randomBackground], parent).GetComponent<BattleBackground>();
         }
     }
 
-    public void PrevBack()
-    {
-        if (backgroundIndex > 0)
-        {
-            backgrounds[backgroundIndex].gameObject.SetActive(false);
-            backgroundIndex--;
-            backgrounds[backgroundIndex].gameObject.SetActive(true);
-            battleBackground = backgrounds[backgroundIndex].GetComponent<BattleBackground>();
-        }
-    }
+  
 }

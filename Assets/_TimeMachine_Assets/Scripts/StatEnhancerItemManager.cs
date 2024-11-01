@@ -6,6 +6,7 @@ using System.ComponentModel;
 
 public class StatEnhancerItemManager : MonoBehaviour
 {
+    public Image itemFrame;
     public Image itemIcon;
     public Button itemButton;
     public TextMeshProUGUI itemCountText;
@@ -25,6 +26,7 @@ public class StatEnhancerItemManager : MonoBehaviour
 
     public void InitReferences(int itemID, MainMenu_UI_Manager mainMenu_UI_Manager,Animator heroAnimator, Character heroData)
     {
+        
         this.itemID = itemID;
         this.mainMenu_UI_Manager = mainMenu_UI_Manager;
         this.heroAnimator = heroAnimator;
@@ -39,6 +41,17 @@ public class StatEnhancerItemManager : MonoBehaviour
         var itemCount = PlayerPrefsConfiguration.GetStatItemAmount(itemID);
         itemCountText.text = (itemCount < 10 && itemCount != 0) ? "0" + itemCount.ToString() : itemCount.ToString();
         itemCountText.gameObject.SetActive(true);
+
+        if(itemCount<=0)
+        {
+            itemFrame.color = new Color32(0x31, 0x2F, 0x2F, 0xFF); // RGB: 49, 47, 47
+            itemIcon.color = new Color32(0x31, 0x2F, 0x2F, 0xFF); // RGB: 49, 47, 47 
+        }
+        else
+        {
+            itemFrame.color = Color.white;
+            itemIcon.color = Color.white;
+        }
     }
 
     public void UseItem()

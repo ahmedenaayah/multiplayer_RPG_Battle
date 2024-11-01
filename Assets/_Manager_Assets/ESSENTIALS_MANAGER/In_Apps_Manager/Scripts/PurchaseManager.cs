@@ -244,10 +244,10 @@ public class PurchaseManager : MonoBehaviour, IStoreListener
                 apple.RestoreTransactions((result) =>
                 {
                     Debug.Log("RestorePurchases continuing: " + result + ". If no further messages, no purchases available to restore.");
-                   /* if (result)
+                 if (result)
                     {
                         AlertManager.Instance.InvokeAlertBox(AlertManager.Alert.PurchaseFailed, "No Purchases Available To Restore");
-                    }*/
+                    } 
                 });
             }
             else

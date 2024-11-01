@@ -539,30 +539,27 @@ namespace Ares
             return HP - oldHP;
         }
 
-        public IEnumerator updateCoinsAndGems(DamageNumber amountText,int increaseAmount)
-        {
-
-            int i = 0;
-//            Debug.Log("amountText.number"+ amountText.number + " targetNumber  " + increaseAmount);
-
-            while (i < increaseAmount)
+        public IEnumerator updateCoinsAndGems(DamageNumber amountText, int increaseAmount)
+        { 
+            for (int i = 1; i < 3; i++)
             {
-                float duration = 3/increaseAmount;
-                //Wait 1 second.
-                amountText.SetScale(1.7f);
+                amountText.SetScale(1.5f);
+                yield return new WaitForSeconds(Random.Range(0.1f, 0.2f));
 
-                yield return new WaitForSeconds(duration);
-                amountText.number++;
                 amountText.SetScale(1f);
+                yield return new WaitForSeconds(Random.Range(0.05f, 0.2f));
 
-                amountText.UpdateText();
-                yield return new WaitForSeconds(duration);
+                amountText.SetScale(1.5f);
+                yield return new WaitForSeconds(Random.Range(0.1f, 0.2f));
 
-              
-
-                i++;
+                if (i==2)
+                {
+                    amountText.number += increaseAmount;
+                    amountText.UpdateText();
+                }
+                amountText.SetScale(1f);
+                yield return new WaitForSeconds(Random.Range(0.1f, 0.2f));
             }
-
           
         }
        

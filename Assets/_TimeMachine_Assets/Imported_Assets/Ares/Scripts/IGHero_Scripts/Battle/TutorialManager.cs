@@ -754,16 +754,16 @@ public class TutorialManager : MonoBehaviour
     {
         PauseGamePlay(false);
 
-        helpArrow.gameObject.SetActive(false);
+if(helpArrow)        helpArrow.gameObject.SetActive(false);
         instructionUI.SetActive(false);
         backgroundHideUI.SetActive(false);
 
         //backButton.interactable = true;
 
-        for (var i = 0; i < instructionButtons.Length; i++)
+     /*   for (var i = 0; i < instructionButtons.Length; i++)
         {
             instructionButtons[i].interactable = true;
-        }
+        }*/
 
     }
     /// <summary>Stops the instructions for the current actor type.</summary>

@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class LevelManager : MonoBehaviour
 {
+    [SerializeField] private int totalWorlds;
     [SerializeField] private HeroesData heroesData;
     [SerializeField] private Ares.Examples.LoadCsvData csvLoader;
     [SerializeField] private MainMenu_UI_Manager uiManager;
@@ -9,10 +10,17 @@ public class LevelManager : MonoBehaviour
     public static bool isFirstHeroUnlocked;
     public static World_Data firstWorldData;
 
+    public static int TotalWorlds;
+
+    private bool accomplish = false;
+    public static bool isStoryPlayed;
+    public static int worldIdToPlay;
     private void Awake()
     {
+        worldIdToPlay = 0;
+        accomplish = false;
         string s="";
-       
+        TotalWorlds = totalWorlds;
         for (int i = 1; i <= csvLoader.VillainsData.Data.Count; i++)
         {
             s = s + "" + csvLoader.VillainsData.Data[i - 1].villainId + ",";
@@ -65,12 +73,7 @@ public class LevelManager : MonoBehaviour
                         PlayerPrefsConfiguration.SetStatItemAvailablity(i, false);
                     }
                 }
-
-                //TEMPORARY UNLOCKING ALL HEROES
-                //foreach (var hero in heroesData.data)
-                //{
-                //    PlayerPrefsConfiguration.UnlockHero(hero.heroId);
-                //}
+ 
             }
             else
             {
@@ -89,7 +92,7 @@ public class LevelManager : MonoBehaviour
 
             PlayerPrefsConfiguration.SetCurrentActiveTeamBossID(curentWorld.bossID);
 
-            for (int i = 0; i < heroesData.data.Count; i++)
+            for (int i = 0; i < TotalWorlds; i++)
             {
                 if (i < (currentWorldIndex))//Unlock
                 {
@@ -108,17 +111,70 @@ public class LevelManager : MonoBehaviour
 
             if (!firstTimeGameLaunchCondition)
             {
-                uiManager.ShowScreen(uiManager.UI_Fields.WorldSelectionPanel);
-                uiManager.HideScreen(uiManager.UI_Fields.homeScreenPanel);
+                accomplish = true;
             }
         }
 
 
-        isFirstHeroUnlocked = PlayerPrefsConfiguration.HasWorldAccomplished(0);
-        Debug.Log("FirstHeroUnlockStatus: " + isFirstHeroUnlocked);
+        isFirstHeroUnlocked = PlayerPrefsConfiguration.IsStoryPlayedFirstTime();
         if (!isFirstHeroUnlocked)
         {
             firstWorldData = heroesData.data[0].world;
         }
+         
+        if(CSV_DATA_LOADER.unlockAll)
+        {
+            CSV_DATA_LOADER.unlockAll = false;
+            isFirstHeroUnlocked = true;
+            foreach (var hero in heroesData.data)
+            {
+                PlayerPrefsConfiguration.UnlockHero(hero.heroId);
+            }
+            for (int i = 0; i < heroesData.data.Count; i++)
+            { 
+                PlayerPrefsConfiguration.SetWorldAccomplishStatus(i, true); 
+            }
+
+            uiManager.finalBossBattleButton.SetActive(true);
+
+            PlayerPrefsConfiguration.SetFinalBossDefeatStatus(true);
+        }
+      
+        CheckForWolrdsAccomplised();
     }
+    private void Start()
+    {
+        if(accomplish)
+        {
+            uiManager.AccomplishWorld();
+        }
+        else
+        {
+            AudioManager.Instance.PlayMainBgMusic();
+        }
+    }
+
+    private void CheckForWolrdsAccomplised()
+    {
+        if (PlayerPrefsConfiguration.HasAllHeroesUnlocked() == false)
+        {
+            var worldAccomplishedCount = 0;
+            for (int i = 0; i < heroesData.data.Count; i++)
+            {
+                if (PlayerPrefsConfiguration.HasWorldAccomplished(i))
+                {
+                    worldAccomplishedCount++;
+                }
+            }
+            worldIdToPlay = worldAccomplishedCount;
+            if (worldAccomplishedCount == TotalWorlds)
+            {
+              
+                PlayerPrefsConfiguration.SetFirstAllHeroesUnlockedStaus(true);
+            }
+        }else
+        {
+            worldIdToPlay = -1;
+        }
+    } 
 }

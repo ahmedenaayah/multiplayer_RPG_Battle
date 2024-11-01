@@ -205,7 +205,10 @@ namespace Ares.Examples
             yield return new WaitForSeconds(0.01f);
             if (hero)
             {
-                hpBar.actorImage.sprite = heroCharacterData.icon;
+                if (PlayerPrefsConfiguration.GetCurrentWorldID() != 1)
+                {
+                   hpBar.actorImage.sprite = heroCharacterData.icon;
+                }
             }
             else
             {
@@ -225,6 +228,11 @@ namespace Ares.Examples
             entryEffectRef.SetActive(false);
 
             entryEffectRef.SetActive(true);
+
+            if(entry)
+            {
+                StartCoroutine(LoadIcons());
+            }
             //if (entryEffect)
             //{
             //    entryEffectRef.SetActive(true); 
@@ -314,7 +322,10 @@ namespace Ares.Examples
                 Vector3 characterHeadScreenPosition = Camera.main.WorldToScreenPoint(imagePosition);
 
                 hpBar.gameObject.SetActive(true);
-                hpBar.actorImage.sprite = heroCharacterData.icon;
+                if (PlayerPrefsConfiguration.GetCurrentWorldID() != 1)
+                {
+                    hpBar.actorImage.sprite = heroCharacterData.icon;
+                }
                 characterOutline = characterMeshRenderer.gameObject.AddComponent<OutlineActor>();
                 // characterOutline.OutlineWidth = 5;
             }

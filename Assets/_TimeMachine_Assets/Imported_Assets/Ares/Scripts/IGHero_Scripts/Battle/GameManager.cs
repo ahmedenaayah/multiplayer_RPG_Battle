@@ -13,6 +13,7 @@ namespace Ares.Examples
     /// </summary>
     public class GameManager : MonoBehaviour
     {
+        public bool finalBattle;
         public SpriteRenderer battleBackground;
 
         public GameObject shieldDomeEffect;
@@ -183,6 +184,8 @@ namespace Ares.Examples
             PlayerPrefsConfiguration.SetPlayerInCodexScene(false);
 
             heroCodexPanel.gameObject.SetActive(false);
+
+            AudioManager.Instance.PlayBattleBgMusic();
         }
         
         /// <summary>Executes when the application is about to quit.</summary>
@@ -360,8 +363,40 @@ namespace Ares.Examples
             return true;
         }
 
-      
-    }
+        public void ResetHeroesData()
+        {
+            var playerID = PlayerPrefsConfiguration.currentPlayerId;
 
+            for (int i = 0; i < heroesData.data.Count; i++)
+            {
+                var heroID = heroesData.data[i].heroId;
+                PlayerPrefsConfiguration.SetBaseHpOfHero(playerID, heroID, heroesData.data[i].maxHP);
+                PlayerPrefsConfiguration.SetCurrentMaxHpOfHero(playerID, heroID, heroesData.data[i].maxHP);
+                PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, heroID, heroesData.data[i].maxHP);
+                PlayerPrefsConfiguration.SetAttackStrengthOfHero(playerID, heroID, (int)heroesData.data[i].strength);
+                PlayerPrefsConfiguration.SetDefenceStrengthOfHero(playerID, heroID, heroesData.data[i].maxHP);
+                PlayerPrefsConfiguration.SetCurrentSpeedOfHero(playerID, heroID, (int)heroesData.data[i].speed);
+                PlayerPrefsConfiguration.SetCurrentXpOfHero(playerID, heroID, 1);
+                PlayerPrefsConfiguration.SetPreviousXpThresholdOfHero(playerID, heroID, 1);
+                PlayerPrefsConfiguration.SetNextXpThresholdOfHero(playerID, heroID, 2);
+                PlayerPrefsConfiguration.SetHeroUpgradeLevel(playerID, heroID, 1);
+
+
+            }
+            PlayerPrefsConfiguration.SetSelectedHero1(PlayerPrefsConfiguration.currentPlayerId, heroesData.data[0].heroId);
+            PlayerPrefsConfiguration.SetSelectedHero2(PlayerPrefsConfiguration.currentPlayerId, heroesData.data[1].heroId);
+            PlayerPrefsConfiguration.SetSelectedHero3(PlayerPrefsConfiguration.currentPlayerId, heroesData.data[2].heroId);
+        }
+
+        private void OnDestroy()
+        {
+            if (PlayerPrefsConfiguration.GetCurrentWorldID() == 1)
+            {
+                ResetHeroesData();
+            }
+        }
+
+    }
+      
   
 }

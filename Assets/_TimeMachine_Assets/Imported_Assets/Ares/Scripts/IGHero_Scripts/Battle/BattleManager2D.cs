@@ -20,6 +20,8 @@ namespace Ares.Examples
     /// </summary>
     public class BattleManager2D : MonoBehaviour
     {
+        public static bool IsFinalBattle;
+
         public bool playTutorialBattle = false;
         public bool playBossBattle = false;
         public bool playRegularBattle = false;
@@ -33,7 +35,7 @@ namespace Ares.Examples
 
         [Header("Include this 2,5,10,11,23,32,35")]
         public bool launchBossVillain;
-
+        public bool isFinalBattle = false;
         public int bossID;
         [Space]
         public GameObject[] hideComBatUiOnBattleFinish;
@@ -76,9 +78,7 @@ namespace Ares.Examples
         [SerializeField] public List<Actor> friendlyActors;
         [SerializeField] public List<Actor> enemyActors;
         [SerializeField] private BattleDelayElement[] battleDelayElements;
-        [SerializeField] private AbilityButton[] abilityButtons;
-        [SerializeField] private Sprite attackButtomSprite;
-        [SerializeField] private Sprite healButtonSprite;
+        [SerializeField] private AbilityButton[] abilityButtons; 
         [SerializeField] private TextMeshProUGUI regularButtonText;
 
         [SerializeField] private Button shieldButton;
@@ -150,13 +150,14 @@ namespace Ares.Examples
         [Space]
         [SerializeField] private Button speedCheckPanelButton;
         [SerializeField] private Transform actorIconsParent;
-
+     
         /// <summary>Initializes the battle scene.</summary>
         /// <remarks>
         /// This method sets up the battle scene by configuring various UI elements and game objects.
         /// </remarks>
         private void Awake()
-        {
+        { 
+            IsFinalBattle = isFinalBattle;
             SetSpeedCheckPanel();
             //if (playTutorialBattle)
             //{
@@ -797,7 +798,6 @@ namespace Ares.Examples
             healGestureButton.SetActive(hasHealer);
 
             regularButtonText.text = hasHealer ? "HEAL" : "ATTACK";
-            abilityButtons[0].GetComponent<Image>().sprite = hasHealer ? healButtonSprite : attackButtomSprite;
 
 
             regularAttackGestureButtonText.text = hasHealer ? "HEAL" : "ATTACK";
@@ -2930,6 +2930,13 @@ namespace Ares.Examples
                         isBossBattle = true;
                         villainIndex = bossID;
 
+                        villainCharacterData = GameManager.Instance.villainsData.Data[villainIndex];
+
+                    }
+                    else
+                    {
+                        villainCharacterData = GameManager.Instance.villainsData.Data[PlayerPrefsConfiguration.GetCurrentActiveTeamBossID() - 1];
+
                     }
 
                     villain = Instantiate(villainCharacterData.characterPrefab, bossParent);
@@ -3469,47 +3476,50 @@ namespace Ares.Examples
 
                 PlayerPrefsConfiguration.SetBattleWonStatus(true);
 
-
-                if (PlayerPrefsConfiguration.isBossBattleEnabled()) // boss battle win
+                if (!isFinalBattle)
                 {
-                    PlayerPrefsConfiguration.NewMapUnlockStatus(true);
-
-                    for (int i = 0; i < 5; i++)
+                    if (PlayerPrefsConfiguration.isBossBattleEnabled()) // boss battle win
                     {
-                        GameManager.Instance.recievedItemsIds.Add(4); // Add IG Item To Collecte Reward Screen   
-                    }
-                //    RechargeHeroesHpAndIg();
 
-                    if (PlayerPrefs.GetInt("test_boss_play", 0) == 0)
-                    {
-                        //PlayerPrefsConfiguration.SetCurrentMapID(PlayerPrefsConfiguration.currentPlayerId, 1, "testBossPlay");
-                        //PlayerPrefsConfiguration.SetTeamAcomplishment(PlayerPrefsConfiguration.currentPlayerId,  // set team acomplishment
-                        //        PlayerPrefsConfiguration.GetCurrentActiveTeamID(PlayerPrefsConfiguration.currentPlayerId), true);
+                        PlayerPrefsConfiguration.NewMapUnlockStatus(true);
 
-                        //PlayerPrefsConfiguration.SetTeamAcomplish(PlayerPrefsConfiguration.currentPlayerId, true);
-
-                        //PlayerPrefsConfiguration.SetCurrentStageLevelId(PlayerPrefsConfiguration.currentPlayerId, (PlayerPrefsConfiguration.GetCurrentStageLevelId(PlayerPrefsConfiguration.currentPlayerId) + 2));
-
-                    }
-                    else
-                    {
-                        if (PlayerPrefsConfiguration.IsAllMapsAcomplished(PlayerPrefsConfiguration.currentPlayerId)) // all maps completed
+                        for (int i = 0; i < 5; i++)
                         {
-                            PlayerPrefsConfiguration.SetTeamAcomplishment(PlayerPrefsConfiguration.currentPlayerId,  // set team acomplishment
+                            GameManager.Instance.recievedItemsIds.Add(4); // Add IG Item To Collecte Reward Screen   
+                        }
+                        //    RechargeHeroesHpAndIg();
 
-                                PlayerPrefsConfiguration.GetCurrentActiveTeamID(PlayerPrefsConfiguration.currentPlayerId), true);
+                        if (PlayerPrefs.GetInt("test_boss_play", 0) == 0)
+                        {
+                            //PlayerPrefsConfiguration.SetCurrentMapID(PlayerPrefsConfiguration.currentPlayerId, 1, "testBossPlay");
+                            //PlayerPrefsConfiguration.SetTeamAcomplishment(PlayerPrefsConfiguration.currentPlayerId,  // set team acomplishment
+                            //        PlayerPrefsConfiguration.GetCurrentActiveTeamID(PlayerPrefsConfiguration.currentPlayerId), true);
 
-                            PlayerPrefsConfiguration.SetTeamAcomplish(PlayerPrefsConfiguration.currentPlayerId, true);
+                            //PlayerPrefsConfiguration.SetTeamAcomplish(PlayerPrefsConfiguration.currentPlayerId, true);
+
+                            //PlayerPrefsConfiguration.SetCurrentStageLevelId(PlayerPrefsConfiguration.currentPlayerId, (PlayerPrefsConfiguration.GetCurrentStageLevelId(PlayerPrefsConfiguration.currentPlayerId) + 2));
 
                         }
-                        PlayerPrefsConfiguration.SetCurrentStageLevelId(PlayerPrefsConfiguration.currentPlayerId, (PlayerPrefsConfiguration.GetCurrentStageLevelId(PlayerPrefsConfiguration.currentPlayerId) + 1));
+                        else
+                        {
+                            if (PlayerPrefsConfiguration.IsAllMapsAcomplished(PlayerPrefsConfiguration.currentPlayerId)) // all maps completed
+                            {
+                                PlayerPrefsConfiguration.SetTeamAcomplishment(PlayerPrefsConfiguration.currentPlayerId,  // set team acomplishment
 
+                                    PlayerPrefsConfiguration.GetCurrentActiveTeamID(PlayerPrefsConfiguration.currentPlayerId), true);
+
+                                PlayerPrefsConfiguration.SetTeamAcomplish(PlayerPrefsConfiguration.currentPlayerId, true);
+
+                            }
+                            PlayerPrefsConfiguration.SetCurrentStageLevelId(PlayerPrefsConfiguration.currentPlayerId, (PlayerPrefsConfiguration.GetCurrentStageLevelId(PlayerPrefsConfiguration.currentPlayerId) + 1));
+
+                        }
+
+                        PlayerPrefsConfiguration.SetCurrentStageAverageHeroCharacterLevel(PlayerPrefsConfiguration.currentPlayerId,
+                            PlayerPrefsConfiguration.GetAverageOfAllHeroesCharacterLevel(PlayerPrefsConfiguration.currentPlayerId));
                     }
-
-                    PlayerPrefsConfiguration.SetCurrentStageAverageHeroCharacterLevel(PlayerPrefsConfiguration.currentPlayerId,
-                        PlayerPrefsConfiguration.GetAverageOfAllHeroesCharacterLevel(PlayerPrefsConfiguration.currentPlayerId));
                 }
-
+              
                 UI_Manager.Instance.InvokeBattleWonUI();
 
             }
@@ -3948,6 +3958,11 @@ namespace Ares.Examples
             }
 
             return uniqueNumbers;
+        }
+        private void OnDestroy()
+        {
+            IsFinalBattle = false;
+            print("battle destroy");
         }
     }
 

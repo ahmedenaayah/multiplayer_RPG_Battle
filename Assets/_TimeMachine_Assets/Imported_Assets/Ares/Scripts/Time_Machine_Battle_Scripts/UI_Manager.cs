@@ -102,13 +102,16 @@ public class UI_Manager : MonoBehaviour
         continueButtonBattleWonUI.onClick.RemoveAllListeners();
         skipButtonBattleLoseUI.onClick.RemoveAllListeners();
 
-
-        //Testing
-        mapButtonWon.onClick.AddListener(() =>
+      
+            //Testing
+            mapButtonWon.onClick.AddListener(() =>
         {
-            if (PlayerPrefsConfiguration.isBossBattleEnabled())
+            if (!battleManager2D.isFinalBattle)
             {
-                PlayerPrefsConfiguration.NewMapUnlockStatus(true);
+                if (PlayerPrefsConfiguration.isBossBattleEnabled())
+                {
+                    PlayerPrefsConfiguration.NewMapUnlockStatus(true);
+                }
             }
             PlayerPrefsConfiguration.SetBattleWonStatus(true);
             InvokeBattleWonUI();
@@ -139,7 +142,14 @@ public class UI_Manager : MonoBehaviour
 
         continueButtonBattleWonUI.onClick.AddListener(() =>
         {
-            ContinueToMap();
+            if (battleManager2D.isFinalBattle)
+            {
+                SwitchToMainMenu();
+            }
+            else
+            {
+                ContinueToMap();
+            }
             RemoveButtonListeners();
 
         });
@@ -157,9 +167,12 @@ public class UI_Manager : MonoBehaviour
 
     private void SkipBattleOnAdWatched()
     {
-        if (PlayerPrefsConfiguration.isBossBattleEnabled())
+        if (!battleManager2D.isFinalBattle)
         {
-            PlayerPrefsConfiguration.NewMapUnlockStatus(true);
+            if (PlayerPrefsConfiguration.isBossBattleEnabled())
+            {
+                PlayerPrefsConfiguration.NewMapUnlockStatus(true);
+            }
         }
         PlayerPrefsConfiguration.SetBattleWonStatus(true);
         isUIOpened = false;
@@ -188,7 +201,7 @@ public class UI_Manager : MonoBehaviour
     {
         //AudioManager.Instance.PlaySfx(AudioClipId.SCRAPE_Metal_on_Metal_Cling_Short_mono_OneShot, 0f);
         battleManager2D.battle.CleanUpBattleOnGoingBack();
-        SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE);
+        SceneLoader.Instance.LoadScene(SceneManager.GetActiveScene().name);
     }
 
     private void RemoveButtonListeners()
@@ -212,10 +225,19 @@ public class UI_Manager : MonoBehaviour
         {
             return;
         }
+        if (battleManager2D.isFinalBattle)
+        {
+            PlayerPrefsConfiguration.SetFinalBossDefeatStatus(true);
+        }
+
+        AudioManager.Instance.PlayWinMusic();
+
         isUIOpened = true;
         tempObjects.SetActive(false);
         // questItemNumberText.text = PlayerPrefsConfiguration.GetCurrentBattleQuestItemID().ToString();
         BattleWon(2);
+
+
     }
     private void DisableWinElements()
     {
@@ -403,7 +425,6 @@ public class UI_Manager : MonoBehaviour
 
         replayButtonBattleLoseUI.gameObject.SetActive(true);
         mainMenuButtonBattleLoseUI.gameObject.SetActive(true);
-        skipButtonBattleLoseUI.gameObject.SetActive(true);
 
         iTween.ScaleTo(replayButtonBattleLoseUI.gameObject, iTween.Hash(
        "scale", Vector3.one,
@@ -417,25 +438,35 @@ public class UI_Manager : MonoBehaviour
             "delay", 0.2f, // Delay for staggered animation
             "easeType", iTween.EaseType.easeOutBack
         ));
+        if (battleManager2D.isFinalBattle)
+        {
+            skipButtonBattleLoseUI.gameObject.SetActive(false);
+        }
+        else
+        {
+            skipButtonBattleLoseUI.gameObject.SetActive(true);
 
-        iTween.ScaleTo(skipButtonBattleLoseUI.gameObject, iTween.Hash(
-            "scale", Vector3.one,
-            "time", 0.5f,
-            "delay", 0.4f, // Delay for staggered animation
-            "easeType", iTween.EaseType.easeOutBack
-        ));
+            iTween.ScaleTo(skipButtonBattleLoseUI.gameObject, iTween.Hash(
+                "scale", Vector3.one,
+                "time", 0.5f,
+                "delay", 0.4f, // Delay for staggered animation
+                "easeType", iTween.EaseType.easeOutBack
+            ));
+        }
 
 
         yield return new WaitForSeconds(0.5f);
 
         eventSystemObject.SetActive(true);
-
-        iTween.ScaleTo(skipButtonBattleLoseUI.gameObject, iTween.Hash(
-       "scale", Vector3.one * 1.1f, // Slightly larger scale for highlight
+        if (!battleManager2D.isFinalBattle)
+        {
+            iTween.ScaleTo(skipButtonBattleLoseUI.gameObject, iTween.Hash(
+       "scale", Vector3.one * 1.08f, // Slightly larger scale for highlight
        "time", 0.5f,
        "easeType", iTween.EaseType.easeInOutSine,
        "loopType", iTween.LoopType.pingPong
    ));
+        }
         GoogleAdsManager.Instance.ShowGoogleAd(GoogleAdsManager.AdsType.Interstitial);
         //isUIOpened = false;
         //tempObjects.SetActive(true);

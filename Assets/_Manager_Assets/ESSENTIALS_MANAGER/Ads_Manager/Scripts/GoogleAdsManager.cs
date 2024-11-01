@@ -64,6 +64,11 @@ public class GoogleAdsManager : MonoBehaviour
         canShowGamePlayAds = CheckCanShowGamePlayAds();
     }
 
+    public void SetAudiosHolder(GameObject obj)
+    {
+        adsUIManager.audiosHolder = obj;
+    }
+
     /// <summary>
     /// Loads the ad controllers and initializes ad status listeners.
     /// </summary>
