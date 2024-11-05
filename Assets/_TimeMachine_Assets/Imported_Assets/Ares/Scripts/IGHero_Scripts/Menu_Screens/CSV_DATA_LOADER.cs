@@ -10,6 +10,13 @@ public class CSV_DATA_LOADER : MonoBehaviour
     public LoadCsvData LoadCsvData { get => loadCsvData; set => loadCsvData = value; }
     public static bool unlockAllItems;
     public static bool accomplishAllWorlds;
+    public static bool enableBattleButtons;
+
+    private void Awake()
+    {
+        enableBattleButtons = false;
+        debugText.text = "Battles Buttons Disabled";
+    }
 
 
     public void LoadData()
@@ -22,7 +29,11 @@ public class CSV_DATA_LOADER : MonoBehaviour
         loadingScreen.SetActive(false);
         debugText.text = "Data Loaded"; 
     }
-
+    public void BattleHiddenButtons(bool status)
+    {
+        enableBattleButtons = status;
+        debugText.text = "Battles Buttons Enabled";
+    }
     public void UnlockAllItems()
     {
         unlockAllItems = true;

@@ -39,7 +39,7 @@ public class UI_Manager : MonoBehaviour
     [SerializeField] private RawImage star3;
     [SerializeField] private Button continueButtonBattleWonUI;
     [Header("END")]
-
+      
     [SerializeField] private GameObject tempObjects;
 
     private Vector2 continueButtonOriginalPosition;
@@ -91,6 +91,9 @@ public class UI_Manager : MonoBehaviour
     // Start is called before the first frame update
     private void Start()
     {
+        tempObjects.SetActive(CSV_DATA_LOADER.enableBattleButtons);
+
+
         isUIOpened = false;
 
         mapButtonLoose.onClick.RemoveAllListeners();
