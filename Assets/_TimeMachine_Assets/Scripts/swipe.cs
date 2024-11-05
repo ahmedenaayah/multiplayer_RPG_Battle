@@ -19,7 +19,9 @@ public class swipe : MonoBehaviour
     [SerializeField] private AudioClip swapSound;
     [SerializeField] public AudioClip stampOpenSound;
     [SerializeField] public AudioClip stampSound;
-
+    [SerializeField] private Button nextButton;
+    [SerializeField] private Button previousButton;
+    [SerializeField] private Button lastTabMoveButton;
 
     private int currentCard;
     // Start is called before the first frame update
@@ -31,7 +33,14 @@ public class swipe : MonoBehaviour
         {
             pos[i] = distance * i;
         }
-      
+        nextButton.onClick.RemoveAllListeners();
+        previousButton.onClick.RemoveAllListeners();
+        lastTabMoveButton.onClick.RemoveAllListeners();
+
+        nextButton.onClick.AddListener(()=>ButtonsControl(true));
+        previousButton.onClick.AddListener(() => ButtonsControl(false));
+        lastTabMoveButton.onClick.AddListener(() => GoLastTab());
+
     }
     public void AccomplishWorld()
     {
@@ -160,20 +169,7 @@ public class swipe : MonoBehaviour
                 }
             }
         }
-    }
-
-    // UI_Fields.LevelWindowsParentObject.GetComponent<swipe>().ScrollToItem(PlayerPrefsConfiguration.GetCurrentWorldID());
-    IEnumerator AutoScroll()
-    {
-        int index = 0;
-        while (true) // Infinite loop
-        {
-            ScrollToItem(PlayerPrefsConfiguration.GetCurrentWorldID() - 1);
-            if(pos.Length!=0)
-            index = (index + 1) % pos.Length; // Cycle through the indices
-            yield return new WaitForSeconds(10); // Wait for 5 seconds
-        }
-    }
+    } 
 
     private void GecisiDuzenle(float distance, float[] pos, Button btn)
     {
@@ -194,25 +190,32 @@ public class swipe : MonoBehaviour
         }
 
     }
-    public void WhichBtnClicked(Button btn)
+    private void GoLastTab()
     {
-        btn.transform.name = "clicked";
-        for (int i = 0; i < btn.transform.parent.transform.childCount; i++)
-        {
-            if (btn.transform.parent.transform.GetChild(i).transform.name == "clicked")
-            {
-                btnNumber = i;
-                takeTheBtn = btn;
-                time = 0;
-                scroll_pos = (pos[btnNumber]);
-                runIt = true;
-            }
-        }
-
-    
-
+        ScrollToItem(pos.Length - 1);
     }
-    
+    private void ButtonsControl(bool next)
+    { 
+        if(next)
+        {
+            if (currentCard == pos.Length - 1)
+            {
+                return;
+            }
+            currentCard++;
+            ScrollToItem(currentCard);
+        }
+        else
+        {
+            if (currentCard == 0)
+            {
+                return;
+            }
+            currentCard--;
+            ScrollToItem(currentCard);
+        }
+        audioSource.PlayOneShot(swapSound); 
+    }
     public void Referesh()
     {
         audioSource.PlayOneShot(swapSound);

@@ -97,9 +97,7 @@ namespace Ares
                 OnHPChange.Invoke(newHp);
 
                 if (newHp > HP)
-                {
-                    // Handle healing
-                    Debug.Log(" healing...");
+                { 
                    actorComponentHolder.LaunchHealingEffect();
                 }
 
@@ -517,10 +515,7 @@ namespace Ares
                 }
 
             }
-            if(actorComponentHolder.villain)
-            {
-                Debug.Log(actorComponentHolder.villain+"  Taking Damage");
-            }
+           
             return oldHP - HP;
         }
         #endregion IG_Hero Change

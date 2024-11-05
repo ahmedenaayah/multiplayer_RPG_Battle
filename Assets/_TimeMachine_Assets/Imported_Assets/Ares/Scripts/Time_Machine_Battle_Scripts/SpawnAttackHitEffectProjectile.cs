@@ -48,8 +48,8 @@ public class SpawnAttackHitEffectProjectile : MonoBehaviour {
 	private void OnHitTarget()
 	{
 		currentShakeDuration = shakeDuration;
-
-		targetActor.actorComponentHolder.characterMaterial.color = Color.red;
+ 
+        targetActor.actorComponentHolder.characterMaterial.color = Color.red;
 
 		audioSource.PlayOneShot(takeHitSounds[Random.Range(0,takeHitSounds.Length)]);
 		Invoke(nameof(ResetHitTarget),0.5f);

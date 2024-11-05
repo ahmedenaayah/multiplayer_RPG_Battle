@@ -12,13 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: TotalCleanse
   m_EditorClassIdentifier: 
-  displayName: General Antidote
-  description: 'Deals a fifth of attack damage.
+  displayName: Energy Infusion
+  description: 'Restores 80% of target''s max HP.
 
-    Heals hero for 25% of Max Health.
-
-    Deals
-    1.25 times attack damage.
+    Guaranteed chance to confuse
+    the target.
 
 '
   abilityType: 0
@@ -40,9 +38,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
-  validTargets: 3
+  validTargets: 5
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -50,30 +48,6 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 0
-    powerType: 2
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 0}
-    isChildEffect: 0
-    duration: 0.25
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 0
-    power2: 0
-    powerFormula: CASTER_ATTACK / 5
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 8
-    stages: 0
-    targetType: 0
-    hasDifferentTargets: 0
-    specialHealTargets: 0
-    useDefaultActionDelay: 0
   - action: 1
     powerType: 2
     specialType: 0
@@ -87,7 +61,7 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: TARGET_MAX_HP / 4
+    powerFormula: TARGET_MAX_HP * 0.8
     special1: 0
     special2: 0
     specialFormula: 
@@ -98,20 +72,20 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 1
-  - action: 0
-    powerType: 2
+  - action: 3
+    powerType: 0
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 0}
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
     isChildEffect: 0
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK * 1.25
+    powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
@@ -152,7 +126,7 @@ MonoBehaviour:
     volume: 1
     delay: 0
   item_Id: 35
-  itemIcon: {fileID: 21300000, guid: afd6835d4e6d84771b1c81c7b98fd708, type: 3}
+  itemIcon: {fileID: 21300000, guid: 7bc1f82321fbb5344b1aa3addde2eae6, type: 3}
   increaseIg: 0
   reviveHero: 1
   halfReviveHero: 0

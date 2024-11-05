@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
   m_Name: holyLight
   m_EditorClassIdentifier: 
-  itemName: Holy Light
-  itemNickName: Dark Defender
-  price: 100
+  itemName: "Champion\u2019s Brew"
+  itemNickName: Champion Brew
+  price: 2025
   available: 0
   itemData: {fileID: 11400000, guid: cccd1c9de643a4dc3870b83067ce88e9, type: 2}
   itemClass: Priest
-  itemClasses: 00000000
+  itemClasses: 02000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: 490e8a682ddaff34390ab8d259866a99, type: 3}
   healthBoost: 0
@@ -34,12 +34,13 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 12
-  description: Deals half of the caster's attack as shadow damage and creates decoys,
-    confusing enemies.
-  itemDescriptionForBattle: 'Deals 1.25 times attack damage.
+  description: A blend that delivers top damage and stamina boost.
+  itemDescriptionForBattle: 'Delivers a fierce blow with 150% power.
 
-    Deals 1.25 times
-    attack damage.
+    Fully restores
+    target''s HP.
+
+    60% chance to tire the target.
 
 '
   specialPowers: 
@@ -57,49 +58,74 @@ MonoBehaviour:
   power2: 0
   powerFormula: 
   hitChance: 1
-  itemActionTargetType: 7
-  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 23
-    heroAbilityActionName: Storm Burst
-    heroAbilitydescription: Deals 1.75 times attack as damage.
+  - heroAbilityActionId: 6
+    heroAbilityActionName: Fierce Smash
+    heroAbilitydescription: Delivers a fierce blow with 150% power.
     hitChance: 1
     actionType: 0
     powerType: 2
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK * 1.75
+    powerFormula: CASTER_ATTACK * 1.5
     affliction: {fileID: 0}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 00000000010000000200000003000000040000000500000006000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 8
-    afflictionType: 5
-  - heroAbilityActionId: 24
-    heroAbilityActionName: Lunar Mend
-    heroAbilitydescription: Heals hero for half of their Max Health.
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    heroAbilityActionTargetType: 2
+    afflictionType: 9
+  - heroAbilityActionId: 11
+    heroAbilityActionName: Complete Heal
+    heroAbilitydescription: Fully restores target's HP.
     hitChance: 1
     actionType: 1
     powerType: 2
     power1: 0
     power2: 0
-    powerFormula: TARGET_MAX_HP / 2
+    powerFormula: TARGET_MAX_HP
     affliction: {fileID: 0}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 00000000010000000200000003000000040000000500000006000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
     heroAbilityActionTargetType: 5
-    afflictionType: 5
+    afflictionType: 9
+  - heroAbilityActionId: 17
+    heroAbilityActionName: Moderate Tire
+    heroAbilitydescription: 60% chance to tire the target.
+    hitChance: 0.6
+    actionType: 3
+    powerType: 0
+    power1: 0
+    power2: 0
+    powerFormula: 
+    affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    afflictionsDictionary:
+      keys: 00000000010000000200000003000000040000000500000006000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    heroAbilityActionTargetType: 2
+    afflictionType: 2
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1367524025346344, guid: 1bbc260451fbd3a4fbb9b538cf3b5ffb, type: 3}
   affliction: {fileID: 0}
-  afflictionsDictionary:
-    keys: 
-    values: []

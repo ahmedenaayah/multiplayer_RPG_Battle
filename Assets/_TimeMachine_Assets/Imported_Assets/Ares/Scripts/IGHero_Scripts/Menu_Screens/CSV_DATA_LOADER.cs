@@ -8,11 +8,14 @@ public class CSV_DATA_LOADER : MonoBehaviour
     public GameObject loadingScreen;
 
     public LoadCsvData LoadCsvData { get => loadCsvData; set => loadCsvData = value; }
-    public static bool unlockAll;
+    public static bool unlockAllItems;
+    public static bool accomplishAllWorlds;
+
 
     public void LoadData()
     {
-        unlockAll = false;
+        unlockAllItems = false;
+        accomplishAllWorlds = false;
 
         loadingScreen.SetActive(true);
         LoadCsvData.InitCSVData(debugText);
@@ -20,14 +23,21 @@ public class CSV_DATA_LOADER : MonoBehaviour
         debugText.text = "Data Loaded"; 
     }
 
-    public void UnlockAll()
+    public void UnlockAllItems()
     {
-        unlockAll = true;
-        debugText.text = "Worlds Unlocked\nHeroes Unlocked";
+        unlockAllItems = true;
+        debugText.text = "All Items Unlocked";
+    }
+    public void AccomplishAllWorlds()
+    {
+        accomplishAllWorlds = true;
+        debugText.text = "All Worlds Accomplished";
     }
     public void resetPrefs()
     {
-        unlockAll = false; 
+        unlockAllItems = false;
+        accomplishAllWorlds = false;
+        
         PlayerPrefs.DeleteAll();
         LoadCsvData.ResetHeroesData();
 

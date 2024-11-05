@@ -14,7 +14,7 @@ public class GoogleSheetFetcher : MonoBehaviour
         new TabInfo("VillainAbilityAction", "https://docs.google.com/spreadsheets/d/e/2PACX-1vR23wgx3UuY8BBHbrSPnl5J-ZYUCNq_5tVSnU3QZeiahXcHRTm13bf3nSEAGbwUahsBymJKXSgcN-wT/pub?gid=846004222&single=true&output=csv"),
         new TabInfo("ConsumableItem", "https://docs.google.com/spreadsheets/d/e/2PACX-1vSwp7Hn_RYrT18QOfW9w7zBdchLowuhZKdjTIoUQR7M5h-4cqYXaf7ZOj5tLoWC5x-CXrEYqAHWEx2C/pub?gid=1025879894&single=true&output=csv"),
         new TabInfo("Consumable_Item_Abililty_Actions", "https://docs.google.com/spreadsheets/d/e/2PACX-1vRtxSgNjcbrnT8Is4albF2oCqiUphYnc75yY7QYBVMu3w9bnYbzvbSh-x0nWWAjNeAuIEFJ-wh65MOc/pub?gid=63285862&single=true&output=csv"),
-        new TabInfo("StatEnhancerItems", "https://docs.google.com/spreadsheets/d/e/2PACX-1vTAk7pO8vBmXV04QfC9QGlDMNUKWuxNM1fAQX_7ciQkDGwTc-wWd56C-EmbGUia1Vysx7FWhqaviYNG/pub?gid=1066015394&single=true&output=csv"),
+        new TabInfo("StatEnhancerItems", "https://docs.google.com/spreadsheets/d/e/2PACX-1vTAk7pO8vBmXV04QfC9QGlDMNUKWuxNM1fAQX_7ciQkDGwTc-wWd56C-EmbGUia1Vysx7FWhqaviYNG/pub?gid=894961375&single=true&output=csv"),
     };
     private string saveDirectory;
     public GameObject loadingScreen;
@@ -84,7 +84,6 @@ public class GoogleSheetFetcher : MonoBehaviour
         debugText.text = $"CSV saved to: {filePath}" + "\n";
     }
 }
-
 [System.Serializable]
 public class TabInfo
 {

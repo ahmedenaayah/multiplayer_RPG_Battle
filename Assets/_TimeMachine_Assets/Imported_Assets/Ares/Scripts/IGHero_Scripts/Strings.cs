@@ -16,7 +16,6 @@ public class Strings
     public static string VIKINGS_1_SCENE = "Vikings_1";
     public static string VIKINGS_2_SCENE = "Vikings_2";
     public static string WESTERN_SCENE = "Western";
-    public static string MAIN_MENU_SCENE = "Home";
     public static string MAIN_SCENE = "MainScene";
     public static string STORY_SCENE = "Story";
 
@@ -36,7 +35,9 @@ public class Strings
     public static string LUNCH_ROOM_LEVEL = "BattleScene";
     public static string WATER_PARK_LEVEL = "BattleScene";
     public static string PLAY_GROUND_LEVEL = "BattleScene";
-    public static string FINAL_BATTLE_SCENE = "Final_Battle";
+    public static string POST_FINAL_BOSS_BATTLE_SCENE = "Post_Final_Boss_Battle";
+    public static string PRE_FINAL_BOSS_BATTLE_SCENE = "Pre_Final_Boss_Battle";
+
     public static string BATTLE_SCENE = "BattleScene";
     public static string BATTLE_SCENE_TUTORIAL_1 = "BattleScene Tutorial 1";
     public static string BATTLE_SCENE_TUTORIAL_2 = "BattleScene Tutorial 2";

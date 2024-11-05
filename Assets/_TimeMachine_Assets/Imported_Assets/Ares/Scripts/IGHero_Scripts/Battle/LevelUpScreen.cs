@@ -192,7 +192,6 @@ public class LevelUpScreen : MonoBehaviour
             //BackToMap();
             // });
             
-            SceneManager.LoadScene(Strings.MAIN_MENU_SCENE);
         }
 
     }

@@ -12,8 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: ClarityChant
   m_EditorClassIdentifier: 
-  displayName: Slow Trap
-  description: 'Increases attack by 20 for damage.
+  displayName: Guardian's Brew
+  description: 'Restores 50% of target''s max HP.
+
+    60% chance to confuse the
+    target.
 
 '
   abilityType: 0
@@ -37,7 +40,7 @@ MonoBehaviour:
     interrupt: 0
   targetType: 0
   numberOfTargets: 1
-  validTargets: 3
+  validTargets: 5
   isTargetable: 1
   validTargetGroups: 0
   validTargetStates: 0
@@ -45,7 +48,7 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 0
+  - action: 1
     powerType: 2
     specialType: 0
     stat: {fileID: 0}
@@ -58,7 +61,31 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK + 20
+    powerFormula: TARGET_MAX_HP * 0.5
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 5
+    stages: 0
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
+  - action: 3
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 0.6
+    power1: 0
+    power2: 0
+    powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
@@ -68,7 +95,7 @@ MonoBehaviour:
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
-    useDefaultActionDelay: 0
+    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 
@@ -99,7 +126,7 @@ MonoBehaviour:
     volume: 1
     delay: 0
   item_Id: 30
-  itemIcon: {fileID: 21300000, guid: 44759d1a9660e4dd6826f80f53184580, type: 3}
+  itemIcon: {fileID: 21300000, guid: 8fc15dd99d2b41b46bb7b99681f7b881, type: 3}
   increaseIg: 0
   reviveHero: 0
   halfReviveHero: 0

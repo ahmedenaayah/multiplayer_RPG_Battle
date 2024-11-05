@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
   m_Name: iceBlast
   m_EditorClassIdentifier: 
-  itemName: Ice Blast
-  itemNickName: Clarity Chill
-  price: 100
+  itemName: Mana Potion
+  itemNickName: Mana Surge
+  price: 625
   available: 0
   itemData: {fileID: 11400000, guid: f0eaee80aa92a4c50878b9be7708aab5, type: 2}
   itemClass: Pyromancer
@@ -34,12 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 16
-  description: Clears confusion and slowness from all allies, enhancing their responsiveness
-    and clarity.
-  itemDescriptionForBattle: 'Deals a third of attack damage.
+  description: Boosts mana and heals slightly.
+  itemDescriptionForBattle: 'Restores 80% of target''s max HP.
 
-    Deals a third of
-    attack damage.
+    Fully restores
+    target''s HP.
 
 '
   specialPowers: 
@@ -57,49 +56,52 @@ MonoBehaviour:
   power2: 0
   powerFormula: 
   hitChance: 1
-  itemActionTargetType: 8
-  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 30
-    heroAbilityActionName: Final Blow
-    heroAbilitydescription: Deals 2.5 times attack as damage.
-    hitChance: 1
-    actionType: 0
-    powerType: 2
-    power1: 0
-    power2: 0
-    powerFormula: CASTER_ATTACK * 2.5
-    affliction: {fileID: 0}
-    afflictionsDictionary:
-      keys: 000000000100000002000000
-      values:
-      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
-      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 4
-    afflictionType: 5
-  - heroAbilityActionId: 31
-    heroAbilityActionName: Grand Shield
-    heroAbilitydescription: Heals for twice defense.
+  - heroAbilityActionId: 10
+    heroAbilityActionName: Major Heal
+    heroAbilitydescription: Restores 80% of target's max HP.
     hitChance: 1
     actionType: 1
     powerType: 2
     power1: 0
     power2: 0
-    powerFormula: CASTER_DEFENSE * 2
+    powerFormula: TARGET_MAX_HP * 0.8
     affliction: {fileID: 0}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 00000000010000000200000003000000040000000500000006000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 7
-    afflictionType: 5
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    heroAbilityActionTargetType: 5
+    afflictionType: 9
+  - heroAbilityActionId: 11
+    heroAbilityActionName: Complete Heal
+    heroAbilitydescription: Fully restores target's HP.
+    hitChance: 1
+    actionType: 1
+    powerType: 2
+    power1: 0
+    power2: 0
+    powerFormula: TARGET_MAX_HP
+    affliction: {fileID: 0}
+    afflictionsDictionary:
+      keys: 00000000010000000200000003000000040000000500000006000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    heroAbilityActionTargetType: 5
+    afflictionType: 9
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1322074528313358, guid: 0dd81973d86e7db419b92f59d7ed2d3a, type: 3}
   affliction: {fileID: 0}
-  afflictionsDictionary:
-    keys: 
-    values: []

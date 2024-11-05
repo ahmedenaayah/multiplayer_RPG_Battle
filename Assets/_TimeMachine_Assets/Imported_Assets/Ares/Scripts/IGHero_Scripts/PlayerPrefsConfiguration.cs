@@ -560,6 +560,7 @@ public class PlayerPrefsConfiguration : MonoBehaviour
         }
         return PlayerPrefs.GetInt( consumableItemID + PlayerPrefsConfiguration.consumable_item_id);
     }
+   
 
     public static void SetConsumableItemAvailablity(int consumableItemID, bool unlock)                             //Hero Armour
     {         
@@ -582,6 +583,15 @@ public class PlayerPrefsConfiguration : MonoBehaviour
     {
         
         return PlayerPrefs.GetInt("stat_amount"+ statItemID);
+    }
+
+    public static void SetStatItemPurchaseCount(int statItemID, int statItemAmount)                             //Hero Armour
+    {
+        PlayerPrefs.SetInt("stat_purchase_count" + statItemID, statItemAmount);
+    }
+    public static int GetStatItemPurchaseCount(int statItemID)
+    { 
+        return PlayerPrefs.GetInt("stat_purchase_count" + statItemID,0);
     }
 
     public static void SetStatItemAvailablity(int statItemID, bool unlock)                             //Hero Armour
@@ -1849,7 +1859,7 @@ public class PlayerPrefsConfiguration : MonoBehaviour
 
     public static void UnlockHero(int heroID)
     {
-        print("unlocked hero "+heroID);
+       // print("unlocked hero "+heroID);
         var heroesArr = PlayerPrefs.GetString(heroesArray,"1");
         heroesArr += "," + heroID.ToString();
         PlayerPrefs.SetString(heroesArray, heroesArr);

@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
   m_Name: TotalCleanse
   m_EditorClassIdentifier: 
-  itemName: General Antidote
-  itemNickName: Guardian Mix
-  price: 0
+  itemName: Energy Infusion
+  itemNickName: Energy Boost
+  price: 1850
   available: 0
   itemData: {fileID: 11400000, guid: 55a05ac28ac504a49aeec2b38687cfd4, type: 2}
   itemClass: Healer
@@ -34,14 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 35
-  description: A potent mix of healing and defensive maneuvers to protect and rejuvenate
-    the team.
-  itemDescriptionForBattle: 'Deals 3 times attack, up to 200.
+  description: Restores moderate health and boosts energy.
+  itemDescriptionForBattle: 'Restores 80% of target''s max HP.
 
-    Deals 3 times
-    attack, up to 200.
-
-    Deals 3 times attack, up to 200.
+    Guaranteed chance
+    to confuse the target.
 
 '
   specialPowers: 
@@ -62,59 +59,49 @@ MonoBehaviour:
   duration: 0
   itemActions:
   - heroAbilityActionId: 10
-    heroAbilityActionName: Mild Poison
-    heroAbilitydescription: Deals a fifth of attack damage.
-    hitChance: 1
-    actionType: 0
-    powerType: 2
-    power1: 0
-    power2: 0
-    powerFormula: CASTER_ATTACK / 5
-    affliction: {fileID: 0}
-    afflictionsDictionary:
-      keys: 000000000100000002000000
-      values:
-      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
-      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 8
-    afflictionType: 5
-  - heroAbilityActionId: 11
-    heroAbilityActionName: Soothing Light
-    heroAbilitydescription: Heals hero for 25% of Max Health.
+    heroAbilityActionName: Major Heal
+    heroAbilitydescription: Restores 80% of target's max HP.
     hitChance: 1
     actionType: 1
     powerType: 2
     power1: 0
     power2: 0
-    powerFormula: TARGET_MAX_HP / 4
+    powerFormula: TARGET_MAX_HP * 0.8
     affliction: {fileID: 0}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 00000000010000000200000003000000040000000500000006000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
     heroAbilityActionTargetType: 5
-    afflictionType: 5
-  - heroAbilityActionId: 12
-    heroAbilityActionName: Vigor Strike
-    heroAbilitydescription: Deals 1.25 times attack damage.
+    afflictionType: 9
+  - heroAbilityActionId: 14
+    heroAbilityActionName: Strong Confuse
+    heroAbilitydescription: Guaranteed chance to confuse the target.
     hitChance: 1
-    actionType: 0
-    powerType: 2
+    actionType: 3
+    powerType: 0
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK * 1.25
-    affliction: {fileID: 0}
+    powerFormula: 
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 00000000010000000200000003000000040000000500000006000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
     heroAbilityActionTargetType: 2
-    afflictionType: 5
+    afflictionType: 0
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}
   affliction: {fileID: 0}

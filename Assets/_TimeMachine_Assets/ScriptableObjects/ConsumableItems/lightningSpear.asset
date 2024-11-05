@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
   m_Name: lightningSpear
   m_EditorClassIdentifier: 
-  itemName: Lightning Spear
-  itemNickName: Electro Pulse
-  price: 100
+  itemName: Wisdom Elixir
+  itemNickName: Wisdom Mist
+  price: 1500
   available: 0
   itemData: {fileID: 11400000, guid: 3d8e13c5092564ed6a248f0ed296df21, type: 2}
   itemClass: Warrior
-  itemClasses: 0200000001000000
+  itemClasses: 01000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: e2a3e19b446228b45809a955be7bdbd1, type: 3}
   healthBoost: 0
@@ -34,14 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 21
-  description: Combines straightforward damage with healing, making it a versatile
-    tool for combat.
-  itemDescriptionForBattle: 'Heals for 1.5 times defense.
+  description: Tires and confuses enemies significantly.
+  itemDescriptionForBattle: 'Guaranteed chance to confuse the target.
 
-    Heals for 1.5 times
-    defense.
-
-    Heals for 1.5 times defense.
+    Guaranteed
+    chance to tire the target.
 
 '
   specialPowers: 
@@ -59,67 +56,52 @@ MonoBehaviour:
   power2: 0
   powerFormula: 
   hitChance: 1
-  itemActionTargetType: 4
-  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 1
-    heroAbilityActionName: Simple Strike
-    heroAbilitydescription: Deals attack damage.
-    hitChance: 1
-    actionType: 0
-    powerType: 2
-    power1: 0
-    power2: 0
-    powerFormula: CASTER_ATTACK
-    affliction: {fileID: 0}
-    afflictionsDictionary:
-      keys: 000000000100000002000000
-      values:
-      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
-      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 2
-    afflictionType: 5
-  - heroAbilityActionId: 2
-    heroAbilityActionName: Basic Heal
-    heroAbilitydescription: Heals hero for 10% of Max Health.
-    hitChance: 1
-    actionType: 1
-    powerType: 2
-    power1: 0
-    power2: 0
-    powerFormula: TARGET_MAX_HP / 10
-    affliction: {fileID: 0}
-    afflictionsDictionary:
-      keys: 000000000100000002000000
-      values:
-      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
-      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 5
-    afflictionType: 5
-  - heroAbilityActionId: 3
-    heroAbilityActionName: Minor Slow
-    heroAbilitydescription: Reduces enemy speed by half of caster's speed.
+  - heroAbilityActionId: 14
+    heroAbilityActionName: Strong Confuse
+    heroAbilitydescription: Guaranteed chance to confuse the target.
     hitChance: 1
     actionType: 3
-    powerType: 2
+    powerType: 0
     power1: 0
     power2: 0
-    powerFormula: CASTER_SPEED / 2
-    affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+    powerFormula: 
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 00000000010000000200000003000000040000000500000006000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
     heroAbilityActionTargetType: 2
-    afflictionType: 1
+    afflictionType: 0
+  - heroAbilityActionId: 18
+    heroAbilityActionName: Strong Tire
+    heroAbilitydescription: Guaranteed chance to tire the target.
+    hitChance: 1
+    actionType: 3
+    powerType: 0
+    power1: 0
+    power2: 0
+    powerFormula: 
+    affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    afflictionsDictionary:
+      keys: 00000000010000000200000003000000040000000500000006000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    heroAbilityActionTargetType: 2
+    afflictionType: 2
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1183884577445174, guid: ec386360e54602942a4b9a4cc2f80d71, type: 3}
   affliction: {fileID: 0}
-  afflictionsDictionary:
-    keys: 
-    values: []

@@ -14,6 +14,8 @@ namespace Ares.Examples
     /// <remarks>Inherits from the BattleDelayElement class.</remarks>
     public class HPBar : BattleDelayElement
     {
+        [SerializeField] public Button buttonCharacterInfo;
+
         public enum TweenMode { Absolute, Relative }
 
         [SerializeField] private Actor actor;

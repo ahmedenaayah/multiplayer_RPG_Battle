@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
   m_Name: flameThrower
   m_EditorClassIdentifier: 
-  itemName: Flame Thrower
-  itemNickName: Freezing Inferno
-  price: 100
+  itemName: Titan's Wrath
+  itemNickName: Wrath Strike
+  price: 1150
   available: 0
   itemData: {fileID: 11400000, guid: a9147b7de83454b4088e13b0a9bda9ed, type: 2}
   itemClass: Pyromancer
-  itemClasses: 0200000001000000
+  itemClasses: 02000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: daaed6e26157c354cb14ee6722e88fe8, type: 3}
   healthBoost: 0
@@ -34,11 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 7
-  description: Freezes and deals ice damage to all enemies, significantly impairing
-    their abilities.
-  itemDescriptionForBattle: 'ALL_HEROES_IN_BATTLE
+  description: A wrathful brew that inflicts strong damage and confusion.
+  itemDescriptionForBattle: 'Powerful hit with 120% of caster''s attack.
 
-    ALL_HEROES_IN_BATTLE
+    Guaranteed
+    chance to confuse the target.
 
 '
   specialPowers: 
@@ -56,49 +56,52 @@ MonoBehaviour:
   power2: 0
   powerFormula: 
   hitChance: 1
-  itemActionTargetType: 8
-  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 16
-    heroAbilityActionName: Moderate Poison
-    heroAbilitydescription: Deals a third of attack damage.
+  - heroAbilityActionId: 5
+    heroAbilityActionName: Mighty Blow
+    heroAbilitydescription: Powerful hit with 120% of caster's attack.
     hitChance: 1
     actionType: 0
     powerType: 2
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK / 3
+    powerFormula: CASTER_ATTACK * 1.2
     affliction: {fileID: 0}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 00000000010000000200000003000000040000000500000006000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 8
-    afflictionType: 5
-  - heroAbilityActionId: 17
-    heroAbilityActionName: Healing Wave
-    heroAbilitydescription: Heals all heroes for 33% of Max Health.
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    heroAbilityActionTargetType: 2
+    afflictionType: 9
+  - heroAbilityActionId: 14
+    heroAbilityActionName: Strong Confuse
+    heroAbilitydescription: Guaranteed chance to confuse the target.
     hitChance: 1
-    actionType: 1
-    powerType: 2
+    actionType: 3
+    powerType: 0
     power1: 0
     power2: 0
-    powerFormula: TARGET_MAX_HP / 3
-    affliction: {fileID: 0}
+    powerFormula: 
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 00000000010000000200000003000000040000000500000006000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 7
-    afflictionType: 5
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    heroAbilityActionTargetType: 2
+    afflictionType: 0
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 6255401877423121132, guid: a9e9ada4e63bdbf43be8c097dcd39fc6, type: 3}
   affliction: {fileID: 0}
-  afflictionsDictionary:
-    keys: 
-    values: []

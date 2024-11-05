@@ -7,14 +7,14 @@ public class LevelManager : MonoBehaviour
     [SerializeField] private Ares.Examples.LoadCsvData csvLoader;
     [SerializeField] private MainMenu_UI_Manager uiManager;
 
-    public static bool isFirstHeroUnlocked;
-    public static World_Data firstWorldData;
+    public static bool isStoryPlayed;
 
     public static int TotalWorlds;
 
     private bool accomplish = false;
-    public static bool isStoryPlayed;
     public static int worldIdToPlay;
+    public static bool showCurrentPlayerToPlay;
+
     private void Awake()
     {
         worldIdToPlay = 0;
@@ -26,8 +26,7 @@ public class LevelManager : MonoBehaviour
             s = s + "" + csvLoader.VillainsData.Data[i - 1].villainId + ",";
 
         }
-     
-        
+      
         if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
             var currentWorldIndex = PlayerPrefsConfiguration.GetCurrentWorldID() - 1;
@@ -49,29 +48,11 @@ public class LevelManager : MonoBehaviour
 
                 for (int i = 1; i <= heroesData.consumable_Items.Count; i++)
                 {
-                    //temporary change for testing
-
-                    //if (i <= 3)
-                    //{
-                    PlayerPrefsConfiguration.SetConsumableItemAvailablity(i, true);
-                    PlayerPrefsConfiguration.SetConsumableItemAmount(i, 5);
-                    //}
-                    //else
-                    //{
-                    //    PlayerPrefsConfiguration.SetConsumableItemAvailablity(i, false);
-                    //}
+                    PlayerPrefsConfiguration.SetConsumableItemAvailablity(i, false); 
                 }
                 for (int i = 1; i <= heroesData.itemsData.Count; i++)
                 {
-                    if (i <= 3)
-                    {
-                        PlayerPrefsConfiguration.SetStatItemAvailablity(i, true);
-                        PlayerPrefsConfiguration.SetStatItemAmount(i, 1);
-                    }
-                    else
-                    {
-                        PlayerPrefsConfiguration.SetStatItemAvailablity(i, false);
-                    }
+                    PlayerPrefsConfiguration.SetStatItemAvailablity(i, false); 
                 }
  
             }
@@ -114,18 +95,11 @@ public class LevelManager : MonoBehaviour
                 accomplish = true;
             }
         }
-
-
-        isFirstHeroUnlocked = PlayerPrefsConfiguration.IsStoryPlayedFirstTime();
-        if (!isFirstHeroUnlocked)
-        {
-            firstWorldData = heroesData.data[0].world;
-        }
          
-        if(CSV_DATA_LOADER.unlockAll)
+        if(CSV_DATA_LOADER.accomplishAllWorlds)
         {
-            CSV_DATA_LOADER.unlockAll = false;
-            isFirstHeroUnlocked = true;
+            CSV_DATA_LOADER.accomplishAllWorlds = false;
+            PlayerPrefsConfiguration.SetStoryPlayedFirstTime(true);
             foreach (var hero in heroesData.data)
             {
                 PlayerPrefsConfiguration.UnlockHero(hero.heroId);
@@ -134,12 +108,21 @@ public class LevelManager : MonoBehaviour
             { 
                 PlayerPrefsConfiguration.SetWorldAccomplishStatus(i, true); 
             }
-
-            uiManager.finalBossBattleButton.SetActive(true);
-
-            PlayerPrefsConfiguration.SetFinalBossDefeatStatus(true);
         }
-      
+        if(CSV_DATA_LOADER.unlockAllItems)
+        {
+            CSV_DATA_LOADER.unlockAllItems = false;
+            for (int i = 1; i <= heroesData.consumable_Items.Count; i++)
+            {
+                PlayerPrefsConfiguration.SetConsumableItemAvailablity(i, true);
+            }
+            for (int i = 1; i <= heroesData.itemsData.Count; i++)
+            {
+                PlayerPrefsConfiguration.SetStatItemAvailablity(i, true);
+            }
+
+        }
+
         CheckForWolrdsAccomplised();
     }
     private void Start()
@@ -152,6 +135,12 @@ public class LevelManager : MonoBehaviour
         {
             AudioManager.Instance.PlayMainBgMusic();
         }
+
+        if(showCurrentPlayerToPlay)
+        {
+            showCurrentPlayerToPlay = false;
+            uiManager.ScrollAndOpenCurrentPlayer();
+        }
     }
 
     private void CheckForWolrdsAccomplised()
@@ -159,7 +148,7 @@ public class LevelManager : MonoBehaviour
         if (PlayerPrefsConfiguration.HasAllHeroesUnlocked() == false)
         {
             var worldAccomplishedCount = 0;
-            for (int i = 0; i < heroesData.data.Count; i++)
+            for (int i = 0; i < totalWorlds; i++)
             {
                 if (PlayerPrefsConfiguration.HasWorldAccomplished(i))
                 {
@@ -174,7 +163,7 @@ public class LevelManager : MonoBehaviour
             }
         }else
         {
-            worldIdToPlay = -1;
+            worldIdToPlay = totalWorlds;
         }
     } 
 }

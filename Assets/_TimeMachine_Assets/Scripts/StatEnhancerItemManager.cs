@@ -39,10 +39,11 @@ public class StatEnhancerItemManager : MonoBehaviour
         }
 
         var itemCount = PlayerPrefsConfiguration.GetStatItemAmount(itemID);
+      
         itemCountText.text = (itemCount < 10 && itemCount != 0) ? "0" + itemCount.ToString() : itemCount.ToString();
         itemCountText.gameObject.SetActive(true);
 
-        if(itemCount<=0)
+        if(!PlayerPrefsConfiguration .HasStatItemUnlocked(itemID))
         {
             itemFrame.color = new Color32(0x31, 0x2F, 0x2F, 0xFF); // RGB: 49, 47, 47
             itemIcon.color = new Color32(0x31, 0x2F, 0x2F, 0xFF); // RGB: 49, 47, 47 

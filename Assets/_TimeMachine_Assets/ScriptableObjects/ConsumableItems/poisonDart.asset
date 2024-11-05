@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
   m_Name: poisonDart
   m_EditorClassIdentifier: 
-  itemName: Poison Dart
-  itemNickName: Darting Boost
-  price: 100
+  itemName: Arcane Energy
+  itemNickName: Arcane
+  price: 2025
   available: 0
   itemData: {fileID: 11400000, guid: 2515bbc90bed94c479d7ee60906ccf0a, type: 2}
   itemClass: Assassin
@@ -34,12 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 24
-  description: Targets a single enemy for full attack damage while also boosting
-    allies' speed by clearing slowness.
-  itemDescriptionForBattle: 'Heals hero for half of their Max Health.
+  description: Clears fatigue and confuses all enemies.
+  itemDescriptionForBattle: '30% chance to tire the target.
 
-    Heals
-    hero for half of their Max Health.
+    60% chance to tire
+    the target.
 
 '
   specialPowers: 
@@ -57,49 +56,52 @@ MonoBehaviour:
   power2: 0
   powerFormula: 
   hitChance: 1
-  itemActionTargetType: 4
-  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 8
-    heroAbilityActionName: Quick Heal
-    heroAbilitydescription: Heals hero for 20% of Max Health.
-    hitChance: 1
-    actionType: 1
-    powerType: 2
+  - heroAbilityActionId: 16
+    heroAbilityActionName: Light Tire
+    heroAbilitydescription: 30% chance to tire the target.
+    hitChance: 0.3
+    actionType: 3
+    powerType: 0
     power1: 0
     power2: 0
-    powerFormula: TARGET_MAX_HP / 5
-    affliction: {fileID: 0}
+    powerFormula: 
+    affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 00000000010000000200000003000000040000000500000006000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 5
-    afflictionType: 5
-  - heroAbilityActionId: 9
-    heroAbilityActionName: Sharp Strike
-    heroAbilitydescription: Adds 10 to attack for damage.
-    hitChance: 1
-    actionType: 0
-    powerType: 2
-    power1: 0
-    power2: 0
-    powerFormula: CASTER_ATTACK + 10
-    affliction: {fileID: 0}
-    afflictionsDictionary:
-      keys: 000000000100000002000000
-      values:
-      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
-      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
     heroAbilityActionTargetType: 2
-    afflictionType: 5
+    afflictionType: 2
+  - heroAbilityActionId: 17
+    heroAbilityActionName: Moderate Tire
+    heroAbilitydescription: 60% chance to tire the target.
+    hitChance: 0.6
+    actionType: 3
+    powerType: 0
+    power1: 0
+    power2: 0
+    powerFormula: 
+    affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    afflictionsDictionary:
+      keys: 00000000010000000200000003000000040000000500000006000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    heroAbilityActionTargetType: 2
+    afflictionType: 2
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1322074528313358, guid: fdb3d4eac55272d4e8646efeafef969e, type: 3}
   affliction: {fileID: 0}
-  afflictionsDictionary:
-    keys: 
-    values: []

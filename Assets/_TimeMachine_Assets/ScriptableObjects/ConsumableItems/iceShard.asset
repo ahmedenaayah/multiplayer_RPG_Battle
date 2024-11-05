@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
   m_Name: iceShard
   m_EditorClassIdentifier: 
-  itemName: Ice Shard
-  itemNickName: Speed Spike
-  price: 100
+  itemName: Thundercloud
+  itemNickName: Cloud
+  price: 800
   available: 0
   itemData: {fileID: 11400000, guid: 9d166a27f306a43d6914e165950feac5, type: 2}
   itemClass: Pyromancer
-  itemClasses: 0200000001000000
+  itemClasses: 01000000
   itemType: Consumable
   itemIcon: {fileID: 21300000, guid: 6a274bd37b22e3e41971d37fe6f603a8, type: 3}
   healthBoost: 0
@@ -34,9 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 17
-  description: Speeds up all allies by removing slowness, ensuring swifter actions
-    in battle.
-  itemDescriptionForBattle: 'Heals all heroes for 33% of Max Health.
+  description: Heals and confuses enemies.
+  itemDescriptionForBattle: 'Fully restores target''s HP.
+
+    Guaranteed chance
+    to tire the target.
 
 '
   specialPowers: 
@@ -54,31 +56,52 @@ MonoBehaviour:
   power2: 0
   powerFormula: 
   hitChance: 1
-  itemActionTargetType: 2
-  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 32
-    heroAbilityActionName: Devastating Strike
-    heroAbilitydescription: Increases attack by 50 for damage.
+  - heroAbilityActionId: 11
+    heroAbilityActionName: Complete Heal
+    heroAbilitydescription: Fully restores target's HP.
     hitChance: 1
-    actionType: 0
+    actionType: 1
     powerType: 2
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK + 50
+    powerFormula: TARGET_MAX_HP
     affliction: {fileID: 0}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 00000000010000000200000003000000040000000500000006000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    heroAbilityActionTargetType: 5
+    afflictionType: 9
+  - heroAbilityActionId: 18
+    heroAbilityActionName: Strong Tire
+    heroAbilitydescription: Guaranteed chance to tire the target.
+    hitChance: 1
+    actionType: 3
+    powerType: 0
+    power1: 0
+    power2: 0
+    powerFormula: 
+    affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    afflictionsDictionary:
+      keys: 00000000010000000200000003000000040000000500000006000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
     heroAbilityActionTargetType: 2
-    afflictionType: 5
+    afflictionType: 2
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1746672929845058, guid: cd1818ce99cdc194c981c04a464d749d, type: 3}
   affliction: {fileID: 0}
-  afflictionsDictionary:
-    keys: 
-    values: []

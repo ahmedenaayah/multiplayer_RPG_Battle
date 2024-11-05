@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: ChaosCloud
   m_EditorClassIdentifier: 
-  displayName: Exhaustion Hex
-  description: 'Deals a third of attack damage.
+  displayName: Heroic Boost
+  description: 'Restores 80% of target''s max HP.
 
-    Heals all heroes for 33% of
-    Max Health.
+    Removes tiredness, restoring
+    energy to ally.
 
 '
   abilityType: 0
@@ -38,9 +38,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
-  validTargets: 3
+  validTargets: 5
   isTargetable: 1
   validTargetGroups: 1
   validTargetStates: 0
@@ -48,7 +48,7 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 0
+  - action: 1
     powerType: 2
     specialType: 0
     stat: {fileID: 0}
@@ -61,39 +61,39 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK / 3
+    powerFormula: TARGET_MAX_HP * 0.8
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 8
+    abilityActionTargetType: 5
     stages: 0
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
-    useDefaultActionDelay: 0
-  - action: 1
-    powerType: 2
+    useDefaultActionDelay: 1
+  - action: 4
+    powerType: 0
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 0}
+    affliction: {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
     isChildEffect: 0
-    duration: 0.375
+    duration: 0.25
     normalizedProcessTime: 1
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: TARGET_MAX_HP / 3
+    powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 7
+    abilityActionTargetType: 5
     stages: 0
     targetType: 0
-    hasDifferentTargets: 1
+    hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 1
   animation:
@@ -126,7 +126,7 @@ MonoBehaviour:
     volume: 1
     delay: 0
   item_Id: 29
-  itemIcon: {fileID: 21300000, guid: ccf0b7275f23645b0b1b89d54c397f14, type: 3}
+  itemIcon: {fileID: 21300000, guid: d80e2a11ce6888c48a907f4ff18c7699, type: 3}
   increaseIg: 0
   reviveHero: 0
   halfReviveHero: 0

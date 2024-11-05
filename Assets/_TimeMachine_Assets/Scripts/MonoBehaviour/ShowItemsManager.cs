@@ -30,10 +30,13 @@ public class ShowItemsManager : MonoBehaviour
     [SerializeField] private int consumbaleItemID;
     [SerializeField] private int consumableItemPrice;
 
+    private StatEnhancerItem item;
+
     private MainMenu_UI_Manager mainMenuManager;
 
-    public void SetStatItem(int itemID,string itemName, Sprite itemImage, int price)
+    public void SetStatItem(StatEnhancerItem item, int itemID,string itemName, Sprite itemImage, int price)
     {
+        this.item = item;   
         statItemID = itemID;
         statItemImage.sprite = itemImage;
         statItemPrice = price;
@@ -53,6 +56,17 @@ public class ShowItemsManager : MonoBehaviour
         SetStatItemPurchaseStatus();
 
         HomeSceneManager.Instance.showStatsItemsManagers.Add(this);
+
+        CheckPurchaseStatus();
+    }
+    private void CheckPurchaseStatus()
+    {
+        var currentAmount = PlayerPrefsConfiguration.GetStatItemPurchaseCount(statItemID);
+        if (currentAmount > 5)
+        {
+            statItemPurchaseButton.gameObject.SetActive(false);
+            statItemGetFreeButton.gameObject.SetActive(false);
+        }
     }
     public void SetStatItemPurchaseStatus()
     {
@@ -113,6 +127,13 @@ public class ShowItemsManager : MonoBehaviour
         PlayerPrefsConfiguration.SetStatItemAmount(statItemID, itemAmount);
 
         SetStatItemAmount();
+
+        var itemPurchaseCount = PlayerPrefsConfiguration.GetStatItemPurchaseCount(statItemID);
+        itemPurchaseCount++;
+        PlayerPrefsConfiguration.SetStatItemPurchaseCount(statItemID, itemPurchaseCount); 
+        CheckPurchaseStatus();
+
+        StatEnhancersItemsManager.onStatUpdates.Invoke(item);
     }
 
 
@@ -140,7 +161,8 @@ public class ShowItemsManager : MonoBehaviour
         SetConsumableItemPurchaseStatus();
 
         HomeSceneManager.Instance.showItemsManagers.Add(this);
-    }
+     }
+   
     public void SetConsumableItemPurchaseStatus()
     {
         var coins = PlayerPrefsConfiguration.GetCoins(PlayerPrefsConfiguration.currentPlayerId);
@@ -201,6 +223,6 @@ public class ShowItemsManager : MonoBehaviour
         itemAmount++;
         PlayerPrefsConfiguration.SetConsumableItemAmount(consumbaleItemID,itemAmount);
 
-        SetConsumbaleItemAmount();
+        SetConsumbaleItemAmount(); 
     }
 }

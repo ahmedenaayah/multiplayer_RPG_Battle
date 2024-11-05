@@ -1,37 +1,26 @@
 consumable_item_action_id,consumable_item_action_name,consumable_item_action_type,consumable_item_value_type,consumable_item_value,infliction_chances_percentage,target_type,short_description
-1,Simple Strike,DAMAGE,Formula,CASTER_ATTACK,100,RANDOM_ENEMY,Deals attack damage.
-2,Basic Heal,HEAL,Formula,TARGET_MAX_HP / 10,100,SELECTED_HERO,Heals hero for 10% of Max Health.
-3,Minor Slow,SLOWNESS_STATUS_EFFECT,Formula,CASTER_SPEED / 2,100,RANDOM_ENEMY,Reduces enemy speed by half of caster's speed.
-4,Light Poison,DAMAGE,Formula,CASTER_ATTACK / 4,100,RANDOM_ENEMY,Deals a quarter of attack damage.
-5,Faint Armor,HEAL,Formula,CASTER_DEFENSE,100,SELECTED_HERO,Heals for an amount equal to caster's defense.
-6,Spark Clarity,REMOVE_CONFUSION_STATUS_EFFECT,Constant,0,100,SELECTED_HERO,Removes confusion from one hero.
-7,Refresh Zephyr Brew,REMOVE_SLOWNESS_STATUS_EFFECT,Constant,0,100,ALL_HEROES_IN_BATTLE,Removes slowness from all heroes.
-8,Quick Heal,HEAL,Formula,TARGET_MAX_HP / 5,100,SELECTED_HERO,Heals hero for 20% of Max Health.
-9,Sharp Strike,DAMAGE,Formula,CASTER_ATTACK + 10,100,RANDOM_ENEMY,Adds 10 to attack for damage.
-10,Mild Poison,DAMAGE,Formula,CASTER_ATTACK / 5,100,ALL_VILLAINS_IN_BATTLE,Deals a fifth of attack damage.
-11,Soothing Light,HEAL,Formula,TARGET_MAX_HP / 4,100,SELECTED_HERO,Heals hero for 25% of Max Health.
-12,Vigor Strike,DAMAGE,Formula,CASTER_ATTACK * 1.25,100,RANDOM_ENEMY,Deals 1.25 times attack damage.
-13,Cleansing Aura,REMOVE_CONFUSION_STATUS_EFFECT,Constant,0,100,ALL_HEROES_IN_BATTLE,Clears confusion for all heroes.
-14,Energizing Brew,HEAL,Formula,CASTER_ATTACK,100,ALL_HEROES_IN_BATTLE,Heals for an amount equal to caster's attack.
-15,Debilitating Fog,SLOWNESS_STATUS_EFFECT,Formula,CASTER_SPEED / 1.5,100,ALL_VILLAINS_IN_BATTLE,Reduces enemy speed to two-thirds of caster's speed.
-16,Moderate Poison,DAMAGE,Formula,CASTER_ATTACK / 3,100,ALL_VILLAINS_IN_BATTLE,Deals a third of attack damage.
-17,Healing Wave,HEAL,Formula,TARGET_MAX_HP / 3,100,ALL_HEROES_IN_BATTLE,Heals all heroes for 33% of Max Health.
-18,Strong Strike,DAMAGE,Formula,CASTER_ATTACK + 20,100,RANDOM_ENEMY,Increases attack by 20 for damage.
-19,Vital Spark,REMOVE_TIREDNESS_STATUS_EFFECT,Constant,0,100,ALL_HEROES_IN_BATTLE,Eliminates tiredness from all heroes.
-20,Double Attack,DAMAGE,Formula,CASTER_ATTACK * 2,100,SELECTED_VILLAIN,Deals double attack as damage.
-21,Radiant Shield,HEAL,Formula,CASTER_DEFENSE * 1.5,100,ALL_HEROES_IN_BATTLE,Heals for 1.5 times defense.
-22,Intense Poison,DAMAGE,Formula,CASTER_ATTACK / 2,100,ALL_VILLAINS_IN_BATTLE,Deals half of attack damage.
-23,Storm Burst,DAMAGE,Formula,CASTER_ATTACK * 1.75,100,ALL_VILLAINS_IN_BATTLE,Deals 1.75 times attack as damage.
-24,Lunar Mend,HEAL,Formula,TARGET_MAX_HP / 2,100,SELECTED_HERO,Heals hero for half of their Max Health.
-25,Major Slow,SLOWNESS_STATUS_EFFECT,Formula,CASTER_SPEED,100,ALL_VILLAINS_IN_BATTLE,Reduces all enemy speeds to caster's speed.
-26,Full Restore,HEAL,Formula,TARGET_MAX_HP,100,SELECTED_HERO,Fully restores hero's Max Health.
-27,Power Strike,DAMAGE,Formula,CASTER_ATTACK + 30,100,RANDOM_ENEMY,Adds 30 to attack for damage.
-28,Ultimate Poison,DAMAGE,Formula,CASTER_ATTACK,100,ALL_VILLAINS_IN_BATTLE,Deals full attack damage.
-29,Massive Heal,HEAL,Formula,TARGET_MAX_HP / 1.5,100,ALL_HEROES_IN_BATTLE,Heals all heroes for two-thirds of Max Health.
-30,Final Blow,DAMAGE,Formula,CASTER_ATTACK * 2.5,100,SELECTED_VILLAIN,Deals 2.5 times attack as damage.
-31,Grand Shield,HEAL,Formula,CASTER_DEFENSE * 2,100,ALL_HEROES_IN_BATTLE,Heals for twice defense.
-32,Devastating Strike,DAMAGE,Formula,CASTER_ATTACK + 50,100,RANDOM_ENEMY,Increases attack by 50 for damage.
-33,Time Freeze,SLOWNESS_STATUS_EFFECT,Formula,CASTER_SPEED * 2,100,ALL_VILLAINS_IN_BATTLE,Halves enemy action speed.
-34,Ultimate Restore,HEAL,Formula,TARGET_MAX_HP * 1.5,100,SELECTED_HERO,Heals hero for 150% of their Max Health.
-35,Cataclysmic Burst,DAMAGE,Formula,"MIN(CASTER_ATTACK * 3, 200)",100,ALL_VILLAINS_IN_BATTLE,"Deals 3 times attack, up to 200."
-36,Cataclysmic Burst,DAMAGE,Formula,"MIN(CASTER_ATTACK * 3, 200)",100,ALL_VILLAINS_IN_BATTLE,"Deals 3 times attack, up to 200."
+1,Weak Strike,DAMAGE,Formula,CASTER_ATTACK * 0.3,100,RANDOM_ENEMY,Deals 30% of caster's attack power to a random enemy.
+2,Half Power Blow,DAMAGE,Formula,CASTER_ATTACK * 0.5,100,RANDOM_ENEMY,Deals 50% of caster's attack power.
+3,Strong Hit,DAMAGE,Formula,CASTER_ATTACK * 0.8,100,RANDOM_ENEMY,Hits the enemy with 80% attack power.
+4,Full Power Strike,DAMAGE,Formula,CASTER_ATTACK,100,RANDOM_ENEMY,Deals a full-power strike at 100% attack.
+5,Mighty Blow,DAMAGE,Formula,CASTER_ATTACK * 1.2,100,RANDOM_ENEMY,Powerful hit with 120% of caster's attack.
+6,Fierce Smash,DAMAGE,Formula,CASTER_ATTACK * 1.5,100,RANDOM_ENEMY,Delivers a fierce blow with 150% power.
+7,Ultimate Strike,DAMAGE,Formula,CASTER_ATTACK * 2.0,100,RANDOM_ENEMY,Unleashes maximum attack power at 200%.
+8,Small Heal,HEAL,Formula,TARGET_MAX_HP * 0.3,100,SELECTED_HERO,Restores 30% of target's max HP.
+9,Moderate Heal,HEAL,Formula,TARGET_MAX_HP * 0.5,100,SELECTED_HERO,Restores 50% of target's max HP.
+10,Major Heal,HEAL,Formula,TARGET_MAX_HP * 0.8,100,SELECTED_HERO,Restores 80% of target's max HP.
+11,Complete Heal,HEAL,Formula,TARGET_MAX_HP,100,SELECTED_HERO,Fully restores target's HP.
+12,Light Confuse,CONFUSION_STATUS_EFFECT,Constant,0,30,RANDOM_ENEMY,30% chance to confuse the target.
+13,Moderate Confuse,CONFUSION_STATUS_EFFECT,Constant,0,60,RANDOM_ENEMY,60% chance to confuse the target.
+14,Strong Confuse,CONFUSION_STATUS_EFFECT,Constant,0,100,RANDOM_ENEMY,Guaranteed chance to confuse the target.
+15,Clear Confusion,REMOVE_CONFUSION_STATUS_EFFECT,Constant,0,100,SELECTED_HERO,Removes confusion from an ally.
+16,Light Tire,TIREDNESS_STATUS_EFFECT,Constant,0,30,RANDOM_ENEMY,30% chance to tire the target.
+17,Moderate Tire,TIREDNESS_STATUS_EFFECT,Constant,0,60,RANDOM_ENEMY,60% chance to tire the target.
+18,Strong Tire,TIREDNESS_STATUS_EFFECT,Constant,0,100,RANDOM_ENEMY,Guaranteed chance to tire the target.
+19,Restore Energy,REMOVE_TIREDNESS_STATUS_EFFECT,Constant,0,100,SELECTED_HERO,"Removes tiredness, restoring energy to ally."
+20,Blazing Barrage,DAMAGE,Formula,CASTER_ATTACK * 0.5,100,ALL_VILLAINS_IN_BATTLE,Deals moderate fire damage to all enemies.
+21,Confusion Wave,CONFUSION_STATUS_EFFECT,Constant,0,80,ALL_VILLAINS_IN_BATTLE,80% chance to confuse all enemies.
+22,Weaken All,TIREDNESS_STATUS_EFFECT,Constant,0,70,ALL_VILLAINS_IN_BATTLE,Reduces stamina for all enemies with a 70% chance.
+23,Group Heal,HEAL,Formula,TARGET_MAX_HP / 5,100,ALL_HEROES_IN_BATTLE,Heals all allies by 20% of their max HP.
+24,Energy Replenish,REMOVE_TIREDNESS_STATUS_EFFECT,Constant,0,100,ALL_HEROES_IN_BATTLE,Removes tiredness from all allies.
+25,Revitalizing Aura,REMOVE_CONFUSION_STATUS_EFFECT,Constant,0,100,ALL_HEROES_IN_BATTLE,Clears confusion from all allies.

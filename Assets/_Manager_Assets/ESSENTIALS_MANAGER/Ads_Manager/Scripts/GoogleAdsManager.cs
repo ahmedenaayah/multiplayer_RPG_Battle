@@ -14,6 +14,7 @@ using System;
 public class GoogleAdsManager : MonoBehaviour
 {
     [SerializeField] private GoogleAdsData googleAdsData;
+    [SerializeField] private GameObject audiosHolder;
 
     private Ads_UI_Manager adsUIManager;
     private BannerViewController bannerView;
@@ -24,7 +25,9 @@ public class GoogleAdsManager : MonoBehaviour
     private bool canShowGamePlayAds;
     private AdPosition bannerAdPosition;
 
+
     public static GoogleAdsManager Instance { get; private set; }
+
 
     public enum AdsType
     {
@@ -62,19 +65,15 @@ public class GoogleAdsManager : MonoBehaviour
         });
 
         canShowGamePlayAds = CheckCanShowGamePlayAds();
-    }
-
-    public void SetAudiosHolder(GameObject obj)
-    {
-        adsUIManager.audiosHolder = obj;
-    }
-
+    } 
+    
     /// <summary>
     /// Loads the ad controllers and initializes ad status listeners.
     /// </summary>
     private void LoadAds()
     {
         adsUIManager = new Ads_UI_Manager();
+        adsUIManager.audiosHolder = audiosHolder;
 
         var adsID = googleAdsData.GetAdsIds();
         bannerAdPosition = googleAdsData.GetBannerAdPosition();
@@ -87,6 +86,8 @@ public class GoogleAdsManager : MonoBehaviour
         }
         rewardBasedVideo = new RewardedAdController(adsID[2]);
         rewardBasedVideo.adStatus.AddListener(adsUIManager.OnAdsOpenedClosed);
+
+
 
         JCBridge.OnRemoveAds += DestroyBannerAd;
     }

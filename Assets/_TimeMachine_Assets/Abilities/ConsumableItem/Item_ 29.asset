@@ -12,10 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: Item_ 29
   m_EditorClassIdentifier: 
-  displayName: Shadow Clone
-  description: 'Heals hero for 25% of Max Health.
-
-    Deals 1.25 times attack damage.
+  displayName: Healing Brew
+  description: 'Restores 80% of target''s max HP.
 
 '
   abilityType: 0
@@ -60,36 +58,12 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: TARGET_MAX_HP / 4
+    powerFormula: TARGET_MAX_HP * 0.8
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
     abilityActionTargetType: 5
-    stages: 0
-    targetType: 0
-    hasDifferentTargets: 0
-    specialHealTargets: 0
-    useDefaultActionDelay: 1
-  - action: 0
-    powerType: 2
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 0}
-    isChildEffect: 0
-    duration: 0.25
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 0
-    power2: 0
-    powerFormula: CASTER_ATTACK * 1.25
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 2
     stages: 0
     targetType: 0
     hasDifferentTargets: 0

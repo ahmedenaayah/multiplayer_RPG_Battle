@@ -20,6 +20,8 @@ namespace Ares.Examples
     /// </summary>
     public class BattleManager2D : MonoBehaviour
     {
+
+
         public static bool IsFinalBattle;
 
         public bool playTutorialBattle = false;
@@ -89,6 +91,10 @@ namespace Ares.Examples
 
         [SerializeField] private List<ItemProfile> itemButtons;
         [SerializeField] private TargetButton[] targetButtons;
+
+        [SerializeField] private RawImage itemsActionRawImage;
+        [SerializeField] private RawImage swapActionRawImage;
+
         [SerializeField] private Button swapButton;
         [SerializeField] private Button itemButton;
         [SerializeField] private Button backButton;
@@ -367,7 +373,7 @@ namespace Ares.Examples
         }
 
         public void ActorInfoButtonListner_Hero(Character hero)
-        {
+        { 
             actorInfoCard.SetHeroData(hero);
 
             actorInfoCardMask.gameObject.SetActive(true);
@@ -1141,7 +1147,7 @@ namespace Ares.Examples
 
             itemButton.interactable = items.Length > 0;
 
-
+            if (itemsActionRawImage) itemsActionRawImage.color = itemButton.interactable ? Color.white : new Color(1f, 1f, 1f, 0.3f); // Reduces alpha to 30%
             gestureItemButton.onClick.RemoveAllListeners();// commented on sept 19           
 
             gestureItemButton.onClick.AddListener(() =>
@@ -1196,6 +1202,7 @@ namespace Ares.Examples
 
             swapButton.interactable = GetSwapHeroSelectionStatus();
 
+           if(swapActionRawImage) swapActionRawImage.color = swapButton.interactable ? Color.white : new Color(1f, 1f, 1f, 0.3f); // Reduces alpha to 30%
 
 
             gestureSwapButton.onClick.RemoveAllListeners();
@@ -1576,15 +1583,20 @@ namespace Ares.Examples
                 if (isApplicableOnActor)
                 {
                     var item = items[i].Item;
+                    if (!PlayerPrefsConfiguration.HasConsumableItemUnlocked(item.Data.item_Id))
+                    {
+                        continue;
+                    }
+
                     var itemCard = Instantiate(itemButtonPrefab, itemButtonParent).GetComponent<ItemProfile>();
                     itemCard.ItemClass = actor.Hero.actor_Type;
 
                     itemCard.SetItemButtonData(items[i].Item.Data, items[i]);
                     itemCard.consumableItemEffectManager.InitReferences(item.Data.LaunchEffect);
 
-                    itemCard.itemButton.interactable = items[i].GetFilteredAmount(Inventory.Filter.ExcludePending) > 0;
+                    //itemCard.itemButton.interactable = items[i].GetFilteredAmount(Inventory.Filter.ExcludePending) > 0;
                     itemCard.itemButton.onClick.RemoveAllListeners();
-                    Debug.Log(" actor.Hero.actor_Type=" + actor.Hero.actor_Type);
+                  //  Debug.Log(" actor.Hero.actor_Type=" + actor.Hero.actor_Type);
                     var itemProfile = itemCard;
                     itemCard.itemButton.onClick.AddListener(() =>
                     {
@@ -1595,23 +1607,7 @@ namespace Ares.Examples
                     });
 
                     var itemValidTargets = CheckItemValidTargets(item);
-                    //print(i + "   " + !itemValidTargets + " checker item valid targets");
-                    //itemCard.noValidTarget.SetActive(!itemValidTargets);
-
-                    //if (!itemCard.noValidTarget.activeSelf)
-                    //{
-                    //    itemCard.noValidTarget.SetActive(!itemCard.itemButton.interactable);
-                    //}
-
-                    //itemCard.itemButton.interactable = !itemCard.noValidTarget.activeSelf;
-
-
-                    var itemAmount = PlayerPrefsConfiguration.GetConsumableItemAmount(item.Data.item_Id);
-                    if (itemAmount <= 0)
-                    {
-                        //itemCard.noValidTarget.SetActive(true);
-                        itemCard.itemButton.interactable = false;
-                    }
+                 
                     itemButtons.Add(itemCard);
                 }
             }
@@ -1696,7 +1692,6 @@ namespace Ares.Examples
                 {
                     //if (target.villain)
                     {
-                        print("damge item target");
                         return true;
                         //	Debug.LogError(target.DisplayName + " not valid for item action");
 
@@ -2497,7 +2492,6 @@ namespace Ares.Examples
                     if (c.heroId == heroID)
                     {
                         heroCharacterData = c;
-                        Debug.Log("" + heroCharacterData.characterName);
                     }
                 }
             //}
@@ -2783,6 +2777,10 @@ namespace Ares.Examples
         /// </remarks>
         public bool CanSpawnBossMiniVillain()
         {
+            if(IsFinalBattle)
+            {
+                return false;
+            }
             Actor bossActor = bossParent.GetComponent<ActorComponentHolder>().actor;
 
             float healthPercentage = (float)((float)bossActor.HP / (float)bossActor.MaxHP);
@@ -2795,8 +2793,7 @@ namespace Ares.Examples
             //Debug.LogError(healthPercentage + "  Boss Healt ");
 
             var spawnPercentage = bossActor.actorComponentHolder.GetMinionSpawnChance();
-            Debug.Log("current minion chance  " + spawnPercentage);
-            if (spawnPercentage != -1)
+             if (spawnPercentage != -1)
             {
                 if (healthPercentage < spawnPercentage)
                 {
@@ -3584,10 +3581,14 @@ namespace Ares.Examples
             int heroLevel = PlayerPrefsConfiguration.GetHeroUpgradeLevel(PlayerPrefsConfiguration.currentPlayerId, heroID);
             int current_xp = PlayerPrefsConfiguration.GetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID);
             int next_xp_threshold = PlayerPrefsConfiguration.GetNextXpThresholdOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID);
-
+            if (current_xp > 10)
+            {
+                return;
+            }
             current_xp += xpIncrease; // Add the XP increase to the current total XP
             PlayerPrefsConfiguration.SetCurrentXpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroID, current_xp); // Update the total XP in PlayerPrefs
 
+           
             while (current_xp >= next_xp_threshold)
             {
                 heroLevel++; // Increment level
@@ -3952,8 +3953,11 @@ namespace Ares.Examples
                 int index = random.Next(numbers.Count);
                 if (!selectedIndices.Contains(index))
                 {
-                    uniqueNumbers.Add(numbers[index]);
-                    selectedIndices.Add(index);
+                    if (index!=33) //Excluding Final Boss from normal battles
+                    {
+                        uniqueNumbers.Add(numbers[index]);
+                        selectedIndices.Add(index);
+                    }
                 }
             }
 
@@ -3962,7 +3966,6 @@ namespace Ares.Examples
         private void OnDestroy()
         {
             IsFinalBattle = false;
-            print("battle destroy");
         }
     }
 

@@ -5,6 +5,11 @@ using System.Collections;
 
 public class StoryManager : MonoBehaviour
 {
+    [SerializeField] private AudioClip introRoar;
+    [SerializeField] private AudioClip fromWindowRoar;
+    [SerializeField] private AudioClip warRoar;
+    [SerializeField] private AudioClip beatRoar;
+
     [SerializeField] private RawImage battleFadeRawImage;
 
     [SerializeField] private Button attackButton;
@@ -49,10 +54,14 @@ public class StoryManager : MonoBehaviour
 
     private int currentSegment = 0;
 
+    private AudioSource roarAudioSource;
+
     void Start()
     {
-
-        AudioManager.Instance.StopMusic();
+        roarAudioSource = gameObject.AddComponent<AudioSource>();
+        roarAudioSource.loop = false;
+        roarAudioSource.playOnAwake = false;
+     if (AudioManager.Instance)   AudioManager.Instance.StopMusic();
 
         skipButton.onClick.RemoveAllListeners();
         skipButton.onClick.AddListener(SkipSequence);
@@ -131,17 +140,39 @@ public class StoryManager : MonoBehaviour
                     "onupdate", "UpdateImageAlpha"
                 ));
             }
-
-            // Apply special effects for specific segments (e.g., shake for "City in Chaos")
-            if (segment.shake) // Example effect for the City in Chaos segment
+            if (segment.shake)
             {
                 iTween.ShakePosition(sequenceRawImage.gameObject, iTween.Hash(
+                  "amount", new Vector3(1.2f, 1.2f, 0),
+                  "time", 0.9f
+              ));
+                iTween.ShakePosition(sequenceRawImage.gameObject, iTween.Hash(
                     "amount", new Vector3(3.5f, 3.5f, 0),
-                    "time", 5f
+                    "time", 6f,
+                    "delay",0.9f
                 ));
-
-                yield return new WaitForSeconds(0.5f);
+                iTween.ShakePosition(sequenceRawImage.gameObject, iTween.Hash(
+                  "amount", new Vector3(1f, 1f, 0),
+                  "time", 10f,
+                  "delay", 6f
+              ));
             }
+            if (currentSegment==2)
+            {
+                roarAudioSource.clip = introRoar;
+                roarAudioSource.Play();
+                yield return new WaitForSeconds(roarAudioSource.clip.length);
+
+                
+            }
+           else if (currentSegment == 3)
+            {
+                roarAudioSource.Stop();
+                roarAudioSource.clip = fromWindowRoar;
+                roarAudioSource.Play();
+            }
+           
+         
 
             if (segment.text.Length > 0)
             {
@@ -278,7 +309,6 @@ public class StoryManager : MonoBehaviour
          SceneLoader.Instance.LoadScene(Strings.MAIN_SCENE); 
     }
 
-
     private IEnumerator PlayBattleSequence(StorySegment currentStorySegment)
     {
         skipTextObject.gameObject.SetActive(false);
@@ -287,16 +317,14 @@ public class StoryManager : MonoBehaviour
         finalBattleViewParent.SetActive(true);
         playerBossParent.SetActive(true);
 
-        BattleFadeEffect(false, 0.7f);
-
-      
-
+        BattleFadeEffect(false, 0.7f); 
         yield return new WaitForSeconds(0.3f);
 
         StartCoroutine(BossRoar());
         yield return new WaitForSeconds(0.2f);
         battleFadeRawImage.gameObject.SetActive(false);
-       
+
+        yield return new WaitForSeconds(5.5f);
 
         if (currentStorySegment.text.Length > 0)
         {
@@ -320,6 +348,7 @@ public class StoryManager : MonoBehaviour
 
        // finalBattleStoryTextParent.SetActive(false);
         attackButton.gameObject.SetActive(true);
+
         iTween.ScaleTo(attackButton.gameObject, iTween.Hash(
     "scale", Vector3.one * 1.07f, // Slightly larger scale for highlight
     "time", 0.5f,
@@ -329,10 +358,14 @@ public class StoryManager : MonoBehaviour
     }
     private IEnumerator BossRoar()
     {
+        roarAudioSource.Stop();
         yield return new WaitForSeconds(0.5f);
-
-        // Trigger the boss roar animation
+      
         bossAnimator.SetTrigger("LevelUpgrade");
+        yield return new WaitForSeconds(0.23f);
+        
+        roarAudioSource.clip = warRoar;
+        roarAudioSource.Play();
         yield return new WaitForSeconds(1.2f);
         // Shake each object
         foreach (var s in shakeObjects)
@@ -379,6 +412,10 @@ public class StoryManager : MonoBehaviour
      
     private IEnumerator ContinueToStory()
     {
+        roarAudioSource.Stop();
+        roarAudioSource.clip = beatRoar;
+        roarAudioSource.Play();
+
         finalBattleStoryTextParent.SetActive(false);
         attackButton.gameObject.SetActive(false);
         bossAnimator.SetFloat("AttackSpeed",0.1f);
@@ -405,7 +442,7 @@ public class StoryManager : MonoBehaviour
         }
 
         BattleFadeEffect(true, 1f);
-        //yield return new WaitForSeconds(0.4f);
+        yield return new WaitForSeconds(0.4f);
         StartCoroutine(PlayStorySequence(true));
       
         yield return new WaitForSeconds(1.2f);

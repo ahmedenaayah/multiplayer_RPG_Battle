@@ -12,15 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: Item_ 9
   m_EditorClassIdentifier: 
-  displayName: Flaming Spear
-  description: 'Eliminates tiredness from all heroes.
+  displayName: Ultimate Blast
+  description: 'Delivers a fierce blow with 150% power.
 
-    Heals for 1.5 times defense.
+    Removes confusion from
+    an ally.
 
 '
   abilityType: 0
   useDefaultActionDelay: 0
-  hasRandomTarget: 0
+  hasRandomTarget: 1
   specialHealTargets: 0
   baseDuration: 0
   preparation:
@@ -37,9 +38,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
-  validTargets: 2
+  validTargets: 3
   isTargetable: 1
   validTargetGroups: 1
   validTargetStates: 0
@@ -47,13 +48,37 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
+  - action: 0
+    powerType: 2
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 0}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 1
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_ATTACK * 1.5
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 2
+    stages: 0
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 0
   - action: 4
     powerType: 0
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+    affliction: {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
     isChildEffect: 0
     duration: 0.25
     normalizedProcessTime: 1
@@ -65,34 +90,10 @@ MonoBehaviour:
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 7
+    abilityActionTargetType: 5
     stages: 0
     targetType: 0
     hasDifferentTargets: 0
-    specialHealTargets: 0
-    useDefaultActionDelay: 1
-  - action: 1
-    powerType: 2
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 0}
-    isChildEffect: 0
-    duration: 0.375
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 0
-    power2: 0
-    powerFormula: CASTER_DEFENSE * 1.5
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 7
-    stages: 0
-    targetType: 0
-    hasDifferentTargets: 1
     specialHealTargets: 0
     useDefaultActionDelay: 1
   animation:

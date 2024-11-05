@@ -12,11 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: Item_ 5
   m_EditorClassIdentifier: 
-  displayName: Explosive Pie
-  description: 'Adds 10 to attack for damage.
+  displayName: Blazing Smash
+  description: 'Deals 50% of caster''s attack power.
 
-    Reduces enemy speed to two-thirds
-    of caster''s speed.
+    30% chance to tire the
+    target.
 
 '
   abilityType: 0
@@ -61,7 +61,7 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK + 10
+    powerFormula: CASTER_ATTACK * 0.5
     special1: 0
     special2: 0
     specialFormula: 
@@ -73,28 +73,28 @@ MonoBehaviour:
     specialHealTargets: 0
     useDefaultActionDelay: 0
   - action: 3
-    powerType: 2
+    powerType: 0
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+    affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
     isChildEffect: 0
-    duration: 0.375
+    duration: 0.25
     normalizedProcessTime: 1
-    chance: 1
+    chance: 0.3
     power1: 0
     power2: 0
-    powerFormula: CASTER_SPEED / 1.5
+    powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 8
+    abilityActionTargetType: 2
     stages: 0
     targetType: 0
-    hasDifferentTargets: 1
-    specialHealTargets: 1
+    hasDifferentTargets: 0
+    specialHealTargets: 0
     useDefaultActionDelay: 1
   animation:
     enabled: 0

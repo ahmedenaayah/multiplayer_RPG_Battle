@@ -12,13 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: Item_ 1
   m_EditorClassIdentifier: 
-  displayName: Acid Spray
-  description: 'Deals attack damage.
-
-    Reduces enemy speed by half of caster''s
-    speed.
-
-    Removes slowness from all heroes.
+  displayName: Light Strike
+  description: 'Deals 30% of caster''s attack power to a random enemy.
 
 '
   abilityType: 0
@@ -44,7 +39,7 @@ MonoBehaviour:
   numberOfTargets: 1
   validTargets: 3
   isTargetable: 1
-  validTargetGroups: 0
+  validTargetGroups: 1
   validTargetStates: 0
   validTargetParticipants: 0
   turnTowardsTarget: 0
@@ -63,7 +58,7 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK
+    powerFormula: CASTER_ATTACK * 0.3
     special1: 0
     special2: 0
     specialFormula: 
@@ -74,54 +69,6 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
-  - action: 3
-    powerType: 2
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-    isChildEffect: 0
-    duration: 0.25
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 0
-    power2: 0
-    powerFormula: CASTER_SPEED / 2
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 2
-    stages: 0
-    targetType: 0
-    hasDifferentTargets: 0
-    specialHealTargets: 0
-    useDefaultActionDelay: 1
-  - action: 4
-    powerType: 0
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-    isChildEffect: 0
-    duration: 0.375
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 0
-    power2: 0
-    powerFormula: 
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 7
-    stages: 0
-    targetType: 0
-    hasDifferentTargets: 1
-    specialHealTargets: 0
-    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

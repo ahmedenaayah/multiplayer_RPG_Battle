@@ -19,6 +19,8 @@ public class LoadBattleScene : MonoBehaviour
 
     private bool mapAccomplished;
 
+    public TreasureChestSpawner treasureChestSpawner;
+
     private void Start()
     {
         player = Camera.main.GetComponent<CameraFollow>().target.gameObject.transform.parent.gameObject;
@@ -63,14 +65,13 @@ public class LoadBattleScene : MonoBehaviour
         lockUI.SetActive(true);
         unLockUI.SetActive(false);
 
-        Debug.Log("Item no. " + questItemID + " is locked");
     }
     private void OnTriggerEnter(Collider target)  // for regular battles
     {
         if (target.tag == "Animal" && questItemUnlock == false)
         {
 
-            Debug.Log("*************** Player triggered battle no. " + questItemID + " *******************");
+           // Debug.Log("*************** Player triggered battle no. " + questItemID + " *******************");
 
             if (isBossBattleItem)
             {
@@ -110,15 +111,36 @@ public class LoadBattleScene : MonoBehaviour
 
             if(PlayerPrefsConfiguration.GetCurrentWorldID() == 1 || PlayerPrefsConfiguration.GetCurrentWorldID() == 2)
             {
-                SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_1);
+                if (isBossBattleItem)
+                {
+                    treasureChestSpawner.ShowBossDescription(() => SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_1));
+                }
+                else
+                {
+                    treasureChestSpawner.ShowQuestDescription(() => SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_1));
+                }
             }
             else if (PlayerPrefsConfiguration.GetCurrentWorldID() == 3)
             {
-                SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_2);
+                if (isBossBattleItem)
+                {
+                    treasureChestSpawner.ShowBossDescription(() => SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_2));
+                }
+                else
+                {
+                    treasureChestSpawner.ShowQuestDescription(() => SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_1));
+                }
             }
             else
             {
-                SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE);
+                if (isBossBattleItem)
+                {
+                    treasureChestSpawner.ShowBossDescription(() => SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE));
+                }
+                else
+                {
+                    treasureChestSpawner.ShowQuestDescription(() => SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_1));
+                }
             }
         }
         else if (target.tag == "Animal" && questItemUnlock == true)

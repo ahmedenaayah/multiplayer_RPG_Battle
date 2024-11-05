@@ -193,7 +193,7 @@ public class ItemCard : MonoBehaviour
         }
         else
         {
-            Debug.Log("Failed to parse color.");
+           // Debug.Log("Failed to parse color.");
         }
 
 
@@ -203,7 +203,7 @@ public class ItemCard : MonoBehaviour
         }
         else
         {
-            Debug.Log("Failed to parse color.");
+           // Debug.Log("Failed to parse color.");
         }
 
 
@@ -213,7 +213,7 @@ public class ItemCard : MonoBehaviour
         }
         else
         {
-            Debug.Log("Failed to parse color.");
+          //  Debug.Log("Failed to parse color.");
         }
 
 
@@ -235,78 +235,78 @@ public class ItemCard : MonoBehaviour
         }
         else
         {
-            Debug.Log("Failed to parse color.");
+          //  Debug.Log("Failed to parse color.");
         }
-
+        
 
         if (OuterFrameOutline != null)
         {
             OuterFrameOutline.color = colorsForOuterOutlines1;
-            Debug.Log("OuterFrameOutline color set to " + colorsForOuterOutlines1);
+           // Debug.Log("OuterFrameOutline color set to " + colorsForOuterOutlines1);
         }
         else
         {
-            Debug.Log("OuterFrameOutline is null");
+           // Debug.Log("OuterFrameOutline is null");
         }
 
         if (OuterFrameOutlineOuterMost != null)
         {
             OuterFrameOutlineOuterMost.color = colorsForOuterOutlines2;
-            Debug.Log("OuterFrameOutlineOuterMost color set to " + colorsForOuterOutlines2);
+          //  Debug.Log("OuterFrameOutlineOuterMost color set to " + colorsForOuterOutlines2);
         }
         else
         {
-            Debug.Log("OuterFrameOutlineOuterMost is null");
+         //   Debug.Log("OuterFrameOutlineOuterMost is null");
         }
 
         if (itemImageOutline != null)
         {
             itemImageOutline.color = colorsForActorImageOutlines1;
-            Debug.Log("ActorImageOutline color set to " + colorsForActorImageOutlines1);
+          //  Debug.Log("ActorImageOutline color set to " + colorsForActorImageOutlines1);
         }
         else
         {
-            Debug.Log("ActorImageOutline is null");
+         //   Debug.Log("ActorImageOutline is null");
         }
 
         if (itemImageOutline1 != null)
         {
             itemImageOutline1.color = colorsForActorImageOutlines2;
-            Debug.Log("ActorImageOutline1 color set to " + colorsForActorImageOutlines2);
+          //  Debug.Log("ActorImageOutline1 color set to " + colorsForActorImageOutlines2);
         }
         else
         {
-            Debug.Log("ActorImageOutline1 is null");
+         //   Debug.Log("ActorImageOutline1 is null");
         }
 
         if (itemImageOutline2 != null)
         {
             itemImageOutline2.color = colorsForActorImageOutlines3;
-            Debug.Log("ActorImageOutline2 color set to " + colorsForActorImageOutlines3);
+          //  Debug.Log("ActorImageOutline2 color set to " + colorsForActorImageOutlines3);
         }
         else
         {
-            Debug.Log("ActorImageOutline2 is null");
+           // Debug.Log("ActorImageOutline2 is null");
         }
 
         if (itemClassOutline != null)
         {
             itemClassOutline.color = colorsForActorImageOutlines1;
-            Debug.Log("ActorClassOutline color set to " + colorsForActorImageOutlines1);
+          //  Debug.Log("ActorClassOutline color set to " + colorsForActorImageOutlines1);
         }
         else
         {
-            Debug.Log("ActorClassOutline is null");
+          //  Debug.Log("ActorClassOutline is null");
         }
 
         if (AvailabilityCountOutline1 != null)
         {
             AvailabilityCountOutline1.color = colorsForActorImageOutlines1;
-            Debug.Log("LevelOutline1 color set to " + colorsForActorImageOutlines1);
+           // Debug.Log("LevelOutline1 color set to " + colorsForActorImageOutlines1);
         }
         else
         {
-            Debug.Log("LevelOutline1 is null");
+//Debug.Log("LevelOutline1 is null");
         }
 
         // Add other outlines as necessary

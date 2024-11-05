@@ -12,11 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: Item_ 2
   m_EditorClassIdentifier: 
-  displayName: Divine Intervention
-  description: 'Deals a quarter of attack damage.
-
-    Heals hero for 20% of Max
-    Health.
+  displayName: Heavy Blow
+  description: 'Deals 50% of caster''s attack power.
 
 '
   abilityType: 0
@@ -42,7 +39,7 @@ MonoBehaviour:
   numberOfTargets: 1
   validTargets: 3
   isTargetable: 1
-  validTargetGroups: 0
+  validTargetGroups: 1
   validTargetStates: 0
   validTargetParticipants: 0
   turnTowardsTarget: 0
@@ -61,7 +58,7 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK / 4
+    powerFormula: CASTER_ATTACK * 0.5
     special1: 0
     special2: 0
     specialFormula: 
@@ -72,30 +69,6 @@ MonoBehaviour:
     hasDifferentTargets: 0
     specialHealTargets: 0
     useDefaultActionDelay: 0
-  - action: 1
-    powerType: 2
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 0}
-    isChildEffect: 0
-    duration: 0.25
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 0
-    power2: 0
-    powerFormula: TARGET_MAX_HP / 5
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 5
-    stages: 0
-    targetType: 0
-    hasDifferentTargets: 0
-    specialHealTargets: 0
-    useDefaultActionDelay: 1
   animation:
     enabled: 0
     parameterName: 

@@ -12,16 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: Item_ 12
   m_EditorClassIdentifier: 
-  displayName: Holy Light
-  description: 'Deals 1.75 times attack as damage.
+  displayName: "Champion\u2019s Brew"
+  description: 'Delivers a fierce blow with 150% power.
 
-    Heals hero for half of their
-    Max Health.
+    Fully restores target''s
+    HP.
+
+    60% chance to tire the target.
 
 '
   abilityType: 0
   useDefaultActionDelay: 0
-  hasRandomTarget: 0
+  hasRandomTarget: 1
   specialHealTargets: 0
   baseDuration: 0
   preparation:
@@ -38,11 +40,11 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
   validTargets: 3
   isTargetable: 1
-  validTargetGroups: 0
+  validTargetGroups: 1
   validTargetStates: 0
   validTargetParticipants: 0
   turnTowardsTarget: 0
@@ -61,12 +63,12 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK * 1.75
+    powerFormula: CASTER_ATTACK * 1.5
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 8
+    abilityActionTargetType: 2
     stages: 0
     targetType: 0
     hasDifferentTargets: 0
@@ -85,12 +87,36 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: TARGET_MAX_HP / 2
+    powerFormula: TARGET_MAX_HP
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
     abilityActionTargetType: 5
+    stages: 0
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 1
+  - action: 3
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 0.6
+    power1: 0
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 2
     stages: 0
     targetType: 0
     hasDifferentTargets: 0

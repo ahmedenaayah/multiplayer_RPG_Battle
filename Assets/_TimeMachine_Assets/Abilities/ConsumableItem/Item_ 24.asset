@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: Item_ 24
   m_EditorClassIdentifier: 
-  displayName: Poison Cake
-  description: 'Removes confusion from one hero.
+  displayName: Cursed Mist
+  description: '30% chance to confuse the target.
 
-    Removes slowness from all heroes.
+    Removes tiredness, restoring
+    energy to ally.
 
 '
   abilityType: 0
@@ -39,7 +40,7 @@ MonoBehaviour:
     interrupt: 0
   targetType: 0
   numberOfTargets: 1
-  validTargets: 5
+  validTargets: 3
   isTargetable: 1
   validTargetGroups: 1
   validTargetStates: 0
@@ -47,13 +48,37 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
+  - action: 3
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 0.3
+    power1: 0
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 2
+    stages: 0
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 0
   - action: 4
     powerType: 0
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+    affliction: {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
     isChildEffect: 0
     duration: 0.25
     normalizedProcessTime: 1
@@ -69,30 +94,6 @@ MonoBehaviour:
     stages: 0
     targetType: 0
     hasDifferentTargets: 0
-    specialHealTargets: 0
-    useDefaultActionDelay: 1
-  - action: 4
-    powerType: 0
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-    isChildEffect: 0
-    duration: 0.375
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 0
-    power2: 0
-    powerFormula: 
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 7
-    stages: 0
-    targetType: 0
-    hasDifferentTargets: 1
     specialHealTargets: 0
     useDefaultActionDelay: 1
   animation:

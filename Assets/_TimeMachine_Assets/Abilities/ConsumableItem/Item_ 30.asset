@@ -12,8 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: Item_ 30
   m_EditorClassIdentifier: 
-  displayName: Spicy Stew
-  description: 'Heals for an amount equal to caster''s attack.
+  displayName: Stamina Potion
+  description: '60% chance to confuse the target.
+
+    Removes confusion from an
+    ally.
 
 '
   abilityType: 0
@@ -35,9 +38,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
-  validTargets: 2
+  validTargets: 3
   isTargetable: 1
   validTargetGroups: 1
   validTargetStates: 0
@@ -45,25 +48,49 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 1
-    powerType: 2
+  - action: 3
+    powerType: 0
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 0}
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+    isChildEffect: 0
+    duration: 0.25
+    normalizedProcessTime: 1
+    chance: 0.6
+    power1: 0
+    power2: 0
+    powerFormula: 
+    special1: 0
+    special2: 0
+    specialFormula: 
+    breaksChainOnMiss: 0
+    abilityActionTargetType: 2
+    stages: 0
+    targetType: 0
+    hasDifferentTargets: 0
+    specialHealTargets: 0
+    useDefaultActionDelay: 0
+  - action: 4
+    powerType: 0
+    specialType: 0
+    stat: {fileID: 0}
+    environmentVariable: {fileID: 0}
+    environmentVariableSetType: 0
+    affliction: {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
     isChildEffect: 0
     duration: 0.25
     normalizedProcessTime: 1
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK
+    powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 7
+    abilityActionTargetType: 5
     stages: 0
     targetType: 0
     hasDifferentTargets: 0

@@ -36,16 +36,16 @@ public class ConsumableItemEffectManager : BattleDelayElement
     public void ThrowAttackEffect( )
     {
          hasActionsPerformed = false;
-
+ 
         for (var i = 0; i < actorTarget.Length; i++)
         {
-            Debug.LogError("ATTACKING  " + actorTarget[i].DisplayName);
-            SpawnAttackHitEffectProjectile.Instance.firePoint = actorTarget[i].actorComponentHolder.gameObject;
+             SpawnAttackHitEffectProjectile.Instance.firePoint = actorTarget[i].actorComponentHolder.gameObject;
 
             var hitPoint = actorTarget[i].throwAttack.effectHitPosition.gameObject;
 
             //SpawnAttackHitEffectProjectile.Instance.target = hitPoint ? hitPoint : actorTarget[i].gameObject;
             SpawnAttackHitEffectProjectile.Instance.target = hitPoint ? hitPoint.gameObject : gameObject;
+            SpawnAttackHitEffectProjectile.Instance.targetActor = actorTarget[i];
 
             SpawnAttackHitEffectProjectile.Instance.throwAttack = null;
             SpawnAttackHitEffectProjectile.Instance.consumableItemEffectManager = this;

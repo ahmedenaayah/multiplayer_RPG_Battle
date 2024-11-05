@@ -185,7 +185,10 @@ namespace Ares.Examples
 
             heroCodexPanel.gameObject.SetActive(false);
 
-            AudioManager.Instance.PlayBattleBgMusic();
+            if (AudioManager.Instance)
+            {
+                AudioManager.Instance.PlayBattleBgMusic();
+            }
         }
         
         /// <summary>Executes when the application is about to quit.</summary>

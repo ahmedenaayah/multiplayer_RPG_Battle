@@ -12,11 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: Item_ 3
   m_EditorClassIdentifier: 
-  displayName: Divine Smite
-  description: 'Heals for an amount equal to caster''s defense.
-
-    Deals 1.25 times
-    attack damage.
+  displayName: Power Brew
+  description: 'Powerful hit with 120% of caster''s attack.
 
 '
   abilityType: 0
@@ -40,38 +37,14 @@ MonoBehaviour:
     interrupt: 0
   targetType: 0
   numberOfTargets: 1
-  validTargets: 5
+  validTargets: 3
   isTargetable: 1
-  validTargetGroups: 0
+  validTargetGroups: 1
   validTargetStates: 0
   validTargetParticipants: 0
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 1
-    powerType: 2
-    specialType: 0
-    stat: {fileID: 0}
-    environmentVariable: {fileID: 0}
-    environmentVariableSetType: 0
-    affliction: {fileID: 0}
-    isChildEffect: 0
-    duration: 0.25
-    normalizedProcessTime: 1
-    chance: 1
-    power1: 0
-    power2: 0
-    powerFormula: CASTER_DEFENSE
-    special1: 0
-    special2: 0
-    specialFormula: 
-    breaksChainOnMiss: 0
-    abilityActionTargetType: 5
-    stages: 0
-    targetType: 0
-    hasDifferentTargets: 0
-    specialHealTargets: 0
-    useDefaultActionDelay: 1
   - action: 0
     powerType: 2
     specialType: 0
@@ -85,7 +58,7 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK * 1.25
+    powerFormula: CASTER_ATTACK * 1.2
     special1: 0
     special2: 0
     specialFormula: 
@@ -95,7 +68,7 @@ MonoBehaviour:
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
-    useDefaultActionDelay: 1
+    useDefaultActionDelay: 0
   animation:
     enabled: 0
     parameterName: 

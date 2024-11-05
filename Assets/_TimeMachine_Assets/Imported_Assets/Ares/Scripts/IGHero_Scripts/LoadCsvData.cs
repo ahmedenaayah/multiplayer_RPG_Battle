@@ -9,20 +9,18 @@ namespace Ares.Examples
     class CSV_column_ids_for_Hero
     {
         public const int HeroID = 0; // Hero ID
-        public const int HeroName = 1; // Hero Name
-        public const int HeroLevel = 2; // Hero Level
-        public const int XP = 3; // XP
-        public const int HP = 4; // HP
-        public const int Strength = 5; // Strength
-        public const int DefendStrength = 6; // Defend Strength
-        public const int Speed = 7; // Speed
-        public const int AbilityActionsID = 8; // Ability Actions ID
-        public const int AbilityDescription = 9; // Ability Description
-        public const int HeroClass = 10; // Hero Class
-        public const int Nickname = 11; // Nickname
-        public const int GemReward = 12; // Gem Reward
-        public const int CoinReward = 13; // Coin Reward
-        public const int StatEnhancerItems = 14; // Stat Enhancer Items
+        public const int Nickname = 1; // Nickname
+        public const int HeroClass = 2; // Hero Class
+        public const int HeroName = 3; // Hero Name
+        public const int AbilityDescription = 4; // Ability Description
+        public const int AbilityActionsID = 5; // Ability Actions ID
+        public const int StatEnhancerItems = 6; // Stat Enhancer Items
+        public const int HP = 7; // HP
+        public const int Strength = 8; // Strength
+        public const int DefendStrength = 9; // Defend Strength
+        public const int Speed = 10; // Speed
+        public const int GemReward = 11; // Gem Reward
+        public const int CoinReward = 12; // Coin Reward
     }
     class CSV_column_ids_for_VillainAbility
     {
@@ -40,18 +38,14 @@ namespace Ares.Examples
         public const int VillainID = 0; // Villain ID
         public const int VillainName = 1; // Villain Name
         public const int VillainType = 2; // Villain Type
-        public const int BossSpawnMinionPercent = 3; // Boss Spawn Minion Percent
-        public const int VillainLevel = 4; // Villain Level
-        public const int XP = 5; // XP
-        public const int HP = 6; // HP
-        public const int MP = 7; // MP
-        public const int AttackStrength = 8; // Attack Strength
-        public const int DefendStrength = 9; // Defend Strength
-        public const int Speed = 10; // Speed
-        public const int RegularVillainAbilityActionIDs = 11; // Regular Villain Ability Action IDs
-        public const int AbilityDescription = 12; // Ability Description
-        public const int VillainNickname = 13; // Villain Nickname
-        public const int RewardXP = 14; // Reward XP
+        public const int HP = 4; // HP
+        public const int AttackStrength = 5; // Attack Strength
+        public const int DefendStrength = 6; // Defend Strength
+        public const int Speed = 7; // Speed
+        public const int RegularVillainAbilityActionIDs = 8; // Regular Villain Ability Action IDs
+        public const int AbilityDescription = 9; // Ability Description
+        public const int VillainNickname = 10; // Villain Nickname
+        public const int RewardXP = 11; // Reward XP
     }
     public class CSV_column_ids_for_StatEnhancerItem
     {
@@ -63,6 +57,8 @@ namespace Ares.Examples
         public const int DefensePowerBoost = 5; // Defense Power Boost
         public const int SpeedBoost = 6; // Speed Boost
         public const int StatEnhancementDescription = 7; // Stat Enhancement Description
+        public const int itemPrice = 8;
+
     }
     public class CSV_column_ids_for_HeroAbilityAction
     {
@@ -94,6 +90,8 @@ namespace Ares.Examples
         public const int ConsumableItemDescription = 3; // Consumable Item Description
         public const int ConsumableItemClasses = 4; // Consumable Item Classes
         public const int ConsumableItemNickName = 5; //nick_name
+        public const int itemPrice = 6;
+
     }
 
     [CreateAssetMenu(fileName = "CSVData", menuName = "IGHero/CSVData")]
@@ -119,7 +117,7 @@ namespace Ares.Examples
             debugText = text;
             Debug.Log("InitCSVData" + Application.dataPath);
             debugText.text = "InitCSVData";
-            if (Directory.Exists(Application.dataPath + "/CSVs"))
+            if (Directory.Exists(Application.dataPath + "/_TimeMachine_Assets/CSVs"))
             {
                 Debug.Log("Path Found");
                 debugText.text = "Path Found";
@@ -142,7 +140,7 @@ namespace Ares.Examples
 
         private void SetConsumableItemAbilityActions()
         {
-            var path = $"{Application.dataPath}/CSVs/Consumable_Item_Abililty_Actions.csv";
+            var path = $"{Application.dataPath}/_TimeMachine_Assets/CSVs/Consumable_Item_Abililty_Actions.csv";
             if (!File.Exists(path))
             {
                 return;
@@ -208,7 +206,7 @@ namespace Ares.Examples
         private void SetConsumableItemData(List<Consumable_Item> consumable_Items, Hero.HeroAbilityAction[] allAbilitiesInConsumableItems)
         {
 
-            var path = $"{Application.dataPath}/CSVs/ConsumableItem.csv";
+            var path = $"{Application.dataPath}/_TimeMachine_Assets/CSVs/ConsumableItem.csv";
 
             if (!File.Exists(path))
             {
@@ -241,6 +239,8 @@ namespace Ares.Examples
                 HeroesData.consumable_Items[i].description = row[CSV_column_ids_for_Consumable_Items.ConsumableItemDescription];
                 HeroesData.consumable_Items[i].itemNickName = row[CSV_column_ids_for_Consumable_Items.ConsumableItemNickName];
 
+                HeroesData.consumable_Items[i].price = int.Parse(row[CSV_column_ids_for_Consumable_Items.itemPrice]);
+
                 if (itemActionIdsString.Length > 0)
                 {
                     int[] abilityActionIds = Array.ConvertAll(itemActionIdsString.Split('|'), int.Parse);
@@ -251,11 +251,11 @@ namespace Ares.Examples
                     {
                         for (var j = 0; j < abilityActionIds.Length; j++)
                         {
-                          
+
                             if (abilityActionIds[j] == allAbilitiesInConsumableItems[action].heroAbilityActionId)
                             {
-                
-                                HeroesData.consumable_Items[i].itemDescriptionForBattle = HeroesData.consumable_Items[i].itemDescriptionForBattle  + allAbilitiesInConsumableItems[action].heroAbilitydescription + "\n";
+
+                                HeroesData.consumable_Items[i].itemDescriptionForBattle = HeroesData.consumable_Items[i].itemDescriptionForBattle + allAbilitiesInConsumableItems[action].heroAbilitydescription + "\n";
                                 HeroesData.consumable_Items[i].itemActions[j] = allAbilitiesInConsumableItems[action];
                             }
 
@@ -272,13 +272,13 @@ namespace Ares.Examples
                     HeroesData.consumable_Items[i].itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Confusion;
 
 
-                   
+
                 }
                 else if (row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityActionType] == "REMOVE_SLOWNESS_STATUS_EFFECT")
                 {
                     HeroesData.consumable_Items[i].itemData.removeStatusEffect = ItemData.RemoveStatusEffect.Slowness;
 
-                  
+
                 }
                 else if (row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityActionType] == "REMOVE_TIREDNESS_STATUS_EFFECT")
                 {
@@ -296,21 +296,24 @@ namespace Ares.Examples
                 }
                 else if (row[CSV_column_ids_for_HeroAbilityAction.HeroAbilityActionType] == "INVISIBLE")
                 {
-                 
+
                     HeroesData.consumable_Items[i].itemData.Invisible = true;
                     Debug.Log("Invisible Work");
                 }
 
                 HeroesData.consumable_Items[i].SetItemAbility(HeroesData.consumable_Items[i].uniqueItemID);
 
+#if UNITY_EDITOR
+                EditorUtility.SetDirty(HeroesData.consumable_Items[i]);
 
+#endif
             }
-
 #if UNITY_EDITOR
             EditorUtility.SetDirty(HeroesData);
 
 #endif
 
+           
         }
 
         /// <summary>Sets the abilities of the hero based on the data in a CSV file.</summary>
@@ -318,7 +321,7 @@ namespace Ares.Examples
         /// <remarks>The CSV file should have the following columns: heroAbilityActionId, heroAbilityActionName, abilityActionType, heroAbilitydescription, powerValueType, powerValue, hitChance, targetType.</remarks>
         private void SetHeroAbilities()
         {
-            var path = $"{Application.dataPath}/CSVs/HeroAbilityAction.csv";
+            var path = $"{Application.dataPath}/_TimeMachine_Assets/CSVs/HeroAbilityAction.csv";
             if (!File.Exists(path))
             {
                 return;
@@ -371,7 +374,7 @@ namespace Ares.Examples
         /// </remarks>
         private void SetHeroes(Hero.HeroAbilityAction[] heroAbilityActions)
         {
-            var path = $"{Application.dataPath}/CSVs/Hero.csv";
+            var path = $"{Application.dataPath}/_TimeMachine_Assets/CSVs/Hero.csv";
 
             if (!File.Exists(path))
             {
@@ -426,8 +429,7 @@ namespace Ares.Examples
                 HeroesData.data[i].coinReward = int.Parse(row[CSV_column_ids_for_Hero.CoinReward]);
                 Array statEnhancerItemsArray = Array.ConvertAll(row[CSV_column_ids_for_Hero.StatEnhancerItems].Replace("\"", "").Split('|'), int.Parse);
 
-                Debug.Log(row[10]);
-
+ 
                 if (regularAbilityActionIdString.Length > 0)
                 {
                     int[] regularAttackIds = Array.ConvertAll(regularAbilityActionIdString.Split('|'), int.Parse);
@@ -445,18 +447,13 @@ namespace Ares.Examples
                     }
                 }
 
+                heroesData.data[i].enchancerItems = new List<StatEnhancerItem>();
+                foreach (int i2 in statEnhancerItemsArray)
+                {
+                    heroesData.data[i].enchancerItems.Add(HeroesData.itemsData[i2-1]);
+                }
 
 
-
-                //int i1=0;
-                //foreach (int i2 in statEnhancerItemsArray)
-                //{
-
-                //    heroesData.data[i].enchancerItems[i1] = statEnhancerItems[i2] ;
-                //    i1++;
-                //}
-
- 
             }
 #if UNITY_EDITOR
 
@@ -471,7 +468,7 @@ namespace Ares.Examples
         /// </remarks>
         private void SetVillainAbilities()
         {
-            var path = $"{Application.dataPath}/CSVs/VillainAbilityAction.csv";
+            var path = $"{Application.dataPath}/_TimeMachine_Assets/CSVs/VillainAbilityAction.csv";
 
             if (!File.Exists(path))
             {
@@ -513,7 +510,7 @@ namespace Ares.Examples
 
         private void SetStatEnhancerItems()
         {
-            var path = $"{Application.dataPath}/CSVs/StatEnhancerItems.csv";
+            var path = $"{Application.dataPath}/_TimeMachine_Assets/CSVs/StatEnhancerItems.csv";
 
             if (!File.Exists(path))
             {
@@ -554,11 +551,16 @@ namespace Ares.Examples
                 HeroesData.itemsData[i].defensePowerBoost = int.Parse(row[CSV_column_ids_for_StatEnhancerItem.DefensePowerBoost]);
                 HeroesData.itemsData[i].speedBoost = int.Parse(row[CSV_column_ids_for_StatEnhancerItem.SpeedBoost]);
                 HeroesData.itemsData[i].description = row[CSV_column_ids_for_StatEnhancerItem.StatEnhancementDescription];
-          
+                HeroesData.itemsData[i].price = int.Parse(row[CSV_column_ids_for_StatEnhancerItem.itemPrice]);
+
+#if UNITY_EDITOR
+
+                EditorUtility.SetDirty(HeroesData.itemsData[i]);
+#endif
             }
 #if UNITY_EDITOR
 
-           EditorUtility.SetDirty(HeroesData);
+            EditorUtility.SetDirty(HeroesData);
 #endif
             //playerPrefData.SetHeroesData(heroes);
         }
@@ -569,7 +571,7 @@ namespace Ares.Examples
         /// <remarks>The CSV file should be located at Application.dataPath/CSVs/Villain.csv. The method reads the file and sets the properties of the villains accordingly. If the file doesn't exist, the method returns without doing anything. The method also sets the data in the player preferences.</remarks>
         private void SetVillains(Villain.VillainAbilityAction[] villainAbilityActions)
         {
-            var path = $"{Application.dataPath}/CSVs/Villain.csv";
+            var path = $"{Application.dataPath}/_TimeMachine_Assets/CSVs/Villain.csv";
 
             if (!File.Exists(path))
             {
@@ -613,7 +615,6 @@ namespace Ares.Examples
           */
            
 
-                Debug.Log(row[CSV_column_ids_for_Villain.AbilityDescription]);
                 villain.villainId = int.Parse(row[CSV_column_ids_for_Villain.VillainID]);
                 villain.villainName = row[CSV_column_ids_for_Villain.VillainName];
                 villain.villainClass = row[CSV_column_ids_for_Villain.VillainType].Replace("\"", "");
@@ -625,7 +626,6 @@ namespace Ares.Examples
                 var regularAbilityActionIdString = row[CSV_column_ids_for_Villain.RegularVillainAbilityActionIDs];
                 villain.abilityDescription = row[CSV_column_ids_for_Villain.AbilityDescription];
                 villain.villainNickName = row[CSV_column_ids_for_Villain.VillainNickname];
-                Debug.Log(int.Parse(row[CSV_column_ids_for_Villain.RewardXP]));
                 villain.reward_XP = int.Parse(row[CSV_column_ids_for_Villain.RewardXP]);
 
 

@@ -1,3 +1,4 @@
+using Ares.Examples;
 using DaiMangou.ProRadarBuilder.Editor;
 using System.Collections;
 using System.Collections.Generic;
@@ -112,7 +113,20 @@ public class LevelWindow : MonoBehaviour
         {
             yield return new WaitForSeconds(0.5f);
             PlayerPrefsConfiguration.NewMapUnlockStatus(false);
-            SceneLoader.Instance.LoadScene(Strings.FINAL_BATTLE_SCENE);
+            swipeScript.Referesh();
+            var obj = nextWorldWindow.transform.GetChild(0);
+            if (obj)
+            {
+                iTween.Stop(obj.gameObject);
+                iTween.ScaleTo(obj.gameObject, iTween.Hash(
+          "scale", Vector3.one * 1.07f, // Slightly larger scale for highlight
+          "time", 0.5f,
+          "easeType", iTween.EaseType.easeInOutSine,
+          "loopType", iTween.LoopType.pingPong
+        ));
+            }
+            // BattleManager2D.IsFinalBattle = true;
+            // SceneLoader.Instance.LoadScene(Strings.POST_FINAL_BOSS_BATTLE_SCENE);
 
         }
         else
@@ -139,7 +153,9 @@ public class LevelWindow : MonoBehaviour
                 }
             }
 
-            swipeScript.eventSystemObject.SetActive(true);
         }
+
+        swipeScript.eventSystemObject.SetActive(true);
+
     }
 }

@@ -230,7 +230,7 @@ public class UI_Manager : MonoBehaviour
             PlayerPrefsConfiguration.SetFinalBossDefeatStatus(true);
         }
 
-        AudioManager.Instance.PlayWinMusic();
+      if(AudioManager.Instance) AudioManager.Instance.PlayWinMusic();
 
         isUIOpened = true;
         tempObjects.SetActive(false);
@@ -298,7 +298,7 @@ public class UI_Manager : MonoBehaviour
             "easeType", iTween.EaseType.linear
         ));
 
-        yield return StartCoroutine(ShowStars(starsCount));
+       // yield return StartCoroutine(ShowStars(starsCount));
 
         yield return new WaitForSeconds(0.4f);
 
@@ -415,13 +415,12 @@ public class UI_Manager : MonoBehaviour
         ));
         yield return new WaitForSeconds(0.3f);
 
-        foreach (var star in stars) star.gameObject.SetActive(true);
+       // foreach (var star in stars) star.gameObject.SetActive(true);
 
-        yield return new WaitForSeconds(0.6f);
+       // yield return new WaitForSeconds(0.6f);
 
         replayButtonBattleLoseUI.transform.localScale = Vector3.zero;
         mainMenuButtonBattleLoseUI.transform.localScale = Vector3.zero;
-        skipButtonBattleLoseUI.transform.localScale = Vector3.zero;
 
         replayButtonBattleLoseUI.gameObject.SetActive(true);
         mainMenuButtonBattleLoseUI.gameObject.SetActive(true);
@@ -438,21 +437,8 @@ public class UI_Manager : MonoBehaviour
             "delay", 0.2f, // Delay for staggered animation
             "easeType", iTween.EaseType.easeOutBack
         ));
-        if (battleManager2D.isFinalBattle)
-        {
-            skipButtonBattleLoseUI.gameObject.SetActive(false);
-        }
-        else
-        {
-            skipButtonBattleLoseUI.gameObject.SetActive(true);
 
-            iTween.ScaleTo(skipButtonBattleLoseUI.gameObject, iTween.Hash(
-                "scale", Vector3.one,
-                "time", 0.5f,
-                "delay", 0.4f, // Delay for staggered animation
-                "easeType", iTween.EaseType.easeOutBack
-            ));
-        }
+        skipButtonBattleLoseUI.gameObject.SetActive(!battleManager2D.isFinalBattle);
 
 
         yield return new WaitForSeconds(0.5f);
@@ -461,8 +447,8 @@ public class UI_Manager : MonoBehaviour
         if (!battleManager2D.isFinalBattle)
         {
             iTween.ScaleTo(skipButtonBattleLoseUI.gameObject, iTween.Hash(
-       "scale", Vector3.one * 1.08f, // Slightly larger scale for highlight
-       "time", 0.5f,
+       "scale", Vector3.one * 1.04f, // Slightly larger scale for highlight
+       "time", 0.3f,
        "easeType", iTween.EaseType.easeInOutSine,
        "loopType", iTween.LoopType.pingPong
    ));

@@ -27,7 +27,7 @@ public class PauseMenuHandler : MonoBehaviour
 
     public void GotoMainMenu()
     {
-        SceneManager.LoadScene(Strings.MAIN_SCENE);
+        SceneLoader.Instance.LoadScene(Strings.MAIN_SCENE);
         //PlayerPrefsConfiguration.SetPlayerPosition(player.transform.position);
     }
 

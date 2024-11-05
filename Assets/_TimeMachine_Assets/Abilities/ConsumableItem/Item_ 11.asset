@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2602b58a15b3e4d60a226367dbb117f0, type: 3}
   m_Name: Item_ 11
   m_EditorClassIdentifier: 
-  displayName: Holy Grenade
-  description: 'Heals for 1.5 times defense.
+  displayName: Hero's Boost
+  description: 'Powerful hit with 120% of caster''s attack.
 
-    Deals half of attack damage.
+    60% chance to confuse
+    the target.
 
 '
   abilityType: 0
@@ -37,9 +38,9 @@ MonoBehaviour:
     audios: []
     instantiations: []
     interrupt: 0
-  targetType: 3
+  targetType: 0
   numberOfTargets: 1
-  validTargets: 2
+  validTargets: 3
   isTargetable: 1
   validTargetGroups: 1
   validTargetStates: 0
@@ -47,7 +48,7 @@ MonoBehaviour:
   turnTowardsTarget: 0
   actionTokens: []
   actions:
-  - action: 1
+  - action: 0
     powerType: 2
     specialType: 0
     stat: {fileID: 0}
@@ -60,40 +61,40 @@ MonoBehaviour:
     chance: 1
     power1: 0
     power2: 0
-    powerFormula: CASTER_DEFENSE * 1.5
+    powerFormula: CASTER_ATTACK * 1.2
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 7
+    abilityActionTargetType: 2
     stages: 0
     targetType: 0
     hasDifferentTargets: 0
     specialHealTargets: 0
-    useDefaultActionDelay: 1
-  - action: 0
-    powerType: 2
+    useDefaultActionDelay: 0
+  - action: 3
+    powerType: 0
     specialType: 0
     stat: {fileID: 0}
     environmentVariable: {fileID: 0}
     environmentVariableSetType: 0
-    affliction: {fileID: 0}
+    affliction: {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
     isChildEffect: 0
-    duration: 0.375
+    duration: 0.25
     normalizedProcessTime: 1
-    chance: 1
+    chance: 0.6
     power1: 0
     power2: 0
-    powerFormula: CASTER_ATTACK / 2
+    powerFormula: 
     special1: 0
     special2: 0
     specialFormula: 
     breaksChainOnMiss: 0
-    abilityActionTargetType: 8
+    abilityActionTargetType: 2
     stages: 0
     targetType: 0
-    hasDifferentTargets: 1
-    specialHealTargets: 1
+    hasDifferentTargets: 0
+    specialHealTargets: 0
     useDefaultActionDelay: 1
   animation:
     enabled: 0

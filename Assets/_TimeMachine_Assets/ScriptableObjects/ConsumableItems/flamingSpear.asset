@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b07511f578c74762b11d68042818606, type: 3}
   m_Name: flamingSpear
   m_EditorClassIdentifier: 
-  itemName: Flaming Spear
-  itemNickName: Storm Stealth
-  price: 100
+  itemName: Ultimate Blast
+  itemNickName: Ultimate Hit
+  price: 1500
   available: 0
   itemData: {fileID: 11400000, guid: 5e8c23eb1f67a4dec9af9ca13a28268b, type: 2}
   itemClass: Warrior
-  itemClasses: 0200000001000000
+  itemClasses: 02000000
   itemType: Destructive Consumable
   itemIcon: {fileID: 21300000, guid: a009ee1caaf70c145a13d2ace2ff9616, type: 3}
   healthBoost: 0
@@ -34,12 +34,11 @@ MonoBehaviour:
   criticalHitDamageBoost: 0
   accuracyBoost: 0
   uniqueItemID: 9
-  description: Grants the user invisibility while electrocuting a selected villain
-    with high damage.
-  itemDescriptionForBattle: 'Adds 10 to attack for damage.
+  description: A high-powered strike with 150% strength, confusing the target.
+  itemDescriptionForBattle: 'Delivers a fierce blow with 150% power.
 
-    Adds 10 to attack
-    for damage.
+    Removes
+    confusion from an ally.
 
 '
   specialPowers: 
@@ -57,49 +56,52 @@ MonoBehaviour:
   power2: 0
   powerFormula: 
   hitChance: 1
-  itemActionTargetType: 4
-  afflictionType: 5
   duration: 0
   itemActions:
-  - heroAbilityActionId: 19
-    heroAbilityActionName: Vital Spark
-    heroAbilitydescription: Eliminates tiredness from all heroes.
+  - heroAbilityActionId: 6
+    heroAbilityActionName: Fierce Smash
+    heroAbilitydescription: Delivers a fierce blow with 150% power.
+    hitChance: 1
+    actionType: 0
+    powerType: 2
+    power1: 0
+    power2: 0
+    powerFormula: CASTER_ATTACK * 1.5
+    affliction: {fileID: 0}
+    afflictionsDictionary:
+      keys: 00000000010000000200000003000000040000000500000006000000
+      values:
+      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
+      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
+      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    heroAbilityActionTargetType: 2
+    afflictionType: 9
+  - heroAbilityActionId: 15
+    heroAbilityActionName: Clear Confusion
+    heroAbilitydescription: Removes confusion from an ally.
     hitChance: 1
     actionType: 4
     powerType: 0
     power1: 0
     power2: 0
     powerFormula: 
-    affliction: {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
+    affliction: {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
     afflictionsDictionary:
-      keys: 000000000100000002000000
+      keys: 00000000010000000200000003000000040000000500000006000000
       values:
       - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
       - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
       - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 7
-    afflictionType: 5
-  - heroAbilityActionId: 21
-    heroAbilityActionName: Radiant Shield
-    heroAbilitydescription: Heals for 1.5 times defense.
-    hitChance: 1
-    actionType: 1
-    powerType: 2
-    power1: 0
-    power2: 0
-    powerFormula: CASTER_DEFENSE * 1.5
-    affliction: {fileID: 0}
-    afflictionsDictionary:
-      keys: 000000000100000002000000
-      values:
-      - {fileID: 11400000, guid: e419d019cf85940e6a4d736903698d17, type: 2}
-      - {fileID: 11400000, guid: 99077beedf52f4ffd826fd1a9ae7b255, type: 2}
-      - {fileID: 11400000, guid: 20ed522571ab744dfb1288bd982c5f76, type: 2}
-    heroAbilityActionTargetType: 7
-    afflictionType: 5
+      - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+      - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+      - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+      - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    heroAbilityActionTargetType: 5
+    afflictionType: 9
   AttackDuration: 0.5
   itemEffectGameObject: {fileID: 1367524025346344, guid: 77d9da3534c9d554e8bbc2da9da3f062, type: 3}
   affliction: {fileID: 0}
-  afflictionsDictionary:
-    keys: 
-    values: []

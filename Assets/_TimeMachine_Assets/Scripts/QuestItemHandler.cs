@@ -50,6 +50,22 @@ public class QuestItemHandler : MonoBehaviour
     private GameObject popup;
     private GameObject contButton;
 
+    [Header("Hero Description UI")]
+    public GameObject descriptionPopup;
+    public GameObject descriptionPopupEffectParent; 
+  
+    public TMPro.TextMeshProUGUI WorldTitleText;
+
+    public TMPro.TextMeshProUGUI WorldDescriptionText;
+    public Button continueButton;
+    public TMPro.TextMeshProUGUI continueButtonText;
+
+    public ScrollRect DescriptionPanel_ScrollRect;
+    public Button[] showDescriptionButtons;
+    public Image imageComponent;
+    public GameObject imagePopup;
+
+    public Sprite questSprite;
     public Slider GetSlider(int questItemsCount)
     {
         switch(questItemsCount)
@@ -195,7 +211,8 @@ public class QuestItemHandler : MonoBehaviour
         }
         else
         {
-            AudioManager.Instance.StopMusic();
+            if(AudioManager.Instance)
+            AudioManager.Instance.PlayMapMusic();
         }
 
         questItemAccomplishedContinueButton.onClick.RemoveAllListeners();
@@ -364,7 +381,7 @@ public class QuestItemHandler : MonoBehaviour
     }
     public void ResumePlayerControls()
     {
-        AudioManager.Instance.StopMusic();
+        AudioManager.Instance.PlayMapMusic();
     }
 
     public int RewardConsumableItem()
@@ -404,6 +421,8 @@ public class QuestItemHandler : MonoBehaviour
                 PlayerPrefsConfiguration.SetStatItemAvailablity(itemID, true);
                 PlayerPrefsConfiguration.SetStatItemAmount(itemID,PlayerPrefsConfiguration.GetStatItemAmount(itemID) + 1);
                 hasRewarded = true;
+                StatEnhancersItemsManager.onStatUpdates.Invoke(statEnhancer_Items[i]);
+
                 return i;
 
             }
@@ -414,6 +433,8 @@ public class QuestItemHandler : MonoBehaviour
             var itemAmount = PlayerPrefsConfiguration.GetStatItemAmount(randomItem);
             itemAmount += 2;
             PlayerPrefsConfiguration.SetStatItemAmount(randomItem, itemAmount);
+           // StatEnhancersItemsManager.onStatUpdates.Invoke(statEnhancer_Items[i]);
+
             return randomItem;
         }
         return 0;

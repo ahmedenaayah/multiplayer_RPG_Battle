@@ -18,6 +18,7 @@ namespace Ares.Examples
     /// </remarks>
     public class ActorComponentHolder : MonoBehaviour
     {
+        public bool ShouldKeepOutlineEnabled = false;
          public GameObject healerImage;
 
         public GameObject actorEducationPopup;
@@ -167,6 +168,8 @@ namespace Ares.Examples
             Dialouges();
             Init();
             tutorialBattle = PlayerPrefsConfiguration.isTutorialEnabled();
+
+         
         }
         private GameObject healLaunched;
 
@@ -198,7 +201,15 @@ namespace Ares.Examples
         {
             StartCoroutine(LoadIcons());
 
-            //            actorAnimator = actor.GetComponent<Animator>();
+            if (hero)
+            {
+                hpBar.buttonCharacterInfo.onClick.AddListener(() => battleManager.ActorInfoButtonListner_Hero(heroCharacterData));
+            }
+            else
+            {
+                hpBar.buttonCharacterInfo.transform.localEulerAngles = new Vector3(0,180,0);
+                hpBar.buttonCharacterInfo.onClick.AddListener(() => battleManager.ActorInfoButtonListner_Villain(villainCharacterData));
+            }
         }
         private IEnumerator LoadIcons()
         {
@@ -624,7 +635,6 @@ namespace Ares.Examples
                 return;
             }
 
-            Debug.Log("In RemoveStatusEffect  " + currentAffliction.Data.AfflictionStatus);
 
 
             if (actor.afflictionType == AfflictionData.AfflictionType.Confusion)// || actor.afflictionType == AfflictionData.AfflictionType.Cure_All || actor.afflictionType == AfflictionData.AfflictionType.Cure_Confusion)
@@ -713,8 +723,6 @@ namespace Ares.Examples
         /// </remarks>
         private void SetStatusEffect(Affliction affliction)
         {
-            Debug.Log("In SetStatusEffect affliction.Data.AfflictionStatus" + affliction.Data.AfflictionStatus);
-
 
             actor.afflictionOnThisActor = affliction.Data;
 
@@ -732,7 +740,6 @@ namespace Ares.Examples
                     //tiredness_Status.SetActive(false);
                     //slowness_Status.SetActive(false);
                     actorAnimator.SetBool("isConfused", true);
-                    Debug.Log(affliction.Afflicter.DisplayName + "Inflicted Confusion  on " + actor.DisplayName);
                     //transform.localRotation = new Quaternion(1, 1,-1,1);
                     actor.afflictionType = AfflictionData.AfflictionType.Confusion;
 
@@ -754,7 +761,6 @@ namespace Ares.Examples
                     actorAnimator.SetBool("isTired", true);
 
                     DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Tired");
-                    Debug.Log(affliction.Afflicter.DisplayName + "Inflicted Tired  on " + actor.DisplayName);
 
                 }
                 else if (affliction.Data.AfflictionStatus == AfflictionData.AfflictionType.Slowness)
@@ -765,7 +771,6 @@ namespace Ares.Examples
                     actor.afflictionType = AfflictionData.AfflictionType.Slowness;
                     SpeedManager.Instance.ApplySlownessStatusEffect(actor);
                     DamageNumber damageNumber = statusEffectText.Spawn(spawnPosition, "Slowness");
-                    Debug.Log(affliction.Afflicter.DisplayName + "Inflicted Slowness  on " + actor.DisplayName);
 
                     //   actorAnimator.SetFloat("speed", .5f);
                 }
@@ -778,7 +783,6 @@ namespace Ares.Examples
                         confusion_Status.SetActive(true);
                         tiredness_Status.SetActive(false);
                         slowness_Status.SetActive(false);
-                        Debug.Log("isConfused Random");
 
                         actor.afflictionType = AfflictionData.AfflictionType.Confusion;
                         actorAnimator.SetBool("isConfused", true);
@@ -796,11 +800,10 @@ namespace Ares.Examples
                         tiredness_Status.SetActive(true);
                         slowness_Status.SetActive(false);
                         actor.afflictionType = AfflictionData.AfflictionType.Tiredness;
-                        Debug.Log("isTired Random");
 
                         actorAnimator.SetBool("isTired", true);
                     }
-                    else if (i == 3)
+                  /*  else if (i == 3)
 
                     {
                         confusion_Status.SetActive(false);
@@ -812,7 +815,7 @@ namespace Ares.Examples
                         SpeedManager.Instance.ApplySlownessStatusEffect(actor);
 
                         //  actorAnimator.SetFloat("speed", .5f);
-                    }
+                    }*/
                 }
             }
         }
