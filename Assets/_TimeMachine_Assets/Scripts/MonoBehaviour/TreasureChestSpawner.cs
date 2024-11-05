@@ -85,12 +85,11 @@ public class TreasureChestSpawner : MonoBehaviour
         SpawnPlayerAndItems_();
         questItemHandler.GetReferenceToManagerScript(this);
 
-#if UNITY_EDITOR
+#if UNITY_EDITOR || UNITY_STANDALONE
         Invoke(nameof(EnableKeyBoardInput), 1);
 #endif
         SetHeroObjectInDescriptionScreen();
     }
-
 
     private void SetHeroObjectInDescriptionScreen()
     {
