@@ -2506,7 +2506,7 @@ namespace Ares.Examples
             var parent = heroesParent[index];
             GameObject hero;
 
-            if (PlayerPrefsConfiguration.GetCurrentWorldID() == 1)
+            if (PlayerPrefsConfiguration.GetCurrentWorldID() == 1 && !IsFinalBattle)
             {
                 var hero1 = Instantiate(GameManager.Instance.heroesData.boyFighter.charaterPrefab, parent);
                 hero = hero1;

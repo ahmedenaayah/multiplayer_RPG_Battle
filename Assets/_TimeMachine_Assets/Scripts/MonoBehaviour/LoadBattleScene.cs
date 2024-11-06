@@ -108,7 +108,6 @@ public class LoadBattleScene : MonoBehaviour
             PlayerPrefsConfiguration.SetCurrentWorldName(SceneManager.GetActiveScene().name);
             PlayerPrefsConfiguration.SetCurrentBattleQuestItemID(questItemID);
             //SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE, 2.0f);
-
             if(PlayerPrefsConfiguration.GetCurrentWorldID() == 1 || PlayerPrefsConfiguration.GetCurrentWorldID() == 2)
             {
                 if (isBossBattleItem)
@@ -128,7 +127,7 @@ public class LoadBattleScene : MonoBehaviour
                 }
                 else
                 {
-                    treasureChestSpawner.ShowQuestDescription(() => SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_1));
+                    treasureChestSpawner.ShowQuestDescription(() => SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_2));
                 }
             }
             else
@@ -139,7 +138,7 @@ public class LoadBattleScene : MonoBehaviour
                 }
                 else
                 {
-                    treasureChestSpawner.ShowQuestDescription(() => SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE_TUTORIAL_1));
+                    treasureChestSpawner.ShowQuestDescription(() => SceneLoader.Instance.LoadScene(Strings.BATTLE_SCENE));
                 }
             }
         }
