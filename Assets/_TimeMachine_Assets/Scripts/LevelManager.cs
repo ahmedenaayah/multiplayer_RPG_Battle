@@ -14,7 +14,7 @@ public class LevelManager : MonoBehaviour
     private bool accomplish = false;
     public static int worldIdToPlay;
     public static bool showCurrentPlayerToPlay;
-
+  
     private void Awake()
     {
         worldIdToPlay = 0;
@@ -95,15 +95,23 @@ public class LevelManager : MonoBehaviour
                 accomplish = true;
             }
         }
-         
-        if(CSV_DATA_LOADER.accomplishAllWorlds)
+
+        if (CSV_DATA_LOADER.canAccomplishNumberOfWorlds)
+        {
+            CSV_DATA_LOADER.canAccomplishNumberOfWorlds = false;
+            PlayerPrefsConfiguration.SetStoryPlayedFirstTime(true);
+
+            for (int i = 0; i < CSV_DATA_LOADER.accomplishNumberOfWorlds; i++)
+            {
+                PlayerPrefsConfiguration.SetWorldAccomplishStatus(i, true);
+            }
+        }
+
+        if (CSV_DATA_LOADER.accomplishAllWorlds)
         {
             CSV_DATA_LOADER.accomplishAllWorlds = false;
             PlayerPrefsConfiguration.SetStoryPlayedFirstTime(true);
-            foreach (var hero in heroesData.data)
-            {
-                PlayerPrefsConfiguration.UnlockHero(hero.heroId);
-            }
+          
             for (int i = 0; i < heroesData.data.Count; i++)
             { 
                 PlayerPrefsConfiguration.SetWorldAccomplishStatus(i, true); 
@@ -119,8 +127,15 @@ public class LevelManager : MonoBehaviour
             for (int i = 1; i <= heroesData.itemsData.Count; i++)
             {
                 PlayerPrefsConfiguration.SetStatItemAvailablity(i, true);
+            } 
+        }
+        if (CSV_DATA_LOADER.unlockAllHeroes)
+        {
+            CSV_DATA_LOADER.unlockAllHeroes = false;
+            foreach (var hero in heroesData.data)
+            {
+                PlayerPrefsConfiguration.UnlockHero(hero.heroId);
             }
-
         }
 
         CheckForWolrdsAccomplised();
