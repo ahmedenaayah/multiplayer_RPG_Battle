@@ -62,66 +62,70 @@ namespace Ares.Examples
         /// </summary>
         public void ThrowAttackEffect()
         {
-            if (actorAbility)
+            if ((actor.actorComponentHolder.hero &&(actor.actorComponentHolder.heroCharacterData.actor_Type!= ActorTypeMap.ActorType.Healer))||
+                (actor.actorComponentHolder.villain && (actor.actorComponentHolder.villainCharacterData.actor_Type!= ActorTypeMap.ActorType.Healer)))
             {
-                hasActionsPerformed = false;
-
-                for (var i = 0; i < actorTarget.Length; i++)
+                if (actorAbility)
                 {
-//                    Debug.Log(actor.DisplayName+ " ATTACKING  " + actorTarget[i].DisplayName+ " actorAbility DisplayName " + actorAbility.DisplayName + " actorAbility Description " + actorAbility.Description);
-                    SpawnAttackHitEffectProjectile.Instance.firePoint = effectLaunchPosition ? effectLaunchPosition.gameObject : gameObject;
+                    hasActionsPerformed = false; 
 
-                    var hitPoint = actorTarget[i].GetComponent<ThrowAttack>().effectHitPosition.gameObject;
-
-                    //SpawnAttackHitEffectProjectile.Instance.target = hitPoint ? hitPoint : actorTarget[i].gameObject;
-                    SpawnAttackHitEffectProjectile.Instance.target = hitPoint ? hitPoint.gameObject : gameObject;
-                    SpawnAttackHitEffectProjectile.Instance.targetActor = actorTarget[i];
-
-                    SpawnAttackHitEffectProjectile.Instance.throwAttack = this;
-
-                    if (actorAbility.abilityType == BattleInteractorData.AbilityType.Regular)
+                    for (var i = 0; i < actorTarget.Length; i++)
                     {
+                        //                    Debug.Log(actor.DisplayName+ " ATTACKING  " + actorTarget[i].DisplayName+ " actorAbility DisplayName " + actorAbility.DisplayName + " actorAbility Description " + actorAbility.Description);
+                        SpawnAttackHitEffectProjectile.Instance.firePoint = effectLaunchPosition ? effectLaunchPosition.gameObject : gameObject;
 
-                        SpawnAttackHitEffectProjectile.Instance.effectToSpawn = regularAttack;
+                        var hitPoint = actorTarget[i].GetComponent<ThrowAttack>().effectHitPosition.gameObject;
+
+                        //SpawnAttackHitEffectProjectile.Instance.target = hitPoint ? hitPoint : actorTarget[i].gameObject;
+                        SpawnAttackHitEffectProjectile.Instance.target = hitPoint ? hitPoint.gameObject : gameObject;
+                        SpawnAttackHitEffectProjectile.Instance.targetActor = actorTarget[i];
+
+                        SpawnAttackHitEffectProjectile.Instance.throwAttack = this;
+
+                        if (actorAbility.abilityType == BattleInteractorData.AbilityType.Regular)
+                        {
+
+                            SpawnAttackHitEffectProjectile.Instance.effectToSpawn = regularAttack;
+                        }
+                        else if (actorAbility.abilityType == BattleInteractorData.AbilityType.Special)
+                        {
+                            SpawnAttackHitEffectProjectile.Instance.effectToSpawn = specialAttack;
+                        }
+
+                        SpawnAttackHitEffectProjectile.Instance.SpawnVFX();
+
+                        /*   var targetHit = Instantiate(actor.hero ? actor.hero.attackThrowPrefab : actor.villain.attackThrowPrefab).GetComponent<HitTarget>();
+                           targetHit.target = actorTarget[i].transform;
+                           targetHit.duration = actor.hero ? actor.hero.AttackDuration : actor.villain.AttackDuration;
+
+                           if (actorAbility.abilityType == BattleInteractorData.AbilityType.Regular)
+                           {
+                               targetHit.targetHitEffect = actor.hero ? actor.hero.regularTargetHitEffectPrefab : actor.villain.regularTargetHitEffectPrefab;
+                           }
+                           else if (actorAbility.abilityType == BattleInteractorData.AbilityType.Special)
+                           {
+                               targetHit.targetHitEffect = actor.hero ? actor.hero.specialTargetHitEffectPrefab : actor.villain.specialTargetHitEffectPrefab;
+                           }
+
+                           targetHit.throwAttack = this;
+                           if (launchPosition)
+                           {
+                               targetHit.transform.position = launchPosition.position;
+                           }
+                           else
+                           {
+                               targetHit.transform.position = transform.position;
+                           }*/
                     }
-                    else if (actorAbility.abilityType == BattleInteractorData.AbilityType.Special)
+
+
+                    if (actorAbility.abilityType == BattleInteractorData.AbilityType.Special)
                     {
-                        SpawnAttackHitEffectProjectile.Instance.effectToSpawn = specialAttack;
+                        //actor.LooseIG(actor.MaxIG);
                     }
 
-                    SpawnAttackHitEffectProjectile.Instance.SpawnVFX();
-
-                    /*   var targetHit = Instantiate(actor.hero ? actor.hero.attackThrowPrefab : actor.villain.attackThrowPrefab).GetComponent<HitTarget>();
-                       targetHit.target = actorTarget[i].transform;
-                       targetHit.duration = actor.hero ? actor.hero.AttackDuration : actor.villain.AttackDuration;
-
-                       if (actorAbility.abilityType == BattleInteractorData.AbilityType.Regular)
-                       {
-                           targetHit.targetHitEffect = actor.hero ? actor.hero.regularTargetHitEffectPrefab : actor.villain.regularTargetHitEffectPrefab;
-                       }
-                       else if (actorAbility.abilityType == BattleInteractorData.AbilityType.Special)
-                       {
-                           targetHit.targetHitEffect = actor.hero ? actor.hero.specialTargetHitEffectPrefab : actor.villain.specialTargetHitEffectPrefab;
-                       }
-
-                       targetHit.throwAttack = this;
-                       if (launchPosition)
-                       {
-                           targetHit.transform.position = launchPosition.position;
-                       }
-                       else
-                       {
-                           targetHit.transform.position = transform.position;
-                       }*/
+                    RequestBattleDelayLock((gameObject.name + " throw"), DelayRequestReason.AbilityEvent);
                 }
-
-
-                if (actorAbility.abilityType == BattleInteractorData.AbilityType.Special)
-                {
-                    //actor.LooseIG(actor.MaxIG);
-                }
-
-                RequestBattleDelayLock((gameObject.name + " throw"), DelayRequestReason.AbilityEvent);
             }
         }
 

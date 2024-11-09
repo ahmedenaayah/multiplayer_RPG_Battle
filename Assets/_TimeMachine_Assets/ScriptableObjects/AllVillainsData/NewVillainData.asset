@@ -13,6 +13,1060 @@ MonoBehaviour:
   m_Name: NewVillainData
   m_EditorClassIdentifier: 
   characterData:
+  - villainId: 24
+    actorType: 2
+    characterPrefab: {fileID: 1334977650429898, guid: 93c0dd75ddc1c9f4dabe9f061ef19748, type: 3}
+    icon: {fileID: 21300000, guid: 03f94202f4c3c474db275cf546da00bb, type: 3}
+    villainName: Cairnwatcher Eldergrove
+    villainNickName: The Stone Watcher
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 12
+      villainAbilityActionName: Final Boss Attack
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 9
+      affliction: {fileID: 0}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    - villainAbilityActionId: 13
+      villainAbilityActionName: Final Boss Magic
+      villainAbilitydescription: Applies Magic
+      hitChance: 0.3
+      actionType: 3
+      powerType: 0
+      power1: 100
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 8
+      affliction: {fileID: 0}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    - villainAbilityActionId: 14
+      villainAbilityActionName: Final Boss Heal
+      villainAbilitydescription: Self heals
+      hitChance: 0.1
+      actionType: 1
+      powerType: 0
+      power1: 100
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 0
+      afflictionType: 9
+      affliction: {fileID: 0}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    reward_XP: 500
+    XP: 0
+    lvl: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1989904040482234, guid: 378536ddb782b2a48a83584f41108fb4, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1000
+    era: primordial
+    cost: 1000
+    villainClass: Warrior
+    maxHP: 3000
+    mp: 50
+    symbol: A mountain with a heart of living wood
+    health: 16
+    strength: 275
+    dexterity: 2
+    intelligence: 7
+    wisdom: 12
+    charisma: 4
+    defensePower: 20
+    speed: 3
+    magicPower: 11
+    criticalHitChance: 4
+    criticalHitDamage: 10
+    accuracy: 5
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    abilityDescription: High-damage strike on one hero
+    appearance: Eldergrove is a behemoth composed of interwoven rock and ancient
+      trees, its eyes glow with a deep amber light, and moss and flowers blanket
+      its form.
+    backstory: Born from the world's need to protect its most sacred places, Eldergrove
+      has stood as a sentinel for millennia, its true purpose known only to the earth
+      itself.
+    personality: It is slow to anger, but unyielding once provoked. It speaks rarely,
+      and when it does, its voice is like the rumbling of an avalanche.
+    hobbiesAndInterests: It exists in harmony with the land, often motionless, deep
+      in communion with the nature that it embodies and protects.
+    moralAlignment: neutral good
+    flawsAndWeaknesses: Vulnerable to the arcane disruptions of its ancient energies
+      and to acts that deeply scar the earth.
+    strengthsAndPositiveTraits: Almost invincible in its domain, it is the embodiment
+      of the indomitable force of nature.
+    personalGoals: To guard the sacred places of the earth and maintain the balance
+      of the natural world against those who would desecrate it.
+    location: The Verdant Expanse, an ancient forest where the trees are as old as
+      time and the ground is hallowed.
+    introductoryDialogue: You tread upon sacred ground. Leave, or be reclaimed by
+      the earth.
+    attackLine: The earth rejects you!
+    equipment: Boulders for fists (natural formations, priceless), Veins of the World
+      Heart (roots that channel ley line energies, priceless)
+    specialPowers: Tremor's Call (can cause earthquakes), Nature's Swiftness (manipulates
+      plants and roots for defense and attack), Rebirth (can regenerate from the
+      earth itself)
+    requests: Respect for the sanctity of nature and the cessation of encroachment
+      upon its ancient domains.
+    favoriteEnemy: Those who bring ruin in the name of progress, poisoning the soil
+      and felling the ancient woods.
+    enemyName: Baron Harken Industrial
+    enemyDescription: an industrial magnate whose machines tear into the earth, caring
+      nothing for the ancient balance.
+    killLine: Return to the dust from whence you came.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 26
+    actorType: 2
+    characterPrefab: {fileID: 1652650793432430, guid: d9162a78a8deb714a9bddd8038021008, type: 3}
+    icon: {fileID: 21300000, guid: bb3547cad035e0d4092684655ad97c9f, type: 3}
+    villainName: Warlord Karrum, The Horned Fury
+    villainNickName: The Savage
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 9
+      affliction: {fileID: 0}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    reward_XP: 13
+    XP: 0
+    lvl: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1625816069985526, guid: edbdd230ec8d0e4419712d746d5391d7, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 37
+    era: The Age of Upheaval
+    cost: 15000
+    villainClass: Warrior
+    maxHP: 20
+    mp: 50
+    symbol: A pair of crossed axes beneath a bull's skull
+    health: 14
+    strength: 10
+    dexterity: 7
+    intelligence: 6
+    wisdom: 5
+    charisma: 7
+    defensePower: 7
+    speed: 6
+    magicPower: 3
+    criticalHitChance: 6
+    criticalHitDamage: 8
+    accuracy: 7
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    abilityDescription: High-damage strike on one hero
+    appearance: Karrum's towering figure is marked by bulging muscles and blue warpaint.
+      His fearsome visage is crowned by a set of massive horns, taken from a beast
+      he slew with his bare hands.
+    backstory: Born into the chaos of warring tribes, Karrum unified them under his
+      rule with blood and iron. Now he seeks to carve out a kingdom with the same
+      tools.
+    personality: Karrum is tempestuous and aggressive, leading his warriors with
+      a booming voice and a heavy hand. His temper is as notorious as his bravery.
+    hobbiesAndInterests: He revels in the thrill of the hunt and the glory of combat,
+      finding peace only in the heat of battle or the silent wilderness.
+    moralAlignment: chaotic neutral
+    flawsAndWeaknesses: His pride can cloud his judgment, and his fury, once unleashed,
+      knows no friend from foe.
+    strengthsAndPositiveTraits: A formidable combatant, fearsome in his anger, and
+      fiercely protective of his tribe.
+    personalGoals: To expand his territory and build a legacy that will echo through
+      the ages.
+    location: The Thundering Highlands, where his fortress overlooks the scarred
+      battlefields of his conquests.
+    introductoryDialogue: I am Karrum, and my name is the storm on the wind, the
+      axe in the dark. Tremble, for my war cry is your doom.
+    attackLine: To battle! Let the skies roar with our fury!
+    equipment: Twin Axes of the Tundra (forged in bitter cold, 1000 gold each), Warlord's
+      Hide (from the beast with horns, 1200 gold), Boots of the Gale (allow for swift
+      charges, 800 gold)
+    specialPowers: Berserker's Rage (enhances his strength and resilience), Thunderclap
+      Strike (unleashes a shockwave), Beast Call (summons wild creatures to his side)
+    requests: Challenge, conquest, and the spoils of war.
+    favoriteEnemy: Any who would stand against him, for they forge his path to greatness.
+    enemyName: Eldric the Peacebringer
+    enemyDescription: a knight who seeks to bring unity to the land, opposing Karrum's
+      reign of blood and iron.
+    killLine: Fall before the Horned Fury, and be forgotten!
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 27
+    actorType: 2
+    characterPrefab: {fileID: 1909744818002174, guid: c7cebe2178705794aa9a9911f182d8c1, type: 3}
+    icon: {fileID: 21300000, guid: f980c7843e7329942a570b50c099a7e2, type: 3}
+    villainName: Anubrax, The Jackal of the Sands
+    villainNickName: The Desert Fang
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 9
+      affliction: {fileID: 0}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    reward_XP: 14
+    XP: 0
+    lvl: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1746672929845058, guid: 066d7c4cdca7a744fb9457e7b49580db, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1000
+    era: The Forgotten Dynasty
+    cost: 1000
+    villainClass: Warrior
+    maxHP: 23
+    mp: 50
+    symbol: An ankh entwined with a jackal's silhouette
+    health: 15
+    strength: 10
+    dexterity: 9
+    intelligence: 12
+    wisdom: 12
+    charisma: 10
+    defensePower: 7
+    speed: 9
+    magicPower: 14
+    criticalHitChance: 7
+    criticalHitDamage: 9
+    accuracy: 10
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    abilityDescription: High-damage strike on one hero
+    appearance: Anubrax stands tall, an imposing figure with the head of a jackal
+      and the body of a warrior. Adorned in gold and lapis lazuli, he exudes both
+      majesty and menace.
+    backstory: Once worshiped as a protector of the dead, Anubrax's cult has faded
+      into legend. Awakened by the trespasses of grave robbers, he now walks the
+      earth to reclaim his dominion.
+    personality: He carries the aloofness of a god accustomed to worship, yet beneath
+      lies a wrath as scorching as the desert sun for those who defy his will.
+    hobbiesAndInterests: He oversees the passage of souls and the weighing of hearts,
+      ever watchful for those who would disturb the sacred rest of his charges.
+    moralAlignment: lawful neutral
+    flawsAndWeaknesses: Bound by the rites and rituals of his worship, his power
+      wanes when his dogma is not observed or respected.
+    strengthsAndPositiveTraits: Unparalleled in his domain, he is both judge and
+      executioner, a keeper of balance and order.
+    personalGoals: To restore his temples to their former glory, to be revered once
+      more as a god among men.
+    location: The Temple of Scales, hidden within the dunes, awaiting the devotion
+      of believers to return it to the world of men.
+    introductoryDialogue: I am Anubrax, god of the desert's wrath and keeper of the
+      eternal sands. Kneel, mortal, and offer your heart to the scales.
+    attackLine: Feel the scorching touch of the sun's fury!
+    equipment: Scepter of the Sands (channels the power of the desert, 2000 gold),
+      Jackal's Mantle (a cloak woven from the night sky, 1500 gold), Sandwalker Greaves
+      (allow for traversal of the dunes with ease, 800 gold)
+    specialPowers: Sandstorm Summon (conjures a blinding, cutting gale), Solar Flare
+      (a blast of intense heat and light), Mummify (binds and preserves foes in a
+      deathlike stasis)
+    requests: Reverence, offerings of gold and incense, and the restoration of his
+      relics.
+    favoriteEnemy: Grave robbers and defilers of tombs, those who would desecrate
+      hallowed ground for profit.
+    enemyName: Carter Blake, the Tomb Raider
+    enemyDescription: a notorious plunderer of sacred sites, seeking the wealth of
+      the ancients to claim as his own.
+    killLine: Be judged and found wanting, as dust returns to dust.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 29
+    actorType: 2
+    characterPrefab: {fileID: 1033247876357254, guid: b2739774a07ffdb459c1bd60e3ef4f10, type: 3}
+    icon: {fileID: 21300000, guid: 856d7e3c0b0214e4c9ef903cdce3fc71, type: 3}
+    villainName: Guardian Tormax, The Last Bastion
+    villainNickName: The Granite Guardian
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 9
+      affliction: {fileID: 0}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    reward_XP: 15
+    XP: 0
+    lvl: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1183884577445174, guid: ec386360e54602942a4b9a4cc2f80d71, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1000
+    era: Era of Legends
+    cost: 1000
+    villainClass: Warrior
+    maxHP: 26
+    mp: 50
+    symbol: A shattered shield over a mountain peak
+    health: 20
+    strength: 10
+    dexterity: 3
+    intelligence: 5
+    wisdom: 4
+    charisma: 1
+    defensePower: 7
+    speed: 6
+    magicPower: 6
+    criticalHitChance: 5
+    criticalHitDamage: 10
+    accuracy: 4
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    abilityDescription: High-damage strike on one hero
+    appearance: Tormax stands as a monolithic figure, each movement echoing the grinding
+      of stone. It is an awe-inspiring sight, a titan among the relics of the world.
+    backstory: Carved from the heart of the mountains by a civilization that revered
+      strength and durability, Tormax was their guardian, outlasting its creators
+      to stand vigil in a world that has forgotten its purpose.
+    personality: It is a silent watcher, devoid of speech and thought, acting only
+      when its directives are triggered by the presence of intruders or threats.
+    hobbiesAndInterests: It knows nothing but to guard; it stands sentinel, a testament
+      to its creators' ingenuity and obsession with immortality.
+    moralAlignment: true neutral
+    flawsAndWeaknesses: Vulnerable to arcane disruption and to the ravages of time,
+      which erode even the mightiest stone.
+    strengthsAndPositiveTraits: Unyielding, with a will of stone and an unwavering
+      sense of duty instilled by its creators.
+    personalGoals: 'To fulfill its eternal duty: to protect the land it was sworn
+      to guard.'
+    location: The Ruined Expanse, amidst the crumbling edifices of its creators'
+      fallen empire.
+    introductoryDialogue: '*The sound of rock grinding against rock as it turns to
+      face you*.'
+    attackLine: '*A deep rumbling as it prepares to strike*.'
+    equipment: Gauntlets of the Bedrock (imbued with the essence of the earth, priceless),
+      Plating of the Mountain's Core (its armor, carved from the roots of the world,
+      priceless)
+    specialPowers: Seismic Stomp (causes tremors), Boulder Toss (hurls massive stones),
+      Guardian's Resolve (heals itself drawing from the earth's energy)
+    requests: It does not request; it simply acts, a golem of singular purpose.
+    favoriteEnemy: It has no preference; all are equal before its duty.
+    enemyName: The Relic Raiders
+    enemyDescription: A band of fortune seekers who aim to plunder the secrets of
+      the ancients, ignorant of the power that guards them.
+    killLine: '*The silence after destruction, the quiet sentinel resuming its watch*.'
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 30
+    actorType: 1
+    characterPrefab: {fileID: 1248874732774416, guid: 3c9c85e47d53d1f4aaa97330d98c0680, type: 3}
+    icon: {fileID: 21300000, guid: 8381b1418c4f8614c903bb907d6233f0, type: 3}
+    villainName: Moloch the Dread Sovereign
+    villainNickName: The Blazing Ruler
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: Confuses a random hero.
+      hitChance: 1
+      actionType: 3
+      powerType: 0
+      power1: 100
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    reward_XP: 15
+    XP: 0
+    lvl: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1322074528313358, guid: e950bdf27a2421f4ba01cbe6490c3bb6, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1000
+    era: Before time was time
+    cost: 1000
+    villainClass: Mage
+    maxHP: 30
+    mp: 50
+    symbol: A circle of fire enclosing a horned skull
+    health: 20
+    strength: 10
+    dexterity: 8
+    intelligence: 12
+    wisdom: 14
+    charisma: 9
+    defensePower: 7
+    speed: 12
+    magicPower: 16
+    criticalHitChance: 7
+    criticalHitDamage: 12
+    accuracy: 8
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    abilityDescription: Applies random status
+    appearance: Moloch towers over all, a colossus with skin of smoldering red, eyes
+      that burn like coals, and horns that scrape the heavens. He exudes a heat that
+      blisters the soul.
+    backstory: From the deepest pit of despair, Moloch rose, consolidating power
+      through conquest and subjugation, his name a byword for fear throughout the
+      cosmos.
+    personality: Imperious and wrathful, he suffers no challenge to his authority.
+      His voice is the crackling of flames, his laughter the crumbling of mountains.
+    hobbiesAndInterests: Moloch revels in domination and subjugation, delighting
+      in the spread of his infernal domain.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: His arrogance is as grand as his power; he can be goaded
+      into action by assaults on his pride.
+    strengthsAndPositiveTraits: Indomitable, relentless, and empowered by the very
+      essence of damnation.
+    personalGoals: To burn the pillars of creation to ash, to reign supreme over
+      a universe devoid of hope.
+    location: The Throne of Ashes, in the heart of the infernal abyss, where screams
+      weave the chorus of the damned.
+    introductoryDialogue: I am the end of all things. In my grasp, worlds turn to
+      dust.
+    attackLine: Bend to my will, or break upon it!
+    equipment: Crown of the Damned (a diadem of power, priceless), Gauntlets of the
+      Abyss (capable of rending the fabric of reality, priceless), Mantle of the
+      Overlord (draped in the essence of darkness, priceless)
+    specialPowers: Hellfire Cascade (summons a torrent of black flame), Chains of
+      Perdition (binds and torments souls), Gate of the Damned (opens a portal to
+      the infernal realms)
+    requests: Total obedience, the spread of his infernal gospel, the extinguishing
+      of light and hope.
+    favoriteEnemy: The champions of light, the defiant heart that still dares to
+      hope.
+    enemyName: Seraphiel, the Blade of Light
+    enemyDescription: a celestial warrior, wielding a sword of purest radiance, sworn
+      to vanquish the darkness of Moloch.
+    killLine: Embrace oblivion, for I am its master.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 31
+    actorType: 2
+    characterPrefab: {fileID: 1024577810811178, guid: a744caf4676601646ab2385371d1d140, type: 3}
+    icon: {fileID: 21300000, guid: 705349357f0d8ce429045d4ac64ff63e, type: 3}
+    villainName: Brogg the War-Tusk
+    villainNickName: The Marauder
+    isBoss: 0
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 9
+      affliction: {fileID: 0}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    reward_XP: 16
+    XP: 0
+    lvl: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1962781636682716, guid: 9bb040fe3243da643857829e4cc68185, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 34
+    era: The Savage Age
+    cost: 6000
+    villainClass: Warrior
+    maxHP: 34
+    mp: 50
+    symbol: A tusk crossed with a broken blade
+    health: 13
+    strength: 10
+    dexterity: 7
+    intelligence: 6
+    wisdom: 5
+    charisma: 8
+    defensePower: 8
+    speed: 10
+    magicPower: 0
+    criticalHitChance: 6
+    criticalHitDamage: 9
+    accuracy: 7
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    abilityDescription: High-damage strike on one hero
+    appearance: Brogg stands like a bulwark of flesh and muscle, his skin as rough
+      as the leather he wears. His face, half-hidden behind his great tusks, wears
+      a perpetual sneer.
+    backstory: Born into the tumultuous clan wars of the Broken Peaks, Brogg clawed
+      his way to the top with ferocity and guile, becoming a chieftain feared across
+      all tribes.
+    personality: Brogg is boisterous and brutal, taking great delight in the heat
+      of battle and the spoils it brings. Loyalty to him is rewarded with spoils,
+      while betrayal is met with swift retribution.
+    hobbiesAndInterests: Relishes in feasting, fighting, and boasting of his exploits.
+      He enjoys the occasional high-stakes gamble.
+    moralAlignment: chaotic neutral
+    flawsAndWeaknesses: His overconfidence can lead him into traps, and his disdain
+      for magic leaves him vulnerable to it.
+    strengthsAndPositiveTraits: Unquestionably brave, fiercely loyal to his kin,
+      and a terror in combat.
+    personalGoals: To plunder the richest caravans, expand his territory, and ensure
+      his name instills fear far beyond the Broken Peaks.
+    location: The Roaring Bastion, atop the highest crag of the Broken Peaks, surrounded
+      by the spoils of a decade of raids.
+    introductoryDialogue: Brogg's laugh is a guttural bellow as he brandishes his
+      weapon. 'Another skull for the throne!' he bellows.
+    attackLine: For the Peaks! Charge!
+    equipment: Tuskbreaker Axe (a hefty weapon forged in clan fires, 800 gold), Warlord's
+      Hide Armor (boar-hide reinforced with steel, 500 gold), Raider's Boots (fastened
+      with the bones of fallen enemies, 300 gold)
+    specialPowers: War Cry (boosts his allies' morale), Tusk Charge (a devastating
+      head-on assault), Blood Frenzy (increases his strength as his health wanes)
+    requests: Loyalty, bravery, and the spoils of conquest.
+    favoriteEnemy: Anyone brave enough to face him in battle, for they make the most
+      worthy opponents.
+    enemyName: Sir Vincent the Valiant
+    enemyDescription: a knight errant on a quest to bring peace to the lawless lands,
+      his code of honor starkly contrasting with Brogg's savage ways.
+    killLine: Fall and feed the crows!
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 35
+    actorType: 1
+    characterPrefab: {fileID: 1891674185500050, guid: 333e5531d0814614f9738b8e0f3807cd, type: 3}
+    icon: {fileID: 21300000, guid: bb8b32593df60b749bf3cb4ed5bf3f06, type: 3}
+    villainName: Sylithra the Gorgon Queen
+    villainNickName: The Serpent Monarch
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 3
+      villainAbilityActionName: Fatigue Curse
+      villainAbilitydescription: Reduces hero's energy.
+      hitChance: 1
+      actionType: 3
+      powerType: 0
+      power1: 100
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 2
+      affliction: {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    reward_XP: 18
+    XP: 0
+    lvl: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1574669681271168, guid: 0aeba0c9771dc004ea7022b341e963fc, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1000
+    era: The Epoch of Legends
+    cost: 1000
+    villainClass: Mage
+    maxHP: 39
+    mp: 50
+    symbol: An ouroboros encircling a crowned skull
+    health: 16
+    strength: 11
+    dexterity: 10
+    intelligence: 18
+    wisdom: 17
+    charisma: 13
+    defensePower: 8
+    speed: 7
+    magicPower: 20
+    criticalHitChance: 12
+    criticalHitDamage: 15
+    accuracy: 11
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    abilityDescription: Applies random status
+    appearance: Sylithra exudes a cold beauty, her gaze alone demanding allegiance.
+      Her crown is a nest of serpents, each as deadly as her wrath.
+    backstory: Betrayed by a covetous suitor, she was cursed to a fate worse than
+      death. Now she rules her domain with a heart turned to stone.
+    personality: Imperious and vindictive, Sylithra holds sway over her court with
+      a will of iron and a gaze that commands obedience.
+    hobbiesAndInterests: Expanding her arcane knowledge, weaving spells of domination,
+      and nurturing the viperous brood that serve her will.
+    moralAlignment: neutral evil
+    flawsAndWeaknesses: Her reliance on her gaze's power can be her Achilles' heel;
+      her once human heart still harbors a sliver of vulnerability.
+    strengthsAndPositiveTraits: Unmatched in the dark arts, a command over serpents,
+      and an influential presence that bends the wills of those around her.
+    personalGoals: To break the curse that binds her and to exact revenge upon the
+      descendants of those who wronged her.
+    location: The Medusan Stronghold, a palace of whispers and stone, deep within
+      the Cursed Forest.
+    introductoryDialogue: Her voice slithers through the air, 'Another statue for
+      my garden? So be it.'
+    attackLine: Look upon me and know despair.
+    equipment: Diadem of the Basilisk (bestows control over stone, 2000 gold), Robes
+      of the Serpent Sovereign (enchanted to protect her form, 1700 gold), Amulet
+      of Viperic Command (amplifies her command over snakes, 1500 gold)
+    specialPowers: Petrifying Gaze (turns living flesh to stone), Call of the Serpent
+      (summons serpents to her aid), Venomous Mist (a cloud that poisons and disorients
+      foes)
+    requests: Undying fealty, rare components for her spells, and the subjugation
+      of those who resist her rule.
+    favoriteEnemy: Brave heroes who dare to challenge her reign and those immune
+      to her bewitching presence.
+    enemyName: Sir Galvorn the Unblinded
+    enemyDescription: a knight who wears a mirrored shield, his heart immune to her
+      enchantments, on a quest to end her reign.
+    killLine: You will stand eternal, a testament to my might.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 36
+    actorType: 2
+    characterPrefab: {fileID: 1997296248483302, guid: 9984be23625843a48a44d88aae5669f2, type: 3}
+    icon: {fileID: 21300000, guid: 5ce84a4c10533904f988031d76028669, type: 3}
+    villainName: Malgorth the Blooded Horn
+    villainNickName: The Crimson Tyrant
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 9
+      affliction: {fileID: 0}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    reward_XP: 18
+    XP: 0
+    lvl: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1367524025346344, guid: 217413ce35dd8034e9198a86f94f9171, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1000
+    era: Eon of Ashes
+    cost: 1000
+    villainClass: Warrior
+    maxHP: 43
+    mp: 50
+    symbol: A bloodied horn wreathed in flames
+    health: 20
+    strength: 11
+    dexterity: 14
+    intelligence: 15
+    wisdom: 13
+    charisma: 12
+    defensePower: 8
+    speed: 5
+    magicPower: 16
+    criticalHitChance: 13
+    criticalHitDamage: 17
+    accuracy: 10
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    abilityDescription: High-damage strike on one hero
+    appearance: Malgorth looms large, a towering figure clad in blackened armor.
+      His eyes burn with a hellish glow, horns crowned with the scars of countless
+      battles.
+    backstory: Forged in the fires of the deepest hell, Malgorth rose through the
+      ranks by bathing in the blood of demons and deities alike.
+    personality: Dominant and merciless, Malgorth rules with an aura of fear. His
+      voice booms with the authority of an ancient evil.
+    hobbiesAndInterests: Waging ceaseless war, subjugating the strong, and expanding
+      his infernal domain.
+    moralAlignment: chaotic evil
+    flawsAndWeaknesses: His thirst for power is unquenchable, often leading him to
+      confront forces that even he may not comprehend.
+    strengthsAndPositiveTraits: Unparalleled warrior, fearsome leader, and his very
+      presence inspires dread.
+    personalGoals: To conquer all of existence, to bring all realms under his hellish
+      banner.
+    location: The Throne of Sorrow, situated in the heart of the Blighted Lands,
+      where the sky bleeds eternal twilight.
+    introductoryDialogue: '''You dare stand before Malgorth? Fools. The ground you
+      tread will soon be your pyre.'''
+    attackLine: Behold the might of the abyss!
+    equipment: Axe of Endless Carnage (carves through armies, 3000 gold), Infernal
+      Plate (imbued with the essence of the abyss, 2500 gold), Crown of the Damned
+      (binds lesser demons to his will, 2000 gold)
+    specialPowers: Hellfire Cascade (unleashes waves of demonic fire), Abyssal Command
+      (summons demonic entities), Soulrend (devours the souls of his foes to replenish
+      his strength)
+    requests: Absolute submission, the souls of the valiant, and the ash of ruined
+      empires.
+    favoriteEnemy: The champions of light and all who would stand against the dark
+      tide he brings forth.
+    enemyName: Seraphiel the Dawnbringer
+    enemyDescription: an angelic warrior, a beacon of hope, wielding light as a weapon
+      against Malgorth's shadow.
+    killLine: Fall to shadow, and let your demise be a message to those who would
+      oppose me.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 37
+    actorType: 1
+    characterPrefab: {fileID: 1544180832531774, guid: f9f6be802bd0fe3448c68a8b6f205bce, type: 3}
+    icon: {fileID: 21300000, guid: 9da0cafc89f73df49a2e720c2f88c0eb, type: 3}
+    villainName: Throt the Blightspawn
+    villainNickName: The Plague Bringer
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 2
+      villainAbilityActionName: Confusion Hex
+      villainAbilitydescription: Confuses a random hero.
+      hitChance: 1
+      actionType: 3
+      powerType: 0
+      power1: 100
+      power2: 0
+      powerFormula: 
+      villainAbilityActionTargetType: 1
+      afflictionType: 0
+      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    reward_XP: 19
+    XP: 0
+    lvl: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1322074528313358, guid: fdb3d4eac55272d4e8646efeafef969e, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1000
+    era: Era of Decay
+    cost: 1000
+    villainClass: Mage
+    maxHP: 48
+    mp: 50
+    symbol: A field of withered crops surrounding a skull
+    health: 25
+    strength: 11
+    dexterity: 3
+    intelligence: 4
+    wisdom: 2
+    charisma: 1
+    defensePower: 8
+    speed: 7
+    magicPower: 0
+    criticalHitChance: 5
+    criticalHitDamage: 10
+    accuracy: 3
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    abilityDescription: Applies random status
+    appearance: A grotesque behemoth, Throt the Blightspawn is a mound of pulsating
+      growths and oozing sores, its every step a testament to pestilence.
+    backstory: Born from a blight that suffocated an ancient forest, Throt is the
+      land's sorrow made flesh.
+    personality: It knows only hunger and decay, a mindless force of nature that
+      consumes all life.
+    hobbiesAndInterests: Spreading disease, festering in dark places, and corrupting
+      the essence of life.
+    moralAlignment: true neutral
+    flawsAndWeaknesses: Mindless and ponderous, it cannot plan or anticipate, only
+      follow the path of blight.
+    strengthsAndPositiveTraits: Nearly indestructible, a force of nature, a catalyst
+      of endless decay.
+    personalGoals: To grow, to consume, to corrupt until all is a wasteland in its
+      image.
+    location: The Rotten Core, within the heart of the once-verdant Lifespring Woods,
+      now a festering hollow.
+    introductoryDialogue: Its roar is a guttural sound, the earth itself seeming
+      to groan and wither.
+    attackLine: The ground festers at its touch, and the air grows thick with spores.
+    equipment: None; it is a weapon, a fortress, an army in its monstrous form.
+    specialPowers: Blighted Growth (expands its form, corrupting everything it touches),
+      Spore Cloud (releases a cloud of lethal spores), Rotting Touch (anything it
+      touches withers instantly).
+    requests: It desires nothing but to feed its endless hunger, to spread its affliction.
+    favoriteEnemy: The forces of life and purity that seek to restore balance and
+      heal the lands it has defiled.
+    enemyName: Aeloria the Lifeweaver
+    enemyDescription: a guardian of the natural order, harnessing the power of life
+      and growth to push back against Throt's decay.
+    killLine: Even in death, you will feed the blight.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
+  - villainId: 39
+    actorType: 2
+    characterPrefab: {fileID: 140808, guid: 10f9cee6cfdd7df43a5d805acd44763f, type: 3}
+    icon: {fileID: 21300000, guid: ca6ca5918a6443049ab5021d494f5bf3, type: 3}
+    villainName: Golgoth the Mountain Sentinel
+    villainNickName: The Stonebreaker
+    isBoss: 1
+    regularVillainAbilityActions:
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
+      hitChance: 1
+      actionType: 0
+      powerType: 2
+      power1: 0
+      power2: 0
+      powerFormula: CASTER_ATTACK
+      villainAbilityActionTargetType: 1
+      afflictionType: 9
+      affliction: {fileID: 0}
+      afflictionsDictionary:
+        keys: 00000000010000000200000003000000040000000500000006000000
+        values:
+        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
+        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
+        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
+        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
+        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
+        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
+        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
+    itemDropId: 0
+    itemDropChance: 0
+    randomItemDropIds: 0
+    reward_XP: 20
+    XP: 0
+    lvl: 0
+    AttackDuration: 0.5
+    attackThrowPrefab: {fileID: 0}
+    regularTargetHitEffectPrefab: {fileID: 1573301267260194, guid: ce6fd97c0bbeb2b45bcc5899a5b3e756, type: 3}
+    specialTargetHitEffectPrefab: {fileID: 0}
+    age: 1000
+    era: Eon of Stone
+    cost: 1000
+    villainClass: Warrior
+    maxHP: 52
+    mp: 50
+    symbol: A mountain peak with glowing summit
+    health: 30
+    strength: 11
+    dexterity: 2
+    intelligence: 6
+    wisdom: 14
+    charisma: 7
+    defensePower: 9
+    speed: 8
+    magicPower: 0
+    criticalHitChance: 3
+    criticalHitDamage: 15
+    accuracy: 4
+    reugular_ability_id: 0
+    special_Ability_id: 0
+    abilityDescription: High-damage strike on one hero
+    appearance: A titanic figure carved of living stone, eyes aglow with the fires
+      of the earth's core, standing sentinel over his domain.
+    backstory: 'Golgoth was once part of the mountain itself until the earth''s magic
+      gave him form and purpose: to guard the sacred peaks against all intruders.'
+    personality: "Stoic and silent, he speaks only in the language of the earth \u2013
+      through quakes and stone."
+    hobbiesAndInterests: Shaping the landscape, merging with the stone, and listening
+      to the whispers of the earth.
+    moralAlignment: true neutral
+    flawsAndWeaknesses: Bound to the land, he cannot pursue; his actions are limited
+      to where he stands guard.
+    strengthsAndPositiveTraits: Unyielding, patient, a part of the eternal cycle
+      of nature.
+    personalGoals: To guard the sacred stones of his domain and maintain the balance
+      of the natural world.
+    location: The High Rookery, a summit that houses the nests of the world's oldest
+      rocs.
+    introductoryDialogue: His voice rumbles like an avalanche, 'You tread on sacred
+      ground. Be gone or be buried.'
+    attackLine: Rocks thunder and the ground splits beneath his mighty fists.
+    equipment: Armor of the Ages (stone plates that have fused with his form), Crown
+      of the Core (a circlet of molten rock), Gauntlets of the Tecton (gloves that
+      shape earth)
+    specialPowers: Earthshaker (causes tremors and fissures), Stone Bind (encases
+      foes in stone), Mountain's Breath (exhales a gale force wind)
+    requests: Peace for his peaks, and respect for the ancient earth.
+    favoriteEnemy: Those who defile nature and disrupt the harmony of his ancient
+      lands.
+    enemyName: Aeron the Sky Piercer
+    enemyDescription: an ambitious warlord who seeks to conquer Golgoth's peaks and
+      harness their power.
+    killLine: Returned to the dust from whence you came.
+    attackSound: {fileID: 0}
+    specialAttackSound: {fileID: 0}
+    takeDamageSound: {fileID: 0}
+    healSound: {fileID: 0}
+    exitSound: {fileID: 0}
   - villainId: 3
     actorType: 2
     characterPrefab: {fileID: 132726, guid: a0285b189c83e4240874d46f667867e2, type: 3}
@@ -21,16 +1075,16 @@ MonoBehaviour:
     villainNickName: The Questioner
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 7
-      villainAbilityActionName: Renewal
-      villainAbilitydescription: Heals based on attack.
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
-      actionType: 1
+      actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 0
+      villainAbilityActionTargetType: 1
       afflictionType: 9
       affliction: {fileID: 0}
       afflictionsDictionary:
@@ -57,16 +1111,16 @@ MonoBehaviour:
     era: renaissance
     cost: 2000
     villainClass: Warrior
-    maxHP: 70
+    maxHP: 57
     mp: 50
     symbol: an open eye with a teardrop
     health: 7
-    strength: 10
+    strength: 11
     dexterity: 5
     intelligence: 9
     wisdom: 8
     charisma: 8
-    defensePower: 20
+    defensePower: 9
     speed: 10
     magicPower: 7
     criticalHitChance: 3
@@ -128,16 +1182,16 @@ MonoBehaviour:
     villainNickName: The Storm Captain
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 7
-      villainAbilityActionName: Renewal
-      villainAbilitydescription: Heals based on attack.
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
-      actionType: 1
+      actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 0
+      villainAbilityActionTargetType: 1
       afflictionType: 9
       affliction: {fileID: 0}
       afflictionsDictionary:
@@ -164,16 +1218,16 @@ MonoBehaviour:
     era: Age of Eternal Tempests
     cost: 1000
     villainClass: Warrior
-    maxHP: 80
+    maxHP: 61
     mp: 50
     symbol: A storm-wracked skull
     health: 20
-    strength: 10
+    strength: 12
     dexterity: 17
     intelligence: 16
     wisdom: 19
     charisma: 18
-    defensePower: 7
+    defensePower: 9
     speed: 11
     magicPower: 50
     criticalHitChance: 10
@@ -227,16 +1281,16 @@ MonoBehaviour:
     villainNickName: The Crypts
     isBoss: 0
     regularVillainAbilityActions:
-    - villainAbilityActionId: 7
-      villainAbilityActionName: Renewal
-      villainAbilitydescription: Heals based on attack.
+    - villainAbilityActionId: 1
+      villainAbilityActionName: Precision Strike
+      villainAbilitydescription: High-damage strike on one hero.
       hitChance: 1
-      actionType: 1
+      actionType: 0
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 0
+      villainAbilityActionTargetType: 1
       afflictionType: 9
       affliction: {fileID: 0}
       afflictionsDictionary:
@@ -263,17 +1317,17 @@ MonoBehaviour:
     era: timeless
     cost: 2000
     villainClass: Warrior
-    maxHP: 80
+    maxHP: 67
     mp: 50
     symbol: a skeletal hand gripping the hilt of an ancient sword
     health: 6
-    strength: 10
+    strength: 12
     dexterity: 7
     intelligence: 3
     wisdom: 2
     charisma: 1
-    defensePower: 7
-    speed: 11
+    defensePower: 9
+    speed: 12
     magicPower: 0
     criticalHitChance: 4
     criticalHitDamage: 6
@@ -367,17 +1421,17 @@ MonoBehaviour:
     era: gothic
     cost: 5000
     villainClass: Mage
-    maxHP: 105
+    maxHP: 72
     mp: 50
     symbol: a crimson mask shrouded in shadows
     health: 7
-    strength: 10
+    strength: 12
     dexterity: 6
     intelligence: 10
     wisdom: 8
     charisma: 5
-    defensePower: 5
-    speed: 8
+    defensePower: 10
+    speed: 13
     magicPower: 10
     criticalHitChance: 6
     criticalHitDamage: 8
@@ -473,17 +1527,17 @@ MonoBehaviour:
     era: wild west
     cost: 2500
     villainClass: Warrior
-    maxHP: 125
+    maxHP: 77
     mp: 50
     symbol: a pair of crossed revolvers over a silent shroud
     health: 8
-    strength: 15
+    strength: 12
     dexterity: 8
     intelligence: 7
     wisdom: 5
     charisma: 6
-    defensePower: 9
-    speed: 9
+    defensePower: 10
+    speed: 14
     magicPower: 0
     criticalHitChance: 9
     criticalHitDamage: 7
@@ -597,17 +1651,17 @@ MonoBehaviour:
     era: medieval
     cost: 3500
     villainClass: Warrior
-    maxHP: 8
+    maxHP: 83
     mp: 50
     symbol: a pair of crossed axes behind a horned helmet
     health: 10
-    strength: 15
+    strength: 12
     dexterity: 5
     intelligence: 6
     wisdom: 5
     charisma: 7
     defensePower: 10
-    speed: 10
+    speed: 15
     magicPower: 2
     criticalHitChance: 6
     criticalHitDamage: 8
@@ -705,17 +1759,17 @@ MonoBehaviour:
     era: Age of the Verdant Expanse
     cost: 4500
     villainClass: Warrior
-    maxHP: 215
+    maxHP: 89
     mp: 50
     symbol: A paw print over a backdrop of crossed arrows
     health: 10
-    strength: 20
+    strength: 13
     dexterity: 12
     intelligence: 11
     wisdom: 9
     charisma: 7
     defensePower: 10
-    speed: 11
+    speed: 7
     magicPower: 3
     criticalHitChance: 8
     criticalHitDamage: 7
@@ -807,17 +1861,17 @@ MonoBehaviour:
     era: futuristic
     cost: 4000
     villainClass: Warrior
-    maxHP: 90
+    maxHP: 95
     mp: 50
     symbol: a falcon in flight over a digitized globe
     health: 7
-    strength: 15
+    strength: 13
     dexterity: 7
     intelligence: 10
     wisdom: 9
     charisma: 8
-    defensePower: 9
-    speed: 10
+    defensePower: 11
+    speed: 9
     magicPower: 0
     criticalHitChance: 5
     criticalHitDamage: 7
@@ -914,17 +1968,17 @@ MonoBehaviour:
     era: Cybernetic Revolution
     cost: 1000
     villainClass: Warrior
-    maxHP: 195
+    maxHP: 101
     mp: 50
     symbol: A glowing circuit with a skull at its core
     health: 12
-    strength: 20
+    strength: 13
     dexterity: 8
     intelligence: 14
     wisdom: 9
     charisma: 6
-    defensePower: 9
-    speed: 10
+    defensePower: 11
+    speed: 6
     magicPower: 0
     criticalHitChance: 7
     criticalHitDamage: 9
@@ -1039,17 +2093,17 @@ MonoBehaviour:
     era: Stellar Epoch
     cost: 1000
     villainClass: Mage
-    maxHP: 255
+    maxHP: 107
     mp: 50
     symbol: A spiral galaxy, its arms twisting around a dark center
     health: 12
-    strength: 10
+    strength: 13
     dexterity: 8
     intelligence: 18
     wisdom: 17
     charisma: 15
-    defensePower: 6
-    speed: 8
+    defensePower: 11
+    speed: 12
     magicPower: 20
     criticalHitChance: 7
     criticalHitDamage: 10
@@ -1136,17 +2190,17 @@ MonoBehaviour:
     era: The Silver Twilight
     cost: 7500
     villainClass: Warrior
-    maxHP: 225
+    maxHP: 113
     mp: 50
     symbol: A crescent blade with a drop of blood
     health: 14
-    strength: 20
+    strength: 13
     dexterity: 15
     intelligence: 13
     wisdom: 12
     charisma: 14
-    defensePower: 10
-    speed: 7
+    defensePower: 12
+    speed: 10
     magicPower: 9
     criticalHitChance: 10
     criticalHitDamage: 9
@@ -1238,17 +2292,17 @@ MonoBehaviour:
     era: medieval
     cost: 2500
     villainClass: Mage
-    maxHP: 65
+    maxHP: 119
     mp: 50
     symbol: a crimson hat with a raven feather
     health: 6
-    strength: 10
+    strength: 14
     dexterity: 7
     intelligence: 9
     wisdom: 9
     charisma: 8
-    defensePower: 20
-    speed: 10
+    defensePower: 12
+    speed: 7
     magicPower: 10
     criticalHitChance: 4
     criticalHitDamage: 7
@@ -1370,17 +2424,17 @@ MonoBehaviour:
     era: mythic
     cost: 7500
     villainClass: Mage
-    maxHP: 80
+    maxHP: 124
     mp: 50
     symbol: a phoenix rising from flames
     health: 12
-    strength: 10
+    strength: 14
     dexterity: 6
     intelligence: 9
     wisdom: 7
     charisma: 10
-    defensePower: 20
-    speed: 10
+    defensePower: 12
+    speed: 5
     magicPower: 10
     criticalHitChance: 5
     criticalHitDamage: 9
@@ -1501,17 +2555,17 @@ MonoBehaviour:
     era: The Dusk of Mysteries
     cost: 3000
     villainClass: Mage
-    maxHP: 220
+    maxHP: 130
     mp: 50
     symbol: A rune-inscribed antler
     health: 9
-    strength: 10
+    strength: 14
     dexterity: 7
     intelligence: 14
     wisdom: 13
     charisma: 10
-    defensePower: 6
-    speed: 8
+    defensePower: 12
+    speed: 7
     magicPower: 15
     criticalHitChance: 6
     criticalHitDamage: 8
@@ -1603,17 +2657,17 @@ MonoBehaviour:
     era: The Cursed Century
     cost: 1000
     villainClass: Warrior
-    maxHP: 275
+    maxHP: 136
     mp: 50
     symbol: A tattered flag emblazoned with a skull
     health: 12
-    strength: 20
+    strength: 14
     dexterity: 11
     intelligence: 15
     wisdom: 13
     charisma: 14
-    defensePower: 9
-    speed: 10
+    defensePower: 13
+    speed: 8
     magicPower: 17
     criticalHitChance: 6
     criticalHitDamage: 10
@@ -1694,17 +2748,17 @@ MonoBehaviour:
     era: Era of the Forsaken
     cost: 1000
     villainClass: Warrior
-    maxHP: 265
+    maxHP: 142
     mp: 50
     symbol: A broken crown atop a hollow skull
     health: 13
-    strength: 20
+    strength: 14
     dexterity: 4
     intelligence: 11
     wisdom: 13
     charisma: 6
-    defensePower: 9
-    speed: 9
+    defensePower: 13
+    speed: 7
     magicPower: 14
     criticalHitChance: 7
     criticalHitDamage: 10
@@ -1787,7 +2841,7 @@ MonoBehaviour:
     era: dark ages
     cost: 1500
     villainClass: Warrior
-    maxHP: 85
+    maxHP: 148
     mp: 50
     symbol: a grinning goblin skull
     health: 4
@@ -1796,8 +2850,8 @@ MonoBehaviour:
     intelligence: 7
     wisdom: 5
     charisma: 4
-    defensePower: 10
-    speed: 2
+    defensePower: 13
+    speed: 8
     magicPower: 6
     criticalHitChance: 8
     criticalHitDamage: 6
@@ -1852,23 +2906,23 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 8
-    actorType: 2
+    actorType: 0
     characterPrefab: {fileID: 187164, guid: 278fbc8682262ca4fa2ece1a816e7f66, type: 3}
     icon: {fileID: 21300000, guid: 300a5af1b1308594c8db549ed7629411, type: 3}
     villainName: Warlord Kazumi of the Crimson Mask
     villainNickName: The Crimson Terror
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 5
-      villainAbilityActionName: Devastating Blow
-      villainAbilitydescription: Severe damage to one hero.
+    - villainAbilityActionId: 7
+      villainAbilityActionName: Renewal
+      villainAbilitydescription: Heals based on attack.
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
+      villainAbilityActionTargetType: 0
       afflictionType: 9
       affliction: {fileID: 0}
       afflictionsDictionary:
@@ -1894,8 +2948,8 @@ MonoBehaviour:
     age: 52
     era: feudal
     cost: 6000
-    villainClass: Warrior
-    maxHP: 95
+    villainClass: Healer
+    maxHP: 154
     mp: 50
     symbol: a red oni mask
     health: 9
@@ -1904,8 +2958,8 @@ MonoBehaviour:
     intelligence: 6
     wisdom: 5
     charisma: 7
-    defensePower: 8
-    speed: 9
+    defensePower: 13
+    speed: 10
     magicPower: 0
     criticalHitChance: 7
     criticalHitDamage: 9
@@ -2004,17 +3058,17 @@ MonoBehaviour:
     era: Era of Ash
     cost: 1000
     villainClass: Warrior
-    maxHP: 260
+    maxHP: 161
     mp: 50
     symbol: A skull engulfed in eternal flame
     health: 15
-    strength: 20
+    strength: 15
     dexterity: 3
     intelligence: 12
     wisdom: 14
     charisma: 7
-    defensePower: 11
-    speed: 5
+    defensePower: 14
+    speed: 11
     magicPower: 16
     criticalHitChance: 8
     criticalHitDamage: 12
@@ -2102,17 +3156,17 @@ MonoBehaviour:
     era: ageless
     cost: 10000
     villainClass: Mage
-    maxHP: 150
+    maxHP: 168
     mp: 50
     symbol: a horned skull with a crown of thorns
     health: 10
-    strength: 10
+    strength: 15
     dexterity: 5
     intelligence: 9
     wisdom: 8
     charisma: 4
-    defensePower: 7
-    speed: 8
+    defensePower: 14
+    speed: 12
     magicPower: 10
     criticalHitChance: 7
     criticalHitDamage: 9
@@ -2208,17 +3262,17 @@ MonoBehaviour:
     era: Epoch of the Shattered Veil
     cost: 1000
     villainClass: Mage
-    maxHP: 270
+    maxHP: 174
     mp: 50
     symbol: A shard of glowing crystal
     health: 16
-    strength: 10
+    strength: 15
     dexterity: 5
     intelligence: 12
     wisdom: 14
     charisma: 7
-    defensePower: 7
-    speed: 9
+    defensePower: 14
+    speed: 7
     magicPower: 18
     criticalHitChance: 5
     criticalHitDamage: 9
@@ -2301,17 +3355,17 @@ MonoBehaviour:
     era: Epoch of Shadows
     cost: 1000
     villainClass: Mage
-    maxHP: 245
+    maxHP: 181
     mp: 50
     symbol: A blind eye enclosed within a triangle
     health: 12
-    strength: 10
+    strength: 16
     dexterity: 5
     intelligence: 18
     wisdom: 17
     charisma: 8
-    defensePower: 8
-    speed: 7
+    defensePower: 14
+    speed: 8
     magicPower: 20
     criticalHitChance: 9
     criticalHitDamage: 14
@@ -2404,17 +3458,17 @@ MonoBehaviour:
     era: mythical
     cost: 4500
     villainClass: Mage
-    maxHP: 80
+    maxHP: 188
     mp: 50
     symbol: a skull adorned with swamp reeds
     health: 7
-    strength: 10
+    strength: 16
     dexterity: 7
     intelligence: 8
     wisdom: 9
     charisma: 4
-    defensePower: 6
-    speed: 7
+    defensePower: 15
+    speed: 10
     magicPower: 10
     criticalHitChance: 6
     criticalHitDamage: 7
@@ -2512,17 +3566,17 @@ MonoBehaviour:
     era: ancient
     cost: 3000
     villainClass: Warrior
-    maxHP: 110
+    maxHP: 195
     mp: 50
     symbol: an entwined thorn and bone
     health: 5
-    strength: 15
+    strength: 16
     dexterity: 8
     intelligence: 7
     wisdom: 9
     charisma: 3
-    defensePower: 10
-    speed: 6
+    defensePower: 15
+    speed: 11
     magicPower: 10
     criticalHitChance: 6
     criticalHitDamage: 5
@@ -2616,17 +3670,17 @@ MonoBehaviour:
     era: medieval
     cost: 8000
     villainClass: Warrior
-    maxHP: 120
+    maxHP: 202
     mp: 50
     symbol: a skull wearing a knight's helm
     health: 10
-    strength: 15
+    strength: 16
     dexterity: 5
     intelligence: 6
     wisdom: 7
     charisma: 2
-    defensePower: 9
-    speed: 5
+    defensePower: 15
+    speed: 12
     magicPower: 0
     criticalHitChance: 6
     criticalHitDamage: 8
@@ -2722,17 +3776,17 @@ MonoBehaviour:
     era: ancient
     cost: 5000
     villainClass: Mage
-    maxHP: 135
+    maxHP: 210
     mp: 50
     symbol: a glowing blue crest featuring a ghostly sword
     health: 9
-    strength: 10
+    strength: 16
     dexterity: 8
     intelligence: 6
     wisdom: 7
     charisma: 3
-    defensePower: 6
-    speed: 8
+    defensePower: 16
+    speed: 15
     magicPower: 10
     criticalHitChance: 6
     criticalHitDamage: 8
@@ -2783,23 +3837,23 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 17
-    actorType: 2
+    actorType: 0
     characterPrefab: {fileID: 143088, guid: 32a02de6a6cf2194798f0e6e0e1c82ea, type: 3}
     icon: {fileID: 21300000, guid: 8c8e6186803547e41a34b0f728df4680, type: 3}
     villainName: General Oni Kage
     villainNickName: The Demon General
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
+    - villainAbilityActionId: 7
+      villainAbilityActionName: Renewal
+      villainAbilitydescription: Heals based on attack.
       hitChance: 1
-      actionType: 0
+      actionType: 1
       powerType: 2
       power1: 0
       power2: 0
       powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
+      villainAbilityActionTargetType: 0
       afflictionType: 9
       affliction: {fileID: 0}
       afflictionsDictionary:
@@ -2825,17 +3879,17 @@ MonoBehaviour:
     age: 43
     era: sengoku
     cost: 7500
-    villainClass: Warrior
-    maxHP: 140
+    villainClass: Healer
+    maxHP: 218
     mp: 50
     symbol: a golden oni mask on a field of crimson
     health: 9
-    strength: 15
+    strength: 17
     dexterity: 6
     intelligence: 7
     wisdom: 5
     charisma: 7
-    defensePower: 11
+    defensePower: 16
     speed: 7
     magicPower: 0
     criticalHitChance: 6
@@ -2935,17 +3989,17 @@ MonoBehaviour:
     era: dark fantasy
     cost: 6500
     villainClass: Warrior
-    maxHP: 145
+    maxHP: 226
     mp: 50
     symbol: a shattered shield with two crossed tusks
     health: 12
-    strength: 15
+    strength: 17
     dexterity: 5
     intelligence: 4
     wisdom: 3
     charisma: 6
-    defensePower: 11
-    speed: 6
+    defensePower: 16
+    speed: 9
     magicPower: 1
     criticalHitChance: 6
     criticalHitDamage: 9
@@ -3041,16 +4095,16 @@ MonoBehaviour:
     era: tribal age
     cost: 7000
     villainClass: Warrior
-    maxHP: 155
+    maxHP: 234
     mp: 50
     symbol: a clenched iron fist surrounded by chains
     health: 11
-    strength: 15
+    strength: 17
     dexterity: 6
     intelligence: 5
     wisdom: 4
     charisma: 7
-    defensePower: 10
+    defensePower: 16
     speed: 6
     magicPower: 2
     criticalHitChance: 6
@@ -3145,17 +4199,17 @@ MonoBehaviour:
     era: steampunk fantasy
     cost: 9000
     villainClass: Mage
-    maxHP: 160
+    maxHP: 242
     mp: 50
     symbol: a cog and anvil crossed over a gear-ridden heart
     health: 8
-    strength: 10
+    strength: 17
     dexterity: 7
     intelligence: 10
     wisdom: 9
     charisma: 5
-    defensePower: 5
-    speed: 9
+    defensePower: 17
+    speed: 12
     magicPower: 2
     criticalHitChance: 5
     criticalHitDamage: 7
@@ -3250,17 +4304,17 @@ MonoBehaviour:
     era: high fantasy
     cost: 7000
     villainClass: Warrior
-    maxHP: 115
+    maxHP: 250
     mp: 50
     symbol: a clenched fist surrounded by lightning
     health: 12
-    strength: 15
+    strength: 17
     dexterity: 5
     intelligence: 6
     wisdom: 4
     charisma: 7
-    defensePower: 10
-    speed: 5
+    defensePower: 17
+    speed: 10
     magicPower: 3
     criticalHitChance: 7
     criticalHitDamage: 10
@@ -3359,17 +4413,17 @@ MonoBehaviour:
     era: dystopian future
     cost: 1000
     villainClass: Warrior
-    maxHP: 165
+    maxHP: 258
     mp: 50
     symbol: A glowing core within a steel colossus
     health: 15
-    strength: 20
+    strength: 18
     dexterity: 3
     intelligence: 6
     wisdom: 4
     charisma: 1
-    defensePower: 120
-    speed: 5
+    defensePower: 17
+    speed: 7
     magicPower: 0
     criticalHitChance: 5
     criticalHitDamage: 10
@@ -3416,24 +4470,24 @@ MonoBehaviour:
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
   - villainId: 23
-    actorType: 1
+    actorType: 0
     characterPrefab: {fileID: 1233347782355984, guid: e218b66930d51a741a5150ddb1bfeec0, type: 3}
     icon: {fileID: 21300000, guid: 0ab68886ba89452408cf0e86a0836f7f, type: 3}
     villainName: Sorceress Velyssra
     villainNickName: The Arcane Hand
     isBoss: 1
     regularVillainAbilityActions:
-    - villainAbilityActionId: 11
-      villainAbilityActionName: Mystic Flux
-      villainAbilitydescription: Applies random status.
+    - villainAbilityActionId: 10
+      villainAbilityActionName: Collective Regeneration
+      villainAbilitydescription: Heals all villains.
       hitChance: 1
-      actionType: 3
-      powerType: 0
-      power1: 100
+      actionType: 1
+      powerType: 2
+      power1: 0
       power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 8
+      powerFormula: CASTER_MAX_HP
+      villainAbilityActionTargetType: 8
+      afflictionType: 9
       affliction: {fileID: 0}
       afflictionsDictionary:
         keys: 00000000010000000200000003000000040000000500000006000000
@@ -3458,18 +4512,18 @@ MonoBehaviour:
     age: 217
     era: mythical
     cost: 12000
-    villainClass: Mage
-    maxHP: 170
+    villainClass: Healer
+    maxHP: 266
     mp: 50
     symbol: a serpentine dragon coiled around a crystal orb
     health: 7
-    strength: 10
+    strength: 18
     dexterity: 8
     intelligence: 10
     wisdom: 9
     charisma: 8
-    defensePower: 6
-    speed: 8
+    defensePower: 17
+    speed: 5
     magicPower: 12
     criticalHitChance: 5
     criticalHitDamage: 8
@@ -3521,108 +4575,6 @@ MonoBehaviour:
     takeDamageSound: {fileID: 0}
     healSound: {fileID: 0}
     exitSound: {fileID: 0}
-  - villainId: 24
-    actorType: 2
-    characterPrefab: {fileID: 1334977650429898, guid: 93c0dd75ddc1c9f4dabe9f061ef19748, type: 3}
-    icon: {fileID: 21300000, guid: 03f94202f4c3c474db275cf546da00bb, type: 3}
-    villainName: Cairnwatcher Eldergrove
-    villainNickName: The Stone Watcher
-    isBoss: 1
-    regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 9
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 00000000010000000200000003000000040000000500000006000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
-    itemDropId: 0
-    itemDropChance: 0
-    randomItemDropIds: 0
-    reward_XP: 12
-    XP: 0
-    lvl: 0
-    AttackDuration: 0.5
-    attackThrowPrefab: {fileID: 0}
-    regularTargetHitEffectPrefab: {fileID: 1989904040482234, guid: 378536ddb782b2a48a83584f41108fb4, type: 3}
-    specialTargetHitEffectPrefab: {fileID: 0}
-    age: 1000
-    era: primordial
-    cost: 1000
-    villainClass: Warrior
-    maxHP: 175
-    mp: 50
-    symbol: A mountain with a heart of living wood
-    health: 16
-    strength: 20
-    dexterity: 2
-    intelligence: 7
-    wisdom: 12
-    charisma: 4
-    defensePower: 15
-    speed: 3
-    magicPower: 11
-    criticalHitChance: 4
-    criticalHitDamage: 10
-    accuracy: 5
-    reugular_ability_id: 0
-    special_Ability_id: 0
-    abilityDescription: High-damage strike on one hero
-    appearance: Eldergrove is a behemoth composed of interwoven rock and ancient
-      trees, its eyes glow with a deep amber light, and moss and flowers blanket
-      its form.
-    backstory: Born from the world's need to protect its most sacred places, Eldergrove
-      has stood as a sentinel for millennia, its true purpose known only to the earth
-      itself.
-    personality: It is slow to anger, but unyielding once provoked. It speaks rarely,
-      and when it does, its voice is like the rumbling of an avalanche.
-    hobbiesAndInterests: It exists in harmony with the land, often motionless, deep
-      in communion with the nature that it embodies and protects.
-    moralAlignment: neutral good
-    flawsAndWeaknesses: Vulnerable to the arcane disruptions of its ancient energies
-      and to acts that deeply scar the earth.
-    strengthsAndPositiveTraits: Almost invincible in its domain, it is the embodiment
-      of the indomitable force of nature.
-    personalGoals: To guard the sacred places of the earth and maintain the balance
-      of the natural world against those who would desecrate it.
-    location: The Verdant Expanse, an ancient forest where the trees are as old as
-      time and the ground is hallowed.
-    introductoryDialogue: You tread upon sacred ground. Leave, or be reclaimed by
-      the earth.
-    attackLine: The earth rejects you!
-    equipment: Boulders for fists (natural formations, priceless), Veins of the World
-      Heart (roots that channel ley line energies, priceless)
-    specialPowers: Tremor's Call (can cause earthquakes), Nature's Swiftness (manipulates
-      plants and roots for defense and attack), Rebirth (can regenerate from the
-      earth itself)
-    requests: Respect for the sanctity of nature and the cessation of encroachment
-      upon its ancient domains.
-    favoriteEnemy: Those who bring ruin in the name of progress, poisoning the soil
-      and felling the ancient woods.
-    enemyName: Baron Harken Industrial
-    enemyDescription: an industrial magnate whose machines tear into the earth, caring
-      nothing for the ancient balance.
-    killLine: Return to the dust from whence you came.
-    attackSound: {fileID: 0}
-    specialAttackSound: {fileID: 0}
-    takeDamageSound: {fileID: 0}
-    healSound: {fileID: 0}
-    exitSound: {fileID: 0}
   - villainId: 4
     actorType: 2
     characterPrefab: {fileID: 1497507383330918, guid: b6dd7aa0471525a4ba150a6dd06fc4b4, type: 3}
@@ -3667,17 +4619,17 @@ MonoBehaviour:
     era: ancient
     cost: 5000
     villainClass: Warrior
-    maxHP: 75
+    maxHP: 274
     mp: 50
     symbol: entwined roots over a mountain
     health: 15
-    strength: 15
+    strength: 18
     dexterity: 2
     intelligence: 4
     wisdom: 6
     charisma: 3
-    defensePower: 15
-    speed: 20
+    defensePower: 18
+    speed: 7
     magicPower: 5
     criticalHitChance: 2
     criticalHitDamage: 10
@@ -3772,17 +4724,17 @@ MonoBehaviour:
     era: time immemorial
     cost: 1000
     villainClass: Warrior
-    maxHP: 180
+    maxHP: 282
     mp: 50
     symbol: A heart of oak surrounded by a thicket of thorns
     health: 18
-    strength: 20
+    strength: 18
     dexterity: 3
     intelligence: 5
     wisdom: 11
     charisma: 6
-    defensePower: 14
-    speed: 4
+    defensePower: 18
+    speed: 8
     magicPower: 9
     criticalHitChance: 6
     criticalHitDamage: 10
@@ -3827,914 +4779,6 @@ MonoBehaviour:
     enemyDescription: a noble obsessed with expanding his dominion, cutting swathes
       through the forest for land and lumber.
     killLine: Become one with the soil you sought to conquer.
-    attackSound: {fileID: 0}
-    specialAttackSound: {fileID: 0}
-    takeDamageSound: {fileID: 0}
-    healSound: {fileID: 0}
-    exitSound: {fileID: 0}
-  - villainId: 26
-    actorType: 2
-    characterPrefab: {fileID: 1652650793432430, guid: d9162a78a8deb714a9bddd8038021008, type: 3}
-    icon: {fileID: 21300000, guid: bb3547cad035e0d4092684655ad97c9f, type: 3}
-    villainName: Warlord Karrum, The Horned Fury
-    villainNickName: The Savage
-    isBoss: 1
-    regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 9
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 00000000010000000200000003000000040000000500000006000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
-    itemDropId: 0
-    itemDropChance: 0
-    randomItemDropIds: 0
-    reward_XP: 13
-    XP: 0
-    lvl: 0
-    AttackDuration: 0.5
-    attackThrowPrefab: {fileID: 0}
-    regularTargetHitEffectPrefab: {fileID: 1625816069985526, guid: edbdd230ec8d0e4419712d746d5391d7, type: 3}
-    specialTargetHitEffectPrefab: {fileID: 0}
-    age: 37
-    era: The Age of Upheaval
-    cost: 15000
-    villainClass: Warrior
-    maxHP: 185
-    mp: 50
-    symbol: A pair of crossed axes beneath a bull's skull
-    health: 14
-    strength: 20
-    dexterity: 7
-    intelligence: 6
-    wisdom: 5
-    charisma: 7
-    defensePower: 11
-    speed: 60
-    magicPower: 3
-    criticalHitChance: 6
-    criticalHitDamage: 8
-    accuracy: 7
-    reugular_ability_id: 0
-    special_Ability_id: 0
-    abilityDescription: High-damage strike on one hero
-    appearance: Karrum's towering figure is marked by bulging muscles and blue warpaint.
-      His fearsome visage is crowned by a set of massive horns, taken from a beast
-      he slew with his bare hands.
-    backstory: Born into the chaos of warring tribes, Karrum unified them under his
-      rule with blood and iron. Now he seeks to carve out a kingdom with the same
-      tools.
-    personality: Karrum is tempestuous and aggressive, leading his warriors with
-      a booming voice and a heavy hand. His temper is as notorious as his bravery.
-    hobbiesAndInterests: He revels in the thrill of the hunt and the glory of combat,
-      finding peace only in the heat of battle or the silent wilderness.
-    moralAlignment: chaotic neutral
-    flawsAndWeaknesses: His pride can cloud his judgment, and his fury, once unleashed,
-      knows no friend from foe.
-    strengthsAndPositiveTraits: A formidable combatant, fearsome in his anger, and
-      fiercely protective of his tribe.
-    personalGoals: To expand his territory and build a legacy that will echo through
-      the ages.
-    location: The Thundering Highlands, where his fortress overlooks the scarred
-      battlefields of his conquests.
-    introductoryDialogue: I am Karrum, and my name is the storm on the wind, the
-      axe in the dark. Tremble, for my war cry is your doom.
-    attackLine: To battle! Let the skies roar with our fury!
-    equipment: Twin Axes of the Tundra (forged in bitter cold, 1000 gold each), Warlord's
-      Hide (from the beast with horns, 1200 gold), Boots of the Gale (allow for swift
-      charges, 800 gold)
-    specialPowers: Berserker's Rage (enhances his strength and resilience), Thunderclap
-      Strike (unleashes a shockwave), Beast Call (summons wild creatures to his side)
-    requests: Challenge, conquest, and the spoils of war.
-    favoriteEnemy: Any who would stand against him, for they forge his path to greatness.
-    enemyName: Eldric the Peacebringer
-    enemyDescription: a knight who seeks to bring unity to the land, opposing Karrum's
-      reign of blood and iron.
-    killLine: Fall before the Horned Fury, and be forgotten!
-    attackSound: {fileID: 0}
-    specialAttackSound: {fileID: 0}
-    takeDamageSound: {fileID: 0}
-    healSound: {fileID: 0}
-    exitSound: {fileID: 0}
-  - villainId: 27
-    actorType: 2
-    characterPrefab: {fileID: 1909744818002174, guid: c7cebe2178705794aa9a9911f182d8c1, type: 3}
-    icon: {fileID: 21300000, guid: f980c7843e7329942a570b50c099a7e2, type: 3}
-    villainName: Anubrax, The Jackal of the Sands
-    villainNickName: The Desert Fang
-    isBoss: 1
-    regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 9
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 00000000010000000200000003000000040000000500000006000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
-    itemDropId: 0
-    itemDropChance: 0
-    randomItemDropIds: 0
-    reward_XP: 14
-    XP: 0
-    lvl: 0
-    AttackDuration: 0.5
-    attackThrowPrefab: {fileID: 0}
-    regularTargetHitEffectPrefab: {fileID: 1746672929845058, guid: 066d7c4cdca7a744fb9457e7b49580db, type: 3}
-    specialTargetHitEffectPrefab: {fileID: 0}
-    age: 1000
-    era: The Forgotten Dynasty
-    cost: 1000
-    villainClass: Warrior
-    maxHP: 190
-    mp: 50
-    symbol: An ankh entwined with a jackal's silhouette
-    health: 15
-    strength: 20
-    dexterity: 9
-    intelligence: 12
-    wisdom: 12
-    charisma: 10
-    defensePower: 9
-    speed: 10
-    magicPower: 14
-    criticalHitChance: 7
-    criticalHitDamage: 9
-    accuracy: 10
-    reugular_ability_id: 0
-    special_Ability_id: 0
-    abilityDescription: High-damage strike on one hero
-    appearance: Anubrax stands tall, an imposing figure with the head of a jackal
-      and the body of a warrior. Adorned in gold and lapis lazuli, he exudes both
-      majesty and menace.
-    backstory: Once worshiped as a protector of the dead, Anubrax's cult has faded
-      into legend. Awakened by the trespasses of grave robbers, he now walks the
-      earth to reclaim his dominion.
-    personality: He carries the aloofness of a god accustomed to worship, yet beneath
-      lies a wrath as scorching as the desert sun for those who defy his will.
-    hobbiesAndInterests: He oversees the passage of souls and the weighing of hearts,
-      ever watchful for those who would disturb the sacred rest of his charges.
-    moralAlignment: lawful neutral
-    flawsAndWeaknesses: Bound by the rites and rituals of his worship, his power
-      wanes when his dogma is not observed or respected.
-    strengthsAndPositiveTraits: Unparalleled in his domain, he is both judge and
-      executioner, a keeper of balance and order.
-    personalGoals: To restore his temples to their former glory, to be revered once
-      more as a god among men.
-    location: The Temple of Scales, hidden within the dunes, awaiting the devotion
-      of believers to return it to the world of men.
-    introductoryDialogue: I am Anubrax, god of the desert's wrath and keeper of the
-      eternal sands. Kneel, mortal, and offer your heart to the scales.
-    attackLine: Feel the scorching touch of the sun's fury!
-    equipment: Scepter of the Sands (channels the power of the desert, 2000 gold),
-      Jackal's Mantle (a cloak woven from the night sky, 1500 gold), Sandwalker Greaves
-      (allow for traversal of the dunes with ease, 800 gold)
-    specialPowers: Sandstorm Summon (conjures a blinding, cutting gale), Solar Flare
-      (a blast of intense heat and light), Mummify (binds and preserves foes in a
-      deathlike stasis)
-    requests: Reverence, offerings of gold and incense, and the restoration of his
-      relics.
-    favoriteEnemy: Grave robbers and defilers of tombs, those who would desecrate
-      hallowed ground for profit.
-    enemyName: Carter Blake, the Tomb Raider
-    enemyDescription: a notorious plunderer of sacred sites, seeking the wealth of
-      the ancients to claim as his own.
-    killLine: Be judged and found wanting, as dust returns to dust.
-    attackSound: {fileID: 0}
-    specialAttackSound: {fileID: 0}
-    takeDamageSound: {fileID: 0}
-    healSound: {fileID: 0}
-    exitSound: {fileID: 0}
-  - villainId: 29
-    actorType: 2
-    characterPrefab: {fileID: 1033247876357254, guid: b2739774a07ffdb459c1bd60e3ef4f10, type: 3}
-    icon: {fileID: 21300000, guid: 856d7e3c0b0214e4c9ef903cdce3fc71, type: 3}
-    villainName: Guardian Tormax, The Last Bastion
-    villainNickName: The Granite Guardian
-    isBoss: 1
-    regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 9
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 00000000010000000200000003000000040000000500000006000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
-    itemDropId: 0
-    itemDropChance: 0
-    randomItemDropIds: 0
-    reward_XP: 15
-    XP: 0
-    lvl: 0
-    AttackDuration: 0.5
-    attackThrowPrefab: {fileID: 0}
-    regularTargetHitEffectPrefab: {fileID: 1183884577445174, guid: ec386360e54602942a4b9a4cc2f80d71, type: 3}
-    specialTargetHitEffectPrefab: {fileID: 0}
-    age: 1000
-    era: Era of Legends
-    cost: 1000
-    villainClass: Warrior
-    maxHP: 200
-    mp: 50
-    symbol: A shattered shield over a mountain peak
-    health: 20
-    strength: 20
-    dexterity: 3
-    intelligence: 5
-    wisdom: 4
-    charisma: 1
-    defensePower: 16
-    speed: 3
-    magicPower: 6
-    criticalHitChance: 5
-    criticalHitDamage: 10
-    accuracy: 4
-    reugular_ability_id: 0
-    special_Ability_id: 0
-    abilityDescription: High-damage strike on one hero
-    appearance: Tormax stands as a monolithic figure, each movement echoing the grinding
-      of stone. It is an awe-inspiring sight, a titan among the relics of the world.
-    backstory: Carved from the heart of the mountains by a civilization that revered
-      strength and durability, Tormax was their guardian, outlasting its creators
-      to stand vigil in a world that has forgotten its purpose.
-    personality: It is a silent watcher, devoid of speech and thought, acting only
-      when its directives are triggered by the presence of intruders or threats.
-    hobbiesAndInterests: It knows nothing but to guard; it stands sentinel, a testament
-      to its creators' ingenuity and obsession with immortality.
-    moralAlignment: true neutral
-    flawsAndWeaknesses: Vulnerable to arcane disruption and to the ravages of time,
-      which erode even the mightiest stone.
-    strengthsAndPositiveTraits: Unyielding, with a will of stone and an unwavering
-      sense of duty instilled by its creators.
-    personalGoals: 'To fulfill its eternal duty: to protect the land it was sworn
-      to guard.'
-    location: The Ruined Expanse, amidst the crumbling edifices of its creators'
-      fallen empire.
-    introductoryDialogue: '*The sound of rock grinding against rock as it turns to
-      face you*.'
-    attackLine: '*A deep rumbling as it prepares to strike*.'
-    equipment: Gauntlets of the Bedrock (imbued with the essence of the earth, priceless),
-      Plating of the Mountain's Core (its armor, carved from the roots of the world,
-      priceless)
-    specialPowers: Seismic Stomp (causes tremors), Boulder Toss (hurls massive stones),
-      Guardian's Resolve (heals itself drawing from the earth's energy)
-    requests: It does not request; it simply acts, a golem of singular purpose.
-    favoriteEnemy: It has no preference; all are equal before its duty.
-    enemyName: The Relic Raiders
-    enemyDescription: A band of fortune seekers who aim to plunder the secrets of
-      the ancients, ignorant of the power that guards them.
-    killLine: '*The silence after destruction, the quiet sentinel resuming its watch*.'
-    attackSound: {fileID: 0}
-    specialAttackSound: {fileID: 0}
-    takeDamageSound: {fileID: 0}
-    healSound: {fileID: 0}
-    exitSound: {fileID: 0}
-  - villainId: 30
-    actorType: 1
-    characterPrefab: {fileID: 1248874732774416, guid: 3c9c85e47d53d1f4aaa97330d98c0680, type: 3}
-    icon: {fileID: 21300000, guid: 8381b1418c4f8614c903bb907d6233f0, type: 3}
-    villainName: Moloch the Dread Sovereign
-    villainNickName: The Blazing Ruler
-    isBoss: 1
-    regularVillainAbilityActions:
-    - villainAbilityActionId: 2
-      villainAbilityActionName: Confusion Hex
-      villainAbilitydescription: Confuses a random hero.
-      hitChance: 1
-      actionType: 3
-      powerType: 0
-      power1: 100
-      power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 0
-      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-      afflictionsDictionary:
-        keys: 00000000010000000200000003000000040000000500000006000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
-    itemDropId: 0
-    itemDropChance: 0
-    randomItemDropIds: 0
-    reward_XP: 15
-    XP: 0
-    lvl: 0
-    AttackDuration: 0.5
-    attackThrowPrefab: {fileID: 0}
-    regularTargetHitEffectPrefab: {fileID: 1322074528313358, guid: e950bdf27a2421f4ba01cbe6490c3bb6, type: 3}
-    specialTargetHitEffectPrefab: {fileID: 0}
-    age: 1000
-    era: Before time was time
-    cost: 1000
-    villainClass: Mage
-    maxHP: 205
-    mp: 50
-    symbol: A circle of fire enclosing a horned skull
-    health: 20
-    strength: 10
-    dexterity: 8
-    intelligence: 12
-    wisdom: 14
-    charisma: 9
-    defensePower: 7
-    speed: 7
-    magicPower: 16
-    criticalHitChance: 7
-    criticalHitDamage: 12
-    accuracy: 8
-    reugular_ability_id: 0
-    special_Ability_id: 0
-    abilityDescription: Applies random status
-    appearance: Moloch towers over all, a colossus with skin of smoldering red, eyes
-      that burn like coals, and horns that scrape the heavens. He exudes a heat that
-      blisters the soul.
-    backstory: From the deepest pit of despair, Moloch rose, consolidating power
-      through conquest and subjugation, his name a byword for fear throughout the
-      cosmos.
-    personality: Imperious and wrathful, he suffers no challenge to his authority.
-      His voice is the crackling of flames, his laughter the crumbling of mountains.
-    hobbiesAndInterests: Moloch revels in domination and subjugation, delighting
-      in the spread of his infernal domain.
-    moralAlignment: chaotic evil
-    flawsAndWeaknesses: His arrogance is as grand as his power; he can be goaded
-      into action by assaults on his pride.
-    strengthsAndPositiveTraits: Indomitable, relentless, and empowered by the very
-      essence of damnation.
-    personalGoals: To burn the pillars of creation to ash, to reign supreme over
-      a universe devoid of hope.
-    location: The Throne of Ashes, in the heart of the infernal abyss, where screams
-      weave the chorus of the damned.
-    introductoryDialogue: I am the end of all things. In my grasp, worlds turn to
-      dust.
-    attackLine: Bend to my will, or break upon it!
-    equipment: Crown of the Damned (a diadem of power, priceless), Gauntlets of the
-      Abyss (capable of rending the fabric of reality, priceless), Mantle of the
-      Overlord (draped in the essence of darkness, priceless)
-    specialPowers: Hellfire Cascade (summons a torrent of black flame), Chains of
-      Perdition (binds and torments souls), Gate of the Damned (opens a portal to
-      the infernal realms)
-    requests: Total obedience, the spread of his infernal gospel, the extinguishing
-      of light and hope.
-    favoriteEnemy: The champions of light, the defiant heart that still dares to
-      hope.
-    enemyName: Seraphiel, the Blade of Light
-    enemyDescription: a celestial warrior, wielding a sword of purest radiance, sworn
-      to vanquish the darkness of Moloch.
-    killLine: Embrace oblivion, for I am its master.
-    attackSound: {fileID: 0}
-    specialAttackSound: {fileID: 0}
-    takeDamageSound: {fileID: 0}
-    healSound: {fileID: 0}
-    exitSound: {fileID: 0}
-  - villainId: 31
-    actorType: 2
-    characterPrefab: {fileID: 1024577810811178, guid: a744caf4676601646ab2385371d1d140, type: 3}
-    icon: {fileID: 21300000, guid: 705349357f0d8ce429045d4ac64ff63e, type: 3}
-    villainName: Brogg the War-Tusk
-    villainNickName: The Marauder
-    isBoss: 0
-    regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 9
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 00000000010000000200000003000000040000000500000006000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
-    itemDropId: 0
-    itemDropChance: 0
-    randomItemDropIds: 0
-    reward_XP: 16
-    XP: 0
-    lvl: 0
-    AttackDuration: 0.5
-    attackThrowPrefab: {fileID: 0}
-    regularTargetHitEffectPrefab: {fileID: 1962781636682716, guid: 9bb040fe3243da643857829e4cc68185, type: 3}
-    specialTargetHitEffectPrefab: {fileID: 0}
-    age: 34
-    era: The Savage Age
-    cost: 6000
-    villainClass: Warrior
-    maxHP: 210
-    mp: 50
-    symbol: A tusk crossed with a broken blade
-    health: 13
-    strength: 20
-    dexterity: 7
-    intelligence: 6
-    wisdom: 5
-    charisma: 8
-    defensePower: 9
-    speed: 9
-    magicPower: 0
-    criticalHitChance: 6
-    criticalHitDamage: 9
-    accuracy: 7
-    reugular_ability_id: 0
-    special_Ability_id: 0
-    abilityDescription: High-damage strike on one hero
-    appearance: Brogg stands like a bulwark of flesh and muscle, his skin as rough
-      as the leather he wears. His face, half-hidden behind his great tusks, wears
-      a perpetual sneer.
-    backstory: Born into the tumultuous clan wars of the Broken Peaks, Brogg clawed
-      his way to the top with ferocity and guile, becoming a chieftain feared across
-      all tribes.
-    personality: Brogg is boisterous and brutal, taking great delight in the heat
-      of battle and the spoils it brings. Loyalty to him is rewarded with spoils,
-      while betrayal is met with swift retribution.
-    hobbiesAndInterests: Relishes in feasting, fighting, and boasting of his exploits.
-      He enjoys the occasional high-stakes gamble.
-    moralAlignment: chaotic neutral
-    flawsAndWeaknesses: His overconfidence can lead him into traps, and his disdain
-      for magic leaves him vulnerable to it.
-    strengthsAndPositiveTraits: Unquestionably brave, fiercely loyal to his kin,
-      and a terror in combat.
-    personalGoals: To plunder the richest caravans, expand his territory, and ensure
-      his name instills fear far beyond the Broken Peaks.
-    location: The Roaring Bastion, atop the highest crag of the Broken Peaks, surrounded
-      by the spoils of a decade of raids.
-    introductoryDialogue: Brogg's laugh is a guttural bellow as he brandishes his
-      weapon. 'Another skull for the throne!' he bellows.
-    attackLine: For the Peaks! Charge!
-    equipment: Tuskbreaker Axe (a hefty weapon forged in clan fires, 800 gold), Warlord's
-      Hide Armor (boar-hide reinforced with steel, 500 gold), Raider's Boots (fastened
-      with the bones of fallen enemies, 300 gold)
-    specialPowers: War Cry (boosts his allies' morale), Tusk Charge (a devastating
-      head-on assault), Blood Frenzy (increases his strength as his health wanes)
-    requests: Loyalty, bravery, and the spoils of conquest.
-    favoriteEnemy: Anyone brave enough to face him in battle, for they make the most
-      worthy opponents.
-    enemyName: Sir Vincent the Valiant
-    enemyDescription: a knight errant on a quest to bring peace to the lawless lands,
-      his code of honor starkly contrasting with Brogg's savage ways.
-    killLine: Fall and feed the crows!
-    attackSound: {fileID: 0}
-    specialAttackSound: {fileID: 0}
-    takeDamageSound: {fileID: 0}
-    healSound: {fileID: 0}
-    exitSound: {fileID: 0}
-  - villainId: 35
-    actorType: 1
-    characterPrefab: {fileID: 1891674185500050, guid: 333e5531d0814614f9738b8e0f3807cd, type: 3}
-    icon: {fileID: 21300000, guid: bb8b32593df60b749bf3cb4ed5bf3f06, type: 3}
-    villainName: Sylithra the Gorgon Queen
-    villainNickName: The Serpent Monarch
-    isBoss: 1
-    regularVillainAbilityActions:
-    - villainAbilityActionId: 3
-      villainAbilityActionName: Fatigue Curse
-      villainAbilitydescription: Reduces hero's energy.
-      hitChance: 1
-      actionType: 3
-      powerType: 0
-      power1: 100
-      power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 2
-      affliction: {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-      afflictionsDictionary:
-        keys: 00000000010000000200000003000000040000000500000006000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
-    itemDropId: 0
-    itemDropChance: 0
-    randomItemDropIds: 0
-    reward_XP: 18
-    XP: 0
-    lvl: 0
-    AttackDuration: 0.5
-    attackThrowPrefab: {fileID: 0}
-    regularTargetHitEffectPrefab: {fileID: 1574669681271168, guid: 0aeba0c9771dc004ea7022b341e963fc, type: 3}
-    specialTargetHitEffectPrefab: {fileID: 0}
-    age: 1000
-    era: The Epoch of Legends
-    cost: 1000
-    villainClass: Mage
-    maxHP: 230
-    mp: 50
-    symbol: An ouroboros encircling a crowned skull
-    health: 16
-    strength: 10
-    dexterity: 10
-    intelligence: 18
-    wisdom: 17
-    charisma: 13
-    defensePower: 6
-    speed: 7
-    magicPower: 20
-    criticalHitChance: 12
-    criticalHitDamage: 15
-    accuracy: 11
-    reugular_ability_id: 0
-    special_Ability_id: 0
-    abilityDescription: Applies random status
-    appearance: Sylithra exudes a cold beauty, her gaze alone demanding allegiance.
-      Her crown is a nest of serpents, each as deadly as her wrath.
-    backstory: Betrayed by a covetous suitor, she was cursed to a fate worse than
-      death. Now she rules her domain with a heart turned to stone.
-    personality: Imperious and vindictive, Sylithra holds sway over her court with
-      a will of iron and a gaze that commands obedience.
-    hobbiesAndInterests: Expanding her arcane knowledge, weaving spells of domination,
-      and nurturing the viperous brood that serve her will.
-    moralAlignment: neutral evil
-    flawsAndWeaknesses: Her reliance on her gaze's power can be her Achilles' heel;
-      her once human heart still harbors a sliver of vulnerability.
-    strengthsAndPositiveTraits: Unmatched in the dark arts, a command over serpents,
-      and an influential presence that bends the wills of those around her.
-    personalGoals: To break the curse that binds her and to exact revenge upon the
-      descendants of those who wronged her.
-    location: The Medusan Stronghold, a palace of whispers and stone, deep within
-      the Cursed Forest.
-    introductoryDialogue: Her voice slithers through the air, 'Another statue for
-      my garden? So be it.'
-    attackLine: Look upon me and know despair.
-    equipment: Diadem of the Basilisk (bestows control over stone, 2000 gold), Robes
-      of the Serpent Sovereign (enchanted to protect her form, 1700 gold), Amulet
-      of Viperic Command (amplifies her command over snakes, 1500 gold)
-    specialPowers: Petrifying Gaze (turns living flesh to stone), Call of the Serpent
-      (summons serpents to her aid), Venomous Mist (a cloud that poisons and disorients
-      foes)
-    requests: Undying fealty, rare components for her spells, and the subjugation
-      of those who resist her rule.
-    favoriteEnemy: Brave heroes who dare to challenge her reign and those immune
-      to her bewitching presence.
-    enemyName: Sir Galvorn the Unblinded
-    enemyDescription: a knight who wears a mirrored shield, his heart immune to her
-      enchantments, on a quest to end her reign.
-    killLine: You will stand eternal, a testament to my might.
-    attackSound: {fileID: 0}
-    specialAttackSound: {fileID: 0}
-    takeDamageSound: {fileID: 0}
-    healSound: {fileID: 0}
-    exitSound: {fileID: 0}
-  - villainId: 36
-    actorType: 2
-    characterPrefab: {fileID: 1997296248483302, guid: 9984be23625843a48a44d88aae5669f2, type: 3}
-    icon: {fileID: 21300000, guid: 5ce84a4c10533904f988031d76028669, type: 3}
-    villainName: Malgorth the Blooded Horn
-    villainNickName: The Crimson Tyrant
-    isBoss: 1
-    regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 9
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 00000000010000000200000003000000040000000500000006000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
-    itemDropId: 0
-    itemDropChance: 0
-    randomItemDropIds: 0
-    reward_XP: 18
-    XP: 0
-    lvl: 0
-    AttackDuration: 0.5
-    attackThrowPrefab: {fileID: 0}
-    regularTargetHitEffectPrefab: {fileID: 1367524025346344, guid: 217413ce35dd8034e9198a86f94f9171, type: 3}
-    specialTargetHitEffectPrefab: {fileID: 0}
-    age: 1000
-    era: Eon of Ashes
-    cost: 1000
-    villainClass: Warrior
-    maxHP: 235
-    mp: 50
-    symbol: A bloodied horn wreathed in flames
-    health: 20
-    strength: 20
-    dexterity: 14
-    intelligence: 15
-    wisdom: 13
-    charisma: 12
-    defensePower: 10
-    speed: 6
-    magicPower: 16
-    criticalHitChance: 13
-    criticalHitDamage: 17
-    accuracy: 10
-    reugular_ability_id: 0
-    special_Ability_id: 0
-    abilityDescription: High-damage strike on one hero
-    appearance: Malgorth looms large, a towering figure clad in blackened armor.
-      His eyes burn with a hellish glow, horns crowned with the scars of countless
-      battles.
-    backstory: Forged in the fires of the deepest hell, Malgorth rose through the
-      ranks by bathing in the blood of demons and deities alike.
-    personality: Dominant and merciless, Malgorth rules with an aura of fear. His
-      voice booms with the authority of an ancient evil.
-    hobbiesAndInterests: Waging ceaseless war, subjugating the strong, and expanding
-      his infernal domain.
-    moralAlignment: chaotic evil
-    flawsAndWeaknesses: His thirst for power is unquenchable, often leading him to
-      confront forces that even he may not comprehend.
-    strengthsAndPositiveTraits: Unparalleled warrior, fearsome leader, and his very
-      presence inspires dread.
-    personalGoals: To conquer all of existence, to bring all realms under his hellish
-      banner.
-    location: The Throne of Sorrow, situated in the heart of the Blighted Lands,
-      where the sky bleeds eternal twilight.
-    introductoryDialogue: '''You dare stand before Malgorth? Fools. The ground you
-      tread will soon be your pyre.'''
-    attackLine: Behold the might of the abyss!
-    equipment: Axe of Endless Carnage (carves through armies, 3000 gold), Infernal
-      Plate (imbued with the essence of the abyss, 2500 gold), Crown of the Damned
-      (binds lesser demons to his will, 2000 gold)
-    specialPowers: Hellfire Cascade (unleashes waves of demonic fire), Abyssal Command
-      (summons demonic entities), Soulrend (devours the souls of his foes to replenish
-      his strength)
-    requests: Absolute submission, the souls of the valiant, and the ash of ruined
-      empires.
-    favoriteEnemy: The champions of light and all who would stand against the dark
-      tide he brings forth.
-    enemyName: Seraphiel the Dawnbringer
-    enemyDescription: an angelic warrior, a beacon of hope, wielding light as a weapon
-      against Malgorth's shadow.
-    killLine: Fall to shadow, and let your demise be a message to those who would
-      oppose me.
-    attackSound: {fileID: 0}
-    specialAttackSound: {fileID: 0}
-    takeDamageSound: {fileID: 0}
-    healSound: {fileID: 0}
-    exitSound: {fileID: 0}
-  - villainId: 37
-    actorType: 1
-    characterPrefab: {fileID: 1544180832531774, guid: f9f6be802bd0fe3448c68a8b6f205bce, type: 3}
-    icon: {fileID: 21300000, guid: 9da0cafc89f73df49a2e720c2f88c0eb, type: 3}
-    villainName: Throt the Blightspawn
-    villainNickName: The Plague Bringer
-    isBoss: 1
-    regularVillainAbilityActions:
-    - villainAbilityActionId: 2
-      villainAbilityActionName: Confusion Hex
-      villainAbilitydescription: Confuses a random hero.
-      hitChance: 1
-      actionType: 3
-      powerType: 0
-      power1: 100
-      power2: 0
-      powerFormula: 
-      villainAbilityActionTargetType: 1
-      afflictionType: 0
-      affliction: {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-      afflictionsDictionary:
-        keys: 00000000010000000200000003000000040000000500000006000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
-    itemDropId: 0
-    itemDropChance: 0
-    randomItemDropIds: 0
-    reward_XP: 19
-    XP: 0
-    lvl: 0
-    AttackDuration: 0.5
-    attackThrowPrefab: {fileID: 0}
-    regularTargetHitEffectPrefab: {fileID: 1322074528313358, guid: fdb3d4eac55272d4e8646efeafef969e, type: 3}
-    specialTargetHitEffectPrefab: {fileID: 0}
-    age: 1000
-    era: Era of Decay
-    cost: 1000
-    villainClass: Mage
-    maxHP: 240
-    mp: 50
-    symbol: A field of withered crops surrounding a skull
-    health: 25
-    strength: 10
-    dexterity: 3
-    intelligence: 4
-    wisdom: 2
-    charisma: 1
-    defensePower: 7
-    speed: 8
-    magicPower: 0
-    criticalHitChance: 5
-    criticalHitDamage: 10
-    accuracy: 3
-    reugular_ability_id: 0
-    special_Ability_id: 0
-    abilityDescription: Applies random status
-    appearance: A grotesque behemoth, Throt the Blightspawn is a mound of pulsating
-      growths and oozing sores, its every step a testament to pestilence.
-    backstory: Born from a blight that suffocated an ancient forest, Throt is the
-      land's sorrow made flesh.
-    personality: It knows only hunger and decay, a mindless force of nature that
-      consumes all life.
-    hobbiesAndInterests: Spreading disease, festering in dark places, and corrupting
-      the essence of life.
-    moralAlignment: true neutral
-    flawsAndWeaknesses: Mindless and ponderous, it cannot plan or anticipate, only
-      follow the path of blight.
-    strengthsAndPositiveTraits: Nearly indestructible, a force of nature, a catalyst
-      of endless decay.
-    personalGoals: To grow, to consume, to corrupt until all is a wasteland in its
-      image.
-    location: The Rotten Core, within the heart of the once-verdant Lifespring Woods,
-      now a festering hollow.
-    introductoryDialogue: Its roar is a guttural sound, the earth itself seeming
-      to groan and wither.
-    attackLine: The ground festers at its touch, and the air grows thick with spores.
-    equipment: None; it is a weapon, a fortress, an army in its monstrous form.
-    specialPowers: Blighted Growth (expands its form, corrupting everything it touches),
-      Spore Cloud (releases a cloud of lethal spores), Rotting Touch (anything it
-      touches withers instantly).
-    requests: It desires nothing but to feed its endless hunger, to spread its affliction.
-    favoriteEnemy: The forces of life and purity that seek to restore balance and
-      heal the lands it has defiled.
-    enemyName: Aeloria the Lifeweaver
-    enemyDescription: a guardian of the natural order, harnessing the power of life
-      and growth to push back against Throt's decay.
-    killLine: Even in death, you will feed the blight.
-    attackSound: {fileID: 0}
-    specialAttackSound: {fileID: 0}
-    takeDamageSound: {fileID: 0}
-    healSound: {fileID: 0}
-    exitSound: {fileID: 0}
-  - villainId: 39
-    actorType: 2
-    characterPrefab: {fileID: 140808, guid: 10f9cee6cfdd7df43a5d805acd44763f, type: 3}
-    icon: {fileID: 21300000, guid: ca6ca5918a6443049ab5021d494f5bf3, type: 3}
-    villainName: Golgoth the Mountain Sentinel
-    villainNickName: The Stonebreaker
-    isBoss: 1
-    regularVillainAbilityActions:
-    - villainAbilityActionId: 1
-      villainAbilityActionName: Precision Strike
-      villainAbilitydescription: High-damage strike on one hero.
-      hitChance: 1
-      actionType: 0
-      powerType: 2
-      power1: 0
-      power2: 0
-      powerFormula: CASTER_ATTACK
-      villainAbilityActionTargetType: 1
-      afflictionType: 9
-      affliction: {fileID: 0}
-      afflictionsDictionary:
-        keys: 00000000010000000200000003000000040000000500000006000000
-        values:
-        - {fileID: 11400000, guid: d32b1d246b1814babbc6b764d710eea3, type: 2}
-        - {fileID: 11400000, guid: e49bb12dae75746cdaba2aa296d6d453, type: 2}
-        - {fileID: 11400000, guid: 0a3a5d19a3a124614b3c674ed2d2976c, type: 2}
-        - {fileID: 11400000, guid: 95ff3d22787e14733aeacfb00b9b01e4, type: 2}
-        - {fileID: 11400000, guid: 9bf2fbb61d37b477b8129d5fd904f46a, type: 2}
-        - {fileID: 11400000, guid: 77e2ca25cc2154d6eb48b197ec7e60bd, type: 2}
-        - {fileID: 11400000, guid: 0879d50d7081f4be297f13a9b0c23bac, type: 2}
-    itemDropId: 0
-    itemDropChance: 0
-    randomItemDropIds: 0
-    reward_XP: 20
-    XP: 0
-    lvl: 0
-    AttackDuration: 0.5
-    attackThrowPrefab: {fileID: 0}
-    regularTargetHitEffectPrefab: {fileID: 1573301267260194, guid: ce6fd97c0bbeb2b45bcc5899a5b3e756, type: 3}
-    specialTargetHitEffectPrefab: {fileID: 0}
-    age: 1000
-    era: Eon of Stone
-    cost: 1000
-    villainClass: Warrior
-    maxHP: 250
-    mp: 50
-    symbol: A mountain peak with glowing summit
-    health: 30
-    strength: 20
-    dexterity: 2
-    intelligence: 6
-    wisdom: 14
-    charisma: 7
-    defensePower: 12
-    speed: 50
-    magicPower: 0
-    criticalHitChance: 3
-    criticalHitDamage: 15
-    accuracy: 4
-    reugular_ability_id: 0
-    special_Ability_id: 0
-    abilityDescription: High-damage strike on one hero
-    appearance: A titanic figure carved of living stone, eyes aglow with the fires
-      of the earth's core, standing sentinel over his domain.
-    backstory: 'Golgoth was once part of the mountain itself until the earth''s magic
-      gave him form and purpose: to guard the sacred peaks against all intruders.'
-    personality: "Stoic and silent, he speaks only in the language of the earth \u2013
-      through quakes and stone."
-    hobbiesAndInterests: Shaping the landscape, merging with the stone, and listening
-      to the whispers of the earth.
-    moralAlignment: true neutral
-    flawsAndWeaknesses: Bound to the land, he cannot pursue; his actions are limited
-      to where he stands guard.
-    strengthsAndPositiveTraits: Unyielding, patient, a part of the eternal cycle
-      of nature.
-    personalGoals: To guard the sacred stones of his domain and maintain the balance
-      of the natural world.
-    location: The High Rookery, a summit that houses the nests of the world's oldest
-      rocs.
-    introductoryDialogue: His voice rumbles like an avalanche, 'You tread on sacred
-      ground. Be gone or be buried.'
-    attackLine: Rocks thunder and the ground splits beneath his mighty fists.
-    equipment: Armor of the Ages (stone plates that have fused with his form), Crown
-      of the Core (a circlet of molten rock), Gauntlets of the Tecton (gloves that
-      shape earth)
-    specialPowers: Earthshaker (causes tremors and fissures), Stone Bind (encases
-      foes in stone), Mountain's Breath (exhales a gale force wind)
-    requests: Peace for his peaks, and respect for the ancient earth.
-    favoriteEnemy: Those who defile nature and disrupt the harmony of his ancient
-      lands.
-    enemyName: Aeron the Sky Piercer
-    enemyDescription: an ambitious warlord who seeks to conquer Golgoth's peaks and
-      harness their power.
-    killLine: Returned to the dust from whence you came.
     attackSound: {fileID: 0}
     specialAttackSound: {fileID: 0}
     takeDamageSound: {fileID: 0}

@@ -50,8 +50,9 @@ namespace Ares.Examples
        // public Image actorTypeImage;
         public TextMeshProUGUI actorNameText;
         public AfflictionData[] afflictions;
-
+        public AbilityData[] healAbility;
         public AbilityData[] abilites;
+        public AbilityData[] regularAttackAbilities;
          public IGBar igBar;
         public HPBar hpBar;
         public Image actorProfileImage;
@@ -157,6 +158,8 @@ namespace Ares.Examples
         private void Awake()
         {
             entryEffectRef = Instantiate(entryEffect,transform);
+
+            regularAttackAbilities = abilites;
          //   exitEffectRef = Instantiate(exitEffect, transform);
 
             entryEffectRef.SetActive(false);
@@ -199,17 +202,7 @@ namespace Ares.Examples
         }
         private void Start()
         {
-            StartCoroutine(LoadIcons());
-
-            if (hero)
-            {
-                hpBar.buttonCharacterInfo.onClick.AddListener(() => battleManager.ActorInfoButtonListner_Hero(heroCharacterData));
-            }
-            else
-            {
-                hpBar.buttonCharacterInfo.transform.localEulerAngles = new Vector3(0,180,0);
-                hpBar.buttonCharacterInfo.onClick.AddListener(() => battleManager.ActorInfoButtonListner_Villain(villainCharacterData));
-            }
+            StartCoroutine(LoadIcons()); 
         }
         private IEnumerator LoadIcons()
         {
@@ -226,6 +219,7 @@ namespace Ares.Examples
                 hpBar.actorImage.sprite = villainCharacterData.icon;
 
             }
+
         }
 
         /// <summary>Fills the IG (in-game) currency.</summary>
@@ -341,8 +335,17 @@ namespace Ares.Examples
                 // characterOutline.OutlineWidth = 5;
             }
         }
-        public void InitReferences(Actor actorRef, Character character,bool swapedHero )
+        public void InitReferences(Actor actorRef, Character character, bool swapedHero)
         {
+            if (character.actor_Type == ActorTypeMap.ActorType.Healer)
+            {
+                abilites = healAbility;
+            }
+            else
+            {
+                abilites = regularAttackAbilities;
+            }
+
             heroCharacterData = character;
 
             actorInBattle = true;
@@ -353,6 +356,9 @@ namespace Ares.Examples
 
             SetActorHpBar(swapedHero);
             SetActorReference(true);
+
+
+            hpBar.buttonCharacterInfo.onClick.AddListener(() => battleManager.ActorInfoButtonListner_Hero(heroCharacterData)); 
         }
         public void InitVillainReferences(Actor actorRef, VillainCharacter character )
         {
@@ -367,6 +373,9 @@ namespace Ares.Examples
 
             SetActorHpBar(false);
             SetActorReference(false);
+            hpBar.buttonCharacterInfo.transform.localEulerAngles = new Vector3(0, 180, 0);
+            hpBar.buttonCharacterInfo.onClick.AddListener(() => battleManager.ActorInfoButtonListner_Villain(villainCharacterData));
+
         }
         public void SetActorComponents(Animator anim)
         {

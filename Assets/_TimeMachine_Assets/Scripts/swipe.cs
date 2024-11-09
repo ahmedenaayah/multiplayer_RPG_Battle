@@ -41,6 +41,9 @@ public class swipe : MonoBehaviour
         previousButton.onClick.AddListener(() => ButtonsControl(false));
         lastTabMoveButton.onClick.AddListener(() => GoLastTab());
 
+        isScrollingAuto = false;
+
+
     }
     public void AccomplishWorld()
     {
@@ -80,6 +83,7 @@ public class swipe : MonoBehaviour
     }
     private void OnEnable()
     {
+        StopAllCoroutines();    
         pos = new float[transform.childCount];
         float distance = 1f / (pos.Length - 1f);
         for (int i = 0; i < pos.Length; i++)
@@ -150,20 +154,23 @@ public class swipe : MonoBehaviour
                             imageContent.transform.GetChild(j).localScale = Vector2.Lerp(imageContent.transform.GetChild(j).localScale, new Vector2(0.8f, 0.8f), 0.1f);
                             transform.GetChild(j).localScale = Vector2.Lerp(transform.GetChild(j).localScale, new Vector2(0.8f, 0.8f), 0.1f);
                         }
-                        if (j == (i - 2) || j == (i + 2))
+                        if (!isScrollingAuto)
                         {
-                            imageContent.transform.GetChild(j).localScale = Vector2.Lerp(imageContent.transform.GetChild(j).localScale, new Vector2(0.65f, 0.65f), 0.1f);
-                            transform.GetChild(j).localScale = Vector2.Lerp(transform.GetChild(j).localScale, new Vector2(0.65f, 0.65f), 0.1f);
-                        }
-                        if (j == (i - 3) || j == (i + 3))
-                        {
-                            imageContent.transform.GetChild(j).localScale = Vector2.Lerp(imageContent.transform.GetChild(j).localScale, new Vector2(0.3f, 0.3f), 0.1f);
-                            transform.GetChild(j).localScale = Vector2.Lerp(transform.GetChild(j).localScale, new Vector2(0.3f, 0.3f), 0.1f);
-                        }
-                        if (j == (i - 4) || j == (i + 4))
-                        {
-                            imageContent.transform.GetChild(j).localScale = Vector2.Lerp(imageContent.transform.GetChild(j).localScale, new Vector2(0.2f, 0.2f), 0.1f);
-                            transform.GetChild(j).localScale = Vector2.Lerp(transform.GetChild(j).localScale, new Vector2(0.2f, 0.2f), 0.2f);
+                            if (j == (i - 2) || j == (i + 2))
+                            {
+                                imageContent.transform.GetChild(j).localScale = Vector2.Lerp(imageContent.transform.GetChild(j).localScale, new Vector2(0.65f, 0.65f), 0.1f);
+                                transform.GetChild(j).localScale = Vector2.Lerp(transform.GetChild(j).localScale, new Vector2(0.65f, 0.65f), 0.1f);
+                            }
+                            if (j == (i - 3) || j == (i + 3))
+                            {
+                                imageContent.transform.GetChild(j).localScale = Vector2.Lerp(imageContent.transform.GetChild(j).localScale, new Vector2(0.3f, 0.3f), 0.1f);
+                                transform.GetChild(j).localScale = Vector2.Lerp(transform.GetChild(j).localScale, new Vector2(0.3f, 0.3f), 0.1f);
+                            }
+                            if (j == (i - 4) || j == (i + 4))
+                            {
+                                imageContent.transform.GetChild(j).localScale = Vector2.Lerp(imageContent.transform.GetChild(j).localScale, new Vector2(0.2f, 0.2f), 0.1f);
+                                transform.GetChild(j).localScale = Vector2.Lerp(transform.GetChild(j).localScale, new Vector2(0.2f, 0.2f), 0.2f);
+                            }
                         }
                     }
                 }
@@ -230,5 +237,33 @@ public class swipe : MonoBehaviour
             scrollbar.GetComponent<Scrollbar>().value = Mathf.Lerp(scrollbar.GetComponent<Scrollbar>().value, targetPos, 0.00000000001f);
             scroll_pos = targetPos; // Update scroll_pos to ensure smooth transition in Update
         }
+    }
+    private bool isScrollingAuto;
+    public void AutoScrollWorlds(float autoScrollHeroTime = 15)
+    {
+        StopAllCoroutines();
+        StartCoroutine(AutoScroll(autoScrollHeroTime));
+    }
+
+    private IEnumerator AutoScroll(float autoScrollHeroTime = 15)
+    {
+        isScrollingAuto = true;
+        float heroDisplayTime = autoScrollHeroTime / pos.Length;
+        currentCard = -1;
+        ButtonsControl(true);
+        for (int i = 0; i < pos.Length; i++)
+        {
+            transform.GetChild(i).GetComponent<LevelWindow>().DisableExtraStuffForAutoScroll();
+        }
+        yield return new WaitForSeconds(0.5f);
+
+
+        while (currentCard < pos.Length - 1)
+        {
+            yield return new WaitForSeconds(heroDisplayTime);
+            ButtonsControl(true);
+        }
+        isScrollingAuto = false;
+
     }
 }

@@ -8,10 +8,29 @@ using Ares.Examples;
 using UnityEditor;
 using UnityEngine.Device;
 using static World_Data;
+using MalbersAnimations.Controller;
 
 public class MainMenu_UI_Manager : MonoBehaviour
 {
-    public  GameObject finalBossBattleButton;
+    [Header("For Recording Session")]
+    [SerializeField] private GameObject[] disableDuringRecord; 
+
+    [Header("Worlds")]
+    [SerializeField] private float autoScrollWorldsTime = 15;
+    [Header("Heroes")]
+    [SerializeField] private float autoScrollHeroTime = 15;
+    [SerializeField] private int autoScrollHeroStartIndex = 1;
+    [Header("Villains")]
+    [SerializeField] private float autoScrollVillainsTime = 15;
+    [SerializeField] private int autoScrollVillainsStartIndex = 1;
+    [Header("Consumable Shop")]
+    [SerializeField] private float autoScrollTimeForConsumablesShop = 8;
+    [Header("StatsEnhancer Shop")]
+    [SerializeField] private float autoScrollTimeForStatsShop = 10;
+
+    [Space]
+    [Space]
+    public GameObject finalBossBattleButton;
 
     [SerializeField] private GameObject[] mainMenuButtons;
     [SerializeField] private Button[] playButtons;
@@ -44,8 +63,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
     public Sprite lockSpriteForMage;
     public Sprite lockSpriteForWarrior;
 
-    [Space]
-    
+    [Space]    
     public MainMenu_UI_Fields UI_Fields;
 
     private GameObject[] HerosArray;
@@ -159,6 +177,17 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
         storyButton.onClick.RemoveAllListeners();
         storyButton.onClick.AddListener(() => SceneLoader.Instance.LoadScene(Strings.STORY_SCENE));
+
+        if(CSV_DATA_LOADER.isRecordModeEnabled)
+        {
+            foreach(var obj in disableDuringRecord)
+            {
+                obj.SetActive(false);
+            }
+
+            JCBridge.isAdsRemovedVal = 1;
+            GoogleAdsManager.Instance.DestroyBannerAd();
+        }
     }
     public void ShowScreen(GameObject screen)
     {
@@ -217,15 +246,190 @@ public class MainMenu_UI_Manager : MonoBehaviour
             }
         }
     }
-
-   /* private void Update()
+    
+    private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.V))
+        if(CSV_DATA_LOADER.isRecordModeEnabled)
         {
-            AccomplishWorld();
+            if (Input.GetKeyDown(KeyCode.B))
+            {
+                SceneManager.LoadScene(Strings.BATTLE_SCENE);
+            }
+            else if(Input.GetKeyDown(KeyCode.M))
+            {
+                PlayerPrefs.DeleteAll();
+                TreasureChestSpawner.CurrentWorldRecordIndex = -100;
+                SceneManager.LoadScene("Adventure_1");
+            }
+            if (Input.GetKeyDown(KeyCode.W))
+            {
+                UI_Fields.homeScreenPanel.SetActive(false);
+                UI_Fields.InventoryPanel.SetActive(false);
+                UI_Fields.ShopPanel.SetActive(false);
+                UI_Fields.villainsPanel.SetActive(false);
+                UI_Fields.heroesPanel.SetActive(false);
+                UI_Fields.WorldSelectionPanel.SetActive(true);
+                swipeScript.AutoScrollWorlds(autoScrollWorldsTime);
+            }
+            else if (Input.GetKeyDown(KeyCode.H))
+            {
+                UI_Fields.homeScreenPanel.SetActive(false);
+                UI_Fields.InventoryPanel.SetActive(false);
+                UI_Fields.ShopPanel.SetActive(false);
+                UI_Fields.WorldSelectionPanel.SetActive(false);
+                UI_Fields.villainsPanel.SetActive(false);
+                UI_Fields.heroesPanel.SetActive(true);
+                StopAllCoroutines();
+                StartCoroutine(AutoScrollHeroes());
+            }
+            else if (Input.GetKeyDown(KeyCode.V))
+            {
+                UI_Fields.homeScreenPanel.SetActive(false);
+                UI_Fields.InventoryPanel.SetActive(false);
+                UI_Fields.ShopPanel.SetActive(false);
+                UI_Fields.WorldSelectionPanel.SetActive(false);
+                UI_Fields.heroesPanel.SetActive(false);
+                UI_Fields.villainsPanel.SetActive(true);
+
+                StopAllCoroutines();
+                StartCoroutine(AutoScrollVillains());
+            }
+            else if (Input.GetKeyDown(KeyCode.C))
+            {
+                UI_Fields.homeScreenPanel.SetActive(false);
+                UI_Fields.InventoryPanel.SetActive(false);
+                UI_Fields.WorldSelectionPanel.SetActive(false);
+                UI_Fields.heroesPanel.SetActive(false);
+                UI_Fields.villainsPanel.SetActive(false);
+                UI_Fields.ShopPanel.SetActive(true);
+              
+                ShowCon();
+               
+                StopAllCoroutines();
+                StartCoroutine(AutoScrollConsumablesShop());
+            }
+            else if (Input.GetKeyDown(KeyCode.S))
+            {
+                UI_Fields.homeScreenPanel.SetActive(false);
+                UI_Fields.InventoryPanel.SetActive(false);
+                UI_Fields.WorldSelectionPanel.SetActive(false);
+                UI_Fields.heroesPanel.SetActive(false);
+                UI_Fields.villainsPanel.SetActive(false);
+                UI_Fields.ShopPanel.SetActive(true);
+
+                ShowStat();
+                StopAllCoroutines();
+                StartCoroutine(AutoScrollStatsShop());
+            }
+            else if (Input.GetKeyDown(KeyCode.T))
+            { 
+                StopAllCoroutines();
+            }
         }
     }
-    */
+ 
+    private IEnumerator AutoScrollConsumablesShop()
+    {
+        // Start at the beginning of the scroll
+        UI_Fields.SP_Consumables_ScrollRect.horizontalNormalizedPosition = 0f;
+
+        yield return new WaitForSeconds(0.7f);
+        // Duration for the scroll
+        float elapsedTime = 0f;
+
+        while (elapsedTime < autoScrollTimeForConsumablesShop)
+        {
+            // Increment time
+            elapsedTime += Time.deltaTime;
+
+            // Calculate normalized scroll position (from 0 to 1)
+            UI_Fields.SP_Consumables_ScrollRect.horizontalNormalizedPosition = Mathf.Lerp(0f, 1f, elapsedTime / autoScrollTimeForConsumablesShop);
+
+            // Wait until the next frame
+            yield return null;
+        }
+
+        // Ensure the scroll reaches the end position
+        UI_Fields.SP_Consumables_ScrollRect.horizontalNormalizedPosition = 1f;
+    }
+    private IEnumerator AutoScrollStatsShop()
+    {
+        // Start at the beginning of the scroll
+        UI_Fields.SP_StatEnhancers_ScrollRect.horizontalNormalizedPosition = 0f;
+
+        yield return new WaitForSeconds(0.7f);
+        // Duration for the scroll
+        float elapsedTime = 0f;
+
+        while (elapsedTime < autoScrollTimeForStatsShop)
+        {
+            // Increment time
+            elapsedTime += Time.deltaTime;
+
+            // Calculate normalized scroll position (from 0 to 1)
+            UI_Fields.SP_StatEnhancers_ScrollRect.horizontalNormalizedPosition = Mathf.Lerp(0f, 1f, elapsedTime / autoScrollTimeForStatsShop);
+
+            // Wait until the next frame
+            yield return null;
+        }
+
+        // Ensure the scroll reaches the end position
+        UI_Fields.SP_StatEnhancers_ScrollRect.horizontalNormalizedPosition = 1f;
+    }
+    private IEnumerator AutoScrollVillains()
+    {
+        float DisplayTime = autoScrollVillainsTime / VillainsArray.Length;
+
+ 
+        villainIndex = autoScrollVillainsStartIndex =autoScrollVillainsStartIndex-2;
+      
+        yield return new WaitForSeconds(0.7f);
+
+        while (villainIndex < VillainsArray.Length - 1)
+        {
+            yield return new WaitForSeconds(DisplayTime);
+            PlayClickSound(buttonClickSound);
+
+            villainIndex++;
+          if(villainIndex - 1 >=0)  VillainsArray[villainIndex - 1].SetActive(false);
+            VillainsArray[villainIndex].SetActive(true);
+            setVillainData();
+        }
+    }
+    private  IEnumerator AutoScrollHeroes()
+    {
+        float heroDisplayTime = autoScrollHeroTime / HerosArray.Length;
+        heroIndex = autoScrollHeroStartIndex = autoScrollHeroStartIndex - 2; 
+        yield return new WaitForSeconds(0.7f);
+
+        while (heroIndex < HerosArray.Length - 1)
+        {
+            yield return new WaitForSeconds(heroDisplayTime);
+            PlayClickSound(buttonClickSound);
+            heroIndex++;
+            if (heroIndex - 1 >= 0) HerosArray[heroIndex - 1].SetActive(false);
+            HerosArray[heroIndex].SetActive(true);
+
+            if (heroIndex == LevelManager.TotalWorlds - 1)
+            {
+                UI_Fields.Hero_NextButton.interactable = false;
+            }
+            if (heroIndex > 0)
+            {
+                UI_Fields.Hero_PrevButton.interactable = true;
+            }
+
+            foreach (GameObject g in heroItems)
+            {
+                Destroy(g);
+            }
+            HeroItems();
+            SetHeroData();
+
+            SetHeroStatus();
+        }
+    }
+
     public void AccomplishWorld()
     { 
         HideScreen(UI_Fields.homeScreenPanel);
@@ -422,30 +626,26 @@ public class MainMenu_UI_Manager : MonoBehaviour
         var currentHp = PlayerPrefsConfiguration.GetCurrentHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
         var attackStrength = PlayerPrefsConfiguration.GetAttackStrengthOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
         var defence = PlayerPrefsConfiguration.GetDefenceStrengthOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
-        var speed = PlayerPrefsConfiguration.GetDefenceStrengthOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
+        var speed = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
 
-      //  print(heroData.characterName +"  "+heroData.heroId+ " stats Updating with - " + currentHp);
-
-
-
-        var maxHp = PlayerPrefsConfiguration.GetCurrentMaxHpOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
+      //  print(heroData.characterName +"  "+heroData.heroId+"   .. "+ heroData.maxHP+ " stats Updating with - " + currentHp);
 
         UI_Fields.Hero_healthText.text = ((int)currentHp).ToString();
-        UI_Fields.Hero_healthSlider.maxValue = 1000;
+        UI_Fields.Hero_healthSlider.maxValue = currentHp+Random.Range(100,150);
         UI_Fields.Hero_healthSlider.value = currentHp;
       
         UI_Fields.Hero_strengthText.text = ((int)attackStrength).ToString();
-        UI_Fields.Hero_strengthSlider.maxValue = 1000;
+        UI_Fields.Hero_strengthSlider.maxValue = attackStrength + Random.Range(100, 250); 
         UI_Fields.Hero_strengthSlider.value = attackStrength;
 
         UI_Fields.Hero_defensePowerText.text = ((int)defence).ToString();
-        UI_Fields.Hero_defensePowerSlider.maxValue = 500;
+        UI_Fields.Hero_defensePowerSlider.maxValue = defence + Random.Range(50, 250);
         UI_Fields.Hero_defensePowerSlider.value = defence;
 
 
         UI_Fields.Hero_speedText.text = ((int)speed).ToString();
         UI_Fields.Hero_speedSlider.value = (int)heroData.speed / 10;
-        UI_Fields.Hero_speedSlider.maxValue = 400;
+        UI_Fields.Hero_speedSlider.maxValue = speed + Random.Range(30,50);
         UI_Fields.Hero_speedSlider.value = speed;
     }
 
@@ -900,20 +1100,20 @@ public class MainMenu_UI_Manager : MonoBehaviour
         UI_Fields.villainName.text = villainData.villainName;
         UI_Fields.villainDescription.text = villainData.appearance;
 
-        UI_Fields.Villan_healthText.text = villainData.health.ToString();
-        UI_Fields.Villan_healthSlider.maxValue = 1000;
-        UI_Fields.Villan_healthSlider.value = villainData.health;
+        UI_Fields.Villan_healthText.text = villainData.maxHP.ToString();
+        UI_Fields.Villan_healthSlider.maxValue = villainData.maxHP + Random.Range(100,200);
+        UI_Fields.Villan_healthSlider.value = villainData.maxHP;
 
         UI_Fields.Villan_strengthText.text = villainData.strength.ToString();
-        UI_Fields.Villan_strengthSlider.maxValue = 700;
+        UI_Fields.Villan_strengthSlider.maxValue = villainData.strength + Random.Range(50, 200);
         UI_Fields.Villan_strengthSlider.value = villainData.strength; 
 
         UI_Fields.Villan_defensePowerText.text = villainData.defensePower.ToString();
-        UI_Fields.Villan_defensePowerSlider.maxValue = 500;
+        UI_Fields.Villan_defensePowerSlider.maxValue = villainData.defensePower + Random.Range(50, 100); 
         UI_Fields.Villan_defensePowerSlider.value = villainData.defensePower;
 
         UI_Fields.Villan_speedText.text = villainData.speed.ToString();
-        UI_Fields.Villan_speedSlider.maxValue = 600;
+        UI_Fields.Villan_speedSlider.maxValue = villainData.speed + Random.Range(30, 100);
         UI_Fields.Villan_speedSlider.value = villainData.speed; 
     }
 
@@ -937,6 +1137,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
                 OpenWorld(world);
                 PlayerPrefsConfiguration.SetCurrentWorldID(world.level);
+                TreasureChestSpawner.CurrentWorldRecordIndex = world.level;
             });
 
             var windowImage = levelWindowPrefabsArray.GetComponentInChildren<Image>();

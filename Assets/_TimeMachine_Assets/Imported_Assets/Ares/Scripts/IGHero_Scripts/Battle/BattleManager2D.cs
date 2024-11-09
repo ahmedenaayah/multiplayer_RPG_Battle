@@ -2860,7 +2860,13 @@ namespace Ares.Examples
                 createVillainCount = bossMiniVillainParentsIndexes.Count;
             }
             List<int> numbers = new List<int>();
-            for (int i = 0; i < ((PlayerPrefsConfiguration.GetCurrentWorldID()<3)?3: (PlayerPrefsConfiguration.GetCurrentWorldID() >= 15)?15:PlayerPrefsConfiguration.GetCurrentWorldID()); i++)
+            var villainsToEncounterList = ((PlayerPrefsConfiguration.GetCurrentWorldID() < 3) ? 3 : (PlayerPrefsConfiguration.GetCurrentWorldID() >= 15) ? 15 : PlayerPrefsConfiguration.GetCurrentWorldID());
+            if(CSV_DATA_LOADER.isRecordModeEnabled)
+            {
+                villainsToEncounterList = GameManager.Instance.villainsData.Data.Count;
+            }
+           
+            for (int i = 0; i < villainsToEncounterList; i++)
             {
                 numbers.Add(i);
             }
@@ -3953,7 +3959,7 @@ namespace Ares.Examples
                 int index = random.Next(numbers.Count);
                 if (!selectedIndices.Contains(index))
                 {
-                    if (index!=33) //Excluding Final Boss from normal battles
+                    if (index!=0) //Excluding Final Boss from normal battles
                     {
                         uniqueNumbers.Add(numbers[index]);
                         selectedIndices.Add(index);

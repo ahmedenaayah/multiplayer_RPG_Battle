@@ -158,4 +158,11 @@ public class LevelWindow : MonoBehaviour
         swipeScript.eventSystemObject.SetActive(true);
 
     }
+    public void DisableExtraStuffForAutoScroll()
+    {
+        levelAccomplishedImage.gameObject.SetActive(false);
+        levelLockParent.SetActive(false);
+        fadeImage.enabled = false;
+    }
+
 }

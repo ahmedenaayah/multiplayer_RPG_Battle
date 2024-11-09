@@ -1,4 +1,7 @@
-villain_ability_action_id,villain_ability_action_name,villain_ability_action_type,villain_ability_value_type,villain_ability_value,infliction_chances_percentage,target_type,villain_ability_description
+ID,Action_Name,Action_Type,Value_Type,Value,Chances,Target,Description
+12,Final Boss Attack,DAMAGE,Formula,CASTER_ATTACK,100,RANDOM_HERO,High-damage strike on one hero.
+13,Final Boss Magic,RANDOM_STATUS_EFFECT,Constant,100,30,RANDOM_HERO,Applies Magic
+14,Final Boss Heal,HEAL,Constant,100,10,SELF,Self heals
 1,Precision Strike,DAMAGE,Formula,CASTER_ATTACK,100,RANDOM_HERO,High-damage strike on one hero.
 2,Confusion Hex,CONFUSION_STATUS_EFFECT,Constant,100,100,RANDOM_HERO,Confuses a random hero.
 3,Fatigue Curse,TIREDNESS_STATUS_EFFECT,Constant,100,100,RANDOM_HERO,Reduces hero's energy.

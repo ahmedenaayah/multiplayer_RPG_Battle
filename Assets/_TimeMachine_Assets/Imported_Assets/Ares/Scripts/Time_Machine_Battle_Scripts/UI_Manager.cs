@@ -168,6 +168,31 @@ public class UI_Manager : MonoBehaviour
 
     }
 
+
+    private void Update()
+    {
+        if(CSV_DATA_LOADER.isRecordModeEnabled)
+        {
+            if (Input.GetKeyDown(KeyCode.N))
+            {
+                battleManager2D.battle.CleanUpBattleOnGoingBack();
+                SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+            }
+            else if(Input.GetKeyDown(KeyCode.E))
+            {
+                battleManager2D.battle.CleanUpBattleOnGoingBack();
+                SceneManager.LoadScene(Strings.MAIN_SCENE); 
+            }
+        }
+        else
+        {
+            if (Input.GetKeyDown(KeyCode.R))
+            {
+                CSV_DATA_LOADER.isRecordModeEnabled = true;
+            }
+        }
+    }
+
     private void SkipBattleOnAdWatched()
     {
         if (!battleManager2D.isFinalBattle)

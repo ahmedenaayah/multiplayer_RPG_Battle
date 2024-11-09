@@ -4,10 +4,16 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using static TreasureChestSpawner;
 
 public class TreasureChestSpawner : MonoBehaviour
-{
+{  
+  public static int CurrentWorldRecordIndex = -10;
+
+
+    [SerializeField] string[] sceneNames;
+
     //public World worldData;
     public HeroesData heroesData;
     public VillainsData villainsData;
@@ -72,6 +78,14 @@ public class TreasureChestSpawner : MonoBehaviour
 
     private void Awake()
     {
+        if(CSV_DATA_LOADER.isRecordModeEnabled)
+        {
+            if(CurrentWorldRecordIndex != PlayerPrefsConfiguration.GetCurrentWorldID())
+            {
+                LoadRecordScene(true);
+            }
+        }
+
         if (GoogleAdsManager.Instance)
             GoogleAdsManager.Instance.ShowGoogleAd(GoogleAdsManager.AdsType.Banner);
 
@@ -89,6 +103,39 @@ public class TreasureChestSpawner : MonoBehaviour
         Invoke(nameof(EnableKeyBoardInput), 1);
 #endif
         SetHeroObjectInDescriptionScreen();
+    }
+    private void Update()
+    {
+        if (CSV_DATA_LOADER.isRecordModeEnabled)
+        {
+            if (Input.GetKeyDown(KeyCode.N))
+            {
+                LoadRecordScene(true);
+            }
+            if (Input.GetKeyDown(KeyCode.P))
+            {
+                LoadRecordScene(false);
+            }
+        }
+    }
+
+    private void LoadRecordScene(bool next)
+    {
+        // Ensure index stays within bounds
+        if (CurrentWorldRecordIndex < 0 || CurrentWorldRecordIndex >= sceneNames.Length)
+        {
+            CurrentWorldRecordIndex = 0;
+        }
+
+        // Increment or decrement index safely
+        CurrentWorldRecordIndex = next ? Mathf.Min(++CurrentWorldRecordIndex, sceneNames.Length - 1)
+                                       : Mathf.Max(--CurrentWorldRecordIndex, 0);
+
+        // Save the current world ID
+        PlayerPrefsConfiguration.SetCurrentWorldID(CurrentWorldRecordIndex);
+
+        // Load the scene by name from sceneNames array
+        SceneManager.LoadSceneAsync(sceneNames[CurrentWorldRecordIndex-1]);
     }
 
     private void SetHeroObjectInDescriptionScreen()

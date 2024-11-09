@@ -10,6 +10,8 @@ public class MainMenu_UI_Fields : MonoBehaviour
     public GameObject InventoryPanel;
     public GameObject WorldSelectionPanel;
     public GameObject ShopPanel;
+    public GameObject heroesPanel;
+    public GameObject villainsPanel;
 
     [Space]
     [Space]
@@ -73,7 +75,6 @@ public class MainMenu_UI_Fields : MonoBehaviour
 
     [Space]
     [Space]
-
     //VILLAINS PANEL FIELDS
 
     public Image villainImage;

@@ -23,10 +23,18 @@ public class LevelManager : MonoBehaviour
         TotalWorlds = totalWorlds;
         for (int i = 1; i <= csvLoader.VillainsData.Data.Count; i++)
         {
-            s = s + "" + csvLoader.VillainsData.Data[i - 1].villainId + ",";
-
+            s = s + "" + csvLoader.VillainsData.Data[i - 1].villainId + ","; 
         }
-      
+
+        if (CSV_DATA_LOADER.canAccomplishNumberOfWorlds)
+        {
+            CSV_DATA_LOADER.canAccomplishNumberOfWorlds = false;
+            PlayerPrefsConfiguration.SetStoryPlayedFirstTime(true); 
+          
+            PlayerPrefsConfiguration.SetCurrentWorldID(CSV_DATA_LOADER.accomplishNumberOfWorlds+1);
+            PlayerPrefsConfiguration.NewMapUnlockStatus(true);
+        } 
+
         if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
             var currentWorldIndex = PlayerPrefsConfiguration.GetCurrentWorldID() - 1;
@@ -96,17 +104,7 @@ public class LevelManager : MonoBehaviour
             }
         }
 
-        if (CSV_DATA_LOADER.canAccomplishNumberOfWorlds)
-        {
-            CSV_DATA_LOADER.canAccomplishNumberOfWorlds = false;
-            PlayerPrefsConfiguration.SetStoryPlayedFirstTime(true);
-
-            for (int i = 0; i < CSV_DATA_LOADER.accomplishNumberOfWorlds; i++)
-            {
-                PlayerPrefsConfiguration.SetWorldAccomplishStatus(i, true);
-            }
-        }
-
+     
         if (CSV_DATA_LOADER.accomplishAllWorlds)
         {
             CSV_DATA_LOADER.accomplishAllWorlds = false;
@@ -123,11 +121,15 @@ public class LevelManager : MonoBehaviour
             for (int i = 1; i <= heroesData.consumable_Items.Count; i++)
             {
                 PlayerPrefsConfiguration.SetConsumableItemAvailablity(i, true);
+                PlayerPrefsConfiguration.SetConsumableItemAmount(i, 5);
+
             }
             for (int i = 1; i <= heroesData.itemsData.Count; i++)
             {
                 PlayerPrefsConfiguration.SetStatItemAvailablity(i, true);
-            } 
+                PlayerPrefsConfiguration.SetStatItemAmount(i, 1);
+
+            }
         }
         if (CSV_DATA_LOADER.unlockAllHeroes)
         {

@@ -212,7 +212,6 @@ public class Consumable_Item : ScriptableObject
 
     public void SetItemAbility(int itemID)
     {
-        Debug.Log(itemID);
         itemData.itemIcon = itemIcon;
         itemData.LaunchEffect = itemEffectGameObject;
         itemData.item_Id = itemID;
@@ -229,7 +228,6 @@ public class Consumable_Item : ScriptableObject
          for (var j = 0; j < itemActions.Length; j++)
         {
             var abilityAction = new ItemAction();
-            Debug.Log(itemName+"  ..  "+abilityAction+" ////  "+ itemActions[j]);
             abilityAction.HitChance = itemActions[j].hitChance;
             abilityAction.Action = itemActions[j].actionType;
             abilityAction.PowerMode = itemActions[j].powerType;

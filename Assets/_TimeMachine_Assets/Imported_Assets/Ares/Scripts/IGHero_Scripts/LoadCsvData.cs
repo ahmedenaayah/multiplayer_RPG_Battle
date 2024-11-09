@@ -3,6 +3,8 @@ using UnityEngine;
 using System.IO;
 using System;
 using UnityEditor;
+using static Ares.Examples.Villain;
+using System.Linq;
 
 namespace Ares.Examples
 {
@@ -115,7 +117,7 @@ namespace Ares.Examples
         public void InitCSVData(TMPro.TextMeshProUGUI text)
         {
             debugText = text;
-            Debug.Log("InitCSVData" + Application.dataPath);
+            Debug.Log("InitCSVData");
             debugText.text = "InitCSVData";
             if (Directory.Exists(Application.dataPath + "/_TimeMachine_Assets/CSVs"))
             {
@@ -263,7 +265,7 @@ namespace Ares.Examples
                         }
 
                     }
-                    Debug.Log("ConsumableItem Name:" + HeroesData.consumable_Items[i].itemNickName + "    itemDescriptionForBattle" + HeroesData.consumable_Items[i].itemDescriptionForBattle);
+                 //   Debug.Log("ConsumableItem Name:" + HeroesData.consumable_Items[i].itemNickName + "    itemDescriptionForBattle" + HeroesData.consumable_Items[i].itemDescriptionForBattle);
 
                 }
 
@@ -542,7 +544,6 @@ namespace Ares.Examples
                  * speed_boost,---------------------------6
                  * stat_enhancement_description-----------7
                 */
-                Debug.Log("Size of Stat Enhancer Items Array"+HeroesData.itemsData.Count+"current index"+i);
                 HeroesData.itemsData[i].uniqueItemID = int.Parse(row[CSV_column_ids_for_StatEnhancerItem.ItemID]);
                 HeroesData.itemsData[i].itemName = row[CSV_column_ids_for_StatEnhancerItem.ItemName];
                 HeroesData.itemsData[i].itemClass = (StatEnhancerItem.ItemClass)Enum.Parse(typeof(StatEnhancerItem.ItemClass), row[CSV_column_ids_for_StatEnhancerItem.ItemClass].Replace("\"", ""));
@@ -582,12 +583,13 @@ namespace Ares.Examples
 
           
             var rows = File.ReadAllLines(path);
-            List<List<string>> parsedRows = new List<List<string>>();
+            List<List<string>> parsedRows = new List<List<string>>(); 
 
             for (int i = 0; i < rows.Length; i++)
             {
                 parsedRows.Add(ParseCSVRow(rows[i]));
             }
+            ChangeVillainsOrder(parsedRows);
 
             for (var i = 0; i < parsedRows.Count - 1; i++)
             {
@@ -655,6 +657,49 @@ namespace Ares.Examples
 #endif
         }
 
+        private void ChangeVillainsOrder(List<List<string>> parsedRows)
+        {
+            //Debug.Log("Starting ChangeVillainsOrder...");
+
+            // Loop through the CSV rows to set the desired order in VillainsData.Data
+            for (int csvIndex = 1; csvIndex < parsedRows.Count; csvIndex++) // Skip header row
+            {
+                List<string> row = parsedRows[csvIndex];
+                int CSV_VillainID = int.Parse(row[CSV_column_ids_for_Villain.VillainID]);
+
+                // Find the index of the villain with matching ID in VillainsData.Data
+                int currentIndex = VillainsData.Data.FindIndex(v => v.villainId == CSV_VillainID);
+
+               // Debug.Log($"CSV Index: {csvIndex - 1}, CSV Villain ID: {CSV_VillainID}, Current Index in Data: {currentIndex}");
+
+                if (currentIndex != -1 && currentIndex != csvIndex - 1) // Ensure the villain exists and is out of place
+                {
+                    // Swap the villain to its new position
+                   // Debug.Log($"Swapping villain at index {currentIndex} with index {csvIndex - 1}");
+                    var temp = VillainsData.Data[csvIndex - 1];
+                    VillainsData.Data[csvIndex - 1] = VillainsData.Data[currentIndex];
+                    VillainsData.Data[currentIndex] = temp;
+
+                   // Debug.Log($"VillainsData.Data[{csvIndex - 1}]: {VillainsData.Data[csvIndex - 1].villainId}");
+                  //  Debug.Log($"VillainsData.Data[{currentIndex}]: {VillainsData.Data[currentIndex].villainId}");
+                }
+                else if (currentIndex == -1)
+                {
+                  //  Debug.LogWarning($"Villain with ID {CSV_VillainID} not found in VillainsData.");
+                }
+                else
+                {
+                    //Debug.Log($"Villain with ID {CSV_VillainID} is already in the correct position.");
+                }
+            }
+
+#if UNITY_EDITOR
+            EditorUtility.SetDirty(VillainsData); // Mark VillainsData as dirty to track changes in the editor
+#endif
+
+            Debug.Log("ChangeVillainsOrder completed.");
+        }
+
         public void ResetHeroesData()
         {
             var playerID = PlayerPrefsConfiguration.currentPlayerId;
@@ -666,7 +711,7 @@ namespace Ares.Examples
                 PlayerPrefsConfiguration.SetCurrentMaxHpOfHero(playerID,heroID, HeroesData.data[i].maxHP);
                 PlayerPrefsConfiguration.SetCurrentHpOfHero(playerID, heroID, HeroesData.data[i].maxHP);
                 PlayerPrefsConfiguration.SetAttackStrengthOfHero(playerID, heroID, (int)HeroesData.data[i].strength);
-                PlayerPrefsConfiguration.SetDefenceStrengthOfHero(playerID, heroID, HeroesData.data[i].maxHP);
+                PlayerPrefsConfiguration.SetDefenceStrengthOfHero(playerID, heroID,(int) HeroesData.data[i].defensePower);
                 PlayerPrefsConfiguration.SetCurrentSpeedOfHero(playerID, heroID,(int)HeroesData.data[i].speed);
                 PlayerPrefsConfiguration.SetCurrentXpOfHero(playerID, heroID, 1);
                 PlayerPrefsConfiguration.SetPreviousXpThresholdOfHero(playerID, heroID, 1);
