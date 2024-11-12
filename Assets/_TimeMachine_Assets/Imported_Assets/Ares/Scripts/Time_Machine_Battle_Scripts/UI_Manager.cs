@@ -41,6 +41,7 @@ public class UI_Manager : MonoBehaviour
     [Header("END")]
       
     [SerializeField] private GameObject tempObjects;
+    public static bool isBattleRestart = false;
 
     private Vector2 continueButtonOriginalPosition;
     private bool isUIOpened;
@@ -229,6 +230,8 @@ public class UI_Manager : MonoBehaviour
     {
         //AudioManager.Instance.PlaySfx(AudioClipId.SCRAPE_Metal_on_Metal_Cling_Short_mono_OneShot, 0f);
         battleManager2D.battle.CleanUpBattleOnGoingBack();
+        isBattleRestart = true;
+        print("CLICK TO RESTART GAME......."); 
         SceneLoader.Instance.LoadScene(SceneManager.GetActiveScene().name);
     }
 

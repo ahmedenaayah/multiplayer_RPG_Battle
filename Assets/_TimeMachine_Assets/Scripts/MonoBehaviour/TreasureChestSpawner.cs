@@ -1,4 +1,5 @@
 using Ares.Examples;
+using DaiMangou.ProRadarBuilder;
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -11,6 +12,7 @@ public class TreasureChestSpawner : MonoBehaviour
 {  
   public static int CurrentWorldRecordIndex = -10;
 
+    [SerializeField] private _2DRadar radar;
 
     [SerializeField] string[] sceneNames;
 
@@ -78,6 +80,8 @@ public class TreasureChestSpawner : MonoBehaviour
 
     private void Awake()
     {
+        radar = FindFirstObjectByType<_2DRadar>();
+
         if(CSV_DATA_LOADER.isRecordModeEnabled)
         {
             if(CurrentWorldRecordIndex != PlayerPrefsConfiguration.GetCurrentWorldID())
@@ -143,7 +147,7 @@ public class TreasureChestSpawner : MonoBehaviour
         foreach (var btn in questItemHandler.showDescriptionButtons)
         {
             btn.onClick.RemoveAllListeners();
-            btn.onClick.AddListener(ShowDescription);
+            btn.onClick.AddListener(()=>ShowDescription(false));
         }
 
         questItemHandler.descriptionPopup.SetActive(false);
@@ -303,18 +307,20 @@ public class TreasureChestSpawner : MonoBehaviour
             {
                 var BossBattle = Instantiate(bossBattlePipe, BossBattleSpawningTransform.position, BossBattleSpawningTransform.rotation);
                 var heroSpawningTransforms = BossBattle.GetComponentsInChildren<ReferenceHolder>();
+
+                questItem = BossBattle.GetComponent<LoadBattleScene>();
+
                 foreach (ReferenceHolder r in heroSpawningTransforms)
                 {
                     var parent = r.transform.parent;
                     var hero = Instantiate(heroesData.data[PlayerPrefsConfiguration.GetCurrentWorldID() - 1].charaterPrefab, r.gameObject.transform.position, r.transform.rotation, parent);
+                    questItem.heroTransfroms.Add(hero.transform);
                 }
 
-                questItem = BossBattle.GetComponent<LoadBattleScene>();
                 questItem.questItemID = questItemID;
                 questItemHandler.questItems.Add(questItem);
                 questItem.rewardType = Battle.RewardItem.Hero;
                 questItem.isBossBattleItem = true;
-
             }
             questItem.questItemHandler = questItemHandler;
             questItem.treasureChestSpawner = this;
@@ -367,8 +373,8 @@ public class TreasureChestSpawner : MonoBehaviour
     //}
 
 
-    private void ShowDescription()
-    {
+    public void ShowDescription(bool isFirstTimePopup)
+    {        
         questItemHandler.continueButtonText.text = "CONTINUE!";
 
         questItemHandler.imageComponent.sprite = heroToUnlock.icon;
@@ -376,8 +382,14 @@ public class TreasureChestSpawner : MonoBehaviour
         questItemHandler.WorldDescriptionText.text = Currentworld.worldDescription + Currentworld.worldStory;
 
         questItemHandler.continueButton.onClick.RemoveAllListeners();
-        questItemHandler.continueButton.onClick.AddListener(delegate { ContinueFromDescription(); });
-
+        if (isFirstTimePopup)
+        {
+            questItemHandler.continueButton.onClick.AddListener(delegate { FirstTimePopup(); });
+        }
+        else
+        {
+            questItemHandler.continueButton.onClick.AddListener(delegate { ContinueFromDescription(); });
+        }
         questItemHandler.DescriptionPanel_ScrollRect.verticalNormalizedPosition = 1f;
 
         questItemHandler.descriptionPopup.SetActive(true);
@@ -397,6 +409,11 @@ public class TreasureChestSpawner : MonoBehaviour
     private void ContinueFromDescription()
     {
         questItemHandler.descriptionPopup.SetActive(false);
+    }
+    private void FirstTimePopup()
+    {
+        questItemHandler.descriptionPopup.SetActive(false);
+        radar.HighlightRadar();
     }
 
     public void ShowBossDescription(Action action)
@@ -423,6 +440,7 @@ public class TreasureChestSpawner : MonoBehaviour
 
     public float fadeDuration = 0.2f;    // Duration for fade-in animation
     public float typeSpeed = 0.02f;      // Speed for typewriter effect
+    public float totalDurationsTypeText = 1f;
 
     // Function to set up the popup data, reset elements, and start animations
     public void SetupPopup(string heading, string description, Sprite image)
@@ -457,7 +475,7 @@ public class TreasureChestSpawner : MonoBehaviour
      //   yield return StartCoroutine(ScaleUp(questItemHandler.imagePopup.gameObject, fadeDuration));
 
         // Step 3: Typewriter effect for description text
-        yield return StartCoroutine(TypewriterEffect(questItemHandler.WorldDescriptionText, fullDescription));
+        yield return StartCoroutine(TypewriterEffect(questItemHandler.WorldDescriptionText, fullDescription, totalDurationsTypeText));
 
         // Step 4: Enable continue button with a pop-in effect
         yield return StartCoroutine(ScaleUp(questItemHandler.continueButton.gameObject, fadeDuration));
@@ -512,9 +530,23 @@ public class TreasureChestSpawner : MonoBehaviour
         target.transform.localScale = finalScale;
     }
 
-    private IEnumerator TypewriterEffect(TextMeshProUGUI targetText, string fullText)
+    //private IEnumerator TypewriterEffect(TextMeshProUGUI targetText, string fullText)
+    //{
+    //    targetText.text = ""; // Clear text to start typing
+    //    foreach (char letter in fullText.ToCharArray())
+    //    {
+    //        targetText.text += letter;
+    //        yield return new WaitForSeconds(typeSpeed);
+    //    }
+    //}
+
+    private IEnumerator TypewriterEffect(TextMeshProUGUI targetText, string fullText, float totalDuration)
     {
         targetText.text = ""; // Clear text to start typing
+
+        int totalCharacters = fullText.Length;
+        float typeSpeed = totalDuration / totalCharacters; // Calculate delay per character based on total duration
+
         foreach (char letter in fullText.ToCharArray())
         {
             targetText.text += letter;
@@ -522,18 +554,16 @@ public class TreasureChestSpawner : MonoBehaviour
         }
     }
 
-
-
     public class BattlePrompts
     {
         private string[,] bossPrompts = new string[,]
-        {
-        { "A Call to Arms!", "The hero awaits, but (Villain Name) stands in your way. Summon your courage and prepare for battle!", "Charge into Battle" },
-        { "An Oath of Valor!", "To rescue this captive hero, you must face the wrath of (Villain Name). Are you prepared to honor your destiny?", "Engage in Combat" },
-        { "The Hero’s Trial!", "A friend is held captive, but (Villain Name) guards the way. Prove your strength and liberate the hero!", "Face the Foe" },
-        { "A Warrior’s Challenge!", "(Villain Name) is the gatekeeper to this hero’s freedom. Only the brave dare to fight. Will you answer the call?", "Accept the Challenge" },
-        { "A Test of Might!", "To save the hero, you must overcome the power of (Villain Name). Only victory will unlock their chains!", "Begin Battle" }
-        };
+{
+    { "A Call to Arms", "The hero awaits, but (Villain Name) stands in your way. Summon your courage and prepare for battle", "Charge into Battle" },
+    { "An Oath of Valor", "To rescue this captive hero, you must face the wrath of (Villain Name). Are you prepared to honor your destiny", "Engage in Combat" },
+    { "The Heroes Trial", "A friend is held captive, but (Villain Name) guards the way. Prove your strength and liberate the hero", "Face the Foe" },
+    { "A Warriors Challenge", "(Villain Name) is the gatekeeper to this hero's freedom. Only the brave dare to fight. Will you answer the call", "Accept the Challenge" },
+    { "A Test of Might", "To save the hero, you must overcome the power of (Villain Name). Only victory will unlock their chains", "Begin Battle" }
+};
 
         // Method to get a prompt by index with a specific villain name
         public string[] GetBossPrompt(int index, string villainName)
@@ -563,13 +593,13 @@ public class TreasureChestSpawner : MonoBehaviour
     private class QuestPrompts
     {
         private string[,] questPrompts = new string[,]
-        {
-        { "Fight for the Prize!", "An item lies just beyond your grasp. Defeat your foes to claim it!", "Engage in Battle" },
-        { "A Test for Treasure!", "To unlock this item, you must first prove your strength. Will you take up the challenge?", "Enter the Battle" },
-        { "The Path is Guarded!", "An item of value awaits, but enemies stand in your way. Overcome them to claim your reward!", "Start Battle" },
-        { "Earn Your Reward!", "Only by vanquishing your foes can you unlock this item. Show them your power!", "Fight for the Item" },
-        { "Battle for the Bounty!", "The item is within reach, but your foes won’t make it easy. Defeat them to secure it!", "Prepare for Combat" }
-        };
+{
+    { "Fight for the Prize", "An item lies just beyond your grasp. Defeat your foes to claim it", "Engage in Battle" },
+    { "A Test for Treasure", "To unlock this item, you must first prove your strength. Will you take up the challenge", "Enter the Battle" },
+    { "The Path is Guarded", "An item of value awaits, but enemies stand in your way. Overcome them to claim your reward", "Start Battle" },
+    { "Earn Your Reward", "Only by vanquishing your foes can you unlock this item. Show them your power", "Fight for the Item" },
+    { "Battle for the Bounty", "The item is within reach, but your foes wont make it easy. Defeat them to secure it", "Prepare for Combat" }
+};
 
 
         public string[] GetPrompt()

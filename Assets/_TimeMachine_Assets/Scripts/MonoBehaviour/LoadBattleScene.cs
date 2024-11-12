@@ -1,4 +1,5 @@
 
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -20,6 +21,16 @@ public class LoadBattleScene : MonoBehaviour
     private bool mapAccomplished;
 
     public TreasureChestSpawner treasureChestSpawner;
+
+    public List<Transform> heroTransfroms = new List<Transform>();
+
+    private void Update()
+    {
+        foreach(var hero in  heroTransfroms)
+        {
+            hero.LookAt(player.transform);
+        }
+    }
 
     private void Start()
     {

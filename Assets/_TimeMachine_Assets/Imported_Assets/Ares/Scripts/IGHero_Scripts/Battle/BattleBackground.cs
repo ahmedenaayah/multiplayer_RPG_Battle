@@ -32,4 +32,5 @@ public class BattleBackground : MonoBehaviour
         villainPosition_3.GetComponent<Image>().enabled = false;
         bossPosition.GetComponent<Image>().enabled = false;
     }
+
 }

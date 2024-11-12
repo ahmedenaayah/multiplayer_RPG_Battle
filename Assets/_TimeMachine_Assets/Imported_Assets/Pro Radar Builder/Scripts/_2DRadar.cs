@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using DaiMangou.ProRadarBuilder.Editor;
@@ -19,6 +20,13 @@ namespace DaiMangou.ProRadarBuilder
         public static DoInstanceObjectCheck doInstanceObjectCheck;
 
 
+        [SerializeField] private GameObject followDescriptionPopup;
+        [SerializeField] private GameObject followDescriptionPopupEffect_Parent;
+
+        private float originalXPading;
+        private float originalYPading;
+        private float originalDiameter;
+
         /// <summary>
         ///     when set to true, will trigger a search for objects to track, once completed , it will reset it false
         /// </summary>
@@ -38,9 +46,116 @@ namespace DaiMangou.ProRadarBuilder
 
         public void Start()
         {
+            followDescriptionPopup.SetActive(false);
             InstanceObjectCheck();
             ReadyCheck();
             SetBlipParentObject();
+        }
+
+        public void HighlightRadar()
+        {
+            originalXPading = RadarDesign.xPadding; 
+            originalYPading = RadarDesign.yPadding;  
+            originalDiameter = RadarDesign.RadarDiameter;
+
+            followDescriptionPopup.SetActive(true);
+            followDescriptionPopupEffect_Parent.transform.localScale = new Vector3(0, 1, 1);
+
+            StartCoroutine(RadarHighlightEffect());
+        }
+
+        private IEnumerator RadarHighlightEffect()
+        {
+            /*
+            // Move the radar object close to the camera's center (slightly forward in Z)
+            Vector3 highlightPosition = Camera.main.transform.position + Camera.main.transform.forward * 2.0f;
+
+            // Scale up the radar object slightly for the highlight effect
+            transform.position = highlightPosition;
+            transform.localScale = new Vector3(1.5f, 1.5f, 1.5f);
+
+            // Start a pulsing scale effect on the popup parent
+            iTween.ScaleTo(followDescriptionPopupEffect_Parent, iTween.Hash(
+                "scale", Vector3.one * 1.07f,
+                "time", 0.5f,
+                "easeType", iTween.EaseType.easeInOutSine,
+                "loopType", iTween.LoopType.pingPong
+            ));
+
+            yield return new WaitForSeconds(1.5f); // Wait for highlight animation
+
+            // Animate radar back to its original position and scale
+            iTween.MoveTo(gameObject, iTween.Hash(
+                "position", radarPosition,
+                "time", 1f,
+                "easetype", iTween.EaseType.easeInOutQuad
+            ));
+
+            iTween.ScaleTo(gameObject, iTween.Hash(
+                "scale", radarScale,
+                "time", 1f,
+                "easetype", iTween.EaseType.easeInOutQuad
+            ));
+
+            yield return new WaitForSeconds(1.1f); // Wait for animations to complete
+
+            radarStop = false;
+            iTween.Stop(followDescriptionPopupEffect_Parent);
+            followDescriptionPopup.SetActive(false);
+
+            */
+
+            AnimateRadar(true);
+
+            yield return new WaitForSeconds(0.5f);
+
+            iTween.ScaleTo(followDescriptionPopupEffect_Parent, iTween.Hash(
+                "x", 1,
+                "time", 0.3f
+                ));
+
+            yield return new WaitForSeconds(2);
+
+            iTween.ScaleTo(followDescriptionPopupEffect_Parent, iTween.Hash(
+                "x", 0,
+                "time", 0.3f
+                ));
+
+            yield return new WaitForSeconds(0.3f);
+
+            AnimateRadar(false);
+        }
+
+        void AnimateRadar(bool status)
+        {
+            iTween.ValueTo(gameObject, iTween.Hash(
+                "from",  status ? originalDiameter : 1.3f,
+                "to", status ?  1.3f : originalDiameter,
+                "time", 0.5f,
+                "onupdate", "OnUpdateScale",
+                "onupdatetarget", gameObject,
+                "easetype", iTween.EaseType.linear
+            ));
+
+            iTween.ValueTo(gameObject, iTween.Hash(
+                "from", status ? new Vector3(originalXPading, originalYPading, 0) : new Vector3(-400, 220, 0),
+                "to", status ? new Vector3(-400, 220, 0) : new Vector3(originalXPading, originalYPading, 0),
+                "time", 0.5f,
+                "onupdate", "OnUpdatePosition",
+                "onupdatetarget", gameObject,
+                "easetype", iTween.EaseType.linear
+            ));
+        }
+
+        void OnUpdateScale(float value)
+        {
+            RadarDesign.RadarDiameter = value;
+        }
+
+        void OnUpdatePosition(Vector3 value)
+        {
+            RadarDesign.xPadding = value.x;
+            RadarDesign.yPadding = value.y;
         }
 
         /// <summary>
@@ -54,6 +169,14 @@ namespace DaiMangou.ProRadarBuilder
 
         public void Update()
         {
+            if (Input.GetKeyDown(KeyCode.Z))
+            {
+                RadarDesign.xPadding = -500;
+            }
+            else if(Input.GetKeyDown(KeyCode.X))
+            {
+                RadarDesign.xPadding = 10;
+            }
             // set up our  renderingCamera and main Camera
             CameraSetup();
             // Determine the front facing direction of the radar

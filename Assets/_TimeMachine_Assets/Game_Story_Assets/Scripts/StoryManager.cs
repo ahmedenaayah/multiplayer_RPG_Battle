@@ -5,6 +5,8 @@ using System.Collections;
 
 public class StoryManager : MonoBehaviour
 {
+    [SerializeField] private AudioSource buttonClickAudioSource;
+
     [SerializeField] private AudioClip introRoar;
     [SerializeField] private AudioClip fromWindowRoar;
     [SerializeField] private AudioClip warRoar;
@@ -84,21 +86,28 @@ public class StoryManager : MonoBehaviour
         travelToWorldButton.gameObject.SetActive(false);
         finalBattleViewParent.SetActive(false);
         playerBossParent.SetActive(false);
-
+        finalBattleStoryTextParent.SetActive(false);
         dialogBgClip = audioSource.clip;
 
         StartCoroutine(PlayStorySequence());
     }
+
     private void SkipSequence()
     {
+        buttonClickAudioSource.Play();
         StopAllCoroutines();
-        storyTextParent.SetActive(false);
+     
+
         audioSource.clip = null;
         audioSource.Stop();
 
         finalBattleViewParent.SetActive(false);
         playerBossParent.SetActive(false);
         battleFadeRawImage.gameObject.SetActive(false);
+
+           storyTextParent.SetActive(false);
+     
+
         StartCoroutine(PlayStorySequence(true));
     }
     private IEnumerator PlayStorySequence(bool isSkipped = false)
@@ -115,7 +124,9 @@ public class StoryManager : MonoBehaviour
 
             if (segment.battleSequence)
             {
-                DisableStoryUI();
+                storyTextComponent.text = "";
+                storyTextComponent.gameObject.SetActive(false);
+                storyTextComponent.gameObject.SetActive(true);
                 StartCoroutine(PlayBattleSequence(segment));
                 yield break;
             }
@@ -149,7 +160,7 @@ public class StoryManager : MonoBehaviour
                 iTween.ShakePosition(sequenceRawImage.gameObject, iTween.Hash(
                     "amount", new Vector3(3.5f, 3.5f, 0),
                     "time", 6f,
-                    "delay",0.9f
+                    "delay", 0.9f
                 ));
                 iTween.ShakePosition(sequenceRawImage.gameObject, iTween.Hash(
                   "amount", new Vector3(1f, 1f, 0),
@@ -157,22 +168,21 @@ public class StoryManager : MonoBehaviour
                   "delay", 6f
               ));
             }
-            if (currentSegment==2)
+            if (currentSegment == 2)
             {
                 roarAudioSource.clip = introRoar;
                 roarAudioSource.Play();
                 yield return new WaitForSeconds(roarAudioSource.clip.length);
 
-                
+
             }
-           else if (currentSegment == 3)
+            else if (currentSegment == 3)
             {
                 roarAudioSource.Stop();
                 roarAudioSource.clip = fromWindowRoar;
                 roarAudioSource.Play();
             }
-           
-         
+
 
             if (segment.text.Length > 0)
             {
@@ -180,7 +190,11 @@ public class StoryManager : MonoBehaviour
                 {
                     StopCoroutine(typingCoroutine);
                 }
+                storyTextComponent.text = "";
                 storyTextParent.SetActive(true);
+                storyTextComponent.gameObject.SetActive(false);
+                storyTextComponent.gameObject.SetActive(true);
+               
                 typingCoroutine = StartCoroutine(TypeText(segment.text, storyTextComponent));
             }
             else
@@ -189,7 +203,10 @@ public class StoryManager : MonoBehaviour
                 {
                     StopCoroutine(typingCoroutine);
                 }
-                storyTextParent.SetActive(false);
+                storyTextComponent.text = "";
+                storyTextComponent.gameObject.SetActive(false);
+                storyTextComponent.gameObject.SetActive(true);
+                // storyTextParent.SetActive(false);
             }
             // Play audio if enabled
             if (enableVoice && segment.audioClip != null)
@@ -205,27 +222,35 @@ public class StoryManager : MonoBehaviour
             {
 
                 // Fade out image before switching to the next
-               /* iTween.ValueTo(gameObject, iTween.Hash(
-                    "from", 1f,
-                    "to", 0f,
-                    "time", 0.5f,
-                    "onupdate", "UpdateImageAlpha"
-                ));*/
+                /* iTween.ValueTo(gameObject, iTween.Hash(
+                     "from", 1f,
+                     "to", 0f,
+                     "time", 0.5f,
+                     "onupdate", "UpdateImageAlpha"
+                 ));*/
             }
-            yield return new WaitForSeconds(0.5f);
-          
-            skipTextObject.transform.localScale = Vector3.one;
-            iTween.Stop(skipTextObject);
-            iTween.ScaleTo(skipTextObject.gameObject, iTween.Hash(
-"scale", Vector3.one * 1.07f, // Slightly larger scale for highlight
-"time", 0.5f,
-"easeType", iTween.EaseType.easeInOutSine,
-"loopType", iTween.LoopType.pingPong
-));
 
+           // if (currentSegment < storyData.segments.Length)
+            {
+                yield return new WaitForSeconds(0.5f);
+
+                skipTextObject.transform.localScale = Vector3.one;
+                iTween.Stop(skipTextObject);
+                iTween.ScaleTo(skipTextObject.gameObject, iTween.Hash(
+    "scale", Vector3.one * 1.07f, // Slightly larger scale for highlight
+    "time", 0.5f,
+    "easeType", iTween.EaseType.easeInOutSine,
+    "loopType", iTween.LoopType.pingPong
+    ));
+
+            }
+           // else
+            {
+      }
         }
         else
         {
+
             skipTextObject.gameObject.SetActive(false);
             skipButton.gameObject.SetActive(false);
 
@@ -244,35 +269,29 @@ public class StoryManager : MonoBehaviour
             StartPulse();
 
             travelToWorldIcon.gameObject.SetActive(true);
-          /*  iTween.ScaleFrom(travelToWorldIcon, iTween.Hash(
-              "scale", Vector3.zero, // Start scaling from zero (or any desired scale)
-              "time", 0.2f,          // Duration of the scaling animation
-              "easetype", iTween.EaseType.easeOutBounce // Optional: easing type for a bounce effect
-          ));*/
+            /*  iTween.ScaleFrom(travelToWorldIcon, iTween.Hash(
+                "scale", Vector3.zero, // Start scaling from zero (or any desired scale)
+                "time", 0.2f,          // Duration of the scaling animation
+                "easetype", iTween.EaseType.easeOutBounce // Optional: easing type for a bounce effect
+            ));*/
             yield return new WaitForSeconds(0.2f);
             travelToWorldIcon.gameObject.SetActive(false);
             travelToWorldIcon.gameObject.SetActive(true);
 
             travelToWorldButton.gameObject.SetActive(true);
 
-            
-                  iTween.ScaleTo(continueObject.gameObject, iTween.Hash(
+
+            iTween.ScaleTo(continueObject.gameObject, iTween.Hash(
 "scale", Vector3.one * 1.07f, // Slightly larger scale for highlight
 "time", 0.3f,
 "easeType", iTween.EaseType.easeInOutSine,
 "loopType", iTween.LoopType.pingPong
 ));
+
         }
     }
 
-    private void DisableStoryUI()
-    {
-        //   skipTextObject.gameObject.SetActive(false);
-        // skipButton.gameObject.SetActive(false);
-
-
-        storyTextParent.SetActive(false);
-    }
+   
 
     private IEnumerator TypeText(string text, TMPro.TextMeshProUGUI textComp)
     {
@@ -328,6 +347,7 @@ public class StoryManager : MonoBehaviour
 
         if (currentStorySegment.text.Length > 0)
         {
+            finalBattleStoryTextComponent.text = "";
             finalBattleStoryTextParent.SetActive(true);
             StartCoroutine(TypeText(currentStorySegment.text, finalBattleStoryTextComponent));
         }
@@ -412,14 +432,15 @@ public class StoryManager : MonoBehaviour
      
     private IEnumerator ContinueToStory()
     {
+        buttonClickAudioSource.Play();
         roarAudioSource.Stop();
         roarAudioSource.clip = beatRoar;
         roarAudioSource.Play();
 
         finalBattleStoryTextParent.SetActive(false);
         attackButton.gameObject.SetActive(false);
-        bossAnimator.SetFloat("AttackSpeed",0.1f);
-        bossAnimator.SetTrigger("Attack");
+      //  bossAnimator.SetFloat("AttackSpeed",0.05f);
+      //  bossAnimator.SetTrigger("Attack");
 
         playerAnimator.SetTrigger("run");
         foreach (var s in shakeObjects)

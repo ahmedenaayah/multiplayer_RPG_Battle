@@ -212,7 +212,7 @@ namespace Ares.Examples
                 if (PlayerPrefsConfiguration.GetCurrentWorldID() != 1)
                 {
                    hpBar.actorImage.sprite = heroCharacterData.icon;
-                }
+                } 
             }
             else
             {
@@ -358,7 +358,10 @@ namespace Ares.Examples
             SetActorReference(true);
 
 
-            hpBar.buttonCharacterInfo.onClick.AddListener(() => battleManager.ActorInfoButtonListner_Hero(heroCharacterData)); 
+            if (PlayerPrefsConfiguration.GetCurrentWorldID() != 1)
+            {
+                hpBar.buttonCharacterInfo.onClick.AddListener(() => battleManager.ActorInfoButtonListner_Hero(heroCharacterData));
+            }
         }
         public void InitVillainReferences(Actor actorRef, VillainCharacter character )
         {

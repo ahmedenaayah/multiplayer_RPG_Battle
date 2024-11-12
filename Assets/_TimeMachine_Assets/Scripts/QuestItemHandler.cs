@@ -233,24 +233,25 @@ public class QuestItemHandler : MonoBehaviour
 
         if (currentQuestItemId < 0)
         {
-            StopPlayerControls();
-            helpPopupScreen.SetActive(true);
-            string[] textVariants = new string[]
-            {
-            "Great job! \nClear all quest items to rescue the new Hero.",
-            };
+            /* StopPlayerControls();
+             helpPopupScreen.SetActive(true);
+             string[] textVariants = new string[]
+             {
+             "Great job! \nClear all quest items to rescue the new Hero.",
+             };
 
-            // Randomly select one variant from the array
-            int randomVariantIndex = UnityEngine.Random.Range(0, textVariants.Length);
+             // Randomly select one variant from the array
+             int randomVariantIndex = UnityEngine.Random.Range(0, textVariants.Length);
 
-            // Display the randomly selected text variant
-            helpText.text = textVariants[randomVariantIndex];
+             // Display the randomly selected text variant
+             helpText.text = textVariants[randomVariantIndex];
 
-            popup = helpPopup;
-            contButton = helpScreenContinueButton.gameObject;
+             popup = helpPopup;
+             contButton = helpScreenContinueButton.gameObject;
 
-            OpenPopup(2);
-            
+             OpenPopup(2);*/
+
+            managerScript.ShowDescription(true);
         }
     }
     public void OpenHelpPopUp()

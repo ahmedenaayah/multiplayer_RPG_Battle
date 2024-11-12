@@ -9,11 +9,16 @@ using UnityEditor;
 using UnityEngine.Device;
 using static World_Data;
 using MalbersAnimations.Controller;
+using System;
+using UnityEngine.EventSystems;
 
 public class MainMenu_UI_Manager : MonoBehaviour
 {
+    [SerializeField] private EventSystem eventsystemObject;
+    [SerializeField] private GameObject startButton;
+
     [Header("For Recording Session")]
-    [SerializeField] private GameObject[] disableDuringRecord; 
+    [SerializeField] private GameObject[] disableDuringRecord;
 
     [Header("Worlds")]
     [SerializeField] private float autoScrollWorldsTime = 15;
@@ -63,7 +68,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
     public Sprite lockSpriteForMage;
     public Sprite lockSpriteForWarrior;
 
-    [Space]    
+    [Space]
     public MainMenu_UI_Fields UI_Fields;
 
     private GameObject[] HerosArray;
@@ -73,8 +78,8 @@ public class MainMenu_UI_Manager : MonoBehaviour
     private int villainIndex = 0;
 
     private GameObject[] VillainsArray;
-    private List<VillainCharacter> bossVillains = new List<VillainCharacter>(); 
- 
+    private List<VillainCharacter> bossVillains = new List<VillainCharacter>();
+
     private GameObject[] HerosToUnlockArray;
     private GameObject heroChar;
 
@@ -98,7 +103,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
     public void DataLoad()
     {
         hiddenButtonCount++;
-        if (hiddenButtonCount==5)
+        if (hiddenButtonCount == 5)
         {
             hiddenButtonCount = 0;
             SceneLoader.Instance.LoadScene(Strings.DATA_LOADER);
@@ -118,7 +123,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
         HeroItems();
         SpawnItems_Stat();
         SpawnItems_Con();
-       InstantiatelevelWindowPrefabs();
+        InstantiatelevelWindowPrefabs();
         SpawnItemsInShopPanel_Stat();
         SpawnItemsInShopPanel_Con();
         LevelInfo();
@@ -160,27 +165,37 @@ public class MainMenu_UI_Manager : MonoBehaviour
          "loopType", iTween.LoopType.pingPong
      ));
             }
-        }
-/*
-        if(PlayerPrefsConfiguration.HasAllHeroesUnlocked() && !PlayerPrefsConfiguration.HasFinalBossDefeated())
-        {
-            foreach (var btns in playButtons)
+            else
             {
-                btns.onClick.RemoveAllListeners();
-                btns.onClick.AddListener(() =>
-                {
-                    FinalBattleScene();
-                });
+
+                iTween.ScaleTo(startButton, iTween.Hash(
+       "scale", new Vector3(0.95f, 0.95f, 1f), // Slightly larger scale for highlight
+       "time", 0.7f,
+       "easeType", iTween.EaseType.easeInOutSine,
+       "loopType", iTween.LoopType.pingPong
+    ));
             }
         }
-        */
+        /*
+                if(PlayerPrefsConfiguration.HasAllHeroesUnlocked() && !PlayerPrefsConfiguration.HasFinalBossDefeated())
+                {
+                    foreach (var btns in playButtons)
+                    {
+                        btns.onClick.RemoveAllListeners();
+                        btns.onClick.AddListener(() =>
+                        {
+                            FinalBattleScene();
+                        });
+                    }
+                }
+                */
 
         storyButton.onClick.RemoveAllListeners();
         storyButton.onClick.AddListener(() => SceneLoader.Instance.LoadScene(Strings.STORY_SCENE));
 
-        if(CSV_DATA_LOADER.isRecordModeEnabled)
+        if (CSV_DATA_LOADER.isRecordModeEnabled)
         {
-            foreach(var obj in disableDuringRecord)
+            foreach (var obj in disableDuringRecord)
             {
                 obj.SetActive(false);
             }
@@ -224,7 +239,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             }
         }
         if (!PlayerPrefsConfiguration.HasFinalBossDefeated())
-        { 
+        {
             if (screen == UI_Fields.WorldSelectionPanel)
             {
                 swipeScript.HighlightAndReferesh();
@@ -234,7 +249,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
         if (screen == UI_Fields.homeScreenPanel)
         {
             AudioManager.Instance.PlayMainBgMusic();
-            if(StatEnhancersItemsManager.heroesStatUpdated)
+            if (StatEnhancersItemsManager.heroesStatUpdated)
             {
                 StatEnhancersItemsManager.heroesStatUpdated = false;
                 foreach (GameObject g in heroItems)
@@ -245,17 +260,26 @@ public class MainMenu_UI_Manager : MonoBehaviour
                 SetHeroData();
             }
         }
+        if (screen == UI_Fields.heroesPanel)
+        {
+            foreach (GameObject g in heroItems)
+            {
+                Destroy(g);
+            }
+            HeroItems();
+            SetHeroData();
+        }
     }
-    
+
     private void Update()
     {
-        if(CSV_DATA_LOADER.isRecordModeEnabled)
+        if (CSV_DATA_LOADER.isRecordModeEnabled)
         {
             if (Input.GetKeyDown(KeyCode.B))
             {
                 SceneManager.LoadScene(Strings.BATTLE_SCENE);
             }
-            else if(Input.GetKeyDown(KeyCode.M))
+            else if (Input.GetKeyDown(KeyCode.M))
             {
                 PlayerPrefs.DeleteAll();
                 TreasureChestSpawner.CurrentWorldRecordIndex = -100;
@@ -302,9 +326,9 @@ public class MainMenu_UI_Manager : MonoBehaviour
                 UI_Fields.heroesPanel.SetActive(false);
                 UI_Fields.villainsPanel.SetActive(false);
                 UI_Fields.ShopPanel.SetActive(true);
-              
+
                 ShowCon();
-               
+
                 StopAllCoroutines();
                 StartCoroutine(AutoScrollConsumablesShop());
             }
@@ -322,12 +346,12 @@ public class MainMenu_UI_Manager : MonoBehaviour
                 StartCoroutine(AutoScrollStatsShop());
             }
             else if (Input.GetKeyDown(KeyCode.T))
-            { 
+            {
                 StopAllCoroutines();
             }
         }
     }
- 
+
     private IEnumerator AutoScrollConsumablesShop()
     {
         // Start at the beginning of the scroll
@@ -380,9 +404,9 @@ public class MainMenu_UI_Manager : MonoBehaviour
     {
         float DisplayTime = autoScrollVillainsTime / VillainsArray.Length;
 
- 
-        villainIndex = autoScrollVillainsStartIndex =autoScrollVillainsStartIndex-2;
-      
+
+        villainIndex = autoScrollVillainsStartIndex = autoScrollVillainsStartIndex - 2;
+
         yield return new WaitForSeconds(0.7f);
 
         while (villainIndex < VillainsArray.Length - 1)
@@ -391,15 +415,15 @@ public class MainMenu_UI_Manager : MonoBehaviour
             PlayClickSound(buttonClickSound);
 
             villainIndex++;
-          if(villainIndex - 1 >=0)  VillainsArray[villainIndex - 1].SetActive(false);
+            if (villainIndex - 1 >= 0) VillainsArray[villainIndex - 1].SetActive(false);
             VillainsArray[villainIndex].SetActive(true);
             setVillainData();
         }
     }
-    private  IEnumerator AutoScrollHeroes()
+    private IEnumerator AutoScrollHeroes()
     {
         float heroDisplayTime = autoScrollHeroTime / HerosArray.Length;
-        heroIndex = autoScrollHeroStartIndex = autoScrollHeroStartIndex - 2; 
+        heroIndex = autoScrollHeroStartIndex = autoScrollHeroStartIndex - 2;
         yield return new WaitForSeconds(0.7f);
 
         while (heroIndex < HerosArray.Length - 1)
@@ -426,15 +450,14 @@ public class MainMenu_UI_Manager : MonoBehaviour
             HeroItems();
             SetHeroData();
 
-            SetHeroStatus();
         }
     }
 
     public void AccomplishWorld()
-    { 
+    {
         HideScreen(UI_Fields.homeScreenPanel);
         UI_Fields.WorldSelectionPanel.SetActive(true);
-         Invoke(nameof(DelayAccomplish),0f);
+        Invoke(nameof(DelayAccomplish), 0f);
     }
     public void ScrollAndOpenCurrentPlayer()
     {
@@ -454,8 +477,8 @@ public class MainMenu_UI_Manager : MonoBehaviour
     public void HideScreen(GameObject screen)
     {
         screen.SetActive(false);
- 
-        if(screen == UI_Fields.HeroItemInfoPopup)
+
+        if (screen == UI_Fields.HeroItemInfoPopup)
         {
             HerosArray[heroIndex].SetActive(true);
         }
@@ -473,7 +496,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
     }
     private void LevelInfo()
     {
-     
+
     }
 
     public void HeroItems()
@@ -549,7 +572,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             if (HerosArray[i].GetComponent<ThrowAttack>() != null)
             {
                 HerosArray[i].GetComponent<ThrowAttack>().enabled = false;
-            } 
+            }
 
             HerosArray[i].SetActive(false);
         }
@@ -557,7 +580,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
         SetHeroData();
     }
 
-    
+
     public void NextButton()
     {
         if (heroIndex < HerosArray.Length - 1)
@@ -583,7 +606,6 @@ public class MainMenu_UI_Manager : MonoBehaviour
             HeroItems();
             SetHeroData();
 
-            SetHeroStatus();
         }
     }
 
@@ -628,25 +650,27 @@ public class MainMenu_UI_Manager : MonoBehaviour
         var defence = PlayerPrefsConfiguration.GetDefenceStrengthOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
         var speed = PlayerPrefsConfiguration.GetCurrentSpeedOfHero(PlayerPrefsConfiguration.currentPlayerId, heroData.heroId);
 
-      //  print(heroData.characterName +"  "+heroData.heroId+"   .. "+ heroData.maxHP+ " stats Updating with - " + currentHp);
+        //  print(heroData.characterName +"  "+heroData.heroId+"   .. "+ heroData.maxHP+ " stats Updating with - " + currentHp);
 
         UI_Fields.Hero_healthText.text = ((int)currentHp).ToString();
-        UI_Fields.Hero_healthSlider.maxValue = currentHp+Random.Range(100,150);
+        UI_Fields.Hero_healthSlider.maxValue = currentHp + UnityEngine.Random.Range(100, 150);
         UI_Fields.Hero_healthSlider.value = currentHp;
-      
+
         UI_Fields.Hero_strengthText.text = ((int)attackStrength).ToString();
-        UI_Fields.Hero_strengthSlider.maxValue = attackStrength + Random.Range(100, 250); 
+        UI_Fields.Hero_strengthSlider.maxValue = attackStrength + UnityEngine.Random.Range(100, 250);
         UI_Fields.Hero_strengthSlider.value = attackStrength;
 
         UI_Fields.Hero_defensePowerText.text = ((int)defence).ToString();
-        UI_Fields.Hero_defensePowerSlider.maxValue = defence + Random.Range(50, 250);
+        UI_Fields.Hero_defensePowerSlider.maxValue = defence + UnityEngine.Random.Range(50, 250);
         UI_Fields.Hero_defensePowerSlider.value = defence;
 
 
         UI_Fields.Hero_speedText.text = ((int)speed).ToString();
         UI_Fields.Hero_speedSlider.value = (int)heroData.speed / 10;
-        UI_Fields.Hero_speedSlider.maxValue = speed + Random.Range(30,50);
+        UI_Fields.Hero_speedSlider.maxValue = speed + UnityEngine.Random.Range(30, 50);
         UI_Fields.Hero_speedSlider.value = speed;
+
+        SetHeroStatus();
     }
 
     public void PrevButton()
@@ -664,7 +688,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             {
                 UI_Fields.Hero_PrevButton.interactable = false;
             }
-            if (heroIndex < LevelManager.TotalWorlds - 1) 
+            if (heroIndex < LevelManager.TotalWorlds - 1)
             {
                 UI_Fields.Hero_NextButton.interactable = true;
             }
@@ -676,8 +700,6 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
             HeroItems();
             SetHeroData();
-            SetHeroStatus();
-
         }
     }
 
@@ -701,9 +723,9 @@ public class MainMenu_UI_Manager : MonoBehaviour
             if (i == 0)
             {
                 DefaultFocus = itemStat.transform.GetChild(3).gameObject;
-                ShowFocus(DefaultFocus); 
+                ShowFocus(DefaultFocus);
             }
- 
+
             //if (heroesData.consumable_Items[i].available == 0) 
             //{
             //    itemImage.material = GrayScaledMaterial;
@@ -733,31 +755,31 @@ public class MainMenu_UI_Manager : MonoBehaviour
             InventoryItems_Stat.Add(itemStat);
 
 
-/*
-            // Assuming you have a reference to the locked item's UI Image component and the grayscale texture
-            UnityEngine.UI.Image lockedItemImage;
-            Texture2D grayscaleTexture;
+            /*
+                        // Assuming you have a reference to the locked item's UI Image component and the grayscale texture
+                        UnityEngine.UI.Image lockedItemImage;
+                        Texture2D grayscaleTexture;
 
-            // When an item is locked
-            void LockItem()
-            {
-                // Create a copy of the grayscale texture
-                Texture2D modifiedTexture = new Texture2D(grayscaleTexture.width, grayscaleTexture.height);
-                modifiedTexture.SetPixels32(grayscaleTexture.GetPixels32());
-                modifiedTexture.Apply();
+                        // When an item is locked
+                        void LockItem()
+                        {
+                            // Create a copy of the grayscale texture
+                            Texture2D modifiedTexture = new Texture2D(grayscaleTexture.width, grayscaleTexture.height);
+                            modifiedTexture.SetPixels32(grayscaleTexture.GetPixels32());
+                            modifiedTexture.Apply();
 
-                // Assign the modified texture to the locked item's UI Image component
-                lockedItemImage.sprite = Sprite.Create(modifiedTexture, lockedItemImage.sprite.rect, new Vector2(0.5f, 0.5f));
-            }
+                            // Assign the modified texture to the locked item's UI Image component
+                            lockedItemImage.sprite = Sprite.Create(modifiedTexture, lockedItemImage.sprite.rect, new Vector2(0.5f, 0.5f));
+                        }
 
-            // When an item is unlocked
-            void UnlockItem()
-            {
-                // Assign the original color texture to the locked item's UI Image component
-                lockedItemImage.sprite = originalColorSprite;
-            }
+                        // When an item is unlocked
+                        void UnlockItem()
+                        {
+                            // Assign the original color texture to the locked item's UI Image component
+                            lockedItemImage.sprite = originalColorSprite;
+                        }
 
- */
+             */
 
         }
     }
@@ -767,7 +789,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
         for (int i = 0; i < heroesData.itemsData.Count; i++)
         {
             var image = InventoryItems_Stat[i].GetComponentInChildren<Shadow>().gameObject.GetComponent<Image>();
-            if (heroesData.itemsData[i].isGrayOut == false) 
+            if (heroesData.itemsData[i].isGrayOut == false)
             {
                 image.material = null;
             }
@@ -780,7 +802,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
     }
 
     private void SpawnItems_Con()
-    { 
+    {
         for (int i = 0; i < heroesData.consumable_Items.Count; i++)
         {
             var itemCon = Instantiate(itemPrefab, UI_Fields.IP_ConsumablesParent);
@@ -806,7 +828,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             {
                 var available = PlayerPrefsConfiguration.GetConsumableItemAmount(heroesData.consumable_Items[i].uniqueItemID);
 
-                if (available < 10 && available != 0) 
+                if (available < 10 && available != 0)
                 {
                     var textComponent = textCount.GetComponent<TMP_Text>();
                     textComponent.text = "0" + available.ToString();
@@ -831,7 +853,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             var Text = InventoryItems_Con[i].GetComponentInChildren<TMP_Text>();
             var itemImage = InventoryItems_Con[i].GetComponentInChildren<Shadow>().gameObject.GetComponent<Image>();
 
-            if (heroesData.consumable_Items[i].available != 0) 
+            if (heroesData.consumable_Items[i].available != 0)
             {
                 var available = heroesData.consumable_Items[i].available;
 
@@ -966,7 +988,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
                 UI_Fields.accuracyBoost.gameObject.transform.parent.gameObject.SetActive(false);
             }
         }
-      
+
     }
     public void ConsumableButtonEvent(Consumable_Item consumable_Item, bool isInventory)
     {
@@ -976,7 +998,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             UI_Fields.itemName.text = consumable_Item.itemName;
             UI_Fields.description.text = consumable_Item.description;
         }
-        
+
     }
 
     public void ShowStatItemsPanel()
@@ -997,7 +1019,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
     public void ShowConsumableItemsPanel()
     {
         if (UI_Fields.IP_StatEnhancersParent.gameObject)
-        { 
+        {
             UI_Fields.healthBoost.gameObject.transform.parent.gameObject.SetActive(false);
             UI_Fields.strengthBoost.gameObject.transform.parent.gameObject.SetActive(false);
             UI_Fields.dexterityBoost.gameObject.transform.parent.gameObject.SetActive(false);
@@ -1033,7 +1055,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
         {
             //if (villainsData.Data[i].isBoss == true)
             //{
-                bossVillains.Add(villainsData.Data[i]);
+            bossVillains.Add(villainsData.Data[i]);
             //}
         }
 
@@ -1101,20 +1123,20 @@ public class MainMenu_UI_Manager : MonoBehaviour
         UI_Fields.villainDescription.text = villainData.appearance;
 
         UI_Fields.Villan_healthText.text = villainData.maxHP.ToString();
-        UI_Fields.Villan_healthSlider.maxValue = villainData.maxHP + Random.Range(100,200);
+        UI_Fields.Villan_healthSlider.maxValue = villainData.maxHP + UnityEngine.Random.Range(100, 200);
         UI_Fields.Villan_healthSlider.value = villainData.maxHP;
 
         UI_Fields.Villan_strengthText.text = villainData.strength.ToString();
-        UI_Fields.Villan_strengthSlider.maxValue = villainData.strength + Random.Range(50, 200);
-        UI_Fields.Villan_strengthSlider.value = villainData.strength; 
+        UI_Fields.Villan_strengthSlider.maxValue = villainData.strength + UnityEngine.Random.Range(50, 200);
+        UI_Fields.Villan_strengthSlider.value = villainData.strength;
 
         UI_Fields.Villan_defensePowerText.text = villainData.defensePower.ToString();
-        UI_Fields.Villan_defensePowerSlider.maxValue = villainData.defensePower + Random.Range(50, 100); 
+        UI_Fields.Villan_defensePowerSlider.maxValue = villainData.defensePower + UnityEngine.Random.Range(50, 100);
         UI_Fields.Villan_defensePowerSlider.value = villainData.defensePower;
 
         UI_Fields.Villan_speedText.text = villainData.speed.ToString();
-        UI_Fields.Villan_speedSlider.maxValue = villainData.speed + Random.Range(30, 100);
-        UI_Fields.Villan_speedSlider.value = villainData.speed; 
+        UI_Fields.Villan_speedSlider.maxValue = villainData.speed + UnityEngine.Random.Range(30, 100);
+        UI_Fields.Villan_speedSlider.value = villainData.speed;
     }
 
     private void InstantiatelevelWindowPrefabs()
@@ -1123,21 +1145,20 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
         for (int i = 0; i < LevelManager.TotalWorlds; i++)
         {
-          var  levelWindowPrefabsArray = Instantiate(levelWindowPrefab, UI_Fields.LevelWindowsParentObject);
+            var levelWindowPrefabsArray = Instantiate(levelWindowPrefab, UI_Fields.LevelWindowsParentObject);
             var levelWindow = levelWindowPrefabsArray.GetComponent<LevelWindow>();
             var button = levelWindow.selectButton;
-           // button.onClick.AddListener(delegate { ShowScreen(UI_Fields.WorldDescriptionPanel); });
-            button.onClick.AddListener(delegate { HideScreen(UI_Fields.WorldSelectionPanel); });
+            // button.onClick.AddListener(delegate { ShowScreen(UI_Fields.WorldDescriptionPanel); });
+            // button.onClick.AddListener(delegate { HideScreen(UI_Fields.WorldSelectionPanel); });
 
             var world = heroesData.data[i].world;
 
+            button.onClick.RemoveAllListeners();
             button.onClick.AddListener(delegate
             {
+                var lvlWindow = levelWindow.transform.GetChild(0).gameObject;
                 PlayClickSound(mainButtonsClickSound);
-
-                OpenWorld(world);
-                PlayerPrefsConfiguration.SetCurrentWorldID(world.level);
-                TreasureChestSpawner.CurrentWorldRecordIndex = world.level;
+                AnimationUtility.PlayPressEffect(lvlWindow, () => LoadMap(world), eventsystemObject, this);
             });
 
             var windowImage = levelWindowPrefabsArray.GetComponentInChildren<Image>();
@@ -1148,14 +1169,14 @@ public class MainMenu_UI_Manager : MonoBehaviour
 
             var detailsParent = levelWindowPrefabsArray.GetComponentInChildren<ReferenceHolder>().gameObject;
 
-         //   var worldTitleText = detailsParent.transform.GetChild(1).GetComponent<TMP_Text>();
+            //   var worldTitleText = detailsParent.transform.GetChild(1).GetComponent<TMP_Text>();
             levelWindow.levelName.text = heroesData.data[i].world.worldTitle;
 
-           // var heroNameText = detailsParent.transform.GetChild(2).GetComponent<TMP_Text>();
+            // var heroNameText = detailsParent.transform.GetChild(2).GetComponent<TMP_Text>();
             levelWindow.heroName.text = heroesData.data[i].characterName;
-            
+
             var lockImageObject = levelWindow.lockImage.transform.parent.gameObject;
-            var frame =levelWindow.OuterMostFrameOutline;
+            var frame = levelWindow.OuterMostFrameOutline;
             var particleEffect = levelWindowPrefabsArray.GetComponentInChildren<ParticleSystem>();
             var accomplishedObject = levelWindow.levelAccomplishedImage.transform.parent.gameObject;
             MapMaintainer.MapReference mapReference = new MapMaintainer.MapReference(i + 1, button, lockImageObject, windowImage, frame,
@@ -1166,7 +1187,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             switch (heroesData.data[i].actor_Type)
             {
                 case ActorTypeMap.ActorType.Healer:
-                   
+
                     levelWindow.classImage.sprite = levelWindow.classIconSpriteForHealer;
                     levelWindow.lockImage.sprite = levelWindow.lockSpriteForHealer;
                     levelWindow.levelAccomplishedImage.sprite = levelWindow.unlockedSpriteForHealer;
@@ -1193,7 +1214,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
                     break;
 
                 case ActorTypeMap.ActorType.Mage:
-                                       levelWindow.classImage.sprite = levelWindow.classIconSpriteForMage;
+                    levelWindow.classImage.sprite = levelWindow.classIconSpriteForMage;
                     levelWindow.lockImage.sprite = levelWindow.lockSpriteForMage;
                     levelWindow.levelAccomplishedImage.sprite = levelWindow.unlockedSpriteForMage;
 
@@ -1219,7 +1240,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
                     break;
 
                 case ActorTypeMap.ActorType.Warrior:
-                 
+
                     levelWindow.classImage.sprite = levelWindow.classIconSpriteForWarrior;
                     levelWindow.lockImage.sprite = levelWindow.lockSpriteForWarrior;
                     levelWindow.levelAccomplishedImage.sprite = levelWindow.unlockedSpriteForWarrior;
@@ -1248,11 +1269,25 @@ public class MainMenu_UI_Manager : MonoBehaviour
         }
         mapMaintainer.SetMapStatus();
 
-       var finalBattleTab = Instantiate(finalBattleLevelWindowPrefab, UI_Fields.LevelWindowsParentObject);
+        var finalBattleTab = Instantiate(finalBattleLevelWindowPrefab, UI_Fields.LevelWindowsParentObject);
         var levelWindowScript = finalBattleTab.GetComponent<LevelWindow>();
-        levelWindowScript.selectButton.onClick.AddListener(delegate { FinalBattleScene(); });
+        levelWindowScript.selectButton.onClick.AddListener(delegate
+        {
+            PlayClickSound(mainButtonsClickSound);
+            AnimationUtility.PlayPressEffect(levelWindowScript.transform.GetChild(0).gameObject, FinalBattleScene, eventsystemObject, this);
+        });
+
 
     }
+
+    private void LoadMap(World_Data world)
+    {
+        PlayerPrefsConfiguration.SetCurrentWorldID(world.level);
+        TreasureChestSpawner.CurrentWorldRecordIndex = world.level;
+        OpenWorld(world);
+    }
+
+
     public void FinalBattleScene()
     {
         if (PlayerPrefsConfiguration.HasAllHeroesUnlocked())
@@ -1267,7 +1302,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
         }
     }
     private void OpenWorld(World_Data world)
-    {  
+    {
         var sceneName = world.scene.ToString();
         LoadScene(sceneName);
     }
@@ -1280,10 +1315,10 @@ public class MainMenu_UI_Manager : MonoBehaviour
             {
                 var item = heroesData.itemsData[i];
                 var Item_Stat = Instantiate(ItemWindowPrefab_Stat, UI_Fields.SP_StatEnhancersParent).GetComponent<ShowItemsManager>();
-                Item_Stat.SetStatItem(item,item.uniqueItemID,item.itemName,item.itemIcon,item.price);
+                Item_Stat.SetStatItem(item, item.uniqueItemID, item.itemName, item.itemIcon, item.price);
                 var itemIndex = i;
-               // Item_Stat.statItemPurchaseButton.onClick.AddListener(() => UpdateStatAmount(itemIndex, true));
-               // Item_Stat.statItemGetFreeButton.onClick.AddListener(() => UpdateStatAmount(itemIndex, true));
+                // Item_Stat.statItemPurchaseButton.onClick.AddListener(() => UpdateStatAmount(itemIndex, true));
+                // Item_Stat.statItemGetFreeButton.onClick.AddListener(() => UpdateStatAmount(itemIndex, true));
 
                 itemWindows_Stat.Add(Item_Stat.gameObject);
 
@@ -1312,19 +1347,19 @@ public class MainMenu_UI_Manager : MonoBehaviour
     }
 
     private void SpawnItemsInShopPanel_Con()
-    { 
+    {
         for (int i = 0; i < heroesData.consumable_Items.Count; i++)
         {
             var item = heroesData.consumable_Items[i];
             var Item_Con = Instantiate(ItemWindowPrefab_Con, UI_Fields.SP_ConsumablesParent).GetComponent<ShowItemsManager>();
-            Item_Con.SetConsumableItem(item.uniqueItemID,item.itemName,item.itemIcon,item.price);
+            Item_Con.SetConsumableItem(item.uniqueItemID, item.itemName, item.itemIcon, item.price);
             var itemIndex = i;
-          //  Item_Con.consumableItemPurchaseButton.onClick.AddListener(() => UpdateConAmount(itemIndex));
-         //   Item_Con.consumableItemGetFreeButton.onClick.AddListener(() => UpdateConAmount(itemIndex));
+            //  Item_Con.consumableItemPurchaseButton.onClick.AddListener(() => UpdateConAmount(itemIndex));
+            //   Item_Con.consumableItemGetFreeButton.onClick.AddListener(() => UpdateConAmount(itemIndex));
             itemWindows_Con.Add(Item_Con.gameObject);
         }
     }
-    
+
     public void ShowStat()
     {
         UI_Fields.SP_StatEnhancers_ScrollRect.horizontalNormalizedPosition = 0f;
@@ -1367,6 +1402,50 @@ public class MainMenu_UI_Manager : MonoBehaviour
         InventoryItems_Con[itemIndex].GetComponentInChildren<TMP_Text>().text = (amount < 10 && amount != 0) ? "0" + amount : amount.ToString();
         itemWindows_Con[itemIndex].GetComponent<ShowItemsManager>().SetConsumbaleItemAmount();
     }
- 
+
+
+    public static class AnimationUtility
+    {
+
+        public static void PlayPressEffect(GameObject effectObject, Action onCompleteAction, EventSystem eventSystem, MonoBehaviour coroutineHost)
+        {
+            // Disable the event system during the animation to prevent other interactions
+            if (eventSystem != null) eventSystem.enabled = false;
+
+            // Start the coroutine to handle the animation sequence
+            coroutineHost.StartCoroutine(PressEffectCoroutine(effectObject, onCompleteAction, eventSystem));
+        }
+
+        private static IEnumerator PressEffectCoroutine(GameObject effectObject, Action onCompleteAction, EventSystem eventSystem)
+        {
+            iTween.Stop(effectObject);
+            // Scale down for the press effect
+            iTween.ScaleTo(effectObject, iTween.Hash(
+                "scale", new Vector3(0.85f, 0.85f, 0.85f), // Scale down by 10%
+                "time", 0.1f,
+                "easetype", iTween.EaseType.easeOutQuad
+            ));
+
+            // Wait for the downscale animation to complete
+            yield return new WaitForSeconds(0.1f);
+
+            // Scale back up with a bounce effect
+            iTween.ScaleTo(effectObject, iTween.Hash(
+                "scale", Vector3.one,  // Return to original scale
+                "time", 0.2f,
+                "easetype", iTween.EaseType.easeOutBounce
+            ));
+
+            // Wait for the upscale animation to complete
+            yield return new WaitForSeconds(0.25f);
+
+            // Re-enable the event system after the animation completes
+            if (eventSystem != null) eventSystem.enabled = true;
+
+            // Invoke the onComplete action
+            onCompleteAction?.Invoke();
+        }
+    }
 }
+
 
