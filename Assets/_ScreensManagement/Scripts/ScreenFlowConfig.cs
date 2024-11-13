@@ -9,11 +9,14 @@ public class ScreenFlowConfig : MonoBehaviour
     public class NavigationElement
     {
         public GameObject buttonObject; // The button UI element
+        [Space]
         public GameObject left;         // Left navigation target
         public GameObject right;        // Right navigation target
         public GameObject up;           // Up navigation target
         public GameObject down;         // Down navigation target
-        public GameObject highlighter;  // Highlighter object for the button
+        [Space]
+        public GameObject highlighter;  // Highlighter object for the button       
+        public bool rememberPreviousSelection = false;
 
         public void Highlight()
         {
@@ -23,8 +26,8 @@ public class ScreenFlowConfig : MonoBehaviour
             }
             else
             {
-                var image = buttonObject.GetComponent<Image>();
-                if(image != null) image.color = Color.green; // Highlight color (can be customized)
+                var image = buttonObject.GetComponent<RawImage>();
+                if(image != null) image.color = Color.black; // Highlight color (can be customized)
             }
         }
 
@@ -36,11 +39,12 @@ public class ScreenFlowConfig : MonoBehaviour
             }
             else
             {
-                var image = buttonObject.GetComponent<Image>();
+                var image = buttonObject.GetComponent<RawImage>();
                 if(image != null) image.color = Color.white; // Reset to default color
             }
         }
     }
+
 
     public List<NavigationElement> navigationElements = new List<NavigationElement>();
     private NavigationElement currentSelectedNavigationElement;
@@ -64,6 +68,11 @@ public class ScreenFlowConfig : MonoBehaviour
                 if(currentSelectedNavigationElement != null)
                 {
                     UnhighlightPreviousSelection();
+                    if(selectedElement != null&& selectedElement.rememberPreviousSelection)
+                    {
+
+                        ScreenFlowManager.SetupRememberPreviousNavigation(selectedElement.buttonObject, currentSelectedNavigationElement.buttonObject);
+                    }
                 }
 
                 if(selectedElement != null)
@@ -128,10 +137,16 @@ public class ScreenFlowConfig : MonoBehaviour
     // Call this method to set the first selected element initially
     public void SetInitialSelection()
     {
-        if(EventSystem.current.currentSelectedGameObject == null && navigationElements.Count > 0)
+        if(navigationElements.Count > 0)
         {
+            foreach(var element in navigationElements)
+            {
+                element.Unhighlight();
+            }
+
             // Set the first navigation element as selected if no current selection exists
             EventSystem.current.SetSelectedGameObject(navigationElements[0].buttonObject);
+            EventSystem.current.firstSelectedGameObject = navigationElements[0].buttonObject;
         }
     }
 }

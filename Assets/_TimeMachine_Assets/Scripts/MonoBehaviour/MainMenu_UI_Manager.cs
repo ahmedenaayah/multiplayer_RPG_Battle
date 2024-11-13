@@ -14,6 +14,12 @@ using UnityEngine.EventSystems;
 
 public class MainMenu_UI_Manager : MonoBehaviour
 {
+    [SerializeField] private ScreenFlowConfig veryFirstScreen;
+    [SerializeField] private ScreenFlowConfig mainMenuScreen;
+    [SerializeField] private ScreenFlowConfig heroesScreen;
+    [SerializeField] private ScreenFlowConfig villainsScreen;
+    [SerializeField] private ScreenFlowConfig worldsScreen;
+
     [SerializeField] private EventSystem eventsystemObject;
     [SerializeField] private GameObject startButton;
 
@@ -41,7 +47,6 @@ public class MainMenu_UI_Manager : MonoBehaviour
     [SerializeField] private Button[] playButtons;
     [SerializeField] private Button storyButton;
     [SerializeField] private GameObject firstTimeGameStartButton;
-    [SerializeField] private GameObject firstTimeGameStartButtonParent;
     [SerializeField] private swipe swipeScript;
 
     [SerializeField] private HeroesData heroesData;
@@ -129,7 +134,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
         LevelInfo();
 
         GoogleAdsManager.Instance.DestroyBannerAd();
-        firstTimeGameStartButtonParent.SetActive(false);
+        firstTimeGameStartButton.SetActive(false);
 
         if (LevelManager.isStoryPlayed && !PlayerPrefsConfiguration.IsStoryPlayedFirstTime())
         {
@@ -139,6 +144,9 @@ public class MainMenu_UI_Manager : MonoBehaviour
             HideScreen(UI_Fields.homeScreenPanel);
             UI_Fields.WorldSelectionPanel.SetActive(true);
             swipeScript.HighlightAndReferesh();
+
+            ScreenFlowManager.SetScreen(worldsScreen);
+
         }
         else
         {
@@ -156,7 +164,10 @@ public class MainMenu_UI_Manager : MonoBehaviour
                         SceneLoader.Instance.LoadScene(Strings.STORY_SCENE);
                     });
                 }
-                firstTimeGameStartButtonParent.SetActive(true);
+
+                ScreenFlowManager.SetScreen(veryFirstScreen);
+
+                firstTimeGameStartButton.SetActive(true);
 
                 iTween.ScaleTo(firstTimeGameStartButton.gameObject, iTween.Hash(
          "scale", Vector3.one * 1.07f, // Slightly larger scale for highlight
@@ -167,6 +178,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             }
             else
             {
+                ScreenFlowManager.SetScreen(mainMenuScreen); 
 
                 iTween.ScaleTo(startButton, iTween.Hash(
        "scale", new Vector3(0.95f, 0.95f, 1f), // Slightly larger scale for highlight
@@ -242,12 +254,14 @@ public class MainMenu_UI_Manager : MonoBehaviour
         {
             if (screen == UI_Fields.WorldSelectionPanel)
             {
+                ScreenFlowManager.SetScreen(worldsScreen);
                 swipeScript.HighlightAndReferesh();
             }
         }
 
         if (screen == UI_Fields.homeScreenPanel)
         {
+            ScreenFlowManager.SetScreen(mainMenuScreen);
             AudioManager.Instance.PlayMainBgMusic();
             if (StatEnhancersItemsManager.heroesStatUpdated)
             {
@@ -262,6 +276,8 @@ public class MainMenu_UI_Manager : MonoBehaviour
         }
         if (screen == UI_Fields.heroesPanel)
         {
+            ScreenFlowManager.SetScreen(heroesScreen);
+
             foreach (GameObject g in heroItems)
             {
                 Destroy(g);
@@ -269,10 +285,25 @@ public class MainMenu_UI_Manager : MonoBehaviour
             HeroItems();
             SetHeroData();
         }
+        if(screen == UI_Fields.villainsPanel)
+        {
+            ScreenFlowManager.SetScreen(villainsScreen);  
+        }
+
     }
 
     private void Update()
     {
+        if(swipeScript.gameObject.activeInHierarchy)
+        {
+            if(Input.GetButtonDown("Xbox_Y"))
+            {
+                var world = heroesData.data[swipeScript.currentCard].world;
+
+                PlayClickSound(mainButtonsClickSound);
+                LoadMap(world);
+            }
+        }
         if (CSV_DATA_LOADER.isRecordModeEnabled)
         {
             if (Input.GetKeyDown(KeyCode.B))
@@ -468,6 +499,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
     }
     private void DelayScrollToCurrentPlayer()
     {
+        ScreenFlowManager.SetScreen(worldsScreen);
         swipeScript.HighlightAndReferesh();
     }
     private void DelayAccomplish()

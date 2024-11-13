@@ -23,7 +23,7 @@ public class swipe : MonoBehaviour
     [SerializeField] private Button previousButton;
     [SerializeField] private Button lastTabMoveButton;
 
-    private int currentCard;
+    public int currentCard;
     // Start is called before the first frame update
     void Start()
     {
