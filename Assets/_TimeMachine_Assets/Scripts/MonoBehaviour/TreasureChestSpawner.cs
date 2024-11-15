@@ -445,6 +445,9 @@ public class TreasureChestSpawner : MonoBehaviour
     // Function to set up the popup data, reset elements, and start animations
     public void SetupPopup(string heading, string description, Sprite image)
     {
+
+        ScreenFlowManager.SetScreen(questItemHandler.descriptionScreenFlow);
+
         // Set the popup content
         questItemHandler.WorldTitleText.text = heading;
       //  questItemHandler.WorldTitleText.gameObject.transform.localScale = Vector3.zero;

@@ -7,6 +7,10 @@ using UnityEngine.SceneManagement;
 using TMPro;
 public class QuestItemHandler : MonoBehaviour
 {
+    [SerializeField]  private ScreenFlowConfig itemCollectedScreenFlow;
+    [SerializeField]  private ScreenFlowConfig bossPopUpScreenFlow;
+    [SerializeField]  private ScreenFlowConfig helpPopupScreenFlow;
+    [SerializeField]  public ScreenFlowConfig descriptionScreenFlow;
     public GameObject pauseButton;
     public Sprite gemsIcon;
     public Sprite coinsIcon;
@@ -256,6 +260,7 @@ public class QuestItemHandler : MonoBehaviour
     }
     public void OpenHelpPopUp()
     {
+        ScreenFlowManager.SetScreen(helpPopupScreenFlow);
         helpPopupScreen.SetActive(true);
 
         popup = helpPopup;
@@ -270,6 +275,7 @@ public class QuestItemHandler : MonoBehaviour
         StopPlayerControls();
         if (PlayerPrefsConfiguration.HasNewMapUnlocked())
         {
+            ScreenFlowManager.SetScreen(bossPopUpScreenFlow);
             bossQuestItemAccomplishedScreen.SetActive(true);
 
             popup = bossQuestPopUpPanel;
@@ -279,6 +285,7 @@ public class QuestItemHandler : MonoBehaviour
         }
         else
         {
+            ScreenFlowManager.SetScreen(itemCollectedScreenFlow);
             questItemAccomplishedScreen.SetActive(true);
 
             popup = questPopUpPanel;

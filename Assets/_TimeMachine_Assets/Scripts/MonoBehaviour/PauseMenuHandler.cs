@@ -7,6 +7,8 @@ using UnityEngine.UI;
 
 public class PauseMenuHandler : MonoBehaviour
 {
+    [SerializeField]  private ScreenFlowConfig pauseScreenFlow;
+
     [SerializeField] private Button pauseButton;
     [SerializeField] private Button mainMenuButton;
     [SerializeField] private Button continueButton;
@@ -18,10 +20,26 @@ public class PauseMenuHandler : MonoBehaviour
         pauseButton.onClick.AddListener(() => PauseButtonListner(true));
         mainMenuButton.onClick.AddListener(GotoMainMenu);
         continueButton.onClick.AddListener(() => PauseButtonListner(false));
+
+#if UNITY_EDITOR || UNITY_STANDALONE
+        pauseButton.gameObject.SetActive(false);
+#endif
     }
 
+    private void Update()
+    {
+        if(Input.GetButtonDown("Pause"))
+        {
+            PauseButtonListner(true);
+        }
+
+    }
     private void PauseButtonListner(bool status)
     {
+        if(status)
+        {
+            ScreenFlowManager.SetScreen(pauseScreenFlow);
+        }
         pauseScreen.SetActive(status);
     }
 
