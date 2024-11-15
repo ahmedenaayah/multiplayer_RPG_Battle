@@ -374,7 +374,9 @@ public class TreasureChestSpawner : MonoBehaviour
 
 
     public void ShowDescription(bool isFirstTimePopup)
-    {        
+    {
+        ScreenFlowManager.SetScreen(questItemHandler.descriptionScreenFlow);
+
         questItemHandler.continueButtonText.text = "CONTINUE!";
 
         questItemHandler.imageComponent.sprite = heroToUnlock.icon;

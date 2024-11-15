@@ -6,6 +6,9 @@ using System.Collections;
 
 public class UI_Manager : MonoBehaviour
 {
+    [SerializeField] private ScreenFlowConfig victoryScreenInputFlow;
+    [SerializeField] private ScreenFlowConfig defeatScreenInputFlow;
+
     [SerializeField] private GameObject eventSystemObject;
     [SerializeField] private Ares.Examples.BattleManager2D battleManager2D;
     [SerializeField] private Button mapButtonWon;
@@ -268,6 +271,7 @@ public class UI_Manager : MonoBehaviour
         // questItemNumberText.text = PlayerPrefsConfiguration.GetCurrentBattleQuestItemID().ToString();
         BattleWon(2);
 
+        ScreenFlowManager.SetScreen(victoryScreenInputFlow);
 
     }
     private void DisableWinElements()
@@ -403,6 +407,8 @@ public class UI_Manager : MonoBehaviour
         isUIOpened = true;
         tempObjects.SetActive(false);
         StartCoroutine(DefeatSequence());
+
+        ScreenFlowManager.SetScreen(defeatScreenInputFlow);
     }
 
     private void DisableDefeatElements()

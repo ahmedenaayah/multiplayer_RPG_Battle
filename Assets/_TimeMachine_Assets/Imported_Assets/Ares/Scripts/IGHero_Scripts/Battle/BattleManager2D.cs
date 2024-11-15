@@ -20,6 +20,7 @@ namespace Ares.Examples
     /// </summary>
     public class BattleManager2D : MonoBehaviour
     {
+        [SerializeField] private ScreenFlowConfig battleButtonsInpuFlow;
 
 
         public static bool IsFinalBattle;
@@ -743,7 +744,9 @@ namespace Ares.Examples
         /// <param name="actionInput">The action input to be displayed.</param>
         /// <exception cref="InvalidOperationException">Thrown when the actor is tired.</exception>
         private void ShowActionInput(Actor actor, ActionInput actionInput)
-        {
+        { 
+            ScreenFlowManager.SetScreen(battleButtonsInpuFlow);
+
 
             battle.ResetGestureData();
 

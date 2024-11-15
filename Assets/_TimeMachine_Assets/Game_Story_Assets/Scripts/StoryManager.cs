@@ -5,6 +5,10 @@ using System.Collections;
 
 public class StoryManager : MonoBehaviour
 {
+    [SerializeField] private ScreenFlowConfig nextSequenceFlow;
+    [SerializeField] private ScreenFlowConfig fightSequenceFlow;
+    [SerializeField] private ScreenFlowConfig continueSequenceFlow;
+
     [SerializeField] private AudioSource buttonClickAudioSource;
 
     [SerializeField] private AudioClip introRoar;
@@ -18,8 +22,6 @@ public class StoryManager : MonoBehaviour
 
     [SerializeField] private GameObject[] shakeObjects;
 
-    [SerializeField] private Texture damagedCityTexture;
-
     [SerializeField] private RawImage finalBattleSequenceRawImage;
     [SerializeField] private Animator playerAnimator;
 
@@ -29,10 +31,6 @@ public class StoryManager : MonoBehaviour
     [SerializeField] private GameObject finalBattleViewParent;
     [SerializeField] private GameObject finalBattleStoryTextParent;
     [SerializeField] private TextMeshProUGUI finalBattleStoryTextComponent;
-
-    [SerializeField] private GameObject travelToWorldTextObject;
-    [SerializeField] private GameObject travelToWorldIcon;
-    [SerializeField] private GameObject continueObject;
 
     [SerializeField] private Button travelToWorldButton;
 
@@ -81,8 +79,7 @@ public class StoryManager : MonoBehaviour
 
 
         sequenceRawImage.gameObject.SetActive(false);
-        travelToWorldTextObject.gameObject.SetActive(false);
-        travelToWorldIcon.gameObject.SetActive(false);
+     
         travelToWorldButton.gameObject.SetActive(false);
         finalBattleViewParent.SetActive(false);
         playerBossParent.SetActive(false);
@@ -116,6 +113,7 @@ public class StoryManager : MonoBehaviour
         {
             iTween.Stop(skipTextObject);
             skipTextObject.gameObject.SetActive(true);
+            ScreenFlowManager.SetScreen(nextSequenceFlow);
 
             var currSegment = currentSegment;
             currentSegment++;
@@ -259,29 +257,11 @@ public class StoryManager : MonoBehaviour
             audioSource.Stop();
 
             yield return new WaitForSeconds(0.2f);
-            travelToWorldTextObject.gameObject.SetActive(true);
-            iTween.ScaleFrom(travelToWorldTextObject, iTween.Hash(
-                "scale", Vector3.zero, // Start scaling from zero (or any desired scale)
-                "time", 0.2f,          // Duration of the scaling animation
-                "easetype", iTween.EaseType.easeOutBounce // Optional: easing type for a bounce effect
-            ));
-            yield return new WaitForSeconds(0.2f);
-            StartPulse();
-
-            travelToWorldIcon.gameObject.SetActive(true);
-            /*  iTween.ScaleFrom(travelToWorldIcon, iTween.Hash(
-                "scale", Vector3.zero, // Start scaling from zero (or any desired scale)
-                "time", 0.2f,          // Duration of the scaling animation
-                "easetype", iTween.EaseType.easeOutBounce // Optional: easing type for a bounce effect
-            ));*/
-            yield return new WaitForSeconds(0.2f);
-            travelToWorldIcon.gameObject.SetActive(false);
-            travelToWorldIcon.gameObject.SetActive(true);
-
+            ScreenFlowManager.SetScreen(continueSequenceFlow);
             travelToWorldButton.gameObject.SetActive(true);
 
 
-            iTween.ScaleTo(continueObject.gameObject, iTween.Hash(
+            iTween.ScaleTo(travelToWorldButton.gameObject, iTween.Hash(
 "scale", Vector3.one * 1.07f, // Slightly larger scale for highlight
 "time", 0.3f,
 "easeType", iTween.EaseType.easeInOutSine,
@@ -311,16 +291,7 @@ public class StoryManager : MonoBehaviour
         sequenceRawImage.color = color;
     }
 
-    private void StartPulse()
-    {
-        iTween.Stop(travelToWorldTextObject);
-        iTween.ScaleTo(travelToWorldTextObject, iTween.Hash(
-            "scale", Vector3.one * 1.1f, // Target scale
-            "time", 0.5f,                 // Time to scale up
-            "easetype", iTween.EaseType.easeInOutSine, // Easing type
-            "looptype", iTween.LoopType.pingPong // Loop back and forth
-        ));
-    }
+   
 
     private void OnTravelToWorldButtonClick()
     {
@@ -330,6 +301,7 @@ public class StoryManager : MonoBehaviour
 
     private IEnumerator PlayBattleSequence(StorySegment currentStorySegment)
     {
+
         skipTextObject.gameObject.SetActive(false);
         BattleFadeEffect(true,0.5f);
         yield return new WaitForSeconds(0.54f);
@@ -366,6 +338,7 @@ public class StoryManager : MonoBehaviour
         StartCoroutine(SmoothTransition(finalSequenceBgMusic));
         yield return new WaitForSeconds(1.2f);
 
+        ScreenFlowManager.SetScreen(fightSequenceFlow);
        // finalBattleStoryTextParent.SetActive(false);
         attackButton.gameObject.SetActive(true);
 
@@ -408,10 +381,7 @@ public class StoryManager : MonoBehaviour
 
     // Coroutine to fade in the damaged background texture
     private IEnumerator FadeToDamagedBackground()
-    {
-        Texture originalTexture = finalBattleSequenceRawImage.texture;
-        finalBattleSequenceRawImage.texture = damagedCityTexture;
-
+    { 
         Color color = finalBattleSequenceRawImage.color;
         color.a = 0f;
         finalBattleSequenceRawImage.color = color;
