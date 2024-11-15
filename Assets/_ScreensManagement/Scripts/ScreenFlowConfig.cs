@@ -54,7 +54,10 @@ public class ScreenFlowConfig : MonoBehaviour
    
     private void Update()
     {
-        // Get the currently selected GameObject from the EventSystem
+        if(EventSystem.current == null)
+        {
+            return;
+        }
         GameObject selectedGameObject = EventSystem.current.currentSelectedGameObject;
 
         if(selectedGameObject != null)
