@@ -105,7 +105,7 @@ namespace DaiMangou.ProRadarBuilder
 
             */
 
-            AnimateRadar(true);
+           // AnimateRadar(true);
 
             yield return new WaitForSeconds(0.5f);
 
@@ -123,11 +123,17 @@ namespace DaiMangou.ProRadarBuilder
 
             yield return new WaitForSeconds(0.3f);
 
-            AnimateRadar(false);
+          //  AnimateRadar(false);
         }
 
         void AnimateRadar(bool status)
         {
+            var screenWidth = Screen.width;
+            var screenheight = Screen.height;
+
+            print("screen width is " + screenWidth);
+            print("screem height is " + screenheight);
+
             iTween.ValueTo(gameObject, iTween.Hash(
                 "from",  status ? originalDiameter : 1.3f,
                 "to", status ?  1.3f : originalDiameter,
@@ -138,8 +144,8 @@ namespace DaiMangou.ProRadarBuilder
             ));
 
             iTween.ValueTo(gameObject, iTween.Hash(
-                "from", status ? new Vector3(originalXPading, originalYPading, 0) : new Vector3(-400, 220, 0),
-                "to", status ? new Vector3(-400, 220, 0) : new Vector3(originalXPading, originalYPading, 0),
+                "from", status ? new Vector3(originalXPading, originalYPading, 0) : new Vector3(-(screenWidth / 2), (screenheight / 2), 0),
+                "to", status ? new Vector3(-(screenWidth / 2), (screenheight / 2), 0) : new Vector3(originalXPading, originalYPading, 0),
                 "time", 0.5f,
                 "onupdate", "OnUpdatePosition",
                 "onupdatetarget", gameObject,

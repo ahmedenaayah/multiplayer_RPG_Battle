@@ -265,13 +265,13 @@ public class UI_Manager : MonoBehaviour
         }
 
       if(AudioManager.Instance) AudioManager.Instance.PlayWinMusic();
+        ScreenFlowManager.SetScreen(victoryScreenInputFlow);
 
         isUIOpened = true;
         tempObjects.SetActive(false);
         // questItemNumberText.text = PlayerPrefsConfiguration.GetCurrentBattleQuestItemID().ToString();
         BattleWon(2);
 
-        ScreenFlowManager.SetScreen(victoryScreenInputFlow);
 
     }
     private void DisableWinElements()
@@ -404,11 +404,13 @@ public class UI_Manager : MonoBehaviour
         {
             return;
         }
+
+        ScreenFlowManager.SetScreen(defeatScreenInputFlow);
+
         isUIOpened = true;
         tempObjects.SetActive(false);
         StartCoroutine(DefeatSequence());
 
-        ScreenFlowManager.SetScreen(defeatScreenInputFlow);
     }
 
     private void DisableDefeatElements()
