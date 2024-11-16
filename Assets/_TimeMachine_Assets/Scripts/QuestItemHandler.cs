@@ -5,6 +5,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
 using TMPro;
+
 public class QuestItemHandler : MonoBehaviour
 {
     [SerializeField]  private ScreenFlowConfig itemCollectedScreenFlow;
@@ -89,7 +90,7 @@ public class QuestItemHandler : MonoBehaviour
         }
     }
 
-
+    
     void Awake()
     {
         var sts = PlayerPrefsConfiguration.HasWorldAccomplished(PlayerPrefsConfiguration.GetCurrentWorldID() - 1);
@@ -98,8 +99,10 @@ public class QuestItemHandler : MonoBehaviour
             return;
         }
         var slider = GetSlider(questItems.Count);
-        slider.transform.parent.gameObject.SetActive(true);
-
+        if(slider)
+        {
+            slider.transform.parent.gameObject.SetActive(true);
+        }
         if (PlayerPrefsConfiguration.GetBattleWonStatus())
         {
             pauseButton.SetActive(false);
@@ -255,7 +258,10 @@ public class QuestItemHandler : MonoBehaviour
 
              OpenPopup(2);*/
 
-            managerScript.ShowDescription(true);
+            if(managerScript)
+            {
+                managerScript.ShowDescription(true);
+            }
         }
     }
     public void OpenHelpPopUp()

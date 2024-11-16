@@ -63,7 +63,6 @@ public class TreasureChestSpawner : MonoBehaviour
 
     public GameObject bossBattlePipe;
 
-
     //New Variables
     private Vector3 playerPosition;
     private Quaternion playerRotation;
@@ -122,7 +121,7 @@ public class TreasureChestSpawner : MonoBehaviour
             }
         }
     }
-
+   
     private void LoadRecordScene(bool next)
     {
         // Ensure index stays within bounds
