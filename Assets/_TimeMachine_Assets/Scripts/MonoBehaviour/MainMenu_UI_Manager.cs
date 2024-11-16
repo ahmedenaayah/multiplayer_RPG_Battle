@@ -1469,7 +1469,7 @@ public class MainMenu_UI_Manager : MonoBehaviour
             ));
 
             // Wait for the upscale animation to complete
-            yield return new WaitForSeconds(0.25f);
+            yield return new WaitForSeconds(0.1f);
 
             // Re-enable the event system after the animation completes
             if (eventSystem != null) eventSystem.enabled = true;
