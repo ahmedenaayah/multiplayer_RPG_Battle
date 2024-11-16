@@ -4,17 +4,21 @@ public class MobileInputCanvasChecker : MonoBehaviour
 {
     private void OnEnable()
     {
-        // Check if the platform is mobile (iOS or Android)
-        if (Application.platform == RuntimePlatform.Android || Application.platform == RuntimePlatform.IPhonePlayer)
+#if UNITY_ANDROID || UNITY_IOS
+        // Only execute this block for mobile platforms (Android and iOS)
+        Debug.Log("Running on mobile device.");
+#else
+        // Disable the Canvas if it's not running on mobile
+        Debug.Log("Not running on mobile. Disabling canvas.");
+        // Ensure that the canvas game object is not being referenced elsewhere before disabling
+        if(gameObject != null)
         {
-            // Do nothing; keep the canvas enabled for mobile platforms
-            Debug.Log("Running on mobile device.");
+            gameObject.SetActive(false);
         }
         else
         {
-            // Disable the Canvas if it's not running on mobile
-            gameObject.SetActive(false);
-            Debug.Log("Not running on mobile. Disabling canvas.");
+            Debug.LogWarning("Canvas GameObject is null. Unable to disable.");
         }
+#endif
     }
 }

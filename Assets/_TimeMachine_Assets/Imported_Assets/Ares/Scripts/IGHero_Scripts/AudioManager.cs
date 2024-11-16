@@ -16,16 +16,17 @@ public class AudioManager : MonoBehaviour
 
     private void Awake()
     {
-        // Implement Singleton pattern
-        if (Instance == null)
+        if(Instance == null)
         {
             Instance = this;
             DontDestroyOnLoad(gameObject);
+            Debug.Log("AudioManager initialized.");
         }
         else
         {
+            Debug.LogWarning("Duplicate AudioManager instance detected. Destroying this instance.");
             Destroy(gameObject);
-            return; // Return immediately if instance already exists
+            return;
         }
 
         // Initialize AudioSource in Awake to avoid multiple AddComponent calls
@@ -34,23 +35,47 @@ public class AudioManager : MonoBehaviour
         audioSource.volume = 1.0f;
         volume = audioSource.volume;
 
-        mapMusic = mapMusics[Random.Range(0, mapMusics.Length)];
+        mapMusic = mapMusics != null && mapMusics.Length > 0 ? mapMusics[Random.Range(0, mapMusics.Length)] : null;
+        if(mapMusic == null)
+        {
+            Debug.LogError("No map music available in the AudioManager.");
+        }
     }
-     
+
     // Use a method to play audio, avoiding redundancy in setting clip and playing
     private void PlayMusic(AudioClip clip)
     {
-        if (clip == null || audioSource.clip == clip) return; // Avoid replaying the same clip
-      
+        if(clip == null)
+        {
+            Debug.LogWarning("Attempted to play a null audio clip.");
+            return;
+        }
+
+        if(audioSource.clip == clip)
+        {
+            Debug.Log("Audio clip is already playing.");
+            return;
+        }
+
+        Debug.Log($"Playing clip: {clip.name}");
         StopAllCoroutines();
-        StartCoroutine(SmoothTransition(clip, false)); 
+        StartCoroutine(SmoothTransition(clip, false));
     }
+
 
     public void PlayMapMusic()
     {
+        if(mapMusic == null)
+        {
+            Debug.LogError("Map music is not set. Cannot play map music.");
+            return;
+        }
+
+        Debug.Log("Playing map music.");
         volume = 0.5f;
         PlayMusic(mapMusic);
     }
+
     public void PlayMainBgMusic()
     {
         volume = 1;
