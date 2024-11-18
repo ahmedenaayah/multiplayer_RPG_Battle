@@ -1,0 +1,49 @@
+BuildUnityGameOnXboxXDK:
+  Steps:
+    1. SwitchToUWP:
+      Description: Switch the Unity project to Universal Windows Platform (UWP) in Build Settings.
+    2. GenerateBuild:
+      Description: Build the project in Unity. This will generate a Visual Studio solution file (.sln).
+    3. OpenSolutionFile:
+      Description: Open the .sln file in Visual Studio.
+      Actions:
+        - Set the configuration to "Release" from the dropdown at the top.
+        - Set the platform to "x64" from the dropdown at the top.
+    4. CreateAppPackage:
+      Description: Create the app package in Visual Studio.
+      Actions:
+        - In Solution Explorer, right-click on the "Universal Windows" project.
+        - Select "Publish" > "Create App Package."
+        - Choose "Sideloading" as the option.
+        - Disable "Automatic Updates."
+        - Click "Next."
+        - In the next window, leave the default settings and click "Next."
+        - In the final window:
+            - Disable "Automatic Increment Version."
+            - Select "x64" and deselect the other architectures.
+            - Click "Create." Wait for the build files to generate.
+    5. AccessXboxDevicePortal:
+      Description: Open the Xbox Device Portal in a web browser.
+      Actions:
+        - Enter the IP address of your Xbox (found in Dev Mode > Home > Remote Access).
+    6. DeployAppToXbox:
+      Description: Upload the app package to the Xbox Device Portal.
+      Actions:
+        - In the Xbox Device Portal, go to "Home."
+        - Under "My Games & Apps," click "Add" > "UWP Deployment."       
+        - In "Install Packaged Application," drag and drop the generated .MSIX file 
+	- Which Located at the .MSIX file in the Visual Studio build folder.
+	- Click "Next" to proceed to the dependency section.
+        - In the "Dependency Files" section, go to the "Dependencies" folder > "x64" folder.
+        - Drag and drop the required dependency files one by one.
+        - Click "Start" to upload and install the package.
+    7. LaunchGameOnXbox:
+      Description: Verify the game on your Xbox.
+      Actions:
+        - Go to "Dev Mode" > "Home" > "My Games & Apps."
+        - Locate your game by name in the list.
+        - Click on the game to launch it.
+  Notes:
+    - Use **Visual Studio 2019** for the best compatibility when building for Xbox.
+    - Ensure your Xbox is in Developer Mode for the process.
+    - For additional dependencies or issues, refer to Microsoft's UWP deployment documentation.
