@@ -22,7 +22,7 @@ public class PauseMenuHandler : MonoBehaviour
         continueButton.onClick.AddListener(() => PauseButtonListner(false));
         pauseButton.gameObject.SetActive(false);
 
-#if UNITY_IOS || UNITY_ANDROID
+#if UNITY_IOS || UNITY_ANDROID || UNITY_EDITOR
         pauseButton.gameObject.SetActive(true);
 
 #endif

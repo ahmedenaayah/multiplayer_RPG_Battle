@@ -8,6 +8,10 @@ public static class ScreenFlowManager
     // Static method to set up the screen
     public static void SetScreen(ScreenFlowConfig screenConfig)
     {
+#if UNITY_IOS || UNITY_ANDROID || UNITY_EDITOR
+        return;
+
+#endif
         if(screenConfig == null || screenConfig.navigationElements.Count == 0)
         {
             Debug.LogWarning("Screen config is empty or null.");

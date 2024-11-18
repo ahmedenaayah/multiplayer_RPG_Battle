@@ -51,9 +51,27 @@ public class ScreenFlowConfig : MonoBehaviour
 
     public bool isScrollable = false; // Whether the screen is scrollable or not
     public ScrollRect scrollRect;    // ScrollRect component if needed
-   
+
+    private bool isStandAlonePlatform; 
+    private void Start()
+    {
+        isStandAlonePlatform = true;
+#if UNITY_IOS || UNITY_ANDROID || UNITY_EDITOR
+        isStandAlonePlatform = false;
+#endif
+
+        foreach(var obj in navigationElements)
+        {
+            obj.Unhighlight();
+        }
+    }
+
     private void Update()
     {
+        if(!isStandAlonePlatform)
+        {
+            return;
+        }
         if(EventSystem.current == null)
         {
             return;
